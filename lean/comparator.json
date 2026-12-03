@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "theorems": [
+    "YBEAtlas.Challenge.rump_finite_nondegeneracy_contract",
+    "YBEAtlas.Challenge.rump_infinite_separation_contract",
+    "YBEAtlas.Challenge.irretractable_rack_and_cycloid_collapses_contract",
+    "YBEAtlas.Challenge.quandle_and_cycleSet_sharpness_contract",
+    "YBEAtlas.Challenge.cycleSet_fin2_retractable_contract",
+    "YBEAtlas.Challenge.gateva_ivanova_refutation_n8_contract",
+    "YBEAtlas.Challenge.laver_table_unique_all_n_contract",
+    "YBEAtlas.Challenge.zassenhaus81_separation_contract",
+    "YBEAtlas.Challenge.ld_equation677_resolution_contract",
+    "YBEAtlas.Challenge.medial_equation677_nonidempotent_contract",
+    "YBEAtlas.Challenge.ybe_2cocycle_braid_and_nontrivial_h2_contract",
+    "YBEAtlas.Challenge.atlas_phase_transition_landmarks_contract"
+  ]
+}

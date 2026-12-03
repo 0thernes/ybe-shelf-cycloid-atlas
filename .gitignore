@@ -1,0 +1,18 @@
+# Build caches & transient outputs
+lean/.lake/
+engines/rust_prover/target/
+engines/zig_miner/.zig-cache/
+engines/zig_miner/zig-out/
+a.out
+a.out.exe
+engines/**/*.exe
+engines/**/*.o
+engines/**/*.obj
+paper/build/
+dist/Solution.export
+dist/nanoda_config.json
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5852 @@
+/-
+Copyright (c) 2026 Alexander Stephen Donahue.
+SPDX-License-Identifier: Apache-2.0
+-/
+module
+
+public import YBEAtlas.Proofs.HasseLD
+public import YBEAtlas.Witnesses.FiniteModelsLD
+
+/-!
+# Equational Implication Atlas — Universe `LD` Shard 2/4 (`Law028..Law055`)
+
+Every resolved pair `(i, j)` in this shard is an individual named, kernel-checked Lean 4.35.0 theorem.
+-/
+
+@[expose] public section
+
+namespace YBEAtlas
+
+theorem not_imp_LD_028_000 : ¬ ImpliesOver Law024 Law028 Law000 :=
+  @not_impliesOver_of_witness Law024 Law028 Law000 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L000
+theorem not_imp_LD_028_001 : ¬ ImpliesOver Law024 Law028 Law001 :=
+  @not_impliesOver_of_witness Law024 Law028 Law001 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L001
+theorem not_imp_LD_028_002 : ¬ ImpliesOver Law024 Law028 Law002 :=
+  @not_impliesOver_of_witness Law024 Law028 Law002 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L002
+theorem not_imp_LD_028_003 : ¬ ImpliesOver Law024 Law028 Law003 :=
+  @not_impliesOver_of_witness Law024 Law028 Law003 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L003
+theorem not_imp_LD_028_004 : ¬ ImpliesOver Law024 Law028 Law004 :=
+  @not_impliesOver_of_witness Law024 Law028 Law004 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L004
+theorem not_imp_LD_028_005 : ¬ ImpliesOver Law024 Law028 Law005 :=
+  @not_impliesOver_of_witness Law024 Law028 Law005 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L005
+theorem not_imp_LD_028_006 : ¬ ImpliesOver Law024 Law028 Law006 :=
+  @not_impliesOver_of_witness Law024 Law028 Law006 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L028 w_LD_04_not_L006
+theorem not_imp_LD_028_007 : ¬ ImpliesOver Law024 Law028 Law007 :=
+  @not_impliesOver_of_witness Law024 Law028 Law007 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L007
+theorem not_imp_LD_028_008 : ¬ ImpliesOver Law024 Law028 Law008 :=
+  @not_impliesOver_of_witness Law024 Law028 Law008 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L028 w_LD_04_not_L008
+theorem not_imp_LD_028_009 : ¬ ImpliesOver Law024 Law028 Law009 :=
+  @not_impliesOver_of_witness Law024 Law028 Law009 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L028 w_LD_04_not_L009
+theorem not_imp_LD_028_010 : ¬ ImpliesOver Law024 Law028 Law010 :=
+  @not_impliesOver_of_witness Law024 Law028 Law010 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L028 w_LD_04_not_L010
+theorem not_imp_LD_028_011 : ¬ ImpliesOver Law024 Law028 Law011 :=
+  @not_impliesOver_of_witness Law024 Law028 Law011 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L028 w_LD_04_not_L011
+theorem not_imp_LD_028_012 : ¬ ImpliesOver Law024 Law028 Law012 :=
+  @not_impliesOver_of_witness Law024 Law028 Law012 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L028 w_LD_04_not_L012
+theorem not_imp_LD_028_013 : ¬ ImpliesOver Law024 Law028 Law013 :=
+  @not_impliesOver_of_witness Law024 Law028 Law013 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L028 w_LD_13_not_L013
+theorem not_imp_LD_028_014 : ¬ ImpliesOver Law024 Law028 Law014 :=
+  @not_impliesOver_of_witness Law024 Law028 Law014 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L028 w_LD_05_not_L014
+theorem not_imp_LD_028_015 : ¬ ImpliesOver Law024 Law028 Law015 :=
+  @not_impliesOver_of_witness Law024 Law028 Law015 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L028 w_LD_05_not_L015
+theorem not_imp_LD_028_016 : ¬ ImpliesOver Law024 Law028 Law016 :=
+  @not_impliesOver_of_witness Law024 Law028 Law016 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L016
+theorem not_imp_LD_028_017 : ¬ ImpliesOver Law024 Law028 Law017 :=
+  @not_impliesOver_of_witness Law024 Law028 Law017 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L017
+theorem not_imp_LD_028_018 : ¬ ImpliesOver Law024 Law028 Law018 :=
+  @not_impliesOver_of_witness Law024 Law028 Law018 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L028 w_LD_13_not_L018
+theorem not_imp_LD_028_019 : ¬ ImpliesOver Law024 Law028 Law019 :=
+  @not_impliesOver_of_witness Law024 Law028 Law019 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L028 w_LD_05_not_L019
+theorem not_imp_LD_028_020 : ¬ ImpliesOver Law024 Law028 Law020 :=
+  @not_impliesOver_of_witness Law024 Law028 Law020 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L020
+theorem not_imp_LD_028_021 : ¬ ImpliesOver Law024 Law028 Law021 :=
+  @not_impliesOver_of_witness Law024 Law028 Law021 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L021
+theorem not_imp_LD_028_022 : ¬ ImpliesOver Law024 Law028 Law022 :=
+  @not_impliesOver_of_witness Law024 Law028 Law022 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L028 w_LD_05_not_L022
+theorem not_imp_LD_028_023 : ¬ ImpliesOver Law024 Law028 Law023 :=
+  @not_impliesOver_of_witness Law024 Law028 Law023 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L028 w_LD_05_not_L023
+theorem imp_LD_028_024 : ImpliesOver Law024 Law028 Law024 := impliesOver_trans (hasse_LD_028_103) hasse_LD_103_024
+theorem not_imp_LD_028_025 : ¬ ImpliesOver Law024 Law028 Law025 :=
+  @not_impliesOver_of_witness Law024 Law028 Law025 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L028 w_LD_05_not_L025
+theorem not_imp_LD_028_026 : ¬ ImpliesOver Law024 Law028 Law026 :=
+  @not_impliesOver_of_witness Law024 Law028 Law026 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L026
+theorem not_imp_LD_028_027 : ¬ ImpliesOver Law024 Law028 Law027 :=
+  @not_impliesOver_of_witness Law024 Law028 Law027 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L027
+theorem imp_LD_028_028 : ImpliesOver Law024 Law028 Law028 := impliesOver_refl
+theorem not_imp_LD_028_029 : ¬ ImpliesOver Law024 Law028 Law029 :=
+  @not_impliesOver_of_witness Law024 Law028 Law029 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L029
+theorem not_imp_LD_028_030 : ¬ ImpliesOver Law024 Law028 Law030 :=
+  @not_impliesOver_of_witness Law024 Law028 Law030 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L028 w_LD_05_not_L030
+theorem not_imp_LD_028_031 : ¬ ImpliesOver Law024 Law028 Law031 :=
+  @not_impliesOver_of_witness Law024 Law028 Law031 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L031
+theorem not_imp_LD_028_032 : ¬ ImpliesOver Law024 Law028 Law032 :=
+  @not_impliesOver_of_witness Law024 Law028 Law032 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L032
+theorem not_imp_LD_028_033 : ¬ ImpliesOver Law024 Law028 Law033 :=
+  @not_impliesOver_of_witness Law024 Law028 Law033 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L033
+theorem not_imp_LD_028_034 : ¬ ImpliesOver Law024 Law028 Law034 :=
+  @not_impliesOver_of_witness Law024 Law028 Law034 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L028 w_LD_05_not_L034
+theorem not_imp_LD_028_035 : ¬ ImpliesOver Law024 Law028 Law035 :=
+  @not_impliesOver_of_witness Law024 Law028 Law035 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L035
+theorem not_imp_LD_028_036 : ¬ ImpliesOver Law024 Law028 Law036 :=
+  @not_impliesOver_of_witness Law024 Law028 Law036 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L036
+theorem not_imp_LD_028_037 : ¬ ImpliesOver Law024 Law028 Law037 :=
+  @not_impliesOver_of_witness Law024 Law028 Law037 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L037
+theorem not_imp_LD_028_038 : ¬ ImpliesOver Law024 Law028 Law038 :=
+  @not_impliesOver_of_witness Law024 Law028 Law038 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L038
+theorem not_imp_LD_028_039 : ¬ ImpliesOver Law024 Law028 Law039 :=
+  @not_impliesOver_of_witness Law024 Law028 Law039 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L028 w_LD_05_not_L039
+theorem not_imp_LD_028_040 : ¬ ImpliesOver Law024 Law028 Law040 :=
+  @not_impliesOver_of_witness Law024 Law028 Law040 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L028 w_LD_13_not_L040
+theorem not_imp_LD_028_041 : ¬ ImpliesOver Law024 Law028 Law041 :=
+  @not_impliesOver_of_witness Law024 Law028 Law041 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L028 w_LD_13_not_L041
+theorem not_imp_LD_028_042 : ¬ ImpliesOver Law024 Law028 Law042 :=
+  @not_impliesOver_of_witness Law024 Law028 Law042 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L042
+theorem not_imp_LD_028_043 : ¬ ImpliesOver Law024 Law028 Law043 :=
+  @not_impliesOver_of_witness Law024 Law028 Law043 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L028 w_LD_05_not_L043
+theorem not_imp_LD_028_044 : ¬ ImpliesOver Law024 Law028 Law044 :=
+  @not_impliesOver_of_witness Law024 Law028 Law044 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L028 w_LD_15_not_L044
+theorem not_imp_LD_028_045 : ¬ ImpliesOver Law024 Law028 Law045 :=
+  @not_impliesOver_of_witness Law024 Law028 Law045 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L045
+theorem not_imp_LD_028_046 : ¬ ImpliesOver Law024 Law028 Law046 :=
+  @not_impliesOver_of_witness Law024 Law028 Law046 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L046
+theorem not_imp_LD_028_047 : ¬ ImpliesOver Law024 Law028 Law047 :=
+  @not_impliesOver_of_witness Law024 Law028 Law047 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L028 w_LD_04_not_L047
+theorem not_imp_LD_028_048 : ¬ ImpliesOver Law024 Law028 Law048 :=
+  @not_impliesOver_of_witness Law024 Law028 Law048 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L048
+theorem not_imp_LD_028_049 : ¬ ImpliesOver Law024 Law028 Law049 :=
+  @not_impliesOver_of_witness Law024 Law028 Law049 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L049
+theorem not_imp_LD_028_050 : ¬ ImpliesOver Law024 Law028 Law050 :=
+  @not_impliesOver_of_witness Law024 Law028 Law050 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L028 w_LD_04_not_L050
+theorem not_imp_LD_028_051 : ¬ ImpliesOver Law024 Law028 Law051 :=
+  @not_impliesOver_of_witness Law024 Law028 Law051 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L028 w_LD_04_not_L051
+theorem not_imp_LD_028_052 : ¬ ImpliesOver Law024 Law028 Law052 :=
+  @not_impliesOver_of_witness Law024 Law028 Law052 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L052
+theorem not_imp_LD_028_053 : ¬ ImpliesOver Law024 Law028 Law053 :=
+  @not_impliesOver_of_witness Law024 Law028 Law053 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L053
+theorem not_imp_LD_028_054 : ¬ ImpliesOver Law024 Law028 Law054 :=
+  @not_impliesOver_of_witness Law024 Law028 Law054 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L054
+theorem not_imp_LD_028_055 : ¬ ImpliesOver Law024 Law028 Law055 :=
+  @not_impliesOver_of_witness Law024 Law028 Law055 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L055
+theorem not_imp_LD_028_056 : ¬ ImpliesOver Law024 Law028 Law056 :=
+  @not_impliesOver_of_witness Law024 Law028 Law056 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L056
+theorem not_imp_LD_028_057 : ¬ ImpliesOver Law024 Law028 Law057 :=
+  @not_impliesOver_of_witness Law024 Law028 Law057 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L028 w_LD_05_not_L057
+theorem not_imp_LD_028_058 : ¬ ImpliesOver Law024 Law028 Law058 :=
+  @not_impliesOver_of_witness Law024 Law028 Law058 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L058
+theorem not_imp_LD_028_059 : ¬ ImpliesOver Law024 Law028 Law059 :=
+  @not_impliesOver_of_witness Law024 Law028 Law059 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L028 w_LD_04_not_L059
+theorem not_imp_LD_028_060 : ¬ ImpliesOver Law024 Law028 Law060 :=
+  @not_impliesOver_of_witness Law024 Law028 Law060 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L060
+theorem not_imp_LD_028_061 : ¬ ImpliesOver Law024 Law028 Law061 :=
+  @not_impliesOver_of_witness Law024 Law028 Law061 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L061
+theorem imp_LD_028_062 : ImpliesOver Law024 Law028 Law062 := impliesOver_trans (impliesOver_trans (hasse_LD_028_103) hasse_LD_103_024) hasse_LD_024_062
+theorem not_imp_LD_028_063 : ¬ ImpliesOver Law024 Law028 Law063 :=
+  @not_impliesOver_of_witness Law024 Law028 Law063 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L028 w_LD_05_not_L063
+theorem not_imp_LD_028_064 : ¬ ImpliesOver Law024 Law028 Law064 :=
+  @not_impliesOver_of_witness Law024 Law028 Law064 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L064
+theorem not_imp_LD_028_065 : ¬ ImpliesOver Law024 Law028 Law065 :=
+  @not_impliesOver_of_witness Law024 Law028 Law065 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L065
+theorem not_imp_LD_028_066 : ¬ ImpliesOver Law024 Law028 Law066 :=
+  @not_impliesOver_of_witness Law024 Law028 Law066 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L066
+theorem not_imp_LD_028_067 : ¬ ImpliesOver Law024 Law028 Law067 :=
+  @not_impliesOver_of_witness Law024 Law028 Law067 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L067
+theorem not_imp_LD_028_068 : ¬ ImpliesOver Law024 Law028 Law068 :=
+  @not_impliesOver_of_witness Law024 Law028 Law068 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L068
+theorem not_imp_LD_028_069 : ¬ ImpliesOver Law024 Law028 Law069 :=
+  @not_impliesOver_of_witness Law024 Law028 Law069 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L069
+theorem not_imp_LD_028_070 : ¬ ImpliesOver Law024 Law028 Law070 :=
+  @not_impliesOver_of_witness Law024 Law028 Law070 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L070
+theorem not_imp_LD_028_071 : ¬ ImpliesOver Law024 Law028 Law071 :=
+  @not_impliesOver_of_witness Law024 Law028 Law071 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L071
+theorem not_imp_LD_028_072 : ¬ ImpliesOver Law024 Law028 Law072 :=
+  @not_impliesOver_of_witness Law024 Law028 Law072 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L072
+theorem not_imp_LD_028_073 : ¬ ImpliesOver Law024 Law028 Law073 :=
+  @not_impliesOver_of_witness Law024 Law028 Law073 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L073
+theorem not_imp_LD_028_074 : ¬ ImpliesOver Law024 Law028 Law074 :=
+  @not_impliesOver_of_witness Law024 Law028 Law074 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L074
+theorem not_imp_LD_028_075 : ¬ ImpliesOver Law024 Law028 Law075 :=
+  @not_impliesOver_of_witness Law024 Law028 Law075 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L075
+theorem not_imp_LD_028_076 : ¬ ImpliesOver Law024 Law028 Law076 :=
+  @not_impliesOver_of_witness Law024 Law028 Law076 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L076
+theorem not_imp_LD_028_077 : ¬ ImpliesOver Law024 Law028 Law077 :=
+  @not_impliesOver_of_witness Law024 Law028 Law077 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L077
+theorem not_imp_LD_028_078 : ¬ ImpliesOver Law024 Law028 Law078 :=
+  @not_impliesOver_of_witness Law024 Law028 Law078 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L078
+theorem not_imp_LD_028_079 : ¬ ImpliesOver Law024 Law028 Law079 :=
+  @not_impliesOver_of_witness Law024 Law028 Law079 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L079
+theorem not_imp_LD_028_080 : ¬ ImpliesOver Law024 Law028 Law080 :=
+  @not_impliesOver_of_witness Law024 Law028 Law080 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L080
+theorem not_imp_LD_028_081 : ¬ ImpliesOver Law024 Law028 Law081 :=
+  @not_impliesOver_of_witness Law024 Law028 Law081 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L081
+theorem not_imp_LD_028_082 : ¬ ImpliesOver Law024 Law028 Law082 :=
+  @not_impliesOver_of_witness Law024 Law028 Law082 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L082
+theorem not_imp_LD_028_083 : ¬ ImpliesOver Law024 Law028 Law083 :=
+  @not_impliesOver_of_witness Law024 Law028 Law083 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L083
+theorem not_imp_LD_028_084 : ¬ ImpliesOver Law024 Law028 Law084 :=
+  @not_impliesOver_of_witness Law024 Law028 Law084 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L084
+theorem not_imp_LD_028_085 : ¬ ImpliesOver Law024 Law028 Law085 :=
+  @not_impliesOver_of_witness Law024 Law028 Law085 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L085
+theorem not_imp_LD_028_086 : ¬ ImpliesOver Law024 Law028 Law086 :=
+  @not_impliesOver_of_witness Law024 Law028 Law086 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L086
+theorem not_imp_LD_028_087 : ¬ ImpliesOver Law024 Law028 Law087 :=
+  @not_impliesOver_of_witness Law024 Law028 Law087 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L087
+theorem not_imp_LD_028_088 : ¬ ImpliesOver Law024 Law028 Law088 :=
+  @not_impliesOver_of_witness Law024 Law028 Law088 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L088
+theorem not_imp_LD_028_089 : ¬ ImpliesOver Law024 Law028 Law089 :=
+  @not_impliesOver_of_witness Law024 Law028 Law089 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L028 w_LD_15_not_L089
+theorem not_imp_LD_028_090 : ¬ ImpliesOver Law024 Law028 Law090 :=
+  @not_impliesOver_of_witness Law024 Law028 Law090 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L028 w_LD_05_not_L090
+theorem not_imp_LD_028_091 : ¬ ImpliesOver Law024 Law028 Law091 :=
+  @not_impliesOver_of_witness Law024 Law028 Law091 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L091
+theorem not_imp_LD_028_092 : ¬ ImpliesOver Law024 Law028 Law092 :=
+  @not_impliesOver_of_witness Law024 Law028 Law092 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L092
+theorem not_imp_LD_028_093 : ¬ ImpliesOver Law024 Law028 Law093 :=
+  @not_impliesOver_of_witness Law024 Law028 Law093 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L093
+theorem not_imp_LD_028_094 : ¬ ImpliesOver Law024 Law028 Law094 :=
+  @not_impliesOver_of_witness Law024 Law028 Law094 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L094
+theorem not_imp_LD_028_095 : ¬ ImpliesOver Law024 Law028 Law095 :=
+  @not_impliesOver_of_witness Law024 Law028 Law095 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L095
+theorem not_imp_LD_028_096 : ¬ ImpliesOver Law024 Law028 Law096 :=
+  @not_impliesOver_of_witness Law024 Law028 Law096 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L096
+theorem not_imp_LD_028_097 : ¬ ImpliesOver Law024 Law028 Law097 :=
+  @not_impliesOver_of_witness Law024 Law028 Law097 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L097
+theorem not_imp_LD_028_098 : ¬ ImpliesOver Law024 Law028 Law098 :=
+  @not_impliesOver_of_witness Law024 Law028 Law098 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L098
+theorem not_imp_LD_028_099 : ¬ ImpliesOver Law024 Law028 Law099 :=
+  @not_impliesOver_of_witness Law024 Law028 Law099 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L099
+theorem not_imp_LD_028_100 : ¬ ImpliesOver Law024 Law028 Law100 :=
+  @not_impliesOver_of_witness Law024 Law028 Law100 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L100
+theorem not_imp_LD_028_101 : ¬ ImpliesOver Law024 Law028 Law101 :=
+  @not_impliesOver_of_witness Law024 Law028 Law101 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L101
+theorem not_imp_LD_028_102 : ¬ ImpliesOver Law024 Law028 Law102 :=
+  @not_impliesOver_of_witness Law024 Law028 Law102 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L102
+theorem imp_LD_028_103 : ImpliesOver Law024 Law028 Law103 := hasse_LD_028_103
+theorem not_imp_LD_028_104 : ¬ ImpliesOver Law024 Law028 Law104 :=
+  @not_impliesOver_of_witness Law024 Law028 Law104 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L028 w_LD_13_not_L104
+theorem not_imp_LD_028_105 : ¬ ImpliesOver Law024 Law028 Law105 :=
+  @not_impliesOver_of_witness Law024 Law028 Law105 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L105
+theorem not_imp_LD_028_106 : ¬ ImpliesOver Law024 Law028 Law106 :=
+  @not_impliesOver_of_witness Law024 Law028 Law106 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L028 w_LD_00_not_L106
+theorem not_imp_LD_028_107 : ¬ ImpliesOver Law024 Law028 Law107 :=
+  @not_impliesOver_of_witness Law024 Law028 Law107 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L028 w_LD_05_not_L107
+theorem not_imp_LD_028_108 : ¬ ImpliesOver Law024 Law028 Law108 :=
+  @not_impliesOver_of_witness Law024 Law028 Law108 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L028 w_LD_15_not_L108
+theorem not_imp_LD_028_109 : ¬ ImpliesOver Law024 Law028 Law109 :=
+  @not_impliesOver_of_witness Law024 Law028 Law109 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L109
+theorem not_imp_LD_028_110 : ¬ ImpliesOver Law024 Law028 Law110 :=
+  @not_impliesOver_of_witness Law024 Law028 Law110 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L028 w_LD_02_not_L110
+theorem not_imp_LD_028_111 : ¬ ImpliesOver Law024 Law028 Law111 :=
+  @not_impliesOver_of_witness Law024 Law028 Law111 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L028 w_LD_05_not_L111
+theorem not_imp_LD_029_000 : ¬ ImpliesOver Law024 Law029 Law000 :=
+  @not_impliesOver_of_witness Law024 Law029 Law000 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L000
+theorem not_imp_LD_029_001 : ¬ ImpliesOver Law024 Law029 Law001 :=
+  @not_impliesOver_of_witness Law024 Law029 Law001 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L001
+theorem not_imp_LD_029_002 : ¬ ImpliesOver Law024 Law029 Law002 :=
+  @not_impliesOver_of_witness Law024 Law029 Law002 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L002
+theorem not_imp_LD_029_003 : ¬ ImpliesOver Law024 Law029 Law003 :=
+  @not_impliesOver_of_witness Law024 Law029 Law003 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L003
+theorem not_imp_LD_029_004 : ¬ ImpliesOver Law024 Law029 Law004 :=
+  @not_impliesOver_of_witness Law024 Law029 Law004 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L004
+theorem not_imp_LD_029_005 : ¬ ImpliesOver Law024 Law029 Law005 :=
+  @not_impliesOver_of_witness Law024 Law029 Law005 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L005
+theorem not_imp_LD_029_006 : ¬ ImpliesOver Law024 Law029 Law006 :=
+  @not_impliesOver_of_witness Law024 Law029 Law006 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L006
+theorem not_imp_LD_029_007 : ¬ ImpliesOver Law024 Law029 Law007 :=
+  @not_impliesOver_of_witness Law024 Law029 Law007 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L007
+theorem not_imp_LD_029_008 : ¬ ImpliesOver Law024 Law029 Law008 :=
+  @not_impliesOver_of_witness Law024 Law029 Law008 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L008
+theorem not_imp_LD_029_009 : ¬ ImpliesOver Law024 Law029 Law009 :=
+  @not_impliesOver_of_witness Law024 Law029 Law009 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L009
+theorem not_imp_LD_029_010 : ¬ ImpliesOver Law024 Law029 Law010 :=
+  @not_impliesOver_of_witness Law024 Law029 Law010 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L010
+theorem not_imp_LD_029_011 : ¬ ImpliesOver Law024 Law029 Law011 :=
+  @not_impliesOver_of_witness Law024 Law029 Law011 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L011
+theorem not_imp_LD_029_012 : ¬ ImpliesOver Law024 Law029 Law012 :=
+  @not_impliesOver_of_witness Law024 Law029 Law012 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L012
+theorem not_imp_LD_029_013 : ¬ ImpliesOver Law024 Law029 Law013 :=
+  @not_impliesOver_of_witness Law024 Law029 Law013 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L013
+theorem not_imp_LD_029_014 : ¬ ImpliesOver Law024 Law029 Law014 :=
+  @not_impliesOver_of_witness Law024 Law029 Law014 w_LD_10_T w_LD_10_M w_LD_10_L024 w_LD_10_L029 w_LD_10_not_L014
+theorem not_imp_LD_029_015 : ¬ ImpliesOver Law024 Law029 Law015 :=
+  @not_impliesOver_of_witness Law024 Law029 Law015 w_LD_10_T w_LD_10_M w_LD_10_L024 w_LD_10_L029 w_LD_10_not_L015
+theorem not_imp_LD_029_016 : ¬ ImpliesOver Law024 Law029 Law016 :=
+  @not_impliesOver_of_witness Law024 Law029 Law016 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L016
+theorem not_imp_LD_029_017 : ¬ ImpliesOver Law024 Law029 Law017 :=
+  @not_impliesOver_of_witness Law024 Law029 Law017 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L017
+theorem not_imp_LD_029_018 : ¬ ImpliesOver Law024 Law029 Law018 :=
+  @not_impliesOver_of_witness Law024 Law029 Law018 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L018
+theorem not_imp_LD_029_019 : ¬ ImpliesOver Law024 Law029 Law019 :=
+  @not_impliesOver_of_witness Law024 Law029 Law019 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L019
+theorem not_imp_LD_029_020 : ¬ ImpliesOver Law024 Law029 Law020 :=
+  @not_impliesOver_of_witness Law024 Law029 Law020 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L020
+theorem not_imp_LD_029_021 : ¬ ImpliesOver Law024 Law029 Law021 :=
+  @not_impliesOver_of_witness Law024 Law029 Law021 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L021
+theorem not_imp_LD_029_022 : ¬ ImpliesOver Law024 Law029 Law022 :=
+  @not_impliesOver_of_witness Law024 Law029 Law022 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L022
+theorem not_imp_LD_029_023 : ¬ ImpliesOver Law024 Law029 Law023 :=
+  @not_impliesOver_of_witness Law024 Law029 Law023 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L023
+theorem imp_LD_029_024 : ImpliesOver Law024 Law029 Law024 := impliesOver_trans (hasse_LD_029_061) hasse_LD_061_024
+theorem not_imp_LD_029_025 : ¬ ImpliesOver Law024 Law029 Law025 :=
+  @not_impliesOver_of_witness Law024 Law029 Law025 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L025
+theorem not_imp_LD_029_026 : ¬ ImpliesOver Law024 Law029 Law026 :=
+  @not_impliesOver_of_witness Law024 Law029 Law026 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L029 w_LD_17_not_L026
+theorem not_imp_LD_029_027 : ¬ ImpliesOver Law024 Law029 Law027 :=
+  @not_impliesOver_of_witness Law024 Law029 Law027 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L029 w_LD_17_not_L027
+theorem imp_LD_029_028 : ImpliesOver Law024 Law029 Law028 := hasse_LD_029_028
+theorem imp_LD_029_029 : ImpliesOver Law024 Law029 Law029 := impliesOver_refl
+theorem not_imp_LD_029_030 : ¬ ImpliesOver Law024 Law029 Law030 :=
+  @not_impliesOver_of_witness Law024 Law029 Law030 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L030
+theorem not_imp_LD_029_031 : ¬ ImpliesOver Law024 Law029 Law031 :=
+  @not_impliesOver_of_witness Law024 Law029 Law031 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L031
+theorem not_imp_LD_029_032 : ¬ ImpliesOver Law024 Law029 Law032 :=
+  @not_impliesOver_of_witness Law024 Law029 Law032 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L029 w_LD_17_not_L032
+theorem not_imp_LD_029_033 : ¬ ImpliesOver Law024 Law029 Law033 :=
+  @not_impliesOver_of_witness Law024 Law029 Law033 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L033
+theorem not_imp_LD_029_034 : ¬ ImpliesOver Law024 Law029 Law034 :=
+  @not_impliesOver_of_witness Law024 Law029 Law034 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L034
+theorem not_imp_LD_029_035 : ¬ ImpliesOver Law024 Law029 Law035 :=
+  @not_impliesOver_of_witness Law024 Law029 Law035 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L035
+theorem not_imp_LD_029_036 : ¬ ImpliesOver Law024 Law029 Law036 :=
+  @not_impliesOver_of_witness Law024 Law029 Law036 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L036
+theorem not_imp_LD_029_037 : ¬ ImpliesOver Law024 Law029 Law037 :=
+  @not_impliesOver_of_witness Law024 Law029 Law037 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L037
+theorem not_imp_LD_029_038 : ¬ ImpliesOver Law024 Law029 Law038 :=
+  @not_impliesOver_of_witness Law024 Law029 Law038 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L038
+theorem not_imp_LD_029_039 : ¬ ImpliesOver Law024 Law029 Law039 :=
+  @not_impliesOver_of_witness Law024 Law029 Law039 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L039
+theorem not_imp_LD_029_040 : ¬ ImpliesOver Law024 Law029 Law040 :=
+  @not_impliesOver_of_witness Law024 Law029 Law040 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L040
+theorem not_imp_LD_029_041 : ¬ ImpliesOver Law024 Law029 Law041 :=
+  @not_impliesOver_of_witness Law024 Law029 Law041 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L041
+theorem not_imp_LD_029_042 : ¬ ImpliesOver Law024 Law029 Law042 :=
+  @not_impliesOver_of_witness Law024 Law029 Law042 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L042
+theorem not_imp_LD_029_043 : ¬ ImpliesOver Law024 Law029 Law043 :=
+  @not_impliesOver_of_witness Law024 Law029 Law043 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L043
+theorem not_imp_LD_029_044 : ¬ ImpliesOver Law024 Law029 Law044 :=
+  @not_impliesOver_of_witness Law024 Law029 Law044 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L044
+theorem not_imp_LD_029_045 : ¬ ImpliesOver Law024 Law029 Law045 :=
+  @not_impliesOver_of_witness Law024 Law029 Law045 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L045
+theorem not_imp_LD_029_046 : ¬ ImpliesOver Law024 Law029 Law046 :=
+  @not_impliesOver_of_witness Law024 Law029 Law046 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L046
+theorem not_imp_LD_029_047 : ¬ ImpliesOver Law024 Law029 Law047 :=
+  @not_impliesOver_of_witness Law024 Law029 Law047 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L047
+theorem not_imp_LD_029_048 : ¬ ImpliesOver Law024 Law029 Law048 :=
+  @not_impliesOver_of_witness Law024 Law029 Law048 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L048
+theorem not_imp_LD_029_049 : ¬ ImpliesOver Law024 Law029 Law049 :=
+  @not_impliesOver_of_witness Law024 Law029 Law049 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L049
+theorem not_imp_LD_029_050 : ¬ ImpliesOver Law024 Law029 Law050 :=
+  @not_impliesOver_of_witness Law024 Law029 Law050 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L050
+theorem not_imp_LD_029_051 : ¬ ImpliesOver Law024 Law029 Law051 :=
+  @not_impliesOver_of_witness Law024 Law029 Law051 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L051
+theorem not_imp_LD_029_052 : ¬ ImpliesOver Law024 Law029 Law052 :=
+  @not_impliesOver_of_witness Law024 Law029 Law052 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L052
+theorem not_imp_LD_029_053 : ¬ ImpliesOver Law024 Law029 Law053 :=
+  @not_impliesOver_of_witness Law024 Law029 Law053 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L053
+theorem not_imp_LD_029_054 : ¬ ImpliesOver Law024 Law029 Law054 :=
+  @not_impliesOver_of_witness Law024 Law029 Law054 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L029 w_LD_17_not_L054
+theorem not_imp_LD_029_055 : ¬ ImpliesOver Law024 Law029 Law055 :=
+  @not_impliesOver_of_witness Law024 Law029 Law055 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L055
+theorem not_imp_LD_029_056 : ¬ ImpliesOver Law024 Law029 Law056 :=
+  @not_impliesOver_of_witness Law024 Law029 Law056 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L056
+theorem not_imp_LD_029_057 : ¬ ImpliesOver Law024 Law029 Law057 :=
+  @not_impliesOver_of_witness Law024 Law029 Law057 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L057
+theorem not_imp_LD_029_058 : ¬ ImpliesOver Law024 Law029 Law058 :=
+  @not_impliesOver_of_witness Law024 Law029 Law058 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L058
+theorem not_imp_LD_029_059 : ¬ ImpliesOver Law024 Law029 Law059 :=
+  @not_impliesOver_of_witness Law024 Law029 Law059 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L059
+theorem not_imp_LD_029_060 : ¬ ImpliesOver Law024 Law029 Law060 :=
+  @not_impliesOver_of_witness Law024 Law029 Law060 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L060
+theorem imp_LD_029_061 : ImpliesOver Law024 Law029 Law061 := hasse_LD_029_061
+theorem imp_LD_029_062 : ImpliesOver Law024 Law029 Law062 := impliesOver_trans (impliesOver_trans (hasse_LD_029_061) hasse_LD_061_024) hasse_LD_024_062
+theorem not_imp_LD_029_063 : ¬ ImpliesOver Law024 Law029 Law063 :=
+  @not_impliesOver_of_witness Law024 Law029 Law063 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L063
+theorem not_imp_LD_029_064 : ¬ ImpliesOver Law024 Law029 Law064 :=
+  @not_impliesOver_of_witness Law024 Law029 Law064 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L064
+theorem not_imp_LD_029_065 : ¬ ImpliesOver Law024 Law029 Law065 :=
+  @not_impliesOver_of_witness Law024 Law029 Law065 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L065
+theorem not_imp_LD_029_066 : ¬ ImpliesOver Law024 Law029 Law066 :=
+  @not_impliesOver_of_witness Law024 Law029 Law066 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L066
+theorem not_imp_LD_029_067 : ¬ ImpliesOver Law024 Law029 Law067 :=
+  @not_impliesOver_of_witness Law024 Law029 Law067 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L067
+theorem not_imp_LD_029_068 : ¬ ImpliesOver Law024 Law029 Law068 :=
+  @not_impliesOver_of_witness Law024 Law029 Law068 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L029 w_LD_17_not_L068
+theorem not_imp_LD_029_069 : ¬ ImpliesOver Law024 Law029 Law069 :=
+  @not_impliesOver_of_witness Law024 Law029 Law069 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L069
+theorem not_imp_LD_029_070 : ¬ ImpliesOver Law024 Law029 Law070 :=
+  @not_impliesOver_of_witness Law024 Law029 Law070 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L070
+theorem not_imp_LD_029_071 : ¬ ImpliesOver Law024 Law029 Law071 :=
+  @not_impliesOver_of_witness Law024 Law029 Law071 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L071
+theorem imp_LD_029_072 : ImpliesOver Law024 Law029 Law072 := hasse_LD_029_072
+theorem not_imp_LD_029_073 : ¬ ImpliesOver Law024 Law029 Law073 :=
+  @not_impliesOver_of_witness Law024 Law029 Law073 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L073
+theorem not_imp_LD_029_074 : ¬ ImpliesOver Law024 Law029 Law074 :=
+  @not_impliesOver_of_witness Law024 Law029 Law074 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L074
+theorem not_imp_LD_029_075 : ¬ ImpliesOver Law024 Law029 Law075 :=
+  @not_impliesOver_of_witness Law024 Law029 Law075 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L075
+theorem not_imp_LD_029_076 : ¬ ImpliesOver Law024 Law029 Law076 :=
+  @not_impliesOver_of_witness Law024 Law029 Law076 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L076
+theorem not_imp_LD_029_077 : ¬ ImpliesOver Law024 Law029 Law077 :=
+  @not_impliesOver_of_witness Law024 Law029 Law077 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L077
+theorem not_imp_LD_029_078 : ¬ ImpliesOver Law024 Law029 Law078 :=
+  @not_impliesOver_of_witness Law024 Law029 Law078 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L078
+theorem not_imp_LD_029_079 : ¬ ImpliesOver Law024 Law029 Law079 :=
+  @not_impliesOver_of_witness Law024 Law029 Law079 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L079
+theorem not_imp_LD_029_080 : ¬ ImpliesOver Law024 Law029 Law080 :=
+  @not_impliesOver_of_witness Law024 Law029 Law080 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L080
+theorem not_imp_LD_029_081 : ¬ ImpliesOver Law024 Law029 Law081 :=
+  @not_impliesOver_of_witness Law024 Law029 Law081 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L081
+theorem not_imp_LD_029_082 : ¬ ImpliesOver Law024 Law029 Law082 :=
+  @not_impliesOver_of_witness Law024 Law029 Law082 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L082
+theorem not_imp_LD_029_083 : ¬ ImpliesOver Law024 Law029 Law083 :=
+  @not_impliesOver_of_witness Law024 Law029 Law083 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L083
+theorem not_imp_LD_029_084 : ¬ ImpliesOver Law024 Law029 Law084 :=
+  @not_impliesOver_of_witness Law024 Law029 Law084 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L084
+theorem not_imp_LD_029_085 : ¬ ImpliesOver Law024 Law029 Law085 :=
+  @not_impliesOver_of_witness Law024 Law029 Law085 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L085
+theorem not_imp_LD_029_086 : ¬ ImpliesOver Law024 Law029 Law086 :=
+  @not_impliesOver_of_witness Law024 Law029 Law086 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L086
+theorem not_imp_LD_029_087 : ¬ ImpliesOver Law024 Law029 Law087 :=
+  @not_impliesOver_of_witness Law024 Law029 Law087 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L087
+theorem not_imp_LD_029_088 : ¬ ImpliesOver Law024 Law029 Law088 :=
+  @not_impliesOver_of_witness Law024 Law029 Law088 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L088
+theorem not_imp_LD_029_089 : ¬ ImpliesOver Law024 Law029 Law089 :=
+  @not_impliesOver_of_witness Law024 Law029 Law089 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L089
+theorem not_imp_LD_029_090 : ¬ ImpliesOver Law024 Law029 Law090 :=
+  @not_impliesOver_of_witness Law024 Law029 Law090 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L090
+theorem not_imp_LD_029_091 : ¬ ImpliesOver Law024 Law029 Law091 :=
+  @not_impliesOver_of_witness Law024 Law029 Law091 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L091
+theorem not_imp_LD_029_092 : ¬ ImpliesOver Law024 Law029 Law092 :=
+  @not_impliesOver_of_witness Law024 Law029 Law092 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L092
+theorem not_imp_LD_029_093 : ¬ ImpliesOver Law024 Law029 Law093 :=
+  @not_impliesOver_of_witness Law024 Law029 Law093 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L093
+theorem not_imp_LD_029_094 : ¬ ImpliesOver Law024 Law029 Law094 :=
+  @not_impliesOver_of_witness Law024 Law029 Law094 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L094
+theorem not_imp_LD_029_095 : ¬ ImpliesOver Law024 Law029 Law095 :=
+  @not_impliesOver_of_witness Law024 Law029 Law095 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L095
+theorem not_imp_LD_029_096 : ¬ ImpliesOver Law024 Law029 Law096 :=
+  @not_impliesOver_of_witness Law024 Law029 Law096 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L096
+theorem not_imp_LD_029_097 : ¬ ImpliesOver Law024 Law029 Law097 :=
+  @not_impliesOver_of_witness Law024 Law029 Law097 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L097
+theorem not_imp_LD_029_098 : ¬ ImpliesOver Law024 Law029 Law098 :=
+  @not_impliesOver_of_witness Law024 Law029 Law098 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L098
+theorem not_imp_LD_029_099 : ¬ ImpliesOver Law024 Law029 Law099 :=
+  @not_impliesOver_of_witness Law024 Law029 Law099 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L099
+theorem not_imp_LD_029_100 : ¬ ImpliesOver Law024 Law029 Law100 :=
+  @not_impliesOver_of_witness Law024 Law029 Law100 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L100
+theorem not_imp_LD_029_101 : ¬ ImpliesOver Law024 Law029 Law101 :=
+  @not_impliesOver_of_witness Law024 Law029 Law101 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L101
+theorem not_imp_LD_029_102 : ¬ ImpliesOver Law024 Law029 Law102 :=
+  @not_impliesOver_of_witness Law024 Law029 Law102 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L102
+theorem imp_LD_029_103 : ImpliesOver Law024 Law029 Law103 := impliesOver_trans (hasse_LD_029_072) hasse_LD_072_103
+theorem not_imp_LD_029_104 : ¬ ImpliesOver Law024 Law029 Law104 :=
+  @not_impliesOver_of_witness Law024 Law029 Law104 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L104
+theorem not_imp_LD_029_105 : ¬ ImpliesOver Law024 Law029 Law105 :=
+  @not_impliesOver_of_witness Law024 Law029 Law105 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L029 w_LD_17_not_L105
+theorem not_imp_LD_029_106 : ¬ ImpliesOver Law024 Law029 Law106 :=
+  @not_impliesOver_of_witness Law024 Law029 Law106 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L106
+theorem not_imp_LD_029_107 : ¬ ImpliesOver Law024 Law029 Law107 :=
+  @not_impliesOver_of_witness Law024 Law029 Law107 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L107
+theorem not_imp_LD_029_108 : ¬ ImpliesOver Law024 Law029 Law108 :=
+  @not_impliesOver_of_witness Law024 Law029 Law108 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L029 w_LD_15_not_L108
+theorem not_imp_LD_029_109 : ¬ ImpliesOver Law024 Law029 Law109 :=
+  @not_impliesOver_of_witness Law024 Law029 Law109 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L029 w_LD_04_not_L109
+theorem not_imp_LD_029_110 : ¬ ImpliesOver Law024 Law029 Law110 :=
+  @not_impliesOver_of_witness Law024 Law029 Law110 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L110
+theorem not_imp_LD_029_111 : ¬ ImpliesOver Law024 Law029 Law111 :=
+  @not_impliesOver_of_witness Law024 Law029 Law111 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L029 w_LD_13_not_L111
+theorem not_imp_LD_030_000 : ¬ ImpliesOver Law024 Law030 Law000 :=
+  @not_impliesOver_of_witness Law024 Law030 Law000 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L000
+theorem not_imp_LD_030_001 : ¬ ImpliesOver Law024 Law030 Law001 :=
+  @not_impliesOver_of_witness Law024 Law030 Law001 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L001
+theorem not_imp_LD_030_002 : ¬ ImpliesOver Law024 Law030 Law002 :=
+  @not_impliesOver_of_witness Law024 Law030 Law002 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L002
+theorem not_imp_LD_030_003 : ¬ ImpliesOver Law024 Law030 Law003 :=
+  @not_impliesOver_of_witness Law024 Law030 Law003 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L003
+theorem not_imp_LD_030_004 : ¬ ImpliesOver Law024 Law030 Law004 :=
+  @not_impliesOver_of_witness Law024 Law030 Law004 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L004
+theorem not_imp_LD_030_005 : ¬ ImpliesOver Law024 Law030 Law005 :=
+  @not_impliesOver_of_witness Law024 Law030 Law005 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L005
+theorem not_imp_LD_030_006 : ¬ ImpliesOver Law024 Law030 Law006 :=
+  @not_impliesOver_of_witness Law024 Law030 Law006 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L030 w_LD_04_not_L006
+theorem not_imp_LD_030_007 : ¬ ImpliesOver Law024 Law030 Law007 :=
+  @not_impliesOver_of_witness Law024 Law030 Law007 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L007
+theorem not_imp_LD_030_008 : ¬ ImpliesOver Law024 Law030 Law008 :=
+  @not_impliesOver_of_witness Law024 Law030 Law008 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L030 w_LD_04_not_L008
+theorem not_imp_LD_030_009 : ¬ ImpliesOver Law024 Law030 Law009 :=
+  @not_impliesOver_of_witness Law024 Law030 Law009 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L030 w_LD_04_not_L009
+theorem not_imp_LD_030_010 : ¬ ImpliesOver Law024 Law030 Law010 :=
+  @not_impliesOver_of_witness Law024 Law030 Law010 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L030 w_LD_04_not_L010
+theorem not_imp_LD_030_011 : ¬ ImpliesOver Law024 Law030 Law011 :=
+  @not_impliesOver_of_witness Law024 Law030 Law011 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L030 w_LD_04_not_L011
+theorem not_imp_LD_030_012 : ¬ ImpliesOver Law024 Law030 Law012 :=
+  @not_impliesOver_of_witness Law024 Law030 Law012 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L030 w_LD_04_not_L012
+theorem not_imp_LD_030_013 : ¬ ImpliesOver Law024 Law030 Law013 :=
+  @not_impliesOver_of_witness Law024 Law030 Law013 w_LD_10_T w_LD_10_M w_LD_10_L024 w_LD_10_L030 w_LD_10_not_L013
+theorem not_imp_LD_030_014 : ¬ ImpliesOver Law024 Law030 Law014 :=
+  @not_impliesOver_of_witness Law024 Law030 Law014 w_LD_10_T w_LD_10_M w_LD_10_L024 w_LD_10_L030 w_LD_10_not_L014
+theorem not_imp_LD_030_015 : ¬ ImpliesOver Law024 Law030 Law015 :=
+  @not_impliesOver_of_witness Law024 Law030 Law015 w_LD_10_T w_LD_10_M w_LD_10_L024 w_LD_10_L030 w_LD_10_not_L015
+theorem not_imp_LD_030_016 : ¬ ImpliesOver Law024 Law030 Law016 :=
+  @not_impliesOver_of_witness Law024 Law030 Law016 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L016
+theorem not_imp_LD_030_017 : ¬ ImpliesOver Law024 Law030 Law017 :=
+  @not_impliesOver_of_witness Law024 Law030 Law017 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L017
+theorem not_imp_LD_030_018 : ¬ ImpliesOver Law024 Law030 Law018 :=
+  @not_impliesOver_of_witness Law024 Law030 Law018 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L030 w_LD_01_not_L018
+theorem not_imp_LD_030_019 : ¬ ImpliesOver Law024 Law030 Law019 :=
+  @not_impliesOver_of_witness Law024 Law030 Law019 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L030 w_LD_01_not_L019
+theorem not_imp_LD_030_020 : ¬ ImpliesOver Law024 Law030 Law020 :=
+  @not_impliesOver_of_witness Law024 Law030 Law020 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L020
+theorem not_imp_LD_030_021 : ¬ ImpliesOver Law024 Law030 Law021 :=
+  @not_impliesOver_of_witness Law024 Law030 Law021 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L021
+theorem imp_LD_030_022 : ImpliesOver Law024 Law030 Law022 := hasse_LD_030_022
+theorem imp_LD_030_023 : ImpliesOver Law024 Law030 Law023 := hasse_LD_030_023
+theorem imp_LD_030_024 : ImpliesOver Law024 Law030 Law024 := impliesOver_trans (hasse_LD_030_022) hasse_LD_022_024
+theorem not_imp_LD_030_025 : ¬ ImpliesOver Law024 Law030 Law025 :=
+  @not_impliesOver_of_witness Law024 Law030 Law025 w_LD_12_T w_LD_12_M w_LD_12_L024 w_LD_12_L030 w_LD_12_not_L025
+theorem not_imp_LD_030_026 : ¬ ImpliesOver Law024 Law030 Law026 :=
+  @not_impliesOver_of_witness Law024 Law030 Law026 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L026
+theorem not_imp_LD_030_027 : ¬ ImpliesOver Law024 Law030 Law027 :=
+  @not_impliesOver_of_witness Law024 Law030 Law027 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L027
+theorem not_imp_LD_030_028 : ¬ ImpliesOver Law024 Law030 Law028 :=
+  @not_impliesOver_of_witness Law024 Law030 Law028 w_LD_12_T w_LD_12_M w_LD_12_L024 w_LD_12_L030 w_LD_12_not_L028
+theorem not_imp_LD_030_029 : ¬ ImpliesOver Law024 Law030 Law029 :=
+  @not_impliesOver_of_witness Law024 Law030 Law029 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L029
+theorem imp_LD_030_030 : ImpliesOver Law024 Law030 Law030 := impliesOver_refl
+theorem not_imp_LD_030_031 : ¬ ImpliesOver Law024 Law030 Law031 :=
+  @not_impliesOver_of_witness Law024 Law030 Law031 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L031
+theorem not_imp_LD_030_032 : ¬ ImpliesOver Law024 Law030 Law032 :=
+  @not_impliesOver_of_witness Law024 Law030 Law032 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L032
+theorem not_imp_LD_030_033 : ¬ ImpliesOver Law024 Law030 Law033 :=
+  @not_impliesOver_of_witness Law024 Law030 Law033 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L033
+theorem imp_LD_030_034 : ImpliesOver Law024 Law030 Law034 := hasse_LD_030_034
+theorem not_imp_LD_030_035 : ¬ ImpliesOver Law024 Law030 Law035 :=
+  @not_impliesOver_of_witness Law024 Law030 Law035 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L035
+theorem not_imp_LD_030_036 : ¬ ImpliesOver Law024 Law030 Law036 :=
+  @not_impliesOver_of_witness Law024 Law030 Law036 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L036
+theorem not_imp_LD_030_037 : ¬ ImpliesOver Law024 Law030 Law037 :=
+  @not_impliesOver_of_witness Law024 Law030 Law037 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L037
+theorem not_imp_LD_030_038 : ¬ ImpliesOver Law024 Law030 Law038 :=
+  @not_impliesOver_of_witness Law024 Law030 Law038 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L038
+theorem not_imp_LD_030_039 : ¬ ImpliesOver Law024 Law030 Law039 :=
+  @not_impliesOver_of_witness Law024 Law030 Law039 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L030 w_LD_01_not_L039
+theorem not_imp_LD_030_040 : ¬ ImpliesOver Law024 Law030 Law040 :=
+  @not_impliesOver_of_witness Law024 Law030 Law040 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L030 w_LD_01_not_L040
+theorem not_imp_LD_030_041 : ¬ ImpliesOver Law024 Law030 Law041 :=
+  @not_impliesOver_of_witness Law024 Law030 Law041 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L030 w_LD_01_not_L041
+theorem not_imp_LD_030_042 : ¬ ImpliesOver Law024 Law030 Law042 :=
+  @not_impliesOver_of_witness Law024 Law030 Law042 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L042
+theorem not_imp_LD_030_043 : ¬ ImpliesOver Law024 Law030 Law043 :=
+  @not_impliesOver_of_witness Law024 Law030 Law043 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L030 w_LD_15_not_L043
+theorem not_imp_LD_030_044 : ¬ ImpliesOver Law024 Law030 Law044 :=
+  @not_impliesOver_of_witness Law024 Law030 Law044 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L030 w_LD_15_not_L044
+theorem not_imp_LD_030_045 : ¬ ImpliesOver Law024 Law030 Law045 :=
+  @not_impliesOver_of_witness Law024 Law030 Law045 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L045
+theorem not_imp_LD_030_046 : ¬ ImpliesOver Law024 Law030 Law046 :=
+  @not_impliesOver_of_witness Law024 Law030 Law046 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L046
+theorem not_imp_LD_030_047 : ¬ ImpliesOver Law024 Law030 Law047 :=
+  @not_impliesOver_of_witness Law024 Law030 Law047 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L030 w_LD_04_not_L047
+theorem not_imp_LD_030_048 : ¬ ImpliesOver Law024 Law030 Law048 :=
+  @not_impliesOver_of_witness Law024 Law030 Law048 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L048
+theorem not_imp_LD_030_049 : ¬ ImpliesOver Law024 Law030 Law049 :=
+  @not_impliesOver_of_witness Law024 Law030 Law049 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L049
+theorem not_imp_LD_030_050 : ¬ ImpliesOver Law024 Law030 Law050 :=
+  @not_impliesOver_of_witness Law024 Law030 Law050 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L030 w_LD_04_not_L050
+theorem not_imp_LD_030_051 : ¬ ImpliesOver Law024 Law030 Law051 :=
+  @not_impliesOver_of_witness Law024 Law030 Law051 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L030 w_LD_04_not_L051
+theorem not_imp_LD_030_052 : ¬ ImpliesOver Law024 Law030 Law052 :=
+  @not_impliesOver_of_witness Law024 Law030 Law052 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L052
+theorem not_imp_LD_030_053 : ¬ ImpliesOver Law024 Law030 Law053 :=
+  @not_impliesOver_of_witness Law024 Law030 Law053 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L053
+theorem not_imp_LD_030_054 : ¬ ImpliesOver Law024 Law030 Law054 :=
+  @not_impliesOver_of_witness Law024 Law030 Law054 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L054
+theorem not_imp_LD_030_055 : ¬ ImpliesOver Law024 Law030 Law055 :=
+  @not_impliesOver_of_witness Law024 Law030 Law055 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L055
+theorem not_imp_LD_030_056 : ¬ ImpliesOver Law024 Law030 Law056 :=
+  @not_impliesOver_of_witness Law024 Law030 Law056 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L056
+theorem not_imp_LD_030_057 : ¬ ImpliesOver Law024 Law030 Law057 :=
+  @not_impliesOver_of_witness Law024 Law030 Law057 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L030 w_LD_15_not_L057
+theorem not_imp_LD_030_058 : ¬ ImpliesOver Law024 Law030 Law058 :=
+  @not_impliesOver_of_witness Law024 Law030 Law058 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L058
+theorem not_imp_LD_030_059 : ¬ ImpliesOver Law024 Law030 Law059 :=
+  @not_impliesOver_of_witness Law024 Law030 Law059 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L030 w_LD_04_not_L059
+theorem not_imp_LD_030_060 : ¬ ImpliesOver Law024 Law030 Law060 :=
+  @not_impliesOver_of_witness Law024 Law030 Law060 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L060
+theorem not_imp_LD_030_061 : ¬ ImpliesOver Law024 Law030 Law061 :=
+  @not_impliesOver_of_witness Law024 Law030 Law061 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L061
+theorem imp_LD_030_062 : ImpliesOver Law024 Law030 Law062 := impliesOver_trans (impliesOver_trans (hasse_LD_030_022) hasse_LD_022_024) hasse_LD_024_062
+theorem not_imp_LD_030_063 : ¬ ImpliesOver Law024 Law030 Law063 :=
+  @not_impliesOver_of_witness Law024 Law030 Law063 w_LD_12_T w_LD_12_M w_LD_12_L024 w_LD_12_L030 w_LD_12_not_L063
+theorem not_imp_LD_030_064 : ¬ ImpliesOver Law024 Law030 Law064 :=
+  @not_impliesOver_of_witness Law024 Law030 Law064 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L064
+theorem not_imp_LD_030_065 : ¬ ImpliesOver Law024 Law030 Law065 :=
+  @not_impliesOver_of_witness Law024 Law030 Law065 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L065
+theorem not_imp_LD_030_066 : ¬ ImpliesOver Law024 Law030 Law066 :=
+  @not_impliesOver_of_witness Law024 Law030 Law066 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L066
+theorem not_imp_LD_030_067 : ¬ ImpliesOver Law024 Law030 Law067 :=
+  @not_impliesOver_of_witness Law024 Law030 Law067 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L067
+theorem not_imp_LD_030_068 : ¬ ImpliesOver Law024 Law030 Law068 :=
+  @not_impliesOver_of_witness Law024 Law030 Law068 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L068
+theorem not_imp_LD_030_069 : ¬ ImpliesOver Law024 Law030 Law069 :=
+  @not_impliesOver_of_witness Law024 Law030 Law069 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L069
+theorem not_imp_LD_030_070 : ¬ ImpliesOver Law024 Law030 Law070 :=
+  @not_impliesOver_of_witness Law024 Law030 Law070 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L070
+theorem not_imp_LD_030_071 : ¬ ImpliesOver Law024 Law030 Law071 :=
+  @not_impliesOver_of_witness Law024 Law030 Law071 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L071
+theorem not_imp_LD_030_072 : ¬ ImpliesOver Law024 Law030 Law072 :=
+  @not_impliesOver_of_witness Law024 Law030 Law072 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L072
+theorem not_imp_LD_030_073 : ¬ ImpliesOver Law024 Law030 Law073 :=
+  @not_impliesOver_of_witness Law024 Law030 Law073 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L073
+theorem not_imp_LD_030_074 : ¬ ImpliesOver Law024 Law030 Law074 :=
+  @not_impliesOver_of_witness Law024 Law030 Law074 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L074
+theorem not_imp_LD_030_075 : ¬ ImpliesOver Law024 Law030 Law075 :=
+  @not_impliesOver_of_witness Law024 Law030 Law075 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L075
+theorem not_imp_LD_030_076 : ¬ ImpliesOver Law024 Law030 Law076 :=
+  @not_impliesOver_of_witness Law024 Law030 Law076 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L076
+theorem not_imp_LD_030_077 : ¬ ImpliesOver Law024 Law030 Law077 :=
+  @not_impliesOver_of_witness Law024 Law030 Law077 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L077
+theorem not_imp_LD_030_078 : ¬ ImpliesOver Law024 Law030 Law078 :=
+  @not_impliesOver_of_witness Law024 Law030 Law078 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L078
+theorem not_imp_LD_030_079 : ¬ ImpliesOver Law024 Law030 Law079 :=
+  @not_impliesOver_of_witness Law024 Law030 Law079 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L079
+theorem not_imp_LD_030_080 : ¬ ImpliesOver Law024 Law030 Law080 :=
+  @not_impliesOver_of_witness Law024 Law030 Law080 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L080
+theorem not_imp_LD_030_081 : ¬ ImpliesOver Law024 Law030 Law081 :=
+  @not_impliesOver_of_witness Law024 Law030 Law081 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L081
+theorem not_imp_LD_030_082 : ¬ ImpliesOver Law024 Law030 Law082 :=
+  @not_impliesOver_of_witness Law024 Law030 Law082 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L082
+theorem not_imp_LD_030_083 : ¬ ImpliesOver Law024 Law030 Law083 :=
+  @not_impliesOver_of_witness Law024 Law030 Law083 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L083
+theorem not_imp_LD_030_084 : ¬ ImpliesOver Law024 Law030 Law084 :=
+  @not_impliesOver_of_witness Law024 Law030 Law084 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L084
+theorem not_imp_LD_030_085 : ¬ ImpliesOver Law024 Law030 Law085 :=
+  @not_impliesOver_of_witness Law024 Law030 Law085 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L085
+theorem not_imp_LD_030_086 : ¬ ImpliesOver Law024 Law030 Law086 :=
+  @not_impliesOver_of_witness Law024 Law030 Law086 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L086
+theorem not_imp_LD_030_087 : ¬ ImpliesOver Law024 Law030 Law087 :=
+  @not_impliesOver_of_witness Law024 Law030 Law087 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L087
+theorem not_imp_LD_030_088 : ¬ ImpliesOver Law024 Law030 Law088 :=
+  @not_impliesOver_of_witness Law024 Law030 Law088 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L088
+theorem not_imp_LD_030_089 : ¬ ImpliesOver Law024 Law030 Law089 :=
+  @not_impliesOver_of_witness Law024 Law030 Law089 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L030 w_LD_15_not_L089
+theorem not_imp_LD_030_090 : ¬ ImpliesOver Law024 Law030 Law090 :=
+  @not_impliesOver_of_witness Law024 Law030 Law090 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L030 w_LD_15_not_L090
+theorem not_imp_LD_030_091 : ¬ ImpliesOver Law024 Law030 Law091 :=
+  @not_impliesOver_of_witness Law024 Law030 Law091 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L091
+theorem not_imp_LD_030_092 : ¬ ImpliesOver Law024 Law030 Law092 :=
+  @not_impliesOver_of_witness Law024 Law030 Law092 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L092
+theorem not_imp_LD_030_093 : ¬ ImpliesOver Law024 Law030 Law093 :=
+  @not_impliesOver_of_witness Law024 Law030 Law093 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L093
+theorem not_imp_LD_030_094 : ¬ ImpliesOver Law024 Law030 Law094 :=
+  @not_impliesOver_of_witness Law024 Law030 Law094 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L094
+theorem not_imp_LD_030_095 : ¬ ImpliesOver Law024 Law030 Law095 :=
+  @not_impliesOver_of_witness Law024 Law030 Law095 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L095
+theorem not_imp_LD_030_096 : ¬ ImpliesOver Law024 Law030 Law096 :=
+  @not_impliesOver_of_witness Law024 Law030 Law096 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L096
+theorem not_imp_LD_030_097 : ¬ ImpliesOver Law024 Law030 Law097 :=
+  @not_impliesOver_of_witness Law024 Law030 Law097 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L097
+theorem not_imp_LD_030_098 : ¬ ImpliesOver Law024 Law030 Law098 :=
+  @not_impliesOver_of_witness Law024 Law030 Law098 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L098
+theorem not_imp_LD_030_099 : ¬ ImpliesOver Law024 Law030 Law099 :=
+  @not_impliesOver_of_witness Law024 Law030 Law099 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L099
+theorem not_imp_LD_030_100 : ¬ ImpliesOver Law024 Law030 Law100 :=
+  @not_impliesOver_of_witness Law024 Law030 Law100 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L100
+theorem not_imp_LD_030_101 : ¬ ImpliesOver Law024 Law030 Law101 :=
+  @not_impliesOver_of_witness Law024 Law030 Law101 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L101
+theorem not_imp_LD_030_102 : ¬ ImpliesOver Law024 Law030 Law102 :=
+  @not_impliesOver_of_witness Law024 Law030 Law102 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L102
+theorem not_imp_LD_030_103 : ¬ ImpliesOver Law024 Law030 Law103 :=
+  @not_impliesOver_of_witness Law024 Law030 Law103 w_LD_12_T w_LD_12_M w_LD_12_L024 w_LD_12_L030 w_LD_12_not_L103
+theorem not_imp_LD_030_104 : ¬ ImpliesOver Law024 Law030 Law104 :=
+  @not_impliesOver_of_witness Law024 Law030 Law104 w_LD_12_T w_LD_12_M w_LD_12_L024 w_LD_12_L030 w_LD_12_not_L104
+theorem not_imp_LD_030_105 : ¬ ImpliesOver Law024 Law030 Law105 :=
+  @not_impliesOver_of_witness Law024 Law030 Law105 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L105
+theorem not_imp_LD_030_106 : ¬ ImpliesOver Law024 Law030 Law106 :=
+  @not_impliesOver_of_witness Law024 Law030 Law106 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L030 w_LD_00_not_L106
+theorem not_imp_LD_030_107 : ¬ ImpliesOver Law024 Law030 Law107 :=
+  @not_impliesOver_of_witness Law024 Law030 Law107 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L030 w_LD_15_not_L107
+theorem not_imp_LD_030_108 : ¬ ImpliesOver Law024 Law030 Law108 :=
+  @not_impliesOver_of_witness Law024 Law030 Law108 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L030 w_LD_15_not_L108
+theorem not_imp_LD_030_109 : ¬ ImpliesOver Law024 Law030 Law109 :=
+  @not_impliesOver_of_witness Law024 Law030 Law109 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L109
+theorem not_imp_LD_030_110 : ¬ ImpliesOver Law024 Law030 Law110 :=
+  @not_impliesOver_of_witness Law024 Law030 Law110 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L030 w_LD_02_not_L110
+theorem not_imp_LD_030_111 : ¬ ImpliesOver Law024 Law030 Law111 :=
+  @not_impliesOver_of_witness Law024 Law030 Law111 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L030 w_LD_01_not_L111
+theorem not_imp_LD_031_000 : ¬ ImpliesOver Law024 Law031 Law000 :=
+  @not_impliesOver_of_witness Law024 Law031 Law000 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L000
+theorem not_imp_LD_031_001 : ¬ ImpliesOver Law024 Law031 Law001 :=
+  @not_impliesOver_of_witness Law024 Law031 Law001 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L001
+theorem not_imp_LD_031_002 : ¬ ImpliesOver Law024 Law031 Law002 :=
+  @not_impliesOver_of_witness Law024 Law031 Law002 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L002
+theorem not_imp_LD_031_003 : ¬ ImpliesOver Law024 Law031 Law003 :=
+  @not_impliesOver_of_witness Law024 Law031 Law003 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L003
+theorem not_imp_LD_031_004 : ¬ ImpliesOver Law024 Law031 Law004 :=
+  @not_impliesOver_of_witness Law024 Law031 Law004 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L004
+theorem not_imp_LD_031_005 : ¬ ImpliesOver Law024 Law031 Law005 :=
+  @not_impliesOver_of_witness Law024 Law031 Law005 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L005
+theorem not_imp_LD_031_006 : ¬ ImpliesOver Law024 Law031 Law006 :=
+  @not_impliesOver_of_witness Law024 Law031 Law006 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L006
+theorem not_imp_LD_031_007 : ¬ ImpliesOver Law024 Law031 Law007 :=
+  @not_impliesOver_of_witness Law024 Law031 Law007 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L007
+theorem not_imp_LD_031_008 : ¬ ImpliesOver Law024 Law031 Law008 :=
+  @not_impliesOver_of_witness Law024 Law031 Law008 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L008
+theorem not_imp_LD_031_009 : ¬ ImpliesOver Law024 Law031 Law009 :=
+  @not_impliesOver_of_witness Law024 Law031 Law009 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L009
+theorem not_imp_LD_031_010 : ¬ ImpliesOver Law024 Law031 Law010 :=
+  @not_impliesOver_of_witness Law024 Law031 Law010 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L010
+theorem not_imp_LD_031_011 : ¬ ImpliesOver Law024 Law031 Law011 :=
+  @not_impliesOver_of_witness Law024 Law031 Law011 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L011
+theorem not_imp_LD_031_012 : ¬ ImpliesOver Law024 Law031 Law012 :=
+  @not_impliesOver_of_witness Law024 Law031 Law012 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L012
+theorem not_imp_LD_031_013 : ¬ ImpliesOver Law024 Law031 Law013 :=
+  @not_impliesOver_of_witness Law024 Law031 Law013 w_LD_10_T w_LD_10_M w_LD_10_L024 w_LD_10_L031 w_LD_10_not_L013
+theorem not_imp_LD_031_014 : ¬ ImpliesOver Law024 Law031 Law014 :=
+  @not_impliesOver_of_witness Law024 Law031 Law014 w_LD_10_T w_LD_10_M w_LD_10_L024 w_LD_10_L031 w_LD_10_not_L014
+theorem not_imp_LD_031_015 : ¬ ImpliesOver Law024 Law031 Law015 :=
+  @not_impliesOver_of_witness Law024 Law031 Law015 w_LD_10_T w_LD_10_M w_LD_10_L024 w_LD_10_L031 w_LD_10_not_L015
+theorem not_imp_LD_031_016 : ¬ ImpliesOver Law024 Law031 Law016 :=
+  @not_impliesOver_of_witness Law024 Law031 Law016 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L016
+theorem not_imp_LD_031_017 : ¬ ImpliesOver Law024 Law031 Law017 :=
+  @not_impliesOver_of_witness Law024 Law031 Law017 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L017
+theorem not_imp_LD_031_018 : ¬ ImpliesOver Law024 Law031 Law018 :=
+  @not_impliesOver_of_witness Law024 Law031 Law018 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L031 w_LD_01_not_L018
+theorem not_imp_LD_031_019 : ¬ ImpliesOver Law024 Law031 Law019 :=
+  @not_impliesOver_of_witness Law024 Law031 Law019 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L031 w_LD_01_not_L019
+theorem not_imp_LD_031_020 : ¬ ImpliesOver Law024 Law031 Law020 :=
+  @not_impliesOver_of_witness Law024 Law031 Law020 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L020
+theorem not_imp_LD_031_021 : ¬ ImpliesOver Law024 Law031 Law021 :=
+  @not_impliesOver_of_witness Law024 Law031 Law021 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L021
+theorem not_imp_LD_031_022 : ¬ ImpliesOver Law024 Law031 Law022 :=
+  @not_impliesOver_of_witness Law024 Law031 Law022 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L031 w_LD_17_not_L022
+theorem not_imp_LD_031_023 : ¬ ImpliesOver Law024 Law031 Law023 :=
+  @not_impliesOver_of_witness Law024 Law031 Law023 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L031 w_LD_17_not_L023
+theorem imp_LD_031_024 : ImpliesOver Law024 Law031 Law024 := impliesOver_trans (impliesOver_trans (hasse_LD_031_070) hasse_LD_070_061) hasse_LD_061_024
+theorem imp_LD_031_025 : ImpliesOver Law024 Law031 Law025 := impliesOver_trans (hasse_LD_031_070) hasse_LD_070_025
+theorem not_imp_LD_031_026 : ¬ ImpliesOver Law024 Law031 Law026 :=
+  @not_impliesOver_of_witness Law024 Law031 Law026 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L031 w_LD_17_not_L026
+theorem not_imp_LD_031_027 : ¬ ImpliesOver Law024 Law031 Law027 :=
+  @not_impliesOver_of_witness Law024 Law031 Law027 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L031 w_LD_17_not_L027
+theorem not_imp_LD_031_028 : ¬ ImpliesOver Law024 Law031 Law028 :=
+  @not_impliesOver_of_witness Law024 Law031 Law028 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L031 w_LD_03_not_L028
+theorem not_imp_LD_031_029 : ¬ ImpliesOver Law024 Law031 Law029 :=
+  @not_impliesOver_of_witness Law024 Law031 Law029 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L031 w_LD_03_not_L029
+theorem not_imp_LD_031_030 : ¬ ImpliesOver Law024 Law031 Law030 :=
+  @not_impliesOver_of_witness Law024 Law031 Law030 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L031 w_LD_17_not_L030
+theorem imp_LD_031_031 : ImpliesOver Law024 Law031 Law031 := impliesOver_refl
+theorem not_imp_LD_031_032 : ¬ ImpliesOver Law024 Law031 Law032 :=
+  @not_impliesOver_of_witness Law024 Law031 Law032 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L031 w_LD_17_not_L032
+theorem not_imp_LD_031_033 : ¬ ImpliesOver Law024 Law031 Law033 :=
+  @not_impliesOver_of_witness Law024 Law031 Law033 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L031 w_LD_17_not_L033
+theorem imp_LD_031_034 : ImpliesOver Law024 Law031 Law034 := impliesOver_trans (impliesOver_trans (hasse_LD_031_070) hasse_LD_070_025) hasse_LD_025_034
+theorem not_imp_LD_031_035 : ¬ ImpliesOver Law024 Law031 Law035 :=
+  @not_impliesOver_of_witness Law024 Law031 Law035 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L035
+theorem not_imp_LD_031_036 : ¬ ImpliesOver Law024 Law031 Law036 :=
+  @not_impliesOver_of_witness Law024 Law031 Law036 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L036
+theorem not_imp_LD_031_037 : ¬ ImpliesOver Law024 Law031 Law037 :=
+  @not_impliesOver_of_witness Law024 Law031 Law037 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L037
+theorem not_imp_LD_031_038 : ¬ ImpliesOver Law024 Law031 Law038 :=
+  @not_impliesOver_of_witness Law024 Law031 Law038 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L038
+theorem not_imp_LD_031_039 : ¬ ImpliesOver Law024 Law031 Law039 :=
+  @not_impliesOver_of_witness Law024 Law031 Law039 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L031 w_LD_01_not_L039
+theorem not_imp_LD_031_040 : ¬ ImpliesOver Law024 Law031 Law040 :=
+  @not_impliesOver_of_witness Law024 Law031 Law040 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L031 w_LD_01_not_L040
+theorem not_imp_LD_031_041 : ¬ ImpliesOver Law024 Law031 Law041 :=
+  @not_impliesOver_of_witness Law024 Law031 Law041 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L031 w_LD_01_not_L041
+theorem not_imp_LD_031_042 : ¬ ImpliesOver Law024 Law031 Law042 :=
+  @not_impliesOver_of_witness Law024 Law031 Law042 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L042
+theorem not_imp_LD_031_043 : ¬ ImpliesOver Law024 Law031 Law043 :=
+  @not_impliesOver_of_witness Law024 Law031 Law043 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L043
+theorem not_imp_LD_031_044 : ¬ ImpliesOver Law024 Law031 Law044 :=
+  @not_impliesOver_of_witness Law024 Law031 Law044 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L044
+theorem not_imp_LD_031_045 : ¬ ImpliesOver Law024 Law031 Law045 :=
+  @not_impliesOver_of_witness Law024 Law031 Law045 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L045
+theorem not_imp_LD_031_046 : ¬ ImpliesOver Law024 Law031 Law046 :=
+  @not_impliesOver_of_witness Law024 Law031 Law046 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L046
+theorem not_imp_LD_031_047 : ¬ ImpliesOver Law024 Law031 Law047 :=
+  @not_impliesOver_of_witness Law024 Law031 Law047 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L047
+theorem not_imp_LD_031_048 : ¬ ImpliesOver Law024 Law031 Law048 :=
+  @not_impliesOver_of_witness Law024 Law031 Law048 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L048
+theorem not_imp_LD_031_049 : ¬ ImpliesOver Law024 Law031 Law049 :=
+  @not_impliesOver_of_witness Law024 Law031 Law049 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L049
+theorem not_imp_LD_031_050 : ¬ ImpliesOver Law024 Law031 Law050 :=
+  @not_impliesOver_of_witness Law024 Law031 Law050 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L050
+theorem not_imp_LD_031_051 : ¬ ImpliesOver Law024 Law031 Law051 :=
+  @not_impliesOver_of_witness Law024 Law031 Law051 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L051
+theorem not_imp_LD_031_052 : ¬ ImpliesOver Law024 Law031 Law052 :=
+  @not_impliesOver_of_witness Law024 Law031 Law052 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L052
+theorem not_imp_LD_031_053 : ¬ ImpliesOver Law024 Law031 Law053 :=
+  @not_impliesOver_of_witness Law024 Law031 Law053 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L053
+theorem not_imp_LD_031_054 : ¬ ImpliesOver Law024 Law031 Law054 :=
+  @not_impliesOver_of_witness Law024 Law031 Law054 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L031 w_LD_17_not_L054
+theorem not_imp_LD_031_055 : ¬ ImpliesOver Law024 Law031 Law055 :=
+  @not_impliesOver_of_witness Law024 Law031 Law055 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L031 w_LD_01_not_L055
+theorem not_imp_LD_031_056 : ¬ ImpliesOver Law024 Law031 Law056 :=
+  @not_impliesOver_of_witness Law024 Law031 Law056 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L031 w_LD_01_not_L056
+theorem not_imp_LD_031_057 : ¬ ImpliesOver Law024 Law031 Law057 :=
+  @not_impliesOver_of_witness Law024 Law031 Law057 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L057
+theorem not_imp_LD_031_058 : ¬ ImpliesOver Law024 Law031 Law058 :=
+  @not_impliesOver_of_witness Law024 Law031 Law058 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L058
+theorem not_imp_LD_031_059 : ¬ ImpliesOver Law024 Law031 Law059 :=
+  @not_impliesOver_of_witness Law024 Law031 Law059 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L059
+theorem not_imp_LD_031_060 : ¬ ImpliesOver Law024 Law031 Law060 :=
+  @not_impliesOver_of_witness Law024 Law031 Law060 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L060
+theorem imp_LD_031_061 : ImpliesOver Law024 Law031 Law061 := impliesOver_trans (hasse_LD_031_070) hasse_LD_070_061
+theorem imp_LD_031_062 : ImpliesOver Law024 Law031 Law062 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_031_070) hasse_LD_070_061) hasse_LD_061_024) hasse_LD_024_062
+theorem imp_LD_031_063 : ImpliesOver Law024 Law031 Law063 := impliesOver_trans (impliesOver_trans (hasse_LD_031_070) hasse_LD_070_025) hasse_LD_025_063
+theorem not_imp_LD_031_064 : ¬ ImpliesOver Law024 Law031 Law064 :=
+  @not_impliesOver_of_witness Law024 Law031 Law064 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L064
+theorem not_imp_LD_031_065 : ¬ ImpliesOver Law024 Law031 Law065 :=
+  @not_impliesOver_of_witness Law024 Law031 Law065 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L065
+theorem not_imp_LD_031_066 : ¬ ImpliesOver Law024 Law031 Law066 :=
+  @not_impliesOver_of_witness Law024 Law031 Law066 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L066
+theorem not_imp_LD_031_067 : ¬ ImpliesOver Law024 Law031 Law067 :=
+  @not_impliesOver_of_witness Law024 Law031 Law067 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L067
+theorem not_imp_LD_031_068 : ¬ ImpliesOver Law024 Law031 Law068 :=
+  @not_impliesOver_of_witness Law024 Law031 Law068 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L031 w_LD_17_not_L068
+theorem not_imp_LD_031_069 : ¬ ImpliesOver Law024 Law031 Law069 :=
+  @not_impliesOver_of_witness Law024 Law031 Law069 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L031 w_LD_17_not_L069
+theorem imp_LD_031_070 : ImpliesOver Law024 Law031 Law070 := hasse_LD_031_070
+theorem imp_LD_031_071 : ImpliesOver Law024 Law031 Law071 := impliesOver_trans (hasse_LD_031_070) hasse_LD_070_071
+theorem imp_LD_031_072 : ImpliesOver Law024 Law031 Law072 := impliesOver_trans (hasse_LD_031_070) hasse_LD_070_072
+theorem imp_LD_031_073 : ImpliesOver Law024 Law031 Law073 := impliesOver_trans (impliesOver_trans (hasse_LD_031_070) hasse_LD_070_071) hasse_LD_071_073
+theorem not_imp_LD_031_074 : ¬ ImpliesOver Law024 Law031 Law074 :=
+  @not_impliesOver_of_witness Law024 Law031 Law074 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L031 w_LD_01_not_L074
+theorem not_imp_LD_031_075 : ¬ ImpliesOver Law024 Law031 Law075 :=
+  @not_impliesOver_of_witness Law024 Law031 Law075 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L031 w_LD_01_not_L075
+theorem not_imp_LD_031_076 : ¬ ImpliesOver Law024 Law031 Law076 :=
+  @not_impliesOver_of_witness Law024 Law031 Law076 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L031 w_LD_01_not_L076
+theorem not_imp_LD_031_077 : ¬ ImpliesOver Law024 Law031 Law077 :=
+  @not_impliesOver_of_witness Law024 Law031 Law077 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L031 w_LD_01_not_L077
+theorem not_imp_LD_031_078 : ¬ ImpliesOver Law024 Law031 Law078 :=
+  @not_impliesOver_of_witness Law024 Law031 Law078 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L078
+theorem not_imp_LD_031_079 : ¬ ImpliesOver Law024 Law031 Law079 :=
+  @not_impliesOver_of_witness Law024 Law031 Law079 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L079
+theorem not_imp_LD_031_080 : ¬ ImpliesOver Law024 Law031 Law080 :=
+  @not_impliesOver_of_witness Law024 Law031 Law080 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L080
+theorem not_imp_LD_031_081 : ¬ ImpliesOver Law024 Law031 Law081 :=
+  @not_impliesOver_of_witness Law024 Law031 Law081 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L031 w_LD_01_not_L081
+theorem not_imp_LD_031_082 : ¬ ImpliesOver Law024 Law031 Law082 :=
+  @not_impliesOver_of_witness Law024 Law031 Law082 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L031 w_LD_01_not_L082
+theorem not_imp_LD_031_083 : ¬ ImpliesOver Law024 Law031 Law083 :=
+  @not_impliesOver_of_witness Law024 Law031 Law083 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L031 w_LD_01_not_L083
+theorem not_imp_LD_031_084 : ¬ ImpliesOver Law024 Law031 Law084 :=
+  @not_impliesOver_of_witness Law024 Law031 Law084 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L031 w_LD_01_not_L084
+theorem not_imp_LD_031_085 : ¬ ImpliesOver Law024 Law031 Law085 :=
+  @not_impliesOver_of_witness Law024 Law031 Law085 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L085
+theorem not_imp_LD_031_086 : ¬ ImpliesOver Law024 Law031 Law086 :=
+  @not_impliesOver_of_witness Law024 Law031 Law086 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L086
+theorem not_imp_LD_031_087 : ¬ ImpliesOver Law024 Law031 Law087 :=
+  @not_impliesOver_of_witness Law024 Law031 Law087 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L087
+theorem not_imp_LD_031_088 : ¬ ImpliesOver Law024 Law031 Law088 :=
+  @not_impliesOver_of_witness Law024 Law031 Law088 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L088
+theorem not_imp_LD_031_089 : ¬ ImpliesOver Law024 Law031 Law089 :=
+  @not_impliesOver_of_witness Law024 Law031 Law089 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L089
+theorem not_imp_LD_031_090 : ¬ ImpliesOver Law024 Law031 Law090 :=
+  @not_impliesOver_of_witness Law024 Law031 Law090 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L090
+theorem not_imp_LD_031_091 : ¬ ImpliesOver Law024 Law031 Law091 :=
+  @not_impliesOver_of_witness Law024 Law031 Law091 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L091
+theorem not_imp_LD_031_092 : ¬ ImpliesOver Law024 Law031 Law092 :=
+  @not_impliesOver_of_witness Law024 Law031 Law092 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L092
+theorem not_imp_LD_031_093 : ¬ ImpliesOver Law024 Law031 Law093 :=
+  @not_impliesOver_of_witness Law024 Law031 Law093 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L093
+theorem not_imp_LD_031_094 : ¬ ImpliesOver Law024 Law031 Law094 :=
+  @not_impliesOver_of_witness Law024 Law031 Law094 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L094
+theorem not_imp_LD_031_095 : ¬ ImpliesOver Law024 Law031 Law095 :=
+  @not_impliesOver_of_witness Law024 Law031 Law095 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L095
+theorem not_imp_LD_031_096 : ¬ ImpliesOver Law024 Law031 Law096 :=
+  @not_impliesOver_of_witness Law024 Law031 Law096 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L096
+theorem not_imp_LD_031_097 : ¬ ImpliesOver Law024 Law031 Law097 :=
+  @not_impliesOver_of_witness Law024 Law031 Law097 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L097
+theorem not_imp_LD_031_098 : ¬ ImpliesOver Law024 Law031 Law098 :=
+  @not_impliesOver_of_witness Law024 Law031 Law098 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L098
+theorem not_imp_LD_031_099 : ¬ ImpliesOver Law024 Law031 Law099 :=
+  @not_impliesOver_of_witness Law024 Law031 Law099 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L099
+theorem not_imp_LD_031_100 : ¬ ImpliesOver Law024 Law031 Law100 :=
+  @not_impliesOver_of_witness Law024 Law031 Law100 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L100
+theorem not_imp_LD_031_101 : ¬ ImpliesOver Law024 Law031 Law101 :=
+  @not_impliesOver_of_witness Law024 Law031 Law101 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L101
+theorem not_imp_LD_031_102 : ¬ ImpliesOver Law024 Law031 Law102 :=
+  @not_impliesOver_of_witness Law024 Law031 Law102 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L102
+theorem imp_LD_031_103 : ImpliesOver Law024 Law031 Law103 := impliesOver_trans (impliesOver_trans (hasse_LD_031_070) hasse_LD_070_072) hasse_LD_072_103
+theorem not_imp_LD_031_104 : ¬ ImpliesOver Law024 Law031 Law104 :=
+  @not_impliesOver_of_witness Law024 Law031 Law104 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L031 w_LD_17_not_L104
+theorem not_imp_LD_031_105 : ¬ ImpliesOver Law024 Law031 Law105 :=
+  @not_impliesOver_of_witness Law024 Law031 Law105 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L031 w_LD_17_not_L105
+theorem not_imp_LD_031_106 : ¬ ImpliesOver Law024 Law031 Law106 :=
+  @not_impliesOver_of_witness Law024 Law031 Law106 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L106
+theorem not_imp_LD_031_107 : ¬ ImpliesOver Law024 Law031 Law107 :=
+  @not_impliesOver_of_witness Law024 Law031 Law107 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L107
+theorem not_imp_LD_031_108 : ¬ ImpliesOver Law024 Law031 Law108 :=
+  @not_impliesOver_of_witness Law024 Law031 Law108 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L031 w_LD_15_not_L108
+theorem not_imp_LD_031_109 : ¬ ImpliesOver Law024 Law031 Law109 :=
+  @not_impliesOver_of_witness Law024 Law031 Law109 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L031 w_LD_04_not_L109
+theorem not_imp_LD_031_110 : ¬ ImpliesOver Law024 Law031 Law110 :=
+  @not_impliesOver_of_witness Law024 Law031 Law110 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L031 w_LD_01_not_L110
+theorem not_imp_LD_031_111 : ¬ ImpliesOver Law024 Law031 Law111 :=
+  @not_impliesOver_of_witness Law024 Law031 Law111 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L031 w_LD_01_not_L111
+theorem not_imp_LD_032_000 : ¬ ImpliesOver Law024 Law032 Law000 :=
+  @not_impliesOver_of_witness Law024 Law032 Law000 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L000
+theorem not_imp_LD_032_001 : ¬ ImpliesOver Law024 Law032 Law001 :=
+  @not_impliesOver_of_witness Law024 Law032 Law001 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L001
+theorem not_imp_LD_032_002 : ¬ ImpliesOver Law024 Law032 Law002 :=
+  @not_impliesOver_of_witness Law024 Law032 Law002 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L032 w_LD_04_not_L002
+theorem not_imp_LD_032_003 : ¬ ImpliesOver Law024 Law032 Law003 :=
+  @not_impliesOver_of_witness Law024 Law032 Law003 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L003
+theorem not_imp_LD_032_004 : ¬ ImpliesOver Law024 Law032 Law004 :=
+  @not_impliesOver_of_witness Law024 Law032 Law004 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L004
+theorem not_imp_LD_032_005 : ¬ ImpliesOver Law024 Law032 Law005 :=
+  @not_impliesOver_of_witness Law024 Law032 Law005 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L032 w_LD_07_not_L005
+theorem not_imp_LD_032_006 : ¬ ImpliesOver Law024 Law032 Law006 :=
+  @not_impliesOver_of_witness Law024 Law032 Law006 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L032 w_LD_04_not_L006
+theorem not_imp_LD_032_007 : ¬ ImpliesOver Law024 Law032 Law007 :=
+  @not_impliesOver_of_witness Law024 Law032 Law007 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L007
+theorem not_imp_LD_032_008 : ¬ ImpliesOver Law024 Law032 Law008 :=
+  @not_impliesOver_of_witness Law024 Law032 Law008 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L032 w_LD_04_not_L008
+theorem not_imp_LD_032_009 : ¬ ImpliesOver Law024 Law032 Law009 :=
+  @not_impliesOver_of_witness Law024 Law032 Law009 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L032 w_LD_04_not_L009
+theorem not_imp_LD_032_010 : ¬ ImpliesOver Law024 Law032 Law010 :=
+  @not_impliesOver_of_witness Law024 Law032 Law010 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L032 w_LD_04_not_L010
+theorem not_imp_LD_032_011 : ¬ ImpliesOver Law024 Law032 Law011 :=
+  @not_impliesOver_of_witness Law024 Law032 Law011 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L032 w_LD_04_not_L011
+theorem not_imp_LD_032_012 : ¬ ImpliesOver Law024 Law032 Law012 :=
+  @not_impliesOver_of_witness Law024 Law032 Law012 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L032 w_LD_04_not_L012
+theorem not_imp_LD_032_013 : ¬ ImpliesOver Law024 Law032 Law013 :=
+  @not_impliesOver_of_witness Law024 Law032 Law013 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L032 w_LD_07_not_L013
+theorem not_imp_LD_032_014 : ¬ ImpliesOver Law024 Law032 Law014 :=
+  @not_impliesOver_of_witness Law024 Law032 Law014 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L032 w_LD_05_not_L014
+theorem not_imp_LD_032_015 : ¬ ImpliesOver Law024 Law032 Law015 :=
+  @not_impliesOver_of_witness Law024 Law032 Law015 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L032 w_LD_05_not_L015
+theorem not_imp_LD_032_016 : ¬ ImpliesOver Law024 Law032 Law016 :=
+  @not_impliesOver_of_witness Law024 Law032 Law016 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L032 w_LD_04_not_L016
+theorem not_imp_LD_032_017 : ¬ ImpliesOver Law024 Law032 Law017 :=
+  @not_impliesOver_of_witness Law024 Law032 Law017 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L017
+theorem not_imp_LD_032_018 : ¬ ImpliesOver Law024 Law032 Law018 :=
+  @not_impliesOver_of_witness Law024 Law032 Law018 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L032 w_LD_07_not_L018
+theorem not_imp_LD_032_019 : ¬ ImpliesOver Law024 Law032 Law019 :=
+  @not_impliesOver_of_witness Law024 Law032 Law019 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L032 w_LD_05_not_L019
+theorem not_imp_LD_032_020 : ¬ ImpliesOver Law024 Law032 Law020 :=
+  @not_impliesOver_of_witness Law024 Law032 Law020 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L032 w_LD_07_not_L020
+theorem not_imp_LD_032_021 : ¬ ImpliesOver Law024 Law032 Law021 :=
+  @not_impliesOver_of_witness Law024 Law032 Law021 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L021
+theorem not_imp_LD_032_022 : ¬ ImpliesOver Law024 Law032 Law022 :=
+  @not_impliesOver_of_witness Law024 Law032 Law022 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L032 w_LD_05_not_L022
+theorem not_imp_LD_032_023 : ¬ ImpliesOver Law024 Law032 Law023 :=
+  @not_impliesOver_of_witness Law024 Law032 Law023 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L032 w_LD_05_not_L023
+theorem imp_LD_032_024 : ImpliesOver Law024 Law032 Law024 := impliesOver_trans (impliesOver_trans (hasse_LD_032_026) hasse_LD_026_105) hasse_LD_105_024
+theorem not_imp_LD_032_025 : ¬ ImpliesOver Law024 Law032 Law025 :=
+  @not_impliesOver_of_witness Law024 Law032 Law025 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L032 w_LD_05_not_L025
+theorem imp_LD_032_026 : ImpliesOver Law024 Law032 Law026 := hasse_LD_032_026
+theorem not_imp_LD_032_027 : ¬ ImpliesOver Law024 Law032 Law027 :=
+  @not_impliesOver_of_witness Law024 Law032 Law027 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L027
+theorem not_imp_LD_032_028 : ¬ ImpliesOver Law024 Law032 Law028 :=
+  @not_impliesOver_of_witness Law024 Law032 Law028 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L032 w_LD_07_not_L028
+theorem not_imp_LD_032_029 : ¬ ImpliesOver Law024 Law032 Law029 :=
+  @not_impliesOver_of_witness Law024 Law032 Law029 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L029
+theorem not_imp_LD_032_030 : ¬ ImpliesOver Law024 Law032 Law030 :=
+  @not_impliesOver_of_witness Law024 Law032 Law030 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L032 w_LD_05_not_L030
+theorem not_imp_LD_032_031 : ¬ ImpliesOver Law024 Law032 Law031 :=
+  @not_impliesOver_of_witness Law024 Law032 Law031 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L031
+theorem imp_LD_032_032 : ImpliesOver Law024 Law032 Law032 := impliesOver_refl
+theorem not_imp_LD_032_033 : ¬ ImpliesOver Law024 Law032 Law033 :=
+  @not_impliesOver_of_witness Law024 Law032 Law033 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L033
+theorem not_imp_LD_032_034 : ¬ ImpliesOver Law024 Law032 Law034 :=
+  @not_impliesOver_of_witness Law024 Law032 Law034 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L032 w_LD_05_not_L034
+theorem not_imp_LD_032_035 : ¬ ImpliesOver Law024 Law032 Law035 :=
+  @not_impliesOver_of_witness Law024 Law032 Law035 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L032 w_LD_04_not_L035
+theorem not_imp_LD_032_036 : ¬ ImpliesOver Law024 Law032 Law036 :=
+  @not_impliesOver_of_witness Law024 Law032 Law036 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L036
+theorem not_imp_LD_032_037 : ¬ ImpliesOver Law024 Law032 Law037 :=
+  @not_impliesOver_of_witness Law024 Law032 Law037 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L032 w_LD_04_not_L037
+theorem not_imp_LD_032_038 : ¬ ImpliesOver Law024 Law032 Law038 :=
+  @not_impliesOver_of_witness Law024 Law032 Law038 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L032 w_LD_04_not_L038
+theorem not_imp_LD_032_039 : ¬ ImpliesOver Law024 Law032 Law039 :=
+  @not_impliesOver_of_witness Law024 Law032 Law039 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L032 w_LD_05_not_L039
+theorem not_imp_LD_032_040 : ¬ ImpliesOver Law024 Law032 Law040 :=
+  @not_impliesOver_of_witness Law024 Law032 Law040 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L032 w_LD_13_not_L040
+theorem not_imp_LD_032_041 : ¬ ImpliesOver Law024 Law032 Law041 :=
+  @not_impliesOver_of_witness Law024 Law032 Law041 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L032 w_LD_07_not_L041
+theorem not_imp_LD_032_042 : ¬ ImpliesOver Law024 Law032 Law042 :=
+  @not_impliesOver_of_witness Law024 Law032 Law042 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L032 w_LD_07_not_L042
+theorem not_imp_LD_032_043 : ¬ ImpliesOver Law024 Law032 Law043 :=
+  @not_impliesOver_of_witness Law024 Law032 Law043 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L032 w_LD_05_not_L043
+theorem not_imp_LD_032_044 : ¬ ImpliesOver Law024 Law032 Law044 :=
+  @not_impliesOver_of_witness Law024 Law032 Law044 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L032 w_LD_07_not_L044
+theorem not_imp_LD_032_045 : ¬ ImpliesOver Law024 Law032 Law045 :=
+  @not_impliesOver_of_witness Law024 Law032 Law045 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L032 w_LD_05_not_L045
+theorem not_imp_LD_032_046 : ¬ ImpliesOver Law024 Law032 Law046 :=
+  @not_impliesOver_of_witness Law024 Law032 Law046 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L046
+theorem not_imp_LD_032_047 : ¬ ImpliesOver Law024 Law032 Law047 :=
+  @not_impliesOver_of_witness Law024 Law032 Law047 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L032 w_LD_04_not_L047
+theorem not_imp_LD_032_048 : ¬ ImpliesOver Law024 Law032 Law048 :=
+  @not_impliesOver_of_witness Law024 Law032 Law048 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L048
+theorem not_imp_LD_032_049 : ¬ ImpliesOver Law024 Law032 Law049 :=
+  @not_impliesOver_of_witness Law024 Law032 Law049 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L049
+theorem not_imp_LD_032_050 : ¬ ImpliesOver Law024 Law032 Law050 :=
+  @not_impliesOver_of_witness Law024 Law032 Law050 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L032 w_LD_04_not_L050
+theorem not_imp_LD_032_051 : ¬ ImpliesOver Law024 Law032 Law051 :=
+  @not_impliesOver_of_witness Law024 Law032 Law051 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L032 w_LD_04_not_L051
+theorem not_imp_LD_032_052 : ¬ ImpliesOver Law024 Law032 Law052 :=
+  @not_impliesOver_of_witness Law024 Law032 Law052 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L052
+theorem not_imp_LD_032_053 : ¬ ImpliesOver Law024 Law032 Law053 :=
+  @not_impliesOver_of_witness Law024 Law032 Law053 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L032 w_LD_04_not_L053
+theorem not_imp_LD_032_054 : ¬ ImpliesOver Law024 Law032 Law054 :=
+  @not_impliesOver_of_witness Law024 Law032 Law054 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L054
+theorem not_imp_LD_032_055 : ¬ ImpliesOver Law024 Law032 Law055 :=
+  @not_impliesOver_of_witness Law024 Law032 Law055 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L055
+theorem not_imp_LD_032_056 : ¬ ImpliesOver Law024 Law032 Law056 :=
+  @not_impliesOver_of_witness Law024 Law032 Law056 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L032 w_LD_05_not_L056
+theorem not_imp_LD_032_057 : ¬ ImpliesOver Law024 Law032 Law057 :=
+  @not_impliesOver_of_witness Law024 Law032 Law057 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L032 w_LD_05_not_L057
+theorem not_imp_LD_032_058 : ¬ ImpliesOver Law024 Law032 Law058 :=
+  @not_impliesOver_of_witness Law024 Law032 Law058 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L058
+theorem not_imp_LD_032_059 : ¬ ImpliesOver Law024 Law032 Law059 :=
+  @not_impliesOver_of_witness Law024 Law032 Law059 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L032 w_LD_04_not_L059
+theorem not_imp_LD_032_060 : ¬ ImpliesOver Law024 Law032 Law060 :=
+  @not_impliesOver_of_witness Law024 Law032 Law060 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L060
+theorem not_imp_LD_032_061 : ¬ ImpliesOver Law024 Law032 Law061 :=
+  @not_impliesOver_of_witness Law024 Law032 Law061 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L061
+theorem imp_LD_032_062 : ImpliesOver Law024 Law032 Law062 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_032_026) hasse_LD_026_105) hasse_LD_105_024) hasse_LD_024_062
+theorem not_imp_LD_032_063 : ¬ ImpliesOver Law024 Law032 Law063 :=
+  @not_impliesOver_of_witness Law024 Law032 Law063 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L032 w_LD_05_not_L063
+theorem not_imp_LD_032_064 : ¬ ImpliesOver Law024 Law032 Law064 :=
+  @not_impliesOver_of_witness Law024 Law032 Law064 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L032 w_LD_05_not_L064
+theorem not_imp_LD_032_065 : ¬ ImpliesOver Law024 Law032 Law065 :=
+  @not_impliesOver_of_witness Law024 Law032 Law065 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L065
+theorem not_imp_LD_032_066 : ¬ ImpliesOver Law024 Law032 Law066 :=
+  @not_impliesOver_of_witness Law024 Law032 Law066 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L066
+theorem not_imp_LD_032_067 : ¬ ImpliesOver Law024 Law032 Law067 :=
+  @not_impliesOver_of_witness Law024 Law032 Law067 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L067
+theorem not_imp_LD_032_068 : ¬ ImpliesOver Law024 Law032 Law068 :=
+  @not_impliesOver_of_witness Law024 Law032 Law068 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L068
+theorem not_imp_LD_032_069 : ¬ ImpliesOver Law024 Law032 Law069 :=
+  @not_impliesOver_of_witness Law024 Law032 Law069 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L069
+theorem not_imp_LD_032_070 : ¬ ImpliesOver Law024 Law032 Law070 :=
+  @not_impliesOver_of_witness Law024 Law032 Law070 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L070
+theorem not_imp_LD_032_071 : ¬ ImpliesOver Law024 Law032 Law071 :=
+  @not_impliesOver_of_witness Law024 Law032 Law071 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L071
+theorem not_imp_LD_032_072 : ¬ ImpliesOver Law024 Law032 Law072 :=
+  @not_impliesOver_of_witness Law024 Law032 Law072 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L072
+theorem not_imp_LD_032_073 : ¬ ImpliesOver Law024 Law032 Law073 :=
+  @not_impliesOver_of_witness Law024 Law032 Law073 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L032 w_LD_07_not_L073
+theorem not_imp_LD_032_074 : ¬ ImpliesOver Law024 Law032 Law074 :=
+  @not_impliesOver_of_witness Law024 Law032 Law074 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L032 w_LD_05_not_L074
+theorem not_imp_LD_032_075 : ¬ ImpliesOver Law024 Law032 Law075 :=
+  @not_impliesOver_of_witness Law024 Law032 Law075 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L075
+theorem not_imp_LD_032_076 : ¬ ImpliesOver Law024 Law032 Law076 :=
+  @not_impliesOver_of_witness Law024 Law032 Law076 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L076
+theorem not_imp_LD_032_077 : ¬ ImpliesOver Law024 Law032 Law077 :=
+  @not_impliesOver_of_witness Law024 Law032 Law077 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L032 w_LD_07_not_L077
+theorem not_imp_LD_032_078 : ¬ ImpliesOver Law024 Law032 Law078 :=
+  @not_impliesOver_of_witness Law024 Law032 Law078 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L078
+theorem not_imp_LD_032_079 : ¬ ImpliesOver Law024 Law032 Law079 :=
+  @not_impliesOver_of_witness Law024 Law032 Law079 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L032 w_LD_04_not_L079
+theorem not_imp_LD_032_080 : ¬ ImpliesOver Law024 Law032 Law080 :=
+  @not_impliesOver_of_witness Law024 Law032 Law080 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L080
+theorem not_imp_LD_032_081 : ¬ ImpliesOver Law024 Law032 Law081 :=
+  @not_impliesOver_of_witness Law024 Law032 Law081 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L081
+theorem not_imp_LD_032_082 : ¬ ImpliesOver Law024 Law032 Law082 :=
+  @not_impliesOver_of_witness Law024 Law032 Law082 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L082
+theorem not_imp_LD_032_083 : ¬ ImpliesOver Law024 Law032 Law083 :=
+  @not_impliesOver_of_witness Law024 Law032 Law083 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L083
+theorem not_imp_LD_032_084 : ¬ ImpliesOver Law024 Law032 Law084 :=
+  @not_impliesOver_of_witness Law024 Law032 Law084 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L084
+theorem not_imp_LD_032_085 : ¬ ImpliesOver Law024 Law032 Law085 :=
+  @not_impliesOver_of_witness Law024 Law032 Law085 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L085
+theorem not_imp_LD_032_086 : ¬ ImpliesOver Law024 Law032 Law086 :=
+  @not_impliesOver_of_witness Law024 Law032 Law086 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L032 w_LD_07_not_L086
+theorem not_imp_LD_032_087 : ¬ ImpliesOver Law024 Law032 Law087 :=
+  @not_impliesOver_of_witness Law024 Law032 Law087 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L087
+theorem not_imp_LD_032_088 : ¬ ImpliesOver Law024 Law032 Law088 :=
+  @not_impliesOver_of_witness Law024 Law032 Law088 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L088
+theorem not_imp_LD_032_089 : ¬ ImpliesOver Law024 Law032 Law089 :=
+  @not_impliesOver_of_witness Law024 Law032 Law089 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L032 w_LD_07_not_L089
+theorem not_imp_LD_032_090 : ¬ ImpliesOver Law024 Law032 Law090 :=
+  @not_impliesOver_of_witness Law024 Law032 Law090 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L032 w_LD_05_not_L090
+theorem not_imp_LD_032_091 : ¬ ImpliesOver Law024 Law032 Law091 :=
+  @not_impliesOver_of_witness Law024 Law032 Law091 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L091
+theorem not_imp_LD_032_092 : ¬ ImpliesOver Law024 Law032 Law092 :=
+  @not_impliesOver_of_witness Law024 Law032 Law092 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L092
+theorem not_imp_LD_032_093 : ¬ ImpliesOver Law024 Law032 Law093 :=
+  @not_impliesOver_of_witness Law024 Law032 Law093 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L093
+theorem not_imp_LD_032_094 : ¬ ImpliesOver Law024 Law032 Law094 :=
+  @not_impliesOver_of_witness Law024 Law032 Law094 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L094
+theorem not_imp_LD_032_095 : ¬ ImpliesOver Law024 Law032 Law095 :=
+  @not_impliesOver_of_witness Law024 Law032 Law095 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L032 w_LD_04_not_L095
+theorem not_imp_LD_032_096 : ¬ ImpliesOver Law024 Law032 Law096 :=
+  @not_impliesOver_of_witness Law024 Law032 Law096 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L032 w_LD_04_not_L096
+theorem not_imp_LD_032_097 : ¬ ImpliesOver Law024 Law032 Law097 :=
+  @not_impliesOver_of_witness Law024 Law032 Law097 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L097
+theorem not_imp_LD_032_098 : ¬ ImpliesOver Law024 Law032 Law098 :=
+  @not_impliesOver_of_witness Law024 Law032 Law098 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L098
+theorem not_imp_LD_032_099 : ¬ ImpliesOver Law024 Law032 Law099 :=
+  @not_impliesOver_of_witness Law024 Law032 Law099 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L099
+theorem not_imp_LD_032_100 : ¬ ImpliesOver Law024 Law032 Law100 :=
+  @not_impliesOver_of_witness Law024 Law032 Law100 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L100
+theorem not_imp_LD_032_101 : ¬ ImpliesOver Law024 Law032 Law101 :=
+  @not_impliesOver_of_witness Law024 Law032 Law101 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L101
+theorem not_imp_LD_032_102 : ¬ ImpliesOver Law024 Law032 Law102 :=
+  @not_impliesOver_of_witness Law024 Law032 Law102 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L102
+theorem not_imp_LD_032_103 : ¬ ImpliesOver Law024 Law032 Law103 :=
+  @not_impliesOver_of_witness Law024 Law032 Law103 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L032 w_LD_07_not_L103
+theorem not_imp_LD_032_104 : ¬ ImpliesOver Law024 Law032 Law104 :=
+  @not_impliesOver_of_witness Law024 Law032 Law104 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L032 w_LD_07_not_L104
+theorem imp_LD_032_105 : ImpliesOver Law024 Law032 Law105 := impliesOver_trans (hasse_LD_032_026) hasse_LD_026_105
+theorem not_imp_LD_032_106 : ¬ ImpliesOver Law024 Law032 Law106 :=
+  @not_impliesOver_of_witness Law024 Law032 Law106 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L032 w_LD_07_not_L106
+theorem not_imp_LD_032_107 : ¬ ImpliesOver Law024 Law032 Law107 :=
+  @not_impliesOver_of_witness Law024 Law032 Law107 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L032 w_LD_05_not_L107
+theorem not_imp_LD_032_108 : ¬ ImpliesOver Law024 Law032 Law108 :=
+  @not_impliesOver_of_witness Law024 Law032 Law108 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L032 w_LD_07_not_L108
+theorem not_imp_LD_032_109 : ¬ ImpliesOver Law024 Law032 Law109 :=
+  @not_impliesOver_of_witness Law024 Law032 Law109 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L109
+theorem not_imp_LD_032_110 : ¬ ImpliesOver Law024 Law032 Law110 :=
+  @not_impliesOver_of_witness Law024 Law032 Law110 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L032 w_LD_02_not_L110
+theorem not_imp_LD_032_111 : ¬ ImpliesOver Law024 Law032 Law111 :=
+  @not_impliesOver_of_witness Law024 Law032 Law111 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L032 w_LD_05_not_L111
+theorem not_imp_LD_033_000 : ¬ ImpliesOver Law024 Law033 Law000 :=
+  @not_impliesOver_of_witness Law024 Law033 Law000 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L000
+theorem not_imp_LD_033_001 : ¬ ImpliesOver Law024 Law033 Law001 :=
+  @not_impliesOver_of_witness Law024 Law033 Law001 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L033 w_LD_04_not_L001
+theorem not_imp_LD_033_002 : ¬ ImpliesOver Law024 Law033 Law002 :=
+  @not_impliesOver_of_witness Law024 Law033 Law002 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L002
+theorem not_imp_LD_033_003 : ¬ ImpliesOver Law024 Law033 Law003 :=
+  @not_impliesOver_of_witness Law024 Law033 Law003 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L003
+theorem not_imp_LD_033_004 : ¬ ImpliesOver Law024 Law033 Law004 :=
+  @not_impliesOver_of_witness Law024 Law033 Law004 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L033 w_LD_15_not_L004
+theorem not_imp_LD_033_005 : ¬ ImpliesOver Law024 Law033 Law005 :=
+  @not_impliesOver_of_witness Law024 Law033 Law005 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L005
+theorem not_imp_LD_033_006 : ¬ ImpliesOver Law024 Law033 Law006 :=
+  @not_impliesOver_of_witness Law024 Law033 Law006 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L033 w_LD_04_not_L006
+theorem not_imp_LD_033_007 : ¬ ImpliesOver Law024 Law033 Law007 :=
+  @not_impliesOver_of_witness Law024 Law033 Law007 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L007
+theorem not_imp_LD_033_008 : ¬ ImpliesOver Law024 Law033 Law008 :=
+  @not_impliesOver_of_witness Law024 Law033 Law008 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L033 w_LD_04_not_L008
+theorem not_imp_LD_033_009 : ¬ ImpliesOver Law024 Law033 Law009 :=
+  @not_impliesOver_of_witness Law024 Law033 Law009 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L033 w_LD_04_not_L009
+theorem not_imp_LD_033_010 : ¬ ImpliesOver Law024 Law033 Law010 :=
+  @not_impliesOver_of_witness Law024 Law033 Law010 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L033 w_LD_04_not_L010
+theorem not_imp_LD_033_011 : ¬ ImpliesOver Law024 Law033 Law011 :=
+  @not_impliesOver_of_witness Law024 Law033 Law011 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L033 w_LD_04_not_L011
+theorem not_imp_LD_033_012 : ¬ ImpliesOver Law024 Law033 Law012 :=
+  @not_impliesOver_of_witness Law024 Law033 Law012 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L033 w_LD_04_not_L012
+theorem not_imp_LD_033_013 : ¬ ImpliesOver Law024 Law033 Law013 :=
+  @not_impliesOver_of_witness Law024 Law033 Law013 w_LD_10_T w_LD_10_M w_LD_10_L024 w_LD_10_L033 w_LD_10_not_L013
+theorem not_imp_LD_033_014 : ¬ ImpliesOver Law024 Law033 Law014 :=
+  @not_impliesOver_of_witness Law024 Law033 Law014 w_LD_10_T w_LD_10_M w_LD_10_L024 w_LD_10_L033 w_LD_10_not_L014
+theorem not_imp_LD_033_015 : ¬ ImpliesOver Law024 Law033 Law015 :=
+  @not_impliesOver_of_witness Law024 Law033 Law015 w_LD_10_T w_LD_10_M w_LD_10_L024 w_LD_10_L033 w_LD_10_not_L015
+theorem not_imp_LD_033_016 : ¬ ImpliesOver Law024 Law033 Law016 :=
+  @not_impliesOver_of_witness Law024 Law033 Law016 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L016
+theorem not_imp_LD_033_017 : ¬ ImpliesOver Law024 Law033 Law017 :=
+  @not_impliesOver_of_witness Law024 Law033 Law017 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L033 w_LD_04_not_L017
+theorem not_imp_LD_033_018 : ¬ ImpliesOver Law024 Law033 Law018 :=
+  @not_impliesOver_of_witness Law024 Law033 Law018 w_LD_34_T w_LD_34_M w_LD_34_L024 w_LD_34_L033 w_LD_34_not_L018
+theorem not_imp_LD_033_019 : ¬ ImpliesOver Law024 Law033 Law019 :=
+  @not_impliesOver_of_witness Law024 Law033 Law019 w_LD_34_T w_LD_34_M w_LD_34_L024 w_LD_34_L033 w_LD_34_not_L019
+theorem not_imp_LD_033_020 : ¬ ImpliesOver Law024 Law033 Law020 :=
+  @not_impliesOver_of_witness Law024 Law033 Law020 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L020
+theorem not_imp_LD_033_021 : ¬ ImpliesOver Law024 Law033 Law021 :=
+  @not_impliesOver_of_witness Law024 Law033 Law021 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L033 w_LD_15_not_L021
+theorem not_imp_LD_033_022 : ¬ ImpliesOver Law024 Law033 Law022 :=
+  @not_impliesOver_of_witness Law024 Law033 Law022 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L033 w_LD_26_not_L022
+theorem not_imp_LD_033_023 : ¬ ImpliesOver Law024 Law033 Law023 :=
+  @not_impliesOver_of_witness Law024 Law033 Law023 w_LD_34_T w_LD_34_M w_LD_34_L024 w_LD_34_L033 w_LD_34_not_L023
+theorem imp_LD_033_024 : ImpliesOver Law024 Law033 Law024 := impliesOver_trans (impliesOver_trans (hasse_LD_033_104) hasse_LD_104_062) hasse_LD_062_024
+theorem not_imp_LD_033_025 : ¬ ImpliesOver Law024 Law033 Law025 :=
+  @not_impliesOver_of_witness Law024 Law033 Law025 w_LD_34_T w_LD_34_M w_LD_34_L024 w_LD_34_L033 w_LD_34_not_L025
+theorem not_imp_LD_033_026 : ¬ ImpliesOver Law024 Law033 Law026 :=
+  @not_impliesOver_of_witness Law024 Law033 Law026 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L026
+theorem imp_LD_033_027 : ImpliesOver Law024 Law033 Law027 := hasse_LD_033_027
+theorem imp_LD_033_028 : ImpliesOver Law024 Law033 Law028 := hasse_LD_033_028
+theorem not_imp_LD_033_029 : ¬ ImpliesOver Law024 Law033 Law029 :=
+  @not_impliesOver_of_witness Law024 Law033 Law029 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L029
+theorem not_imp_LD_033_030 : ¬ ImpliesOver Law024 Law033 Law030 :=
+  @not_impliesOver_of_witness Law024 Law033 Law030 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L033 w_LD_26_not_L030
+theorem not_imp_LD_033_031 : ¬ ImpliesOver Law024 Law033 Law031 :=
+  @not_impliesOver_of_witness Law024 Law033 Law031 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L031
+theorem not_imp_LD_033_032 : ¬ ImpliesOver Law024 Law033 Law032 :=
+  @not_impliesOver_of_witness Law024 Law033 Law032 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L032
+theorem imp_LD_033_033 : ImpliesOver Law024 Law033 Law033 := impliesOver_refl
+theorem not_imp_LD_033_034 : ¬ ImpliesOver Law024 Law033 Law034 :=
+  @not_impliesOver_of_witness Law024 Law033 Law034 w_LD_20_T w_LD_20_M w_LD_20_L024 w_LD_20_L033 w_LD_20_not_L034
+theorem not_imp_LD_033_035 : ¬ ImpliesOver Law024 Law033 Law035 :=
+  @not_impliesOver_of_witness Law024 Law033 Law035 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L035
+theorem not_imp_LD_033_036 : ¬ ImpliesOver Law024 Law033 Law036 :=
+  @not_impliesOver_of_witness Law024 Law033 Law036 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L033 w_LD_04_not_L036
+theorem not_imp_LD_033_037 : ¬ ImpliesOver Law024 Law033 Law037 :=
+  @not_impliesOver_of_witness Law024 Law033 Law037 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L037
+theorem not_imp_LD_033_038 : ¬ ImpliesOver Law024 Law033 Law038 :=
+  @not_impliesOver_of_witness Law024 Law033 Law038 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L038
+theorem not_imp_LD_033_039 : ¬ ImpliesOver Law024 Law033 Law039 :=
+  @not_impliesOver_of_witness Law024 Law033 Law039 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L033 w_LD_26_not_L039
+theorem not_imp_LD_033_040 : ¬ ImpliesOver Law024 Law033 Law040 :=
+  @not_impliesOver_of_witness Law024 Law033 Law040 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L033 w_LD_26_not_L040
+theorem not_imp_LD_033_041 : ¬ ImpliesOver Law024 Law033 Law041 :=
+  @not_impliesOver_of_witness Law024 Law033 Law041 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L033 w_LD_01_not_L041
+theorem not_imp_LD_033_042 : ¬ ImpliesOver Law024 Law033 Law042 :=
+  @not_impliesOver_of_witness Law024 Law033 Law042 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L042
+theorem not_imp_LD_033_043 : ¬ ImpliesOver Law024 Law033 Law043 :=
+  @not_impliesOver_of_witness Law024 Law033 Law043 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L033 w_LD_15_not_L043
+theorem not_imp_LD_033_044 : ¬ ImpliesOver Law024 Law033 Law044 :=
+  @not_impliesOver_of_witness Law024 Law033 Law044 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L033 w_LD_15_not_L044
+theorem not_imp_LD_033_045 : ¬ ImpliesOver Law024 Law033 Law045 :=
+  @not_impliesOver_of_witness Law024 Law033 Law045 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L045
+theorem not_imp_LD_033_046 : ¬ ImpliesOver Law024 Law033 Law046 :=
+  @not_impliesOver_of_witness Law024 Law033 Law046 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L046
+theorem not_imp_LD_033_047 : ¬ ImpliesOver Law024 Law033 Law047 :=
+  @not_impliesOver_of_witness Law024 Law033 Law047 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L033 w_LD_04_not_L047
+theorem not_imp_LD_033_048 : ¬ ImpliesOver Law024 Law033 Law048 :=
+  @not_impliesOver_of_witness Law024 Law033 Law048 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L048
+theorem not_imp_LD_033_049 : ¬ ImpliesOver Law024 Law033 Law049 :=
+  @not_impliesOver_of_witness Law024 Law033 Law049 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L049
+theorem not_imp_LD_033_050 : ¬ ImpliesOver Law024 Law033 Law050 :=
+  @not_impliesOver_of_witness Law024 Law033 Law050 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L033 w_LD_04_not_L050
+theorem not_imp_LD_033_051 : ¬ ImpliesOver Law024 Law033 Law051 :=
+  @not_impliesOver_of_witness Law024 Law033 Law051 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L033 w_LD_04_not_L051
+theorem not_imp_LD_033_052 : ¬ ImpliesOver Law024 Law033 Law052 :=
+  @not_impliesOver_of_witness Law024 Law033 Law052 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L033 w_LD_04_not_L052
+theorem not_imp_LD_033_053 : ¬ ImpliesOver Law024 Law033 Law053 :=
+  @not_impliesOver_of_witness Law024 Law033 Law053 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L053
+theorem not_imp_LD_033_054 : ¬ ImpliesOver Law024 Law033 Law054 :=
+  @not_impliesOver_of_witness Law024 Law033 Law054 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L054
+theorem not_imp_LD_033_055 : ¬ ImpliesOver Law024 Law033 Law055 :=
+  @not_impliesOver_of_witness Law024 Law033 Law055 w_LD_34_T w_LD_34_M w_LD_34_L024 w_LD_34_L033 w_LD_34_not_L055
+theorem not_imp_LD_033_056 : ¬ ImpliesOver Law024 Law033 Law056 :=
+  @not_impliesOver_of_witness Law024 Law033 Law056 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L056
+theorem not_imp_LD_033_057 : ¬ ImpliesOver Law024 Law033 Law057 :=
+  @not_impliesOver_of_witness Law024 Law033 Law057 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L033 w_LD_15_not_L057
+theorem not_imp_LD_033_058 : ¬ ImpliesOver Law024 Law033 Law058 :=
+  @not_impliesOver_of_witness Law024 Law033 Law058 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L058
+theorem not_imp_LD_033_059 : ¬ ImpliesOver Law024 Law033 Law059 :=
+  @not_impliesOver_of_witness Law024 Law033 Law059 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L033 w_LD_04_not_L059
+theorem not_imp_LD_033_060 : ¬ ImpliesOver Law024 Law033 Law060 :=
+  @not_impliesOver_of_witness Law024 Law033 Law060 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L060
+theorem not_imp_LD_033_061 : ¬ ImpliesOver Law024 Law033 Law061 :=
+  @not_impliesOver_of_witness Law024 Law033 Law061 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L061
+theorem imp_LD_033_062 : ImpliesOver Law024 Law033 Law062 := impliesOver_trans (hasse_LD_033_104) hasse_LD_104_062
+theorem not_imp_LD_033_063 : ¬ ImpliesOver Law024 Law033 Law063 :=
+  @not_impliesOver_of_witness Law024 Law033 Law063 w_LD_20_T w_LD_20_M w_LD_20_L024 w_LD_20_L033 w_LD_20_not_L063
+theorem not_imp_LD_033_064 : ¬ ImpliesOver Law024 Law033 Law064 :=
+  @not_impliesOver_of_witness Law024 Law033 Law064 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L064
+theorem not_imp_LD_033_065 : ¬ ImpliesOver Law024 Law033 Law065 :=
+  @not_impliesOver_of_witness Law024 Law033 Law065 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L065
+theorem not_imp_LD_033_066 : ¬ ImpliesOver Law024 Law033 Law066 :=
+  @not_impliesOver_of_witness Law024 Law033 Law066 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L033 w_LD_15_not_L066
+theorem not_imp_LD_033_067 : ¬ ImpliesOver Law024 Law033 Law067 :=
+  @not_impliesOver_of_witness Law024 Law033 Law067 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L067
+theorem not_imp_LD_033_068 : ¬ ImpliesOver Law024 Law033 Law068 :=
+  @not_impliesOver_of_witness Law024 Law033 Law068 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L068
+theorem not_imp_LD_033_069 : ¬ ImpliesOver Law024 Law033 Law069 :=
+  @not_impliesOver_of_witness Law024 Law033 Law069 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L069
+theorem not_imp_LD_033_070 : ¬ ImpliesOver Law024 Law033 Law070 :=
+  @not_impliesOver_of_witness Law024 Law033 Law070 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L070
+theorem not_imp_LD_033_071 : ¬ ImpliesOver Law024 Law033 Law071 :=
+  @not_impliesOver_of_witness Law024 Law033 Law071 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L071
+theorem not_imp_LD_033_072 : ¬ ImpliesOver Law024 Law033 Law072 :=
+  @not_impliesOver_of_witness Law024 Law033 Law072 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L033 w_LD_26_not_L072
+theorem not_imp_LD_033_073 : ¬ ImpliesOver Law024 Law033 Law073 :=
+  @not_impliesOver_of_witness Law024 Law033 Law073 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L073
+theorem not_imp_LD_033_074 : ¬ ImpliesOver Law024 Law033 Law074 :=
+  @not_impliesOver_of_witness Law024 Law033 Law074 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L074
+theorem not_imp_LD_033_075 : ¬ ImpliesOver Law024 Law033 Law075 :=
+  @not_impliesOver_of_witness Law024 Law033 Law075 w_LD_34_T w_LD_34_M w_LD_34_L024 w_LD_34_L033 w_LD_34_not_L075
+theorem not_imp_LD_033_076 : ¬ ImpliesOver Law024 Law033 Law076 :=
+  @not_impliesOver_of_witness Law024 Law033 Law076 w_LD_34_T w_LD_34_M w_LD_34_L024 w_LD_34_L033 w_LD_34_not_L076
+theorem not_imp_LD_033_077 : ¬ ImpliesOver Law024 Law033 Law077 :=
+  @not_impliesOver_of_witness Law024 Law033 Law077 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L077
+theorem not_imp_LD_033_078 : ¬ ImpliesOver Law024 Law033 Law078 :=
+  @not_impliesOver_of_witness Law024 Law033 Law078 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L078
+theorem not_imp_LD_033_079 : ¬ ImpliesOver Law024 Law033 Law079 :=
+  @not_impliesOver_of_witness Law024 Law033 Law079 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L079
+theorem not_imp_LD_033_080 : ¬ ImpliesOver Law024 Law033 Law080 :=
+  @not_impliesOver_of_witness Law024 Law033 Law080 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L033 w_LD_04_not_L080
+theorem not_imp_LD_033_081 : ¬ ImpliesOver Law024 Law033 Law081 :=
+  @not_impliesOver_of_witness Law024 Law033 Law081 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L081
+theorem not_imp_LD_033_082 : ¬ ImpliesOver Law024 Law033 Law082 :=
+  @not_impliesOver_of_witness Law024 Law033 Law082 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L082
+theorem not_imp_LD_033_083 : ¬ ImpliesOver Law024 Law033 Law083 :=
+  @not_impliesOver_of_witness Law024 Law033 Law083 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L083
+theorem not_imp_LD_033_084 : ¬ ImpliesOver Law024 Law033 Law084 :=
+  @not_impliesOver_of_witness Law024 Law033 Law084 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L084
+theorem not_imp_LD_033_085 : ¬ ImpliesOver Law024 Law033 Law085 :=
+  @not_impliesOver_of_witness Law024 Law033 Law085 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L033 w_LD_15_not_L085
+theorem not_imp_LD_033_086 : ¬ ImpliesOver Law024 Law033 Law086 :=
+  @not_impliesOver_of_witness Law024 Law033 Law086 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L086
+theorem not_imp_LD_033_087 : ¬ ImpliesOver Law024 Law033 Law087 :=
+  @not_impliesOver_of_witness Law024 Law033 Law087 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L087
+theorem not_imp_LD_033_088 : ¬ ImpliesOver Law024 Law033 Law088 :=
+  @not_impliesOver_of_witness Law024 Law033 Law088 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L088
+theorem not_imp_LD_033_089 : ¬ ImpliesOver Law024 Law033 Law089 :=
+  @not_impliesOver_of_witness Law024 Law033 Law089 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L033 w_LD_15_not_L089
+theorem not_imp_LD_033_090 : ¬ ImpliesOver Law024 Law033 Law090 :=
+  @not_impliesOver_of_witness Law024 Law033 Law090 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L033 w_LD_15_not_L090
+theorem not_imp_LD_033_091 : ¬ ImpliesOver Law024 Law033 Law091 :=
+  @not_impliesOver_of_witness Law024 Law033 Law091 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L091
+theorem not_imp_LD_033_092 : ¬ ImpliesOver Law024 Law033 Law092 :=
+  @not_impliesOver_of_witness Law024 Law033 Law092 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L092
+theorem not_imp_LD_033_093 : ¬ ImpliesOver Law024 Law033 Law093 :=
+  @not_impliesOver_of_witness Law024 Law033 Law093 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L033 w_LD_04_not_L093
+theorem not_imp_LD_033_094 : ¬ ImpliesOver Law024 Law033 Law094 :=
+  @not_impliesOver_of_witness Law024 Law033 Law094 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L033 w_LD_04_not_L094
+theorem not_imp_LD_033_095 : ¬ ImpliesOver Law024 Law033 Law095 :=
+  @not_impliesOver_of_witness Law024 Law033 Law095 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L095
+theorem not_imp_LD_033_096 : ¬ ImpliesOver Law024 Law033 Law096 :=
+  @not_impliesOver_of_witness Law024 Law033 Law096 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L096
+theorem not_imp_LD_033_097 : ¬ ImpliesOver Law024 Law033 Law097 :=
+  @not_impliesOver_of_witness Law024 Law033 Law097 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L033 w_LD_15_not_L097
+theorem not_imp_LD_033_098 : ¬ ImpliesOver Law024 Law033 Law098 :=
+  @not_impliesOver_of_witness Law024 Law033 Law098 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L033 w_LD_15_not_L098
+theorem not_imp_LD_033_099 : ¬ ImpliesOver Law024 Law033 Law099 :=
+  @not_impliesOver_of_witness Law024 Law033 Law099 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L099
+theorem not_imp_LD_033_100 : ¬ ImpliesOver Law024 Law033 Law100 :=
+  @not_impliesOver_of_witness Law024 Law033 Law100 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L100
+theorem not_imp_LD_033_101 : ¬ ImpliesOver Law024 Law033 Law101 :=
+  @not_impliesOver_of_witness Law024 Law033 Law101 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L101
+theorem not_imp_LD_033_102 : ¬ ImpliesOver Law024 Law033 Law102 :=
+  @not_impliesOver_of_witness Law024 Law033 Law102 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L102
+theorem imp_LD_033_103 : ImpliesOver Law024 Law033 Law103 := impliesOver_trans (hasse_LD_033_028) hasse_LD_028_103
+theorem imp_LD_033_104 : ImpliesOver Law024 Law033 Law104 := hasse_LD_033_104
+theorem not_imp_LD_033_105 : ¬ ImpliesOver Law024 Law033 Law105 :=
+  @not_impliesOver_of_witness Law024 Law033 Law105 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L105
+theorem not_imp_LD_033_106 : ¬ ImpliesOver Law024 Law033 Law106 :=
+  @not_impliesOver_of_witness Law024 Law033 Law106 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L033 w_LD_00_not_L106
+theorem not_imp_LD_033_107 : ¬ ImpliesOver Law024 Law033 Law107 :=
+  @not_impliesOver_of_witness Law024 Law033 Law107 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L033 w_LD_15_not_L107
+theorem not_imp_LD_033_108 : ¬ ImpliesOver Law024 Law033 Law108 :=
+  @not_impliesOver_of_witness Law024 Law033 Law108 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L033 w_LD_15_not_L108
+theorem not_imp_LD_033_109 : ¬ ImpliesOver Law024 Law033 Law109 :=
+  @not_impliesOver_of_witness Law024 Law033 Law109 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L033 w_LD_04_not_L109
+theorem not_imp_LD_033_110 : ¬ ImpliesOver Law024 Law033 Law110 :=
+  @not_impliesOver_of_witness Law024 Law033 Law110 w_LD_34_T w_LD_34_M w_LD_34_L024 w_LD_34_L033 w_LD_34_not_L110
+theorem not_imp_LD_033_111 : ¬ ImpliesOver Law024 Law033 Law111 :=
+  @not_impliesOver_of_witness Law024 Law033 Law111 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L033 w_LD_26_not_L111
+theorem not_imp_LD_034_000 : ¬ ImpliesOver Law024 Law034 Law000 :=
+  @not_impliesOver_of_witness Law024 Law034 Law000 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L000
+theorem not_imp_LD_034_001 : ¬ ImpliesOver Law024 Law034 Law001 :=
+  @not_impliesOver_of_witness Law024 Law034 Law001 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L001
+theorem not_imp_LD_034_002 : ¬ ImpliesOver Law024 Law034 Law002 :=
+  @not_impliesOver_of_witness Law024 Law034 Law002 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L002
+theorem not_imp_LD_034_003 : ¬ ImpliesOver Law024 Law034 Law003 :=
+  @not_impliesOver_of_witness Law024 Law034 Law003 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L003
+theorem not_imp_LD_034_004 : ¬ ImpliesOver Law024 Law034 Law004 :=
+  @not_impliesOver_of_witness Law024 Law034 Law004 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L004
+theorem not_imp_LD_034_005 : ¬ ImpliesOver Law024 Law034 Law005 :=
+  @not_impliesOver_of_witness Law024 Law034 Law005 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L005
+theorem not_imp_LD_034_006 : ¬ ImpliesOver Law024 Law034 Law006 :=
+  @not_impliesOver_of_witness Law024 Law034 Law006 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L034 w_LD_04_not_L006
+theorem not_imp_LD_034_007 : ¬ ImpliesOver Law024 Law034 Law007 :=
+  @not_impliesOver_of_witness Law024 Law034 Law007 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L007
+theorem not_imp_LD_034_008 : ¬ ImpliesOver Law024 Law034 Law008 :=
+  @not_impliesOver_of_witness Law024 Law034 Law008 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L034 w_LD_04_not_L008
+theorem not_imp_LD_034_009 : ¬ ImpliesOver Law024 Law034 Law009 :=
+  @not_impliesOver_of_witness Law024 Law034 Law009 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L034 w_LD_04_not_L009
+theorem not_imp_LD_034_010 : ¬ ImpliesOver Law024 Law034 Law010 :=
+  @not_impliesOver_of_witness Law024 Law034 Law010 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L034 w_LD_04_not_L010
+theorem not_imp_LD_034_011 : ¬ ImpliesOver Law024 Law034 Law011 :=
+  @not_impliesOver_of_witness Law024 Law034 Law011 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L034 w_LD_04_not_L011
+theorem not_imp_LD_034_012 : ¬ ImpliesOver Law024 Law034 Law012 :=
+  @not_impliesOver_of_witness Law024 Law034 Law012 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L034 w_LD_04_not_L012
+theorem not_imp_LD_034_013 : ¬ ImpliesOver Law024 Law034 Law013 :=
+  @not_impliesOver_of_witness Law024 Law034 Law013 w_LD_10_T w_LD_10_M w_LD_10_L024 w_LD_10_L034 w_LD_10_not_L013
+theorem not_imp_LD_034_014 : ¬ ImpliesOver Law024 Law034 Law014 :=
+  @not_impliesOver_of_witness Law024 Law034 Law014 w_LD_10_T w_LD_10_M w_LD_10_L024 w_LD_10_L034 w_LD_10_not_L014
+theorem not_imp_LD_034_015 : ¬ ImpliesOver Law024 Law034 Law015 :=
+  @not_impliesOver_of_witness Law024 Law034 Law015 w_LD_10_T w_LD_10_M w_LD_10_L024 w_LD_10_L034 w_LD_10_not_L015
+theorem not_imp_LD_034_016 : ¬ ImpliesOver Law024 Law034 Law016 :=
+  @not_impliesOver_of_witness Law024 Law034 Law016 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L016
+theorem not_imp_LD_034_017 : ¬ ImpliesOver Law024 Law034 Law017 :=
+  @not_impliesOver_of_witness Law024 Law034 Law017 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L017
+theorem not_imp_LD_034_018 : ¬ ImpliesOver Law024 Law034 Law018 :=
+  @not_impliesOver_of_witness Law024 Law034 Law018 w_LD_34_T w_LD_34_M w_LD_34_L024 w_LD_34_L034 w_LD_34_not_L018
+theorem not_imp_LD_034_019 : ¬ ImpliesOver Law024 Law034 Law019 :=
+  @not_impliesOver_of_witness Law024 Law034 Law019 w_LD_34_T w_LD_34_M w_LD_34_L024 w_LD_34_L034 w_LD_34_not_L019
+theorem not_imp_LD_034_020 : ¬ ImpliesOver Law024 Law034 Law020 :=
+  @not_impliesOver_of_witness Law024 Law034 Law020 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L020
+theorem not_imp_LD_034_021 : ¬ ImpliesOver Law024 Law034 Law021 :=
+  @not_impliesOver_of_witness Law024 Law034 Law021 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L021
+theorem not_imp_LD_034_022 : ¬ ImpliesOver Law024 Law034 Law022 :=
+  @not_impliesOver_of_witness Law024 Law034 Law022 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L034 w_LD_26_not_L022
+theorem not_imp_LD_034_023 : ¬ ImpliesOver Law024 Law034 Law023 :=
+  @not_impliesOver_of_witness Law024 Law034 Law023 w_LD_34_T w_LD_34_M w_LD_34_L024 w_LD_34_L034 w_LD_34_not_L023
+theorem imp_LD_034_024 : ImpliesOver Law024 Law034 Law024 := hasse_LD_034_024
+theorem not_imp_LD_034_025 : ¬ ImpliesOver Law024 Law034 Law025 :=
+  @not_impliesOver_of_witness Law024 Law034 Law025 w_LD_16_T w_LD_16_M w_LD_16_L024 w_LD_16_L034 w_LD_16_not_L025
+theorem not_imp_LD_034_026 : ¬ ImpliesOver Law024 Law034 Law026 :=
+  @not_impliesOver_of_witness Law024 Law034 Law026 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L026
+theorem not_imp_LD_034_027 : ¬ ImpliesOver Law024 Law034 Law027 :=
+  @not_impliesOver_of_witness Law024 Law034 Law027 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L027
+theorem not_imp_LD_034_028 : ¬ ImpliesOver Law024 Law034 Law028 :=
+  @not_impliesOver_of_witness Law024 Law034 Law028 w_LD_16_T w_LD_16_M w_LD_16_L024 w_LD_16_L034 w_LD_16_not_L028
+theorem not_imp_LD_034_029 : ¬ ImpliesOver Law024 Law034 Law029 :=
+  @not_impliesOver_of_witness Law024 Law034 Law029 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L029
+theorem not_imp_LD_034_030 : ¬ ImpliesOver Law024 Law034 Law030 :=
+  @not_impliesOver_of_witness Law024 Law034 Law030 w_LD_16_T w_LD_16_M w_LD_16_L024 w_LD_16_L034 w_LD_16_not_L030
+theorem not_imp_LD_034_031 : ¬ ImpliesOver Law024 Law034 Law031 :=
+  @not_impliesOver_of_witness Law024 Law034 Law031 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L031
+theorem not_imp_LD_034_032 : ¬ ImpliesOver Law024 Law034 Law032 :=
+  @not_impliesOver_of_witness Law024 Law034 Law032 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L032
+theorem not_imp_LD_034_033 : ¬ ImpliesOver Law024 Law034 Law033 :=
+  @not_impliesOver_of_witness Law024 Law034 Law033 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L033
+theorem imp_LD_034_034 : ImpliesOver Law024 Law034 Law034 := impliesOver_refl
+theorem not_imp_LD_034_035 : ¬ ImpliesOver Law024 Law034 Law035 :=
+  @not_impliesOver_of_witness Law024 Law034 Law035 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L035
+theorem not_imp_LD_034_036 : ¬ ImpliesOver Law024 Law034 Law036 :=
+  @not_impliesOver_of_witness Law024 Law034 Law036 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L036
+theorem not_imp_LD_034_037 : ¬ ImpliesOver Law024 Law034 Law037 :=
+  @not_impliesOver_of_witness Law024 Law034 Law037 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L037
+theorem not_imp_LD_034_038 : ¬ ImpliesOver Law024 Law034 Law038 :=
+  @not_impliesOver_of_witness Law024 Law034 Law038 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L038
+theorem not_imp_LD_034_039 : ¬ ImpliesOver Law024 Law034 Law039 :=
+  @not_impliesOver_of_witness Law024 Law034 Law039 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L034 w_LD_26_not_L039
+theorem not_imp_LD_034_040 : ¬ ImpliesOver Law024 Law034 Law040 :=
+  @not_impliesOver_of_witness Law024 Law034 Law040 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L034 w_LD_26_not_L040
+theorem not_imp_LD_034_041 : ¬ ImpliesOver Law024 Law034 Law041 :=
+  @not_impliesOver_of_witness Law024 Law034 Law041 w_LD_01_T w_LD_01_M w_LD_01_L024 w_LD_01_L034 w_LD_01_not_L041
+theorem not_imp_LD_034_042 : ¬ ImpliesOver Law024 Law034 Law042 :=
+  @not_impliesOver_of_witness Law024 Law034 Law042 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L042
+theorem not_imp_LD_034_043 : ¬ ImpliesOver Law024 Law034 Law043 :=
+  @not_impliesOver_of_witness Law024 Law034 Law043 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L034 w_LD_15_not_L043
+theorem not_imp_LD_034_044 : ¬ ImpliesOver Law024 Law034 Law044 :=
+  @not_impliesOver_of_witness Law024 Law034 Law044 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L034 w_LD_15_not_L044
+theorem not_imp_LD_034_045 : ¬ ImpliesOver Law024 Law034 Law045 :=
+  @not_impliesOver_of_witness Law024 Law034 Law045 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L045
+theorem not_imp_LD_034_046 : ¬ ImpliesOver Law024 Law034 Law046 :=
+  @not_impliesOver_of_witness Law024 Law034 Law046 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L046
+theorem not_imp_LD_034_047 : ¬ ImpliesOver Law024 Law034 Law047 :=
+  @not_impliesOver_of_witness Law024 Law034 Law047 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L034 w_LD_04_not_L047
+theorem not_imp_LD_034_048 : ¬ ImpliesOver Law024 Law034 Law048 :=
+  @not_impliesOver_of_witness Law024 Law034 Law048 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L048
+theorem not_imp_LD_034_049 : ¬ ImpliesOver Law024 Law034 Law049 :=
+  @not_impliesOver_of_witness Law024 Law034 Law049 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L049
+theorem not_imp_LD_034_050 : ¬ ImpliesOver Law024 Law034 Law050 :=
+  @not_impliesOver_of_witness Law024 Law034 Law050 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L034 w_LD_04_not_L050
+theorem not_imp_LD_034_051 : ¬ ImpliesOver Law024 Law034 Law051 :=
+  @not_impliesOver_of_witness Law024 Law034 Law051 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L034 w_LD_04_not_L051
+theorem not_imp_LD_034_052 : ¬ ImpliesOver Law024 Law034 Law052 :=
+  @not_impliesOver_of_witness Law024 Law034 Law052 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L052
+theorem not_imp_LD_034_053 : ¬ ImpliesOver Law024 Law034 Law053 :=
+  @not_impliesOver_of_witness Law024 Law034 Law053 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L053
+theorem not_imp_LD_034_054 : ¬ ImpliesOver Law024 Law034 Law054 :=
+  @not_impliesOver_of_witness Law024 Law034 Law054 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L054
+theorem not_imp_LD_034_055 : ¬ ImpliesOver Law024 Law034 Law055 :=
+  @not_impliesOver_of_witness Law024 Law034 Law055 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L055
+theorem not_imp_LD_034_056 : ¬ ImpliesOver Law024 Law034 Law056 :=
+  @not_impliesOver_of_witness Law024 Law034 Law056 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L056
+theorem not_imp_LD_034_057 : ¬ ImpliesOver Law024 Law034 Law057 :=
+  @not_impliesOver_of_witness Law024 Law034 Law057 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L034 w_LD_15_not_L057
+theorem not_imp_LD_034_058 : ¬ ImpliesOver Law024 Law034 Law058 :=
+  @not_impliesOver_of_witness Law024 Law034 Law058 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L058
+theorem not_imp_LD_034_059 : ¬ ImpliesOver Law024 Law034 Law059 :=
+  @not_impliesOver_of_witness Law024 Law034 Law059 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L034 w_LD_04_not_L059
+theorem not_imp_LD_034_060 : ¬ ImpliesOver Law024 Law034 Law060 :=
+  @not_impliesOver_of_witness Law024 Law034 Law060 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L060
+theorem not_imp_LD_034_061 : ¬ ImpliesOver Law024 Law034 Law061 :=
+  @not_impliesOver_of_witness Law024 Law034 Law061 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L061
+theorem imp_LD_034_062 : ImpliesOver Law024 Law034 Law062 := impliesOver_trans (hasse_LD_034_024) hasse_LD_024_062
+theorem not_imp_LD_034_063 : ¬ ImpliesOver Law024 Law034 Law063 :=
+  @not_impliesOver_of_witness Law024 Law034 Law063 w_LD_12_T w_LD_12_M w_LD_12_L024 w_LD_12_L034 w_LD_12_not_L063
+theorem not_imp_LD_034_064 : ¬ ImpliesOver Law024 Law034 Law064 :=
+  @not_impliesOver_of_witness Law024 Law034 Law064 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L064
+theorem not_imp_LD_034_065 : ¬ ImpliesOver Law024 Law034 Law065 :=
+  @not_impliesOver_of_witness Law024 Law034 Law065 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L065
+theorem not_imp_LD_034_066 : ¬ ImpliesOver Law024 Law034 Law066 :=
+  @not_impliesOver_of_witness Law024 Law034 Law066 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L066
+theorem not_imp_LD_034_067 : ¬ ImpliesOver Law024 Law034 Law067 :=
+  @not_impliesOver_of_witness Law024 Law034 Law067 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L067
+theorem not_imp_LD_034_068 : ¬ ImpliesOver Law024 Law034 Law068 :=
+  @not_impliesOver_of_witness Law024 Law034 Law068 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L068
+theorem not_imp_LD_034_069 : ¬ ImpliesOver Law024 Law034 Law069 :=
+  @not_impliesOver_of_witness Law024 Law034 Law069 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L069
+theorem not_imp_LD_034_070 : ¬ ImpliesOver Law024 Law034 Law070 :=
+  @not_impliesOver_of_witness Law024 Law034 Law070 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L070
+theorem not_imp_LD_034_071 : ¬ ImpliesOver Law024 Law034 Law071 :=
+  @not_impliesOver_of_witness Law024 Law034 Law071 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L071
+theorem not_imp_LD_034_072 : ¬ ImpliesOver Law024 Law034 Law072 :=
+  @not_impliesOver_of_witness Law024 Law034 Law072 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L072
+theorem not_imp_LD_034_073 : ¬ ImpliesOver Law024 Law034 Law073 :=
+  @not_impliesOver_of_witness Law024 Law034 Law073 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L073
+theorem not_imp_LD_034_074 : ¬ ImpliesOver Law024 Law034 Law074 :=
+  @not_impliesOver_of_witness Law024 Law034 Law074 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L074
+theorem not_imp_LD_034_075 : ¬ ImpliesOver Law024 Law034 Law075 :=
+  @not_impliesOver_of_witness Law024 Law034 Law075 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L075
+theorem not_imp_LD_034_076 : ¬ ImpliesOver Law024 Law034 Law076 :=
+  @not_impliesOver_of_witness Law024 Law034 Law076 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L076
+theorem not_imp_LD_034_077 : ¬ ImpliesOver Law024 Law034 Law077 :=
+  @not_impliesOver_of_witness Law024 Law034 Law077 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L077
+theorem not_imp_LD_034_078 : ¬ ImpliesOver Law024 Law034 Law078 :=
+  @not_impliesOver_of_witness Law024 Law034 Law078 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L078
+theorem not_imp_LD_034_079 : ¬ ImpliesOver Law024 Law034 Law079 :=
+  @not_impliesOver_of_witness Law024 Law034 Law079 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L079
+theorem not_imp_LD_034_080 : ¬ ImpliesOver Law024 Law034 Law080 :=
+  @not_impliesOver_of_witness Law024 Law034 Law080 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L080
+theorem not_imp_LD_034_081 : ¬ ImpliesOver Law024 Law034 Law081 :=
+  @not_impliesOver_of_witness Law024 Law034 Law081 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L081
+theorem not_imp_LD_034_082 : ¬ ImpliesOver Law024 Law034 Law082 :=
+  @not_impliesOver_of_witness Law024 Law034 Law082 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L082
+theorem not_imp_LD_034_083 : ¬ ImpliesOver Law024 Law034 Law083 :=
+  @not_impliesOver_of_witness Law024 Law034 Law083 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L083
+theorem not_imp_LD_034_084 : ¬ ImpliesOver Law024 Law034 Law084 :=
+  @not_impliesOver_of_witness Law024 Law034 Law084 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L084
+theorem not_imp_LD_034_085 : ¬ ImpliesOver Law024 Law034 Law085 :=
+  @not_impliesOver_of_witness Law024 Law034 Law085 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L085
+theorem not_imp_LD_034_086 : ¬ ImpliesOver Law024 Law034 Law086 :=
+  @not_impliesOver_of_witness Law024 Law034 Law086 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L086
+theorem not_imp_LD_034_087 : ¬ ImpliesOver Law024 Law034 Law087 :=
+  @not_impliesOver_of_witness Law024 Law034 Law087 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L087
+theorem not_imp_LD_034_088 : ¬ ImpliesOver Law024 Law034 Law088 :=
+  @not_impliesOver_of_witness Law024 Law034 Law088 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L088
+theorem not_imp_LD_034_089 : ¬ ImpliesOver Law024 Law034 Law089 :=
+  @not_impliesOver_of_witness Law024 Law034 Law089 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L034 w_LD_15_not_L089
+theorem not_imp_LD_034_090 : ¬ ImpliesOver Law024 Law034 Law090 :=
+  @not_impliesOver_of_witness Law024 Law034 Law090 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L034 w_LD_15_not_L090
+theorem not_imp_LD_034_091 : ¬ ImpliesOver Law024 Law034 Law091 :=
+  @not_impliesOver_of_witness Law024 Law034 Law091 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L091
+theorem not_imp_LD_034_092 : ¬ ImpliesOver Law024 Law034 Law092 :=
+  @not_impliesOver_of_witness Law024 Law034 Law092 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L092
+theorem not_imp_LD_034_093 : ¬ ImpliesOver Law024 Law034 Law093 :=
+  @not_impliesOver_of_witness Law024 Law034 Law093 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L093
+theorem not_imp_LD_034_094 : ¬ ImpliesOver Law024 Law034 Law094 :=
+  @not_impliesOver_of_witness Law024 Law034 Law094 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L094
+theorem not_imp_LD_034_095 : ¬ ImpliesOver Law024 Law034 Law095 :=
+  @not_impliesOver_of_witness Law024 Law034 Law095 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L095
+theorem not_imp_LD_034_096 : ¬ ImpliesOver Law024 Law034 Law096 :=
+  @not_impliesOver_of_witness Law024 Law034 Law096 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L096
+theorem not_imp_LD_034_097 : ¬ ImpliesOver Law024 Law034 Law097 :=
+  @not_impliesOver_of_witness Law024 Law034 Law097 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L097
+theorem not_imp_LD_034_098 : ¬ ImpliesOver Law024 Law034 Law098 :=
+  @not_impliesOver_of_witness Law024 Law034 Law098 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L098
+theorem not_imp_LD_034_099 : ¬ ImpliesOver Law024 Law034 Law099 :=
+  @not_impliesOver_of_witness Law024 Law034 Law099 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L099
+theorem not_imp_LD_034_100 : ¬ ImpliesOver Law024 Law034 Law100 :=
+  @not_impliesOver_of_witness Law024 Law034 Law100 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L100
+theorem not_imp_LD_034_101 : ¬ ImpliesOver Law024 Law034 Law101 :=
+  @not_impliesOver_of_witness Law024 Law034 Law101 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L101
+theorem not_imp_LD_034_102 : ¬ ImpliesOver Law024 Law034 Law102 :=
+  @not_impliesOver_of_witness Law024 Law034 Law102 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L102
+theorem not_imp_LD_034_103 : ¬ ImpliesOver Law024 Law034 Law103 :=
+  @not_impliesOver_of_witness Law024 Law034 Law103 w_LD_16_T w_LD_16_M w_LD_16_L024 w_LD_16_L034 w_LD_16_not_L103
+theorem not_imp_LD_034_104 : ¬ ImpliesOver Law024 Law034 Law104 :=
+  @not_impliesOver_of_witness Law024 Law034 Law104 w_LD_16_T w_LD_16_M w_LD_16_L024 w_LD_16_L034 w_LD_16_not_L104
+theorem not_imp_LD_034_105 : ¬ ImpliesOver Law024 Law034 Law105 :=
+  @not_impliesOver_of_witness Law024 Law034 Law105 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L105
+theorem not_imp_LD_034_106 : ¬ ImpliesOver Law024 Law034 Law106 :=
+  @not_impliesOver_of_witness Law024 Law034 Law106 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L034 w_LD_00_not_L106
+theorem not_imp_LD_034_107 : ¬ ImpliesOver Law024 Law034 Law107 :=
+  @not_impliesOver_of_witness Law024 Law034 Law107 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L034 w_LD_15_not_L107
+theorem not_imp_LD_034_108 : ¬ ImpliesOver Law024 Law034 Law108 :=
+  @not_impliesOver_of_witness Law024 Law034 Law108 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L034 w_LD_15_not_L108
+theorem not_imp_LD_034_109 : ¬ ImpliesOver Law024 Law034 Law109 :=
+  @not_impliesOver_of_witness Law024 Law034 Law109 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L109
+theorem not_imp_LD_034_110 : ¬ ImpliesOver Law024 Law034 Law110 :=
+  @not_impliesOver_of_witness Law024 Law034 Law110 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L034 w_LD_02_not_L110
+theorem not_imp_LD_034_111 : ¬ ImpliesOver Law024 Law034 Law111 :=
+  @not_impliesOver_of_witness Law024 Law034 Law111 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L034 w_LD_26_not_L111
+theorem not_imp_LD_035_000 : ¬ ImpliesOver Law024 Law035 Law000 :=
+  @not_impliesOver_of_witness Law024 Law035 Law000 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L000
+theorem not_imp_LD_035_001 : ¬ ImpliesOver Law024 Law035 Law001 :=
+  @not_impliesOver_of_witness Law024 Law035 Law001 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L001
+theorem not_imp_LD_035_002 : ¬ ImpliesOver Law024 Law035 Law002 :=
+  @not_impliesOver_of_witness Law024 Law035 Law002 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L002
+theorem not_imp_LD_035_003 : ¬ ImpliesOver Law024 Law035 Law003 :=
+  @not_impliesOver_of_witness Law024 Law035 Law003 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L003
+theorem not_imp_LD_035_004 : ¬ ImpliesOver Law024 Law035 Law004 :=
+  @not_impliesOver_of_witness Law024 Law035 Law004 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L004
+theorem not_imp_LD_035_005 : ¬ ImpliesOver Law024 Law035 Law005 :=
+  @not_impliesOver_of_witness Law024 Law035 Law005 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L005
+theorem not_imp_LD_035_006 : ¬ ImpliesOver Law024 Law035 Law006 :=
+  @not_impliesOver_of_witness Law024 Law035 Law006 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L006
+theorem not_imp_LD_035_007 : ¬ ImpliesOver Law024 Law035 Law007 :=
+  @not_impliesOver_of_witness Law024 Law035 Law007 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L007
+theorem not_imp_LD_035_008 : ¬ ImpliesOver Law024 Law035 Law008 :=
+  @not_impliesOver_of_witness Law024 Law035 Law008 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L008
+theorem imp_LD_035_009 : ImpliesOver Law024 Law035 Law009 := hasse_LD_035_009
+theorem imp_LD_035_010 : ImpliesOver Law024 Law035 Law010 := impliesOver_trans (hasse_LD_035_009) hasse_LD_009_010
+theorem not_imp_LD_035_011 : ¬ ImpliesOver Law024 Law035 Law011 :=
+  @not_impliesOver_of_witness Law024 Law035 Law011 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L011
+theorem not_imp_LD_035_012 : ¬ ImpliesOver Law024 Law035 Law012 :=
+  @not_impliesOver_of_witness Law024 Law035 Law012 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L012
+theorem imp_LD_035_013 : ImpliesOver Law024 Law035 Law013 := impliesOver_trans (hasse_LD_035_009) hasse_LD_009_013
+theorem not_imp_LD_035_014 : ¬ ImpliesOver Law024 Law035 Law014 :=
+  @not_impliesOver_of_witness Law024 Law035 Law014 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L014
+theorem not_imp_LD_035_015 : ¬ ImpliesOver Law024 Law035 Law015 :=
+  @not_impliesOver_of_witness Law024 Law035 Law015 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L015
+theorem not_imp_LD_035_016 : ¬ ImpliesOver Law024 Law035 Law016 :=
+  @not_impliesOver_of_witness Law024 Law035 Law016 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L016
+theorem not_imp_LD_035_017 : ¬ ImpliesOver Law024 Law035 Law017 :=
+  @not_impliesOver_of_witness Law024 Law035 Law017 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L017
+theorem imp_LD_035_018 : ImpliesOver Law024 Law035 Law018 := impliesOver_trans (hasse_LD_035_038) hasse_LD_038_018
+theorem not_imp_LD_035_019 : ¬ ImpliesOver Law024 Law035 Law019 :=
+  @not_impliesOver_of_witness Law024 Law035 Law019 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L019
+theorem not_imp_LD_035_020 : ¬ ImpliesOver Law024 Law035 Law020 :=
+  @not_impliesOver_of_witness Law024 Law035 Law020 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L020
+theorem not_imp_LD_035_021 : ¬ ImpliesOver Law024 Law035 Law021 :=
+  @not_impliesOver_of_witness Law024 Law035 Law021 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L021
+theorem not_imp_LD_035_022 : ¬ ImpliesOver Law024 Law035 Law022 :=
+  @not_impliesOver_of_witness Law024 Law035 Law022 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L022
+theorem not_imp_LD_035_023 : ¬ ImpliesOver Law024 Law035 Law023 :=
+  @not_impliesOver_of_witness Law024 Law035 Law023 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L023
+theorem imp_LD_035_024 : ImpliesOver Law024 Law035 Law024 := impliesOver_trans (hasse_LD_035_040) hasse_LD_040_024
+theorem not_imp_LD_035_025 : ¬ ImpliesOver Law024 Law035 Law025 :=
+  @not_impliesOver_of_witness Law024 Law035 Law025 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L025
+theorem not_imp_LD_035_026 : ¬ ImpliesOver Law024 Law035 Law026 :=
+  @not_impliesOver_of_witness Law024 Law035 Law026 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L026
+theorem not_imp_LD_035_027 : ¬ ImpliesOver Law024 Law035 Law027 :=
+  @not_impliesOver_of_witness Law024 Law035 Law027 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L027
+theorem not_imp_LD_035_028 : ¬ ImpliesOver Law024 Law035 Law028 :=
+  @not_impliesOver_of_witness Law024 Law035 Law028 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L028
+theorem not_imp_LD_035_029 : ¬ ImpliesOver Law024 Law035 Law029 :=
+  @not_impliesOver_of_witness Law024 Law035 Law029 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L029
+theorem not_imp_LD_035_030 : ¬ ImpliesOver Law024 Law035 Law030 :=
+  @not_impliesOver_of_witness Law024 Law035 Law030 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L030
+theorem not_imp_LD_035_031 : ¬ ImpliesOver Law024 Law035 Law031 :=
+  @not_impliesOver_of_witness Law024 Law035 Law031 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L031
+theorem not_imp_LD_035_032 : ¬ ImpliesOver Law024 Law035 Law032 :=
+  @not_impliesOver_of_witness Law024 Law035 Law032 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L032
+theorem not_imp_LD_035_033 : ¬ ImpliesOver Law024 Law035 Law033 :=
+  @not_impliesOver_of_witness Law024 Law035 Law033 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L033
+theorem not_imp_LD_035_034 : ¬ ImpliesOver Law024 Law035 Law034 :=
+  @not_impliesOver_of_witness Law024 Law035 Law034 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L034
+theorem imp_LD_035_035 : ImpliesOver Law024 Law035 Law035 := impliesOver_refl
+theorem not_imp_LD_035_036 : ¬ ImpliesOver Law024 Law035 Law036 :=
+  @not_impliesOver_of_witness Law024 Law035 Law036 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L036
+theorem not_imp_LD_035_037 : ¬ ImpliesOver Law024 Law035 Law037 :=
+  @not_impliesOver_of_witness Law024 Law035 Law037 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L037
+theorem imp_LD_035_038 : ImpliesOver Law024 Law035 Law038 := hasse_LD_035_038
+theorem not_imp_LD_035_039 : ¬ ImpliesOver Law024 Law035 Law039 :=
+  @not_impliesOver_of_witness Law024 Law035 Law039 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L039
+theorem imp_LD_035_040 : ImpliesOver Law024 Law035 Law040 := hasse_LD_035_040
+theorem not_imp_LD_035_041 : ¬ ImpliesOver Law024 Law035 Law041 :=
+  @not_impliesOver_of_witness Law024 Law035 Law041 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L041
+theorem not_imp_LD_035_042 : ¬ ImpliesOver Law024 Law035 Law042 :=
+  @not_impliesOver_of_witness Law024 Law035 Law042 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L042
+theorem not_imp_LD_035_043 : ¬ ImpliesOver Law024 Law035 Law043 :=
+  @not_impliesOver_of_witness Law024 Law035 Law043 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L043
+theorem not_imp_LD_035_044 : ¬ ImpliesOver Law024 Law035 Law044 :=
+  @not_impliesOver_of_witness Law024 Law035 Law044 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L044
+theorem not_imp_LD_035_045 : ¬ ImpliesOver Law024 Law035 Law045 :=
+  @not_impliesOver_of_witness Law024 Law035 Law045 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L045
+theorem not_imp_LD_035_046 : ¬ ImpliesOver Law024 Law035 Law046 :=
+  @not_impliesOver_of_witness Law024 Law035 Law046 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L046
+theorem not_imp_LD_035_047 : ¬ ImpliesOver Law024 Law035 Law047 :=
+  @not_impliesOver_of_witness Law024 Law035 Law047 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L047
+theorem not_imp_LD_035_048 : ¬ ImpliesOver Law024 Law035 Law048 :=
+  @not_impliesOver_of_witness Law024 Law035 Law048 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L048
+theorem not_imp_LD_035_049 : ¬ ImpliesOver Law024 Law035 Law049 :=
+  @not_impliesOver_of_witness Law024 Law035 Law049 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L049
+theorem not_imp_LD_035_050 : ¬ ImpliesOver Law024 Law035 Law050 :=
+  @not_impliesOver_of_witness Law024 Law035 Law050 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L050
+theorem not_imp_LD_035_051 : ¬ ImpliesOver Law024 Law035 Law051 :=
+  @not_impliesOver_of_witness Law024 Law035 Law051 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L051
+theorem not_imp_LD_035_052 : ¬ ImpliesOver Law024 Law035 Law052 :=
+  @not_impliesOver_of_witness Law024 Law035 Law052 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L052
+theorem not_imp_LD_035_053 : ¬ ImpliesOver Law024 Law035 Law053 :=
+  @not_impliesOver_of_witness Law024 Law035 Law053 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L053
+theorem not_imp_LD_035_054 : ¬ ImpliesOver Law024 Law035 Law054 :=
+  @not_impliesOver_of_witness Law024 Law035 Law054 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L054
+theorem not_imp_LD_035_055 : ¬ ImpliesOver Law024 Law035 Law055 :=
+  @not_impliesOver_of_witness Law024 Law035 Law055 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L055
+theorem not_imp_LD_035_056 : ¬ ImpliesOver Law024 Law035 Law056 :=
+  @not_impliesOver_of_witness Law024 Law035 Law056 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L056
+theorem not_imp_LD_035_057 : ¬ ImpliesOver Law024 Law035 Law057 :=
+  @not_impliesOver_of_witness Law024 Law035 Law057 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L057
+theorem not_imp_LD_035_058 : ¬ ImpliesOver Law024 Law035 Law058 :=
+  @not_impliesOver_of_witness Law024 Law035 Law058 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L058
+theorem not_imp_LD_035_059 : ¬ ImpliesOver Law024 Law035 Law059 :=
+  @not_impliesOver_of_witness Law024 Law035 Law059 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L059
+theorem not_imp_LD_035_060 : ¬ ImpliesOver Law024 Law035 Law060 :=
+  @not_impliesOver_of_witness Law024 Law035 Law060 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L060
+theorem not_imp_LD_035_061 : ¬ ImpliesOver Law024 Law035 Law061 :=
+  @not_impliesOver_of_witness Law024 Law035 Law061 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L061
+theorem imp_LD_035_062 : ImpliesOver Law024 Law035 Law062 := impliesOver_trans (impliesOver_trans (hasse_LD_035_040) hasse_LD_040_024) hasse_LD_024_062
+theorem not_imp_LD_035_063 : ¬ ImpliesOver Law024 Law035 Law063 :=
+  @not_impliesOver_of_witness Law024 Law035 Law063 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L063
+theorem not_imp_LD_035_064 : ¬ ImpliesOver Law024 Law035 Law064 :=
+  @not_impliesOver_of_witness Law024 Law035 Law064 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L064
+theorem not_imp_LD_035_065 : ¬ ImpliesOver Law024 Law035 Law065 :=
+  @not_impliesOver_of_witness Law024 Law035 Law065 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L065
+theorem not_imp_LD_035_066 : ¬ ImpliesOver Law024 Law035 Law066 :=
+  @not_impliesOver_of_witness Law024 Law035 Law066 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L066
+theorem not_imp_LD_035_067 : ¬ ImpliesOver Law024 Law035 Law067 :=
+  @not_impliesOver_of_witness Law024 Law035 Law067 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L067
+theorem not_imp_LD_035_068 : ¬ ImpliesOver Law024 Law035 Law068 :=
+  @not_impliesOver_of_witness Law024 Law035 Law068 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L068
+theorem not_imp_LD_035_069 : ¬ ImpliesOver Law024 Law035 Law069 :=
+  @not_impliesOver_of_witness Law024 Law035 Law069 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L069
+theorem not_imp_LD_035_070 : ¬ ImpliesOver Law024 Law035 Law070 :=
+  @not_impliesOver_of_witness Law024 Law035 Law070 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L070
+theorem not_imp_LD_035_071 : ¬ ImpliesOver Law024 Law035 Law071 :=
+  @not_impliesOver_of_witness Law024 Law035 Law071 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L071
+theorem not_imp_LD_035_072 : ¬ ImpliesOver Law024 Law035 Law072 :=
+  @not_impliesOver_of_witness Law024 Law035 Law072 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L072
+theorem not_imp_LD_035_073 : ¬ ImpliesOver Law024 Law035 Law073 :=
+  @not_impliesOver_of_witness Law024 Law035 Law073 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L073
+theorem not_imp_LD_035_074 : ¬ ImpliesOver Law024 Law035 Law074 :=
+  @not_impliesOver_of_witness Law024 Law035 Law074 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L074
+theorem not_imp_LD_035_075 : ¬ ImpliesOver Law024 Law035 Law075 :=
+  @not_impliesOver_of_witness Law024 Law035 Law075 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L075
+theorem not_imp_LD_035_076 : ¬ ImpliesOver Law024 Law035 Law076 :=
+  @not_impliesOver_of_witness Law024 Law035 Law076 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L076
+theorem not_imp_LD_035_077 : ¬ ImpliesOver Law024 Law035 Law077 :=
+  @not_impliesOver_of_witness Law024 Law035 Law077 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L077
+theorem not_imp_LD_035_078 : ¬ ImpliesOver Law024 Law035 Law078 :=
+  @not_impliesOver_of_witness Law024 Law035 Law078 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L078
+theorem not_imp_LD_035_079 : ¬ ImpliesOver Law024 Law035 Law079 :=
+  @not_impliesOver_of_witness Law024 Law035 Law079 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L079
+theorem not_imp_LD_035_080 : ¬ ImpliesOver Law024 Law035 Law080 :=
+  @not_impliesOver_of_witness Law024 Law035 Law080 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L080
+theorem not_imp_LD_035_081 : ¬ ImpliesOver Law024 Law035 Law081 :=
+  @not_impliesOver_of_witness Law024 Law035 Law081 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L081
+theorem not_imp_LD_035_082 : ¬ ImpliesOver Law024 Law035 Law082 :=
+  @not_impliesOver_of_witness Law024 Law035 Law082 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L082
+theorem not_imp_LD_035_083 : ¬ ImpliesOver Law024 Law035 Law083 :=
+  @not_impliesOver_of_witness Law024 Law035 Law083 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L083
+theorem not_imp_LD_035_084 : ¬ ImpliesOver Law024 Law035 Law084 :=
+  @not_impliesOver_of_witness Law024 Law035 Law084 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L084
+theorem not_imp_LD_035_085 : ¬ ImpliesOver Law024 Law035 Law085 :=
+  @not_impliesOver_of_witness Law024 Law035 Law085 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L085
+theorem not_imp_LD_035_086 : ¬ ImpliesOver Law024 Law035 Law086 :=
+  @not_impliesOver_of_witness Law024 Law035 Law086 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L086
+theorem not_imp_LD_035_087 : ¬ ImpliesOver Law024 Law035 Law087 :=
+  @not_impliesOver_of_witness Law024 Law035 Law087 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L087
+theorem not_imp_LD_035_088 : ¬ ImpliesOver Law024 Law035 Law088 :=
+  @not_impliesOver_of_witness Law024 Law035 Law088 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L088
+theorem not_imp_LD_035_089 : ¬ ImpliesOver Law024 Law035 Law089 :=
+  @not_impliesOver_of_witness Law024 Law035 Law089 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L089
+theorem not_imp_LD_035_090 : ¬ ImpliesOver Law024 Law035 Law090 :=
+  @not_impliesOver_of_witness Law024 Law035 Law090 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L090
+theorem not_imp_LD_035_091 : ¬ ImpliesOver Law024 Law035 Law091 :=
+  @not_impliesOver_of_witness Law024 Law035 Law091 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L091
+theorem not_imp_LD_035_092 : ¬ ImpliesOver Law024 Law035 Law092 :=
+  @not_impliesOver_of_witness Law024 Law035 Law092 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L092
+theorem not_imp_LD_035_093 : ¬ ImpliesOver Law024 Law035 Law093 :=
+  @not_impliesOver_of_witness Law024 Law035 Law093 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L093
+theorem not_imp_LD_035_094 : ¬ ImpliesOver Law024 Law035 Law094 :=
+  @not_impliesOver_of_witness Law024 Law035 Law094 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L094
+theorem not_imp_LD_035_095 : ¬ ImpliesOver Law024 Law035 Law095 :=
+  @not_impliesOver_of_witness Law024 Law035 Law095 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L095
+theorem not_imp_LD_035_096 : ¬ ImpliesOver Law024 Law035 Law096 :=
+  @not_impliesOver_of_witness Law024 Law035 Law096 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L096
+theorem not_imp_LD_035_097 : ¬ ImpliesOver Law024 Law035 Law097 :=
+  @not_impliesOver_of_witness Law024 Law035 Law097 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L097
+theorem not_imp_LD_035_098 : ¬ ImpliesOver Law024 Law035 Law098 :=
+  @not_impliesOver_of_witness Law024 Law035 Law098 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L098
+theorem not_imp_LD_035_099 : ¬ ImpliesOver Law024 Law035 Law099 :=
+  @not_impliesOver_of_witness Law024 Law035 Law099 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L099
+theorem not_imp_LD_035_100 : ¬ ImpliesOver Law024 Law035 Law100 :=
+  @not_impliesOver_of_witness Law024 Law035 Law100 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L100
+theorem not_imp_LD_035_101 : ¬ ImpliesOver Law024 Law035 Law101 :=
+  @not_impliesOver_of_witness Law024 Law035 Law101 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L101
+theorem not_imp_LD_035_102 : ¬ ImpliesOver Law024 Law035 Law102 :=
+  @not_impliesOver_of_witness Law024 Law035 Law102 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L102
+theorem not_imp_LD_035_103 : ¬ ImpliesOver Law024 Law035 Law103 :=
+  @not_impliesOver_of_witness Law024 Law035 Law103 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L103
+theorem not_imp_LD_035_104 : ¬ ImpliesOver Law024 Law035 Law104 :=
+  @not_impliesOver_of_witness Law024 Law035 Law104 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L104
+theorem not_imp_LD_035_105 : ¬ ImpliesOver Law024 Law035 Law105 :=
+  @not_impliesOver_of_witness Law024 Law035 Law105 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L105
+theorem not_imp_LD_035_106 : ¬ ImpliesOver Law024 Law035 Law106 :=
+  @not_impliesOver_of_witness Law024 Law035 Law106 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L106
+theorem not_imp_LD_035_107 : ¬ ImpliesOver Law024 Law035 Law107 :=
+  @not_impliesOver_of_witness Law024 Law035 Law107 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L107
+theorem not_imp_LD_035_108 : ¬ ImpliesOver Law024 Law035 Law108 :=
+  @not_impliesOver_of_witness Law024 Law035 Law108 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L035 w_LD_36_not_L108
+theorem not_imp_LD_035_109 : ¬ ImpliesOver Law024 Law035 Law109 :=
+  @not_impliesOver_of_witness Law024 Law035 Law109 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L109
+theorem not_imp_LD_035_110 : ¬ ImpliesOver Law024 Law035 Law110 :=
+  @not_impliesOver_of_witness Law024 Law035 Law110 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L035 w_LD_02_not_L110
+theorem not_imp_LD_035_111 : ¬ ImpliesOver Law024 Law035 Law111 :=
+  @not_impliesOver_of_witness Law024 Law035 Law111 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L035 w_LD_05_not_L111
+theorem not_imp_LD_036_000 : ¬ ImpliesOver Law024 Law036 Law000 :=
+  @not_impliesOver_of_witness Law024 Law036 Law000 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L000
+theorem not_imp_LD_036_001 : ¬ ImpliesOver Law024 Law036 Law001 :=
+  @not_impliesOver_of_witness Law024 Law036 Law001 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L001
+theorem not_imp_LD_036_002 : ¬ ImpliesOver Law024 Law036 Law002 :=
+  @not_impliesOver_of_witness Law024 Law036 Law002 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L002
+theorem not_imp_LD_036_003 : ¬ ImpliesOver Law024 Law036 Law003 :=
+  @not_impliesOver_of_witness Law024 Law036 Law003 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L003
+theorem not_imp_LD_036_004 : ¬ ImpliesOver Law024 Law036 Law004 :=
+  @not_impliesOver_of_witness Law024 Law036 Law004 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L004
+theorem not_imp_LD_036_005 : ¬ ImpliesOver Law024 Law036 Law005 :=
+  @not_impliesOver_of_witness Law024 Law036 Law005 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L005
+theorem imp_LD_036_006 : ImpliesOver Law024 Law036 Law006 := hasse_LD_036_006
+theorem not_imp_LD_036_007 : ¬ ImpliesOver Law024 Law036 Law007 :=
+  @not_impliesOver_of_witness Law024 Law036 Law007 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L007
+theorem imp_LD_036_008 : ImpliesOver Law024 Law036 Law008 := impliesOver_trans (hasse_LD_036_006) hasse_LD_006_008
+theorem imp_LD_036_009 : ImpliesOver Law024 Law036 Law009 := impliesOver_trans (hasse_LD_036_006) hasse_LD_006_009
+theorem imp_LD_036_010 : ImpliesOver Law024 Law036 Law010 := impliesOver_trans (impliesOver_trans (hasse_LD_036_006) hasse_LD_006_009) hasse_LD_009_010
+theorem imp_LD_036_011 : ImpliesOver Law024 Law036 Law011 := impliesOver_trans (hasse_LD_036_006) hasse_LD_006_011
+theorem imp_LD_036_012 : ImpliesOver Law024 Law036 Law012 := impliesOver_trans (hasse_LD_036_006) hasse_LD_006_012
+theorem imp_LD_036_013 : ImpliesOver Law024 Law036 Law013 := impliesOver_trans (impliesOver_trans (hasse_LD_036_006) hasse_LD_006_019) hasse_LD_019_013
+theorem imp_LD_036_014 : ImpliesOver Law024 Law036 Law014 := impliesOver_trans (impliesOver_trans (hasse_LD_036_006) hasse_LD_006_019) hasse_LD_019_014
+theorem imp_LD_036_015 : ImpliesOver Law024 Law036 Law015 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_036_006) hasse_LD_006_019) hasse_LD_019_014) hasse_LD_014_015
+theorem not_imp_LD_036_016 : ¬ ImpliesOver Law024 Law036 Law016 :=
+  @not_impliesOver_of_witness Law024 Law036 Law016 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L016
+theorem not_imp_LD_036_017 : ¬ ImpliesOver Law024 Law036 Law017 :=
+  @not_impliesOver_of_witness Law024 Law036 Law017 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L017
+theorem imp_LD_036_018 : ImpliesOver Law024 Law036 Law018 := impliesOver_trans (hasse_LD_036_006) hasse_LD_006_018
+theorem imp_LD_036_019 : ImpliesOver Law024 Law036 Law019 := impliesOver_trans (hasse_LD_036_006) hasse_LD_006_019
+theorem not_imp_LD_036_020 : ¬ ImpliesOver Law024 Law036 Law020 :=
+  @not_impliesOver_of_witness Law024 Law036 Law020 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L020
+theorem not_imp_LD_036_021 : ¬ ImpliesOver Law024 Law036 Law021 :=
+  @not_impliesOver_of_witness Law024 Law036 Law021 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L021
+theorem not_imp_LD_036_022 : ¬ ImpliesOver Law024 Law036 Law022 :=
+  @not_impliesOver_of_witness Law024 Law036 Law022 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L022
+theorem not_imp_LD_036_023 : ¬ ImpliesOver Law024 Law036 Law023 :=
+  @not_impliesOver_of_witness Law024 Law036 Law023 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L023
+theorem imp_LD_036_024 : ImpliesOver Law024 Law036 Law024 := impliesOver_trans (impliesOver_trans (hasse_LD_036_006) hasse_LD_006_063) hasse_LD_063_024
+theorem not_imp_LD_036_025 : ¬ ImpliesOver Law024 Law036 Law025 :=
+  @not_impliesOver_of_witness Law024 Law036 Law025 w_LD_29_T w_LD_29_M w_LD_29_L024 w_LD_29_L036 w_LD_29_not_L025
+theorem not_imp_LD_036_026 : ¬ ImpliesOver Law024 Law036 Law026 :=
+  @not_impliesOver_of_witness Law024 Law036 Law026 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L026
+theorem not_imp_LD_036_027 : ¬ ImpliesOver Law024 Law036 Law027 :=
+  @not_impliesOver_of_witness Law024 Law036 Law027 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L027
+theorem not_imp_LD_036_028 : ¬ ImpliesOver Law024 Law036 Law028 :=
+  @not_impliesOver_of_witness Law024 Law036 Law028 w_LD_29_T w_LD_29_M w_LD_29_L024 w_LD_29_L036 w_LD_29_not_L028
+theorem not_imp_LD_036_029 : ¬ ImpliesOver Law024 Law036 Law029 :=
+  @not_impliesOver_of_witness Law024 Law036 Law029 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L029
+theorem not_imp_LD_036_030 : ¬ ImpliesOver Law024 Law036 Law030 :=
+  @not_impliesOver_of_witness Law024 Law036 Law030 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L030
+theorem not_imp_LD_036_031 : ¬ ImpliesOver Law024 Law036 Law031 :=
+  @not_impliesOver_of_witness Law024 Law036 Law031 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L031
+theorem not_imp_LD_036_032 : ¬ ImpliesOver Law024 Law036 Law032 :=
+  @not_impliesOver_of_witness Law024 Law036 Law032 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L032
+theorem not_imp_LD_036_033 : ¬ ImpliesOver Law024 Law036 Law033 :=
+  @not_impliesOver_of_witness Law024 Law036 Law033 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L033
+theorem imp_LD_036_034 : ImpliesOver Law024 Law036 Law034 := impliesOver_trans (impliesOver_trans (hasse_LD_036_006) hasse_LD_006_019) hasse_LD_019_034
+theorem not_imp_LD_036_035 : ¬ ImpliesOver Law024 Law036 Law035 :=
+  @not_impliesOver_of_witness Law024 Law036 Law035 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L035
+theorem imp_LD_036_036 : ImpliesOver Law024 Law036 Law036 := impliesOver_refl
+theorem not_imp_LD_036_037 : ¬ ImpliesOver Law024 Law036 Law037 :=
+  @not_impliesOver_of_witness Law024 Law036 Law037 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L037
+theorem not_imp_LD_036_038 : ¬ ImpliesOver Law024 Law036 Law038 :=
+  @not_impliesOver_of_witness Law024 Law036 Law038 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L038
+theorem not_imp_LD_036_039 : ¬ ImpliesOver Law024 Law036 Law039 :=
+  @not_impliesOver_of_witness Law024 Law036 Law039 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L039
+theorem not_imp_LD_036_040 : ¬ ImpliesOver Law024 Law036 Law040 :=
+  @not_impliesOver_of_witness Law024 Law036 Law040 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L040
+theorem not_imp_LD_036_041 : ¬ ImpliesOver Law024 Law036 Law041 :=
+  @not_impliesOver_of_witness Law024 Law036 Law041 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L041
+theorem not_imp_LD_036_042 : ¬ ImpliesOver Law024 Law036 Law042 :=
+  @not_impliesOver_of_witness Law024 Law036 Law042 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L042
+theorem not_imp_LD_036_043 : ¬ ImpliesOver Law024 Law036 Law043 :=
+  @not_impliesOver_of_witness Law024 Law036 Law043 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L043
+theorem not_imp_LD_036_044 : ¬ ImpliesOver Law024 Law036 Law044 :=
+  @not_impliesOver_of_witness Law024 Law036 Law044 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L044
+theorem not_imp_LD_036_045 : ¬ ImpliesOver Law024 Law036 Law045 :=
+  @not_impliesOver_of_witness Law024 Law036 Law045 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L045
+theorem not_imp_LD_036_046 : ¬ ImpliesOver Law024 Law036 Law046 :=
+  @not_impliesOver_of_witness Law024 Law036 Law046 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L046
+theorem not_imp_LD_036_047 : ¬ ImpliesOver Law024 Law036 Law047 :=
+  @not_impliesOver_of_witness Law024 Law036 Law047 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L047
+theorem not_imp_LD_036_048 : ¬ ImpliesOver Law024 Law036 Law048 :=
+  @not_impliesOver_of_witness Law024 Law036 Law048 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L048
+theorem not_imp_LD_036_049 : ¬ ImpliesOver Law024 Law036 Law049 :=
+  @not_impliesOver_of_witness Law024 Law036 Law049 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L049
+theorem not_imp_LD_036_050 : ¬ ImpliesOver Law024 Law036 Law050 :=
+  @not_impliesOver_of_witness Law024 Law036 Law050 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L050
+theorem not_imp_LD_036_051 : ¬ ImpliesOver Law024 Law036 Law051 :=
+  @not_impliesOver_of_witness Law024 Law036 Law051 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L051
+theorem not_imp_LD_036_052 : ¬ ImpliesOver Law024 Law036 Law052 :=
+  @not_impliesOver_of_witness Law024 Law036 Law052 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L052
+theorem not_imp_LD_036_053 : ¬ ImpliesOver Law024 Law036 Law053 :=
+  @not_impliesOver_of_witness Law024 Law036 Law053 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L053
+theorem not_imp_LD_036_054 : ¬ ImpliesOver Law024 Law036 Law054 :=
+  @not_impliesOver_of_witness Law024 Law036 Law054 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L054
+theorem not_imp_LD_036_055 : ¬ ImpliesOver Law024 Law036 Law055 :=
+  @not_impliesOver_of_witness Law024 Law036 Law055 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L055
+theorem not_imp_LD_036_056 : ¬ ImpliesOver Law024 Law036 Law056 :=
+  @not_impliesOver_of_witness Law024 Law036 Law056 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L056
+theorem not_imp_LD_036_057 : ¬ ImpliesOver Law024 Law036 Law057 :=
+  @not_impliesOver_of_witness Law024 Law036 Law057 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L057
+theorem not_imp_LD_036_058 : ¬ ImpliesOver Law024 Law036 Law058 :=
+  @not_impliesOver_of_witness Law024 Law036 Law058 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L058
+theorem not_imp_LD_036_059 : ¬ ImpliesOver Law024 Law036 Law059 :=
+  @not_impliesOver_of_witness Law024 Law036 Law059 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L059
+theorem not_imp_LD_036_060 : ¬ ImpliesOver Law024 Law036 Law060 :=
+  @not_impliesOver_of_witness Law024 Law036 Law060 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L060
+theorem not_imp_LD_036_061 : ¬ ImpliesOver Law024 Law036 Law061 :=
+  @not_impliesOver_of_witness Law024 Law036 Law061 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L061
+theorem imp_LD_036_062 : ImpliesOver Law024 Law036 Law062 := impliesOver_trans (impliesOver_trans (hasse_LD_036_006) hasse_LD_006_011) hasse_LD_011_062
+theorem imp_LD_036_063 : ImpliesOver Law024 Law036 Law063 := impliesOver_trans (hasse_LD_036_006) hasse_LD_006_063
+theorem not_imp_LD_036_064 : ¬ ImpliesOver Law024 Law036 Law064 :=
+  @not_impliesOver_of_witness Law024 Law036 Law064 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L064
+theorem not_imp_LD_036_065 : ¬ ImpliesOver Law024 Law036 Law065 :=
+  @not_impliesOver_of_witness Law024 Law036 Law065 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L065
+theorem not_imp_LD_036_066 : ¬ ImpliesOver Law024 Law036 Law066 :=
+  @not_impliesOver_of_witness Law024 Law036 Law066 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L066
+theorem not_imp_LD_036_067 : ¬ ImpliesOver Law024 Law036 Law067 :=
+  @not_impliesOver_of_witness Law024 Law036 Law067 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L067
+theorem not_imp_LD_036_068 : ¬ ImpliesOver Law024 Law036 Law068 :=
+  @not_impliesOver_of_witness Law024 Law036 Law068 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L068
+theorem not_imp_LD_036_069 : ¬ ImpliesOver Law024 Law036 Law069 :=
+  @not_impliesOver_of_witness Law024 Law036 Law069 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L069
+theorem not_imp_LD_036_070 : ¬ ImpliesOver Law024 Law036 Law070 :=
+  @not_impliesOver_of_witness Law024 Law036 Law070 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L070
+theorem not_imp_LD_036_071 : ¬ ImpliesOver Law024 Law036 Law071 :=
+  @not_impliesOver_of_witness Law024 Law036 Law071 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L071
+theorem not_imp_LD_036_072 : ¬ ImpliesOver Law024 Law036 Law072 :=
+  @not_impliesOver_of_witness Law024 Law036 Law072 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L072
+theorem not_imp_LD_036_073 : ¬ ImpliesOver Law024 Law036 Law073 :=
+  @not_impliesOver_of_witness Law024 Law036 Law073 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L073
+theorem not_imp_LD_036_074 : ¬ ImpliesOver Law024 Law036 Law074 :=
+  @not_impliesOver_of_witness Law024 Law036 Law074 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L074
+theorem not_imp_LD_036_075 : ¬ ImpliesOver Law024 Law036 Law075 :=
+  @not_impliesOver_of_witness Law024 Law036 Law075 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L075
+theorem not_imp_LD_036_076 : ¬ ImpliesOver Law024 Law036 Law076 :=
+  @not_impliesOver_of_witness Law024 Law036 Law076 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L076
+theorem not_imp_LD_036_077 : ¬ ImpliesOver Law024 Law036 Law077 :=
+  @not_impliesOver_of_witness Law024 Law036 Law077 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L077
+theorem not_imp_LD_036_078 : ¬ ImpliesOver Law024 Law036 Law078 :=
+  @not_impliesOver_of_witness Law024 Law036 Law078 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L078
+theorem not_imp_LD_036_079 : ¬ ImpliesOver Law024 Law036 Law079 :=
+  @not_impliesOver_of_witness Law024 Law036 Law079 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L079
+theorem not_imp_LD_036_080 : ¬ ImpliesOver Law024 Law036 Law080 :=
+  @not_impliesOver_of_witness Law024 Law036 Law080 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L080
+theorem not_imp_LD_036_081 : ¬ ImpliesOver Law024 Law036 Law081 :=
+  @not_impliesOver_of_witness Law024 Law036 Law081 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L081
+theorem not_imp_LD_036_082 : ¬ ImpliesOver Law024 Law036 Law082 :=
+  @not_impliesOver_of_witness Law024 Law036 Law082 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L082
+theorem not_imp_LD_036_083 : ¬ ImpliesOver Law024 Law036 Law083 :=
+  @not_impliesOver_of_witness Law024 Law036 Law083 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L083
+theorem not_imp_LD_036_084 : ¬ ImpliesOver Law024 Law036 Law084 :=
+  @not_impliesOver_of_witness Law024 Law036 Law084 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L084
+theorem not_imp_LD_036_085 : ¬ ImpliesOver Law024 Law036 Law085 :=
+  @not_impliesOver_of_witness Law024 Law036 Law085 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L085
+theorem not_imp_LD_036_086 : ¬ ImpliesOver Law024 Law036 Law086 :=
+  @not_impliesOver_of_witness Law024 Law036 Law086 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L086
+theorem not_imp_LD_036_087 : ¬ ImpliesOver Law024 Law036 Law087 :=
+  @not_impliesOver_of_witness Law024 Law036 Law087 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L087
+theorem not_imp_LD_036_088 : ¬ ImpliesOver Law024 Law036 Law088 :=
+  @not_impliesOver_of_witness Law024 Law036 Law088 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L088
+theorem not_imp_LD_036_089 : ¬ ImpliesOver Law024 Law036 Law089 :=
+  @not_impliesOver_of_witness Law024 Law036 Law089 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L089
+theorem not_imp_LD_036_090 : ¬ ImpliesOver Law024 Law036 Law090 :=
+  @not_impliesOver_of_witness Law024 Law036 Law090 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L090
+theorem not_imp_LD_036_091 : ¬ ImpliesOver Law024 Law036 Law091 :=
+  @not_impliesOver_of_witness Law024 Law036 Law091 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L091
+theorem not_imp_LD_036_092 : ¬ ImpliesOver Law024 Law036 Law092 :=
+  @not_impliesOver_of_witness Law024 Law036 Law092 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L092
+theorem not_imp_LD_036_093 : ¬ ImpliesOver Law024 Law036 Law093 :=
+  @not_impliesOver_of_witness Law024 Law036 Law093 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L093
+theorem not_imp_LD_036_094 : ¬ ImpliesOver Law024 Law036 Law094 :=
+  @not_impliesOver_of_witness Law024 Law036 Law094 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L094
+theorem not_imp_LD_036_095 : ¬ ImpliesOver Law024 Law036 Law095 :=
+  @not_impliesOver_of_witness Law024 Law036 Law095 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L095
+theorem not_imp_LD_036_096 : ¬ ImpliesOver Law024 Law036 Law096 :=
+  @not_impliesOver_of_witness Law024 Law036 Law096 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L096
+theorem not_imp_LD_036_097 : ¬ ImpliesOver Law024 Law036 Law097 :=
+  @not_impliesOver_of_witness Law024 Law036 Law097 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L097
+theorem not_imp_LD_036_098 : ¬ ImpliesOver Law024 Law036 Law098 :=
+  @not_impliesOver_of_witness Law024 Law036 Law098 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L098
+theorem not_imp_LD_036_099 : ¬ ImpliesOver Law024 Law036 Law099 :=
+  @not_impliesOver_of_witness Law024 Law036 Law099 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L099
+theorem not_imp_LD_036_100 : ¬ ImpliesOver Law024 Law036 Law100 :=
+  @not_impliesOver_of_witness Law024 Law036 Law100 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L100
+theorem not_imp_LD_036_101 : ¬ ImpliesOver Law024 Law036 Law101 :=
+  @not_impliesOver_of_witness Law024 Law036 Law101 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L101
+theorem not_imp_LD_036_102 : ¬ ImpliesOver Law024 Law036 Law102 :=
+  @not_impliesOver_of_witness Law024 Law036 Law102 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L102
+theorem not_imp_LD_036_103 : ¬ ImpliesOver Law024 Law036 Law103 :=
+  @not_impliesOver_of_witness Law024 Law036 Law103 w_LD_29_T w_LD_29_M w_LD_29_L024 w_LD_29_L036 w_LD_29_not_L103
+theorem not_imp_LD_036_104 : ¬ ImpliesOver Law024 Law036 Law104 :=
+  @not_impliesOver_of_witness Law024 Law036 Law104 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L104
+theorem not_imp_LD_036_105 : ¬ ImpliesOver Law024 Law036 Law105 :=
+  @not_impliesOver_of_witness Law024 Law036 Law105 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L105
+theorem not_imp_LD_036_106 : ¬ ImpliesOver Law024 Law036 Law106 :=
+  @not_impliesOver_of_witness Law024 Law036 Law106 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L036 w_LD_00_not_L106
+theorem not_imp_LD_036_107 : ¬ ImpliesOver Law024 Law036 Law107 :=
+  @not_impliesOver_of_witness Law024 Law036 Law107 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L107
+theorem not_imp_LD_036_108 : ¬ ImpliesOver Law024 Law036 Law108 :=
+  @not_impliesOver_of_witness Law024 Law036 Law108 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L108
+theorem not_imp_LD_036_109 : ¬ ImpliesOver Law024 Law036 Law109 :=
+  @not_impliesOver_of_witness Law024 Law036 Law109 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L109
+theorem not_imp_LD_036_110 : ¬ ImpliesOver Law024 Law036 Law110 :=
+  @not_impliesOver_of_witness Law024 Law036 Law110 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L110
+theorem not_imp_LD_036_111 : ¬ ImpliesOver Law024 Law036 Law111 :=
+  @not_impliesOver_of_witness Law024 Law036 Law111 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L036 w_LD_18_not_L111
+theorem not_imp_LD_037_000 : ¬ ImpliesOver Law024 Law037 Law000 :=
+  @not_impliesOver_of_witness Law024 Law037 Law000 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L000
+theorem not_imp_LD_037_001 : ¬ ImpliesOver Law024 Law037 Law001 :=
+  @not_impliesOver_of_witness Law024 Law037 Law001 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L001
+theorem not_imp_LD_037_002 : ¬ ImpliesOver Law024 Law037 Law002 :=
+  @not_impliesOver_of_witness Law024 Law037 Law002 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L002
+theorem not_imp_LD_037_003 : ¬ ImpliesOver Law024 Law037 Law003 :=
+  @not_impliesOver_of_witness Law024 Law037 Law003 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L003
+theorem not_imp_LD_037_004 : ¬ ImpliesOver Law024 Law037 Law004 :=
+  @not_impliesOver_of_witness Law024 Law037 Law004 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L004
+theorem not_imp_LD_037_005 : ¬ ImpliesOver Law024 Law037 Law005 :=
+  @not_impliesOver_of_witness Law024 Law037 Law005 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L037 w_LD_06_not_L005
+theorem not_imp_LD_037_006 : ¬ ImpliesOver Law024 Law037 Law006 :=
+  @not_impliesOver_of_witness Law024 Law037 Law006 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L006
+theorem not_imp_LD_037_007 : ¬ ImpliesOver Law024 Law037 Law007 :=
+  @not_impliesOver_of_witness Law024 Law037 Law007 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L007
+theorem not_imp_LD_037_008 : ¬ ImpliesOver Law024 Law037 Law008 :=
+  @not_impliesOver_of_witness Law024 Law037 Law008 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L008
+theorem not_imp_LD_037_009 : ¬ ImpliesOver Law024 Law037 Law009 :=
+  @not_impliesOver_of_witness Law024 Law037 Law009 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L009
+theorem not_imp_LD_037_010 : ¬ ImpliesOver Law024 Law037 Law010 :=
+  @not_impliesOver_of_witness Law024 Law037 Law010 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L010
+theorem not_imp_LD_037_011 : ¬ ImpliesOver Law024 Law037 Law011 :=
+  @not_impliesOver_of_witness Law024 Law037 Law011 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L011
+theorem imp_LD_037_012 : ImpliesOver Law024 Law037 Law012 := hasse_LD_037_012
+theorem imp_LD_037_013 : ImpliesOver Law024 Law037 Law013 := impliesOver_trans (hasse_LD_037_012) hasse_LD_012_013
+theorem not_imp_LD_037_014 : ¬ ImpliesOver Law024 Law037 Law014 :=
+  @not_impliesOver_of_witness Law024 Law037 Law014 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L014
+theorem not_imp_LD_037_015 : ¬ ImpliesOver Law024 Law037 Law015 :=
+  @not_impliesOver_of_witness Law024 Law037 Law015 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L015
+theorem not_imp_LD_037_016 : ¬ ImpliesOver Law024 Law037 Law016 :=
+  @not_impliesOver_of_witness Law024 Law037 Law016 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L016
+theorem not_imp_LD_037_017 : ¬ ImpliesOver Law024 Law037 Law017 :=
+  @not_impliesOver_of_witness Law024 Law037 Law017 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L017
+theorem imp_LD_037_018 : ImpliesOver Law024 Law037 Law018 := hasse_LD_037_018
+theorem not_imp_LD_037_019 : ¬ ImpliesOver Law024 Law037 Law019 :=
+  @not_impliesOver_of_witness Law024 Law037 Law019 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L019
+theorem not_imp_LD_037_020 : ¬ ImpliesOver Law024 Law037 Law020 :=
+  @not_impliesOver_of_witness Law024 Law037 Law020 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L037 w_LD_06_not_L020
+theorem not_imp_LD_037_021 : ¬ ImpliesOver Law024 Law037 Law021 :=
+  @not_impliesOver_of_witness Law024 Law037 Law021 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L021
+theorem not_imp_LD_037_022 : ¬ ImpliesOver Law024 Law037 Law022 :=
+  @not_impliesOver_of_witness Law024 Law037 Law022 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L022
+theorem not_imp_LD_037_023 : ¬ ImpliesOver Law024 Law037 Law023 :=
+  @not_impliesOver_of_witness Law024 Law037 Law023 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L023
+theorem imp_LD_037_024 : ImpliesOver Law024 Law037 Law024 := impliesOver_trans (impliesOver_trans (hasse_LD_037_012) hasse_LD_012_013) hasse_LD_013_024
+theorem not_imp_LD_037_025 : ¬ ImpliesOver Law024 Law037 Law025 :=
+  @not_impliesOver_of_witness Law024 Law037 Law025 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L025
+theorem not_imp_LD_037_026 : ¬ ImpliesOver Law024 Law037 Law026 :=
+  @not_impliesOver_of_witness Law024 Law037 Law026 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L037 w_LD_06_not_L026
+theorem not_imp_LD_037_027 : ¬ ImpliesOver Law024 Law037 Law027 :=
+  @not_impliesOver_of_witness Law024 Law037 Law027 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L027
+theorem not_imp_LD_037_028 : ¬ ImpliesOver Law024 Law037 Law028 :=
+  @not_impliesOver_of_witness Law024 Law037 Law028 w_LD_30_T w_LD_30_M w_LD_30_L024 w_LD_30_L037 w_LD_30_not_L028
+theorem not_imp_LD_037_029 : ¬ ImpliesOver Law024 Law037 Law029 :=
+  @not_impliesOver_of_witness Law024 Law037 Law029 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L029
+theorem not_imp_LD_037_030 : ¬ ImpliesOver Law024 Law037 Law030 :=
+  @not_impliesOver_of_witness Law024 Law037 Law030 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L030
+theorem not_imp_LD_037_031 : ¬ ImpliesOver Law024 Law037 Law031 :=
+  @not_impliesOver_of_witness Law024 Law037 Law031 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L031
+theorem not_imp_LD_037_032 : ¬ ImpliesOver Law024 Law037 Law032 :=
+  @not_impliesOver_of_witness Law024 Law037 Law032 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L037 w_LD_06_not_L032
+theorem not_imp_LD_037_033 : ¬ ImpliesOver Law024 Law037 Law033 :=
+  @not_impliesOver_of_witness Law024 Law037 Law033 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L033
+theorem not_imp_LD_037_034 : ¬ ImpliesOver Law024 Law037 Law034 :=
+  @not_impliesOver_of_witness Law024 Law037 Law034 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L034
+theorem not_imp_LD_037_035 : ¬ ImpliesOver Law024 Law037 Law035 :=
+  @not_impliesOver_of_witness Law024 Law037 Law035 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L035
+theorem not_imp_LD_037_036 : ¬ ImpliesOver Law024 Law037 Law036 :=
+  @not_impliesOver_of_witness Law024 Law037 Law036 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L036
+theorem imp_LD_037_037 : ImpliesOver Law024 Law037 Law037 := impliesOver_refl
+theorem not_imp_LD_037_038 : ¬ ImpliesOver Law024 Law037 Law038 :=
+  @not_impliesOver_of_witness Law024 Law037 Law038 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L038
+theorem not_imp_LD_037_039 : ¬ ImpliesOver Law024 Law037 Law039 :=
+  @not_impliesOver_of_witness Law024 Law037 Law039 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L039
+theorem not_imp_LD_037_040 : ¬ ImpliesOver Law024 Law037 Law040 :=
+  @not_impliesOver_of_witness Law024 Law037 Law040 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L040
+theorem not_imp_LD_037_041 : ¬ ImpliesOver Law024 Law037 Law041 :=
+  @not_impliesOver_of_witness Law024 Law037 Law041 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L037 w_LD_06_not_L041
+theorem not_imp_LD_037_042 : ¬ ImpliesOver Law024 Law037 Law042 :=
+  @not_impliesOver_of_witness Law024 Law037 Law042 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L037 w_LD_06_not_L042
+theorem not_imp_LD_037_043 : ¬ ImpliesOver Law024 Law037 Law043 :=
+  @not_impliesOver_of_witness Law024 Law037 Law043 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L043
+theorem not_imp_LD_037_044 : ¬ ImpliesOver Law024 Law037 Law044 :=
+  @not_impliesOver_of_witness Law024 Law037 Law044 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L037 w_LD_06_not_L044
+theorem not_imp_LD_037_045 : ¬ ImpliesOver Law024 Law037 Law045 :=
+  @not_impliesOver_of_witness Law024 Law037 Law045 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L045
+theorem not_imp_LD_037_046 : ¬ ImpliesOver Law024 Law037 Law046 :=
+  @not_impliesOver_of_witness Law024 Law037 Law046 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L046
+theorem not_imp_LD_037_047 : ¬ ImpliesOver Law024 Law037 Law047 :=
+  @not_impliesOver_of_witness Law024 Law037 Law047 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L047
+theorem not_imp_LD_037_048 : ¬ ImpliesOver Law024 Law037 Law048 :=
+  @not_impliesOver_of_witness Law024 Law037 Law048 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L048
+theorem not_imp_LD_037_049 : ¬ ImpliesOver Law024 Law037 Law049 :=
+  @not_impliesOver_of_witness Law024 Law037 Law049 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L049
+theorem not_imp_LD_037_050 : ¬ ImpliesOver Law024 Law037 Law050 :=
+  @not_impliesOver_of_witness Law024 Law037 Law050 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L050
+theorem not_imp_LD_037_051 : ¬ ImpliesOver Law024 Law037 Law051 :=
+  @not_impliesOver_of_witness Law024 Law037 Law051 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L051
+theorem not_imp_LD_037_052 : ¬ ImpliesOver Law024 Law037 Law052 :=
+  @not_impliesOver_of_witness Law024 Law037 Law052 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L052
+theorem not_imp_LD_037_053 : ¬ ImpliesOver Law024 Law037 Law053 :=
+  @not_impliesOver_of_witness Law024 Law037 Law053 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L053
+theorem not_imp_LD_037_054 : ¬ ImpliesOver Law024 Law037 Law054 :=
+  @not_impliesOver_of_witness Law024 Law037 Law054 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L054
+theorem not_imp_LD_037_055 : ¬ ImpliesOver Law024 Law037 Law055 :=
+  @not_impliesOver_of_witness Law024 Law037 Law055 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L055
+theorem not_imp_LD_037_056 : ¬ ImpliesOver Law024 Law037 Law056 :=
+  @not_impliesOver_of_witness Law024 Law037 Law056 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L056
+theorem not_imp_LD_037_057 : ¬ ImpliesOver Law024 Law037 Law057 :=
+  @not_impliesOver_of_witness Law024 Law037 Law057 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L057
+theorem not_imp_LD_037_058 : ¬ ImpliesOver Law024 Law037 Law058 :=
+  @not_impliesOver_of_witness Law024 Law037 Law058 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L058
+theorem not_imp_LD_037_059 : ¬ ImpliesOver Law024 Law037 Law059 :=
+  @not_impliesOver_of_witness Law024 Law037 Law059 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L059
+theorem not_imp_LD_037_060 : ¬ ImpliesOver Law024 Law037 Law060 :=
+  @not_impliesOver_of_witness Law024 Law037 Law060 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L060
+theorem not_imp_LD_037_061 : ¬ ImpliesOver Law024 Law037 Law061 :=
+  @not_impliesOver_of_witness Law024 Law037 Law061 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L061
+theorem imp_LD_037_062 : ImpliesOver Law024 Law037 Law062 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_037_012) hasse_LD_012_013) hasse_LD_013_024) hasse_LD_024_062
+theorem not_imp_LD_037_063 : ¬ ImpliesOver Law024 Law037 Law063 :=
+  @not_impliesOver_of_witness Law024 Law037 Law063 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L063
+theorem not_imp_LD_037_064 : ¬ ImpliesOver Law024 Law037 Law064 :=
+  @not_impliesOver_of_witness Law024 Law037 Law064 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L064
+theorem not_imp_LD_037_065 : ¬ ImpliesOver Law024 Law037 Law065 :=
+  @not_impliesOver_of_witness Law024 Law037 Law065 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L065
+theorem not_imp_LD_037_066 : ¬ ImpliesOver Law024 Law037 Law066 :=
+  @not_impliesOver_of_witness Law024 Law037 Law066 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L066
+theorem not_imp_LD_037_067 : ¬ ImpliesOver Law024 Law037 Law067 :=
+  @not_impliesOver_of_witness Law024 Law037 Law067 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L067
+theorem not_imp_LD_037_068 : ¬ ImpliesOver Law024 Law037 Law068 :=
+  @not_impliesOver_of_witness Law024 Law037 Law068 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L068
+theorem not_imp_LD_037_069 : ¬ ImpliesOver Law024 Law037 Law069 :=
+  @not_impliesOver_of_witness Law024 Law037 Law069 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L069
+theorem not_imp_LD_037_070 : ¬ ImpliesOver Law024 Law037 Law070 :=
+  @not_impliesOver_of_witness Law024 Law037 Law070 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L070
+theorem not_imp_LD_037_071 : ¬ ImpliesOver Law024 Law037 Law071 :=
+  @not_impliesOver_of_witness Law024 Law037 Law071 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L071
+theorem not_imp_LD_037_072 : ¬ ImpliesOver Law024 Law037 Law072 :=
+  @not_impliesOver_of_witness Law024 Law037 Law072 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L072
+theorem not_imp_LD_037_073 : ¬ ImpliesOver Law024 Law037 Law073 :=
+  @not_impliesOver_of_witness Law024 Law037 Law073 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L037 w_LD_06_not_L073
+theorem not_imp_LD_037_074 : ¬ ImpliesOver Law024 Law037 Law074 :=
+  @not_impliesOver_of_witness Law024 Law037 Law074 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L074
+theorem not_imp_LD_037_075 : ¬ ImpliesOver Law024 Law037 Law075 :=
+  @not_impliesOver_of_witness Law024 Law037 Law075 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L075
+theorem not_imp_LD_037_076 : ¬ ImpliesOver Law024 Law037 Law076 :=
+  @not_impliesOver_of_witness Law024 Law037 Law076 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L076
+theorem not_imp_LD_037_077 : ¬ ImpliesOver Law024 Law037 Law077 :=
+  @not_impliesOver_of_witness Law024 Law037 Law077 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L037 w_LD_06_not_L077
+theorem not_imp_LD_037_078 : ¬ ImpliesOver Law024 Law037 Law078 :=
+  @not_impliesOver_of_witness Law024 Law037 Law078 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L078
+theorem not_imp_LD_037_079 : ¬ ImpliesOver Law024 Law037 Law079 :=
+  @not_impliesOver_of_witness Law024 Law037 Law079 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L079
+theorem not_imp_LD_037_080 : ¬ ImpliesOver Law024 Law037 Law080 :=
+  @not_impliesOver_of_witness Law024 Law037 Law080 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L080
+theorem not_imp_LD_037_081 : ¬ ImpliesOver Law024 Law037 Law081 :=
+  @not_impliesOver_of_witness Law024 Law037 Law081 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L081
+theorem not_imp_LD_037_082 : ¬ ImpliesOver Law024 Law037 Law082 :=
+  @not_impliesOver_of_witness Law024 Law037 Law082 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L082
+theorem not_imp_LD_037_083 : ¬ ImpliesOver Law024 Law037 Law083 :=
+  @not_impliesOver_of_witness Law024 Law037 Law083 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L083
+theorem not_imp_LD_037_084 : ¬ ImpliesOver Law024 Law037 Law084 :=
+  @not_impliesOver_of_witness Law024 Law037 Law084 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L084
+theorem not_imp_LD_037_085 : ¬ ImpliesOver Law024 Law037 Law085 :=
+  @not_impliesOver_of_witness Law024 Law037 Law085 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L085
+theorem not_imp_LD_037_086 : ¬ ImpliesOver Law024 Law037 Law086 :=
+  @not_impliesOver_of_witness Law024 Law037 Law086 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L037 w_LD_06_not_L086
+theorem not_imp_LD_037_087 : ¬ ImpliesOver Law024 Law037 Law087 :=
+  @not_impliesOver_of_witness Law024 Law037 Law087 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L087
+theorem not_imp_LD_037_088 : ¬ ImpliesOver Law024 Law037 Law088 :=
+  @not_impliesOver_of_witness Law024 Law037 Law088 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L088
+theorem not_imp_LD_037_089 : ¬ ImpliesOver Law024 Law037 Law089 :=
+  @not_impliesOver_of_witness Law024 Law037 Law089 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L037 w_LD_06_not_L089
+theorem not_imp_LD_037_090 : ¬ ImpliesOver Law024 Law037 Law090 :=
+  @not_impliesOver_of_witness Law024 Law037 Law090 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L090
+theorem not_imp_LD_037_091 : ¬ ImpliesOver Law024 Law037 Law091 :=
+  @not_impliesOver_of_witness Law024 Law037 Law091 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L091
+theorem not_imp_LD_037_092 : ¬ ImpliesOver Law024 Law037 Law092 :=
+  @not_impliesOver_of_witness Law024 Law037 Law092 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L092
+theorem not_imp_LD_037_093 : ¬ ImpliesOver Law024 Law037 Law093 :=
+  @not_impliesOver_of_witness Law024 Law037 Law093 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L093
+theorem not_imp_LD_037_094 : ¬ ImpliesOver Law024 Law037 Law094 :=
+  @not_impliesOver_of_witness Law024 Law037 Law094 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L094
+theorem not_imp_LD_037_095 : ¬ ImpliesOver Law024 Law037 Law095 :=
+  @not_impliesOver_of_witness Law024 Law037 Law095 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L095
+theorem not_imp_LD_037_096 : ¬ ImpliesOver Law024 Law037 Law096 :=
+  @not_impliesOver_of_witness Law024 Law037 Law096 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L096
+theorem not_imp_LD_037_097 : ¬ ImpliesOver Law024 Law037 Law097 :=
+  @not_impliesOver_of_witness Law024 Law037 Law097 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L097
+theorem not_imp_LD_037_098 : ¬ ImpliesOver Law024 Law037 Law098 :=
+  @not_impliesOver_of_witness Law024 Law037 Law098 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L098
+theorem not_imp_LD_037_099 : ¬ ImpliesOver Law024 Law037 Law099 :=
+  @not_impliesOver_of_witness Law024 Law037 Law099 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L099
+theorem not_imp_LD_037_100 : ¬ ImpliesOver Law024 Law037 Law100 :=
+  @not_impliesOver_of_witness Law024 Law037 Law100 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L100
+theorem not_imp_LD_037_101 : ¬ ImpliesOver Law024 Law037 Law101 :=
+  @not_impliesOver_of_witness Law024 Law037 Law101 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L101
+theorem not_imp_LD_037_102 : ¬ ImpliesOver Law024 Law037 Law102 :=
+  @not_impliesOver_of_witness Law024 Law037 Law102 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L102
+theorem not_imp_LD_037_103 : ¬ ImpliesOver Law024 Law037 Law103 :=
+  @not_impliesOver_of_witness Law024 Law037 Law103 w_LD_30_T w_LD_30_M w_LD_30_L024 w_LD_30_L037 w_LD_30_not_L103
+theorem not_imp_LD_037_104 : ¬ ImpliesOver Law024 Law037 Law104 :=
+  @not_impliesOver_of_witness Law024 Law037 Law104 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L037 w_LD_06_not_L104
+theorem not_imp_LD_037_105 : ¬ ImpliesOver Law024 Law037 Law105 :=
+  @not_impliesOver_of_witness Law024 Law037 Law105 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L037 w_LD_06_not_L105
+theorem not_imp_LD_037_106 : ¬ ImpliesOver Law024 Law037 Law106 :=
+  @not_impliesOver_of_witness Law024 Law037 Law106 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L037 w_LD_06_not_L106
+theorem not_imp_LD_037_107 : ¬ ImpliesOver Law024 Law037 Law107 :=
+  @not_impliesOver_of_witness Law024 Law037 Law107 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L107
+theorem not_imp_LD_037_108 : ¬ ImpliesOver Law024 Law037 Law108 :=
+  @not_impliesOver_of_witness Law024 Law037 Law108 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L037 w_LD_06_not_L108
+theorem not_imp_LD_037_109 : ¬ ImpliesOver Law024 Law037 Law109 :=
+  @not_impliesOver_of_witness Law024 Law037 Law109 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L109
+theorem not_imp_LD_037_110 : ¬ ImpliesOver Law024 Law037 Law110 :=
+  @not_impliesOver_of_witness Law024 Law037 Law110 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L037 w_LD_02_not_L110
+theorem not_imp_LD_037_111 : ¬ ImpliesOver Law024 Law037 Law111 :=
+  @not_impliesOver_of_witness Law024 Law037 Law111 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L037 w_LD_14_not_L111
+theorem not_imp_LD_038_000 : ¬ ImpliesOver Law024 Law038 Law000 :=
+  @not_impliesOver_of_witness Law024 Law038 Law000 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L000
+theorem not_imp_LD_038_001 : ¬ ImpliesOver Law024 Law038 Law001 :=
+  @not_impliesOver_of_witness Law024 Law038 Law001 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L001
+theorem not_imp_LD_038_002 : ¬ ImpliesOver Law024 Law038 Law002 :=
+  @not_impliesOver_of_witness Law024 Law038 Law002 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L002
+theorem not_imp_LD_038_003 : ¬ ImpliesOver Law024 Law038 Law003 :=
+  @not_impliesOver_of_witness Law024 Law038 Law003 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L003
+theorem not_imp_LD_038_004 : ¬ ImpliesOver Law024 Law038 Law004 :=
+  @not_impliesOver_of_witness Law024 Law038 Law004 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L004
+theorem not_imp_LD_038_005 : ¬ ImpliesOver Law024 Law038 Law005 :=
+  @not_impliesOver_of_witness Law024 Law038 Law005 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L005
+theorem not_imp_LD_038_006 : ¬ ImpliesOver Law024 Law038 Law006 :=
+  @not_impliesOver_of_witness Law024 Law038 Law006 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L006
+theorem not_imp_LD_038_007 : ¬ ImpliesOver Law024 Law038 Law007 :=
+  @not_impliesOver_of_witness Law024 Law038 Law007 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L007
+theorem not_imp_LD_038_008 : ¬ ImpliesOver Law024 Law038 Law008 :=
+  @not_impliesOver_of_witness Law024 Law038 Law008 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L008
+theorem not_imp_LD_038_009 : ¬ ImpliesOver Law024 Law038 Law009 :=
+  @not_impliesOver_of_witness Law024 Law038 Law009 w_LD_28_T w_LD_28_M w_LD_28_L024 w_LD_28_L038 w_LD_28_not_L009
+theorem not_imp_LD_038_010 : ¬ ImpliesOver Law024 Law038 Law010 :=
+  @not_impliesOver_of_witness Law024 Law038 Law010 w_LD_28_T w_LD_28_M w_LD_28_L024 w_LD_28_L038 w_LD_28_not_L010
+theorem not_imp_LD_038_011 : ¬ ImpliesOver Law024 Law038 Law011 :=
+  @not_impliesOver_of_witness Law024 Law038 Law011 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L011
+theorem not_imp_LD_038_012 : ¬ ImpliesOver Law024 Law038 Law012 :=
+  @not_impliesOver_of_witness Law024 Law038 Law012 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L012
+theorem imp_LD_038_013 : ImpliesOver Law024 Law038 Law013 := impliesOver_trans (hasse_LD_038_018) hasse_LD_018_013
+theorem not_imp_LD_038_014 : ¬ ImpliesOver Law024 Law038 Law014 :=
+  @not_impliesOver_of_witness Law024 Law038 Law014 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L014
+theorem not_imp_LD_038_015 : ¬ ImpliesOver Law024 Law038 Law015 :=
+  @not_impliesOver_of_witness Law024 Law038 Law015 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L015
+theorem not_imp_LD_038_016 : ¬ ImpliesOver Law024 Law038 Law016 :=
+  @not_impliesOver_of_witness Law024 Law038 Law016 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L016
+theorem not_imp_LD_038_017 : ¬ ImpliesOver Law024 Law038 Law017 :=
+  @not_impliesOver_of_witness Law024 Law038 Law017 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L017
+theorem imp_LD_038_018 : ImpliesOver Law024 Law038 Law018 := hasse_LD_038_018
+theorem not_imp_LD_038_019 : ¬ ImpliesOver Law024 Law038 Law019 :=
+  @not_impliesOver_of_witness Law024 Law038 Law019 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L019
+theorem not_imp_LD_038_020 : ¬ ImpliesOver Law024 Law038 Law020 :=
+  @not_impliesOver_of_witness Law024 Law038 Law020 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L020
+theorem not_imp_LD_038_021 : ¬ ImpliesOver Law024 Law038 Law021 :=
+  @not_impliesOver_of_witness Law024 Law038 Law021 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L021
+theorem not_imp_LD_038_022 : ¬ ImpliesOver Law024 Law038 Law022 :=
+  @not_impliesOver_of_witness Law024 Law038 Law022 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L022
+theorem not_imp_LD_038_023 : ¬ ImpliesOver Law024 Law038 Law023 :=
+  @not_impliesOver_of_witness Law024 Law038 Law023 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L023
+theorem imp_LD_038_024 : ImpliesOver Law024 Law038 Law024 := impliesOver_trans (impliesOver_trans (hasse_LD_038_018) hasse_LD_018_013) hasse_LD_013_024
+theorem not_imp_LD_038_025 : ¬ ImpliesOver Law024 Law038 Law025 :=
+  @not_impliesOver_of_witness Law024 Law038 Law025 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L025
+theorem not_imp_LD_038_026 : ¬ ImpliesOver Law024 Law038 Law026 :=
+  @not_impliesOver_of_witness Law024 Law038 Law026 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L026
+theorem not_imp_LD_038_027 : ¬ ImpliesOver Law024 Law038 Law027 :=
+  @not_impliesOver_of_witness Law024 Law038 Law027 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L027
+theorem not_imp_LD_038_028 : ¬ ImpliesOver Law024 Law038 Law028 :=
+  @not_impliesOver_of_witness Law024 Law038 Law028 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L028
+theorem not_imp_LD_038_029 : ¬ ImpliesOver Law024 Law038 Law029 :=
+  @not_impliesOver_of_witness Law024 Law038 Law029 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L029
+theorem not_imp_LD_038_030 : ¬ ImpliesOver Law024 Law038 Law030 :=
+  @not_impliesOver_of_witness Law024 Law038 Law030 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L030
+theorem not_imp_LD_038_031 : ¬ ImpliesOver Law024 Law038 Law031 :=
+  @not_impliesOver_of_witness Law024 Law038 Law031 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L031
+theorem not_imp_LD_038_032 : ¬ ImpliesOver Law024 Law038 Law032 :=
+  @not_impliesOver_of_witness Law024 Law038 Law032 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L032
+theorem not_imp_LD_038_033 : ¬ ImpliesOver Law024 Law038 Law033 :=
+  @not_impliesOver_of_witness Law024 Law038 Law033 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L033
+theorem not_imp_LD_038_034 : ¬ ImpliesOver Law024 Law038 Law034 :=
+  @not_impliesOver_of_witness Law024 Law038 Law034 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L034
+theorem not_imp_LD_038_035 : ¬ ImpliesOver Law024 Law038 Law035 :=
+  @not_impliesOver_of_witness Law024 Law038 Law035 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L038 w_LD_18_not_L035
+theorem not_imp_LD_038_036 : ¬ ImpliesOver Law024 Law038 Law036 :=
+  @not_impliesOver_of_witness Law024 Law038 Law036 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L036
+theorem not_imp_LD_038_037 : ¬ ImpliesOver Law024 Law038 Law037 :=
+  @not_impliesOver_of_witness Law024 Law038 Law037 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L037
+theorem imp_LD_038_038 : ImpliesOver Law024 Law038 Law038 := impliesOver_refl
+theorem not_imp_LD_038_039 : ¬ ImpliesOver Law024 Law038 Law039 :=
+  @not_impliesOver_of_witness Law024 Law038 Law039 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L039
+theorem not_imp_LD_038_040 : ¬ ImpliesOver Law024 Law038 Law040 :=
+  @not_impliesOver_of_witness Law024 Law038 Law040 w_LD_18_T w_LD_18_M w_LD_18_L024 w_LD_18_L038 w_LD_18_not_L040
+theorem not_imp_LD_038_041 : ¬ ImpliesOver Law024 Law038 Law041 :=
+  @not_impliesOver_of_witness Law024 Law038 Law041 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L041
+theorem not_imp_LD_038_042 : ¬ ImpliesOver Law024 Law038 Law042 :=
+  @not_impliesOver_of_witness Law024 Law038 Law042 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L042
+theorem not_imp_LD_038_043 : ¬ ImpliesOver Law024 Law038 Law043 :=
+  @not_impliesOver_of_witness Law024 Law038 Law043 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L043
+theorem not_imp_LD_038_044 : ¬ ImpliesOver Law024 Law038 Law044 :=
+  @not_impliesOver_of_witness Law024 Law038 Law044 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L044
+theorem not_imp_LD_038_045 : ¬ ImpliesOver Law024 Law038 Law045 :=
+  @not_impliesOver_of_witness Law024 Law038 Law045 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L045
+theorem not_imp_LD_038_046 : ¬ ImpliesOver Law024 Law038 Law046 :=
+  @not_impliesOver_of_witness Law024 Law038 Law046 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L046
+theorem not_imp_LD_038_047 : ¬ ImpliesOver Law024 Law038 Law047 :=
+  @not_impliesOver_of_witness Law024 Law038 Law047 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L047
+theorem not_imp_LD_038_048 : ¬ ImpliesOver Law024 Law038 Law048 :=
+  @not_impliesOver_of_witness Law024 Law038 Law048 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L048
+theorem not_imp_LD_038_049 : ¬ ImpliesOver Law024 Law038 Law049 :=
+  @not_impliesOver_of_witness Law024 Law038 Law049 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L049
+theorem not_imp_LD_038_050 : ¬ ImpliesOver Law024 Law038 Law050 :=
+  @not_impliesOver_of_witness Law024 Law038 Law050 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L050
+theorem not_imp_LD_038_051 : ¬ ImpliesOver Law024 Law038 Law051 :=
+  @not_impliesOver_of_witness Law024 Law038 Law051 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L051
+theorem not_imp_LD_038_052 : ¬ ImpliesOver Law024 Law038 Law052 :=
+  @not_impliesOver_of_witness Law024 Law038 Law052 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L052
+theorem not_imp_LD_038_053 : ¬ ImpliesOver Law024 Law038 Law053 :=
+  @not_impliesOver_of_witness Law024 Law038 Law053 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L053
+theorem not_imp_LD_038_054 : ¬ ImpliesOver Law024 Law038 Law054 :=
+  @not_impliesOver_of_witness Law024 Law038 Law054 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L054
+theorem not_imp_LD_038_055 : ¬ ImpliesOver Law024 Law038 Law055 :=
+  @not_impliesOver_of_witness Law024 Law038 Law055 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L055
+theorem not_imp_LD_038_056 : ¬ ImpliesOver Law024 Law038 Law056 :=
+  @not_impliesOver_of_witness Law024 Law038 Law056 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L056
+theorem not_imp_LD_038_057 : ¬ ImpliesOver Law024 Law038 Law057 :=
+  @not_impliesOver_of_witness Law024 Law038 Law057 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L057
+theorem not_imp_LD_038_058 : ¬ ImpliesOver Law024 Law038 Law058 :=
+  @not_impliesOver_of_witness Law024 Law038 Law058 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L058
+theorem not_imp_LD_038_059 : ¬ ImpliesOver Law024 Law038 Law059 :=
+  @not_impliesOver_of_witness Law024 Law038 Law059 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L059
+theorem not_imp_LD_038_060 : ¬ ImpliesOver Law024 Law038 Law060 :=
+  @not_impliesOver_of_witness Law024 Law038 Law060 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L060
+theorem not_imp_LD_038_061 : ¬ ImpliesOver Law024 Law038 Law061 :=
+  @not_impliesOver_of_witness Law024 Law038 Law061 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L061
+theorem imp_LD_038_062 : ImpliesOver Law024 Law038 Law062 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_038_018) hasse_LD_018_013) hasse_LD_013_024) hasse_LD_024_062
+theorem not_imp_LD_038_063 : ¬ ImpliesOver Law024 Law038 Law063 :=
+  @not_impliesOver_of_witness Law024 Law038 Law063 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L063
+theorem not_imp_LD_038_064 : ¬ ImpliesOver Law024 Law038 Law064 :=
+  @not_impliesOver_of_witness Law024 Law038 Law064 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L064
+theorem not_imp_LD_038_065 : ¬ ImpliesOver Law024 Law038 Law065 :=
+  @not_impliesOver_of_witness Law024 Law038 Law065 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L065
+theorem not_imp_LD_038_066 : ¬ ImpliesOver Law024 Law038 Law066 :=
+  @not_impliesOver_of_witness Law024 Law038 Law066 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L066
+theorem not_imp_LD_038_067 : ¬ ImpliesOver Law024 Law038 Law067 :=
+  @not_impliesOver_of_witness Law024 Law038 Law067 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L067
+theorem not_imp_LD_038_068 : ¬ ImpliesOver Law024 Law038 Law068 :=
+  @not_impliesOver_of_witness Law024 Law038 Law068 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L068
+theorem not_imp_LD_038_069 : ¬ ImpliesOver Law024 Law038 Law069 :=
+  @not_impliesOver_of_witness Law024 Law038 Law069 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L069
+theorem not_imp_LD_038_070 : ¬ ImpliesOver Law024 Law038 Law070 :=
+  @not_impliesOver_of_witness Law024 Law038 Law070 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L070
+theorem not_imp_LD_038_071 : ¬ ImpliesOver Law024 Law038 Law071 :=
+  @not_impliesOver_of_witness Law024 Law038 Law071 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L071
+theorem not_imp_LD_038_072 : ¬ ImpliesOver Law024 Law038 Law072 :=
+  @not_impliesOver_of_witness Law024 Law038 Law072 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L072
+theorem not_imp_LD_038_073 : ¬ ImpliesOver Law024 Law038 Law073 :=
+  @not_impliesOver_of_witness Law024 Law038 Law073 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L073
+theorem not_imp_LD_038_074 : ¬ ImpliesOver Law024 Law038 Law074 :=
+  @not_impliesOver_of_witness Law024 Law038 Law074 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L074
+theorem not_imp_LD_038_075 : ¬ ImpliesOver Law024 Law038 Law075 :=
+  @not_impliesOver_of_witness Law024 Law038 Law075 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L075
+theorem not_imp_LD_038_076 : ¬ ImpliesOver Law024 Law038 Law076 :=
+  @not_impliesOver_of_witness Law024 Law038 Law076 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L076
+theorem not_imp_LD_038_077 : ¬ ImpliesOver Law024 Law038 Law077 :=
+  @not_impliesOver_of_witness Law024 Law038 Law077 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L077
+theorem not_imp_LD_038_078 : ¬ ImpliesOver Law024 Law038 Law078 :=
+  @not_impliesOver_of_witness Law024 Law038 Law078 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L078
+theorem not_imp_LD_038_079 : ¬ ImpliesOver Law024 Law038 Law079 :=
+  @not_impliesOver_of_witness Law024 Law038 Law079 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L079
+theorem not_imp_LD_038_080 : ¬ ImpliesOver Law024 Law038 Law080 :=
+  @not_impliesOver_of_witness Law024 Law038 Law080 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L080
+theorem not_imp_LD_038_081 : ¬ ImpliesOver Law024 Law038 Law081 :=
+  @not_impliesOver_of_witness Law024 Law038 Law081 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L081
+theorem not_imp_LD_038_082 : ¬ ImpliesOver Law024 Law038 Law082 :=
+  @not_impliesOver_of_witness Law024 Law038 Law082 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L082
+theorem not_imp_LD_038_083 : ¬ ImpliesOver Law024 Law038 Law083 :=
+  @not_impliesOver_of_witness Law024 Law038 Law083 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L083
+theorem not_imp_LD_038_084 : ¬ ImpliesOver Law024 Law038 Law084 :=
+  @not_impliesOver_of_witness Law024 Law038 Law084 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L084
+theorem not_imp_LD_038_085 : ¬ ImpliesOver Law024 Law038 Law085 :=
+  @not_impliesOver_of_witness Law024 Law038 Law085 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L085
+theorem not_imp_LD_038_086 : ¬ ImpliesOver Law024 Law038 Law086 :=
+  @not_impliesOver_of_witness Law024 Law038 Law086 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L086
+theorem not_imp_LD_038_087 : ¬ ImpliesOver Law024 Law038 Law087 :=
+  @not_impliesOver_of_witness Law024 Law038 Law087 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L087
+theorem not_imp_LD_038_088 : ¬ ImpliesOver Law024 Law038 Law088 :=
+  @not_impliesOver_of_witness Law024 Law038 Law088 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L088
+theorem not_imp_LD_038_089 : ¬ ImpliesOver Law024 Law038 Law089 :=
+  @not_impliesOver_of_witness Law024 Law038 Law089 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L089
+theorem not_imp_LD_038_090 : ¬ ImpliesOver Law024 Law038 Law090 :=
+  @not_impliesOver_of_witness Law024 Law038 Law090 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L090
+theorem not_imp_LD_038_091 : ¬ ImpliesOver Law024 Law038 Law091 :=
+  @not_impliesOver_of_witness Law024 Law038 Law091 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L091
+theorem not_imp_LD_038_092 : ¬ ImpliesOver Law024 Law038 Law092 :=
+  @not_impliesOver_of_witness Law024 Law038 Law092 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L092
+theorem not_imp_LD_038_093 : ¬ ImpliesOver Law024 Law038 Law093 :=
+  @not_impliesOver_of_witness Law024 Law038 Law093 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L093
+theorem not_imp_LD_038_094 : ¬ ImpliesOver Law024 Law038 Law094 :=
+  @not_impliesOver_of_witness Law024 Law038 Law094 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L094
+theorem not_imp_LD_038_095 : ¬ ImpliesOver Law024 Law038 Law095 :=
+  @not_impliesOver_of_witness Law024 Law038 Law095 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L095
+theorem not_imp_LD_038_096 : ¬ ImpliesOver Law024 Law038 Law096 :=
+  @not_impliesOver_of_witness Law024 Law038 Law096 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L096
+theorem not_imp_LD_038_097 : ¬ ImpliesOver Law024 Law038 Law097 :=
+  @not_impliesOver_of_witness Law024 Law038 Law097 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L097
+theorem not_imp_LD_038_098 : ¬ ImpliesOver Law024 Law038 Law098 :=
+  @not_impliesOver_of_witness Law024 Law038 Law098 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L098
+theorem not_imp_LD_038_099 : ¬ ImpliesOver Law024 Law038 Law099 :=
+  @not_impliesOver_of_witness Law024 Law038 Law099 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L099
+theorem not_imp_LD_038_100 : ¬ ImpliesOver Law024 Law038 Law100 :=
+  @not_impliesOver_of_witness Law024 Law038 Law100 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L100
+theorem not_imp_LD_038_101 : ¬ ImpliesOver Law024 Law038 Law101 :=
+  @not_impliesOver_of_witness Law024 Law038 Law101 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L101
+theorem not_imp_LD_038_102 : ¬ ImpliesOver Law024 Law038 Law102 :=
+  @not_impliesOver_of_witness Law024 Law038 Law102 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L102
+theorem not_imp_LD_038_103 : ¬ ImpliesOver Law024 Law038 Law103 :=
+  @not_impliesOver_of_witness Law024 Law038 Law103 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L103
+theorem not_imp_LD_038_104 : ¬ ImpliesOver Law024 Law038 Law104 :=
+  @not_impliesOver_of_witness Law024 Law038 Law104 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L104
+theorem not_imp_LD_038_105 : ¬ ImpliesOver Law024 Law038 Law105 :=
+  @not_impliesOver_of_witness Law024 Law038 Law105 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L105
+theorem not_imp_LD_038_106 : ¬ ImpliesOver Law024 Law038 Law106 :=
+  @not_impliesOver_of_witness Law024 Law038 Law106 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L106
+theorem not_imp_LD_038_107 : ¬ ImpliesOver Law024 Law038 Law107 :=
+  @not_impliesOver_of_witness Law024 Law038 Law107 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L107
+theorem not_imp_LD_038_108 : ¬ ImpliesOver Law024 Law038 Law108 :=
+  @not_impliesOver_of_witness Law024 Law038 Law108 w_LD_36_T w_LD_36_M w_LD_36_L024 w_LD_36_L038 w_LD_36_not_L108
+theorem not_imp_LD_038_109 : ¬ ImpliesOver Law024 Law038 Law109 :=
+  @not_impliesOver_of_witness Law024 Law038 Law109 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L109
+theorem not_imp_LD_038_110 : ¬ ImpliesOver Law024 Law038 Law110 :=
+  @not_impliesOver_of_witness Law024 Law038 Law110 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L038 w_LD_02_not_L110
+theorem not_imp_LD_038_111 : ¬ ImpliesOver Law024 Law038 Law111 :=
+  @not_impliesOver_of_witness Law024 Law038 Law111 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L038 w_LD_05_not_L111
+theorem not_imp_LD_039_000 : ¬ ImpliesOver Law024 Law039 Law000 :=
+  @not_impliesOver_of_witness Law024 Law039 Law000 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L000
+theorem not_imp_LD_039_001 : ¬ ImpliesOver Law024 Law039 Law001 :=
+  @not_impliesOver_of_witness Law024 Law039 Law001 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L001
+theorem not_imp_LD_039_002 : ¬ ImpliesOver Law024 Law039 Law002 :=
+  @not_impliesOver_of_witness Law024 Law039 Law002 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L002
+theorem not_imp_LD_039_003 : ¬ ImpliesOver Law024 Law039 Law003 :=
+  @not_impliesOver_of_witness Law024 Law039 Law003 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L003
+theorem not_imp_LD_039_004 : ¬ ImpliesOver Law024 Law039 Law004 :=
+  @not_impliesOver_of_witness Law024 Law039 Law004 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L004
+theorem not_imp_LD_039_005 : ¬ ImpliesOver Law024 Law039 Law005 :=
+  @not_impliesOver_of_witness Law024 Law039 Law005 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L005
+theorem not_imp_LD_039_006 : ¬ ImpliesOver Law024 Law039 Law006 :=
+  @not_impliesOver_of_witness Law024 Law039 Law006 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L039 w_LD_04_not_L006
+theorem not_imp_LD_039_007 : ¬ ImpliesOver Law024 Law039 Law007 :=
+  @not_impliesOver_of_witness Law024 Law039 Law007 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L007
+theorem not_imp_LD_039_008 : ¬ ImpliesOver Law024 Law039 Law008 :=
+  @not_impliesOver_of_witness Law024 Law039 Law008 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L039 w_LD_04_not_L008
+theorem not_imp_LD_039_009 : ¬ ImpliesOver Law024 Law039 Law009 :=
+  @not_impliesOver_of_witness Law024 Law039 Law009 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L039 w_LD_04_not_L009
+theorem not_imp_LD_039_010 : ¬ ImpliesOver Law024 Law039 Law010 :=
+  @not_impliesOver_of_witness Law024 Law039 Law010 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L039 w_LD_04_not_L010
+theorem not_imp_LD_039_011 : ¬ ImpliesOver Law024 Law039 Law011 :=
+  @not_impliesOver_of_witness Law024 Law039 Law011 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L039 w_LD_04_not_L011
+theorem not_imp_LD_039_012 : ¬ ImpliesOver Law024 Law039 Law012 :=
+  @not_impliesOver_of_witness Law024 Law039 Law012 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L039 w_LD_04_not_L012
+theorem not_imp_LD_039_013 : ¬ ImpliesOver Law024 Law039 Law013 :=
+  @not_impliesOver_of_witness Law024 Law039 Law013 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L039 w_LD_07_not_L013
+theorem imp_LD_039_014 : ImpliesOver Law024 Law039 Law014 := hasse_LD_039_014
+theorem imp_LD_039_015 : ImpliesOver Law024 Law039 Law015 := impliesOver_trans (hasse_LD_039_014) hasse_LD_014_015
+theorem not_imp_LD_039_016 : ¬ ImpliesOver Law024 Law039 Law016 :=
+  @not_impliesOver_of_witness Law024 Law039 Law016 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L016
+theorem not_imp_LD_039_017 : ¬ ImpliesOver Law024 Law039 Law017 :=
+  @not_impliesOver_of_witness Law024 Law039 Law017 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L017
+theorem not_imp_LD_039_018 : ¬ ImpliesOver Law024 Law039 Law018 :=
+  @not_impliesOver_of_witness Law024 Law039 Law018 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L039 w_LD_07_not_L018
+theorem not_imp_LD_039_019 : ¬ ImpliesOver Law024 Law039 Law019 :=
+  @not_impliesOver_of_witness Law024 Law039 Law019 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L039 w_LD_07_not_L019
+theorem not_imp_LD_039_020 : ¬ ImpliesOver Law024 Law039 Law020 :=
+  @not_impliesOver_of_witness Law024 Law039 Law020 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L020
+theorem not_imp_LD_039_021 : ¬ ImpliesOver Law024 Law039 Law021 :=
+  @not_impliesOver_of_witness Law024 Law039 Law021 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L021
+theorem not_imp_LD_039_022 : ¬ ImpliesOver Law024 Law039 Law022 :=
+  @not_impliesOver_of_witness Law024 Law039 Law022 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L039 w_LD_07_not_L022
+theorem not_imp_LD_039_023 : ¬ ImpliesOver Law024 Law039 Law023 :=
+  @not_impliesOver_of_witness Law024 Law039 Law023 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L039 w_LD_07_not_L023
+theorem imp_LD_039_024 : ImpliesOver Law024 Law039 Law024 := impliesOver_trans (hasse_LD_039_014) hasse_LD_014_024
+theorem not_imp_LD_039_025 : ¬ ImpliesOver Law024 Law039 Law025 :=
+  @not_impliesOver_of_witness Law024 Law039 Law025 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L039 w_LD_07_not_L025
+theorem not_imp_LD_039_026 : ¬ ImpliesOver Law024 Law039 Law026 :=
+  @not_impliesOver_of_witness Law024 Law039 Law026 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L026
+theorem not_imp_LD_039_027 : ¬ ImpliesOver Law024 Law039 Law027 :=
+  @not_impliesOver_of_witness Law024 Law039 Law027 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L027
+theorem not_imp_LD_039_028 : ¬ ImpliesOver Law024 Law039 Law028 :=
+  @not_impliesOver_of_witness Law024 Law039 Law028 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L039 w_LD_07_not_L028
+theorem not_imp_LD_039_029 : ¬ ImpliesOver Law024 Law039 Law029 :=
+  @not_impliesOver_of_witness Law024 Law039 Law029 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L029
+theorem not_imp_LD_039_030 : ¬ ImpliesOver Law024 Law039 Law030 :=
+  @not_impliesOver_of_witness Law024 Law039 Law030 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L039 w_LD_07_not_L030
+theorem not_imp_LD_039_031 : ¬ ImpliesOver Law024 Law039 Law031 :=
+  @not_impliesOver_of_witness Law024 Law039 Law031 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L031
+theorem not_imp_LD_039_032 : ¬ ImpliesOver Law024 Law039 Law032 :=
+  @not_impliesOver_of_witness Law024 Law039 Law032 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L032
+theorem not_imp_LD_039_033 : ¬ ImpliesOver Law024 Law039 Law033 :=
+  @not_impliesOver_of_witness Law024 Law039 Law033 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L033
+theorem not_imp_LD_039_034 : ¬ ImpliesOver Law024 Law039 Law034 :=
+  @not_impliesOver_of_witness Law024 Law039 Law034 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L039 w_LD_07_not_L034
+theorem not_imp_LD_039_035 : ¬ ImpliesOver Law024 Law039 Law035 :=
+  @not_impliesOver_of_witness Law024 Law039 Law035 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L035
+theorem not_imp_LD_039_036 : ¬ ImpliesOver Law024 Law039 Law036 :=
+  @not_impliesOver_of_witness Law024 Law039 Law036 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L036
+theorem not_imp_LD_039_037 : ¬ ImpliesOver Law024 Law039 Law037 :=
+  @not_impliesOver_of_witness Law024 Law039 Law037 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L037
+theorem not_imp_LD_039_038 : ¬ ImpliesOver Law024 Law039 Law038 :=
+  @not_impliesOver_of_witness Law024 Law039 Law038 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L038
+theorem imp_LD_039_039 : ImpliesOver Law024 Law039 Law039 := impliesOver_refl
+theorem imp_LD_039_040 : ImpliesOver Law024 Law039 Law040 := hasse_LD_039_040
+theorem not_imp_LD_039_041 : ¬ ImpliesOver Law024 Law039 Law041 :=
+  @not_impliesOver_of_witness Law024 Law039 Law041 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L039 w_LD_07_not_L041
+theorem not_imp_LD_039_042 : ¬ ImpliesOver Law024 Law039 Law042 :=
+  @not_impliesOver_of_witness Law024 Law039 Law042 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L042
+theorem not_imp_LD_039_043 : ¬ ImpliesOver Law024 Law039 Law043 :=
+  @not_impliesOver_of_witness Law024 Law039 Law043 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L039 w_LD_07_not_L043
+theorem not_imp_LD_039_044 : ¬ ImpliesOver Law024 Law039 Law044 :=
+  @not_impliesOver_of_witness Law024 Law039 Law044 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L039 w_LD_07_not_L044
+theorem not_imp_LD_039_045 : ¬ ImpliesOver Law024 Law039 Law045 :=
+  @not_impliesOver_of_witness Law024 Law039 Law045 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L045
+theorem not_imp_LD_039_046 : ¬ ImpliesOver Law024 Law039 Law046 :=
+  @not_impliesOver_of_witness Law024 Law039 Law046 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L046
+theorem not_imp_LD_039_047 : ¬ ImpliesOver Law024 Law039 Law047 :=
+  @not_impliesOver_of_witness Law024 Law039 Law047 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L039 w_LD_04_not_L047
+theorem not_imp_LD_039_048 : ¬ ImpliesOver Law024 Law039 Law048 :=
+  @not_impliesOver_of_witness Law024 Law039 Law048 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L048
+theorem not_imp_LD_039_049 : ¬ ImpliesOver Law024 Law039 Law049 :=
+  @not_impliesOver_of_witness Law024 Law039 Law049 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L049
+theorem not_imp_LD_039_050 : ¬ ImpliesOver Law024 Law039 Law050 :=
+  @not_impliesOver_of_witness Law024 Law039 Law050 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L039 w_LD_04_not_L050
+theorem not_imp_LD_039_051 : ¬ ImpliesOver Law024 Law039 Law051 :=
+  @not_impliesOver_of_witness Law024 Law039 Law051 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L039 w_LD_04_not_L051
+theorem not_imp_LD_039_052 : ¬ ImpliesOver Law024 Law039 Law052 :=
+  @not_impliesOver_of_witness Law024 Law039 Law052 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L052
+theorem not_imp_LD_039_053 : ¬ ImpliesOver Law024 Law039 Law053 :=
+  @not_impliesOver_of_witness Law024 Law039 Law053 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L053
+theorem not_imp_LD_039_054 : ¬ ImpliesOver Law024 Law039 Law054 :=
+  @not_impliesOver_of_witness Law024 Law039 Law054 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L054
+theorem not_imp_LD_039_055 : ¬ ImpliesOver Law024 Law039 Law055 :=
+  @not_impliesOver_of_witness Law024 Law039 Law055 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L055
+theorem not_imp_LD_039_056 : ¬ ImpliesOver Law024 Law039 Law056 :=
+  @not_impliesOver_of_witness Law024 Law039 Law056 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L056
+theorem not_imp_LD_039_057 : ¬ ImpliesOver Law024 Law039 Law057 :=
+  @not_impliesOver_of_witness Law024 Law039 Law057 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L039 w_LD_07_not_L057
+theorem not_imp_LD_039_058 : ¬ ImpliesOver Law024 Law039 Law058 :=
+  @not_impliesOver_of_witness Law024 Law039 Law058 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L058
+theorem not_imp_LD_039_059 : ¬ ImpliesOver Law024 Law039 Law059 :=
+  @not_impliesOver_of_witness Law024 Law039 Law059 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L039 w_LD_04_not_L059
+theorem not_imp_LD_039_060 : ¬ ImpliesOver Law024 Law039 Law060 :=
+  @not_impliesOver_of_witness Law024 Law039 Law060 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L060
+theorem not_imp_LD_039_061 : ¬ ImpliesOver Law024 Law039 Law061 :=
+  @not_impliesOver_of_witness Law024 Law039 Law061 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L061
+theorem imp_LD_039_062 : ImpliesOver Law024 Law039 Law062 := impliesOver_trans (impliesOver_trans (hasse_LD_039_014) hasse_LD_014_024) hasse_LD_024_062
+theorem not_imp_LD_039_063 : ¬ ImpliesOver Law024 Law039 Law063 :=
+  @not_impliesOver_of_witness Law024 Law039 Law063 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L039 w_LD_07_not_L063
+theorem not_imp_LD_039_064 : ¬ ImpliesOver Law024 Law039 Law064 :=
+  @not_impliesOver_of_witness Law024 Law039 Law064 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L064
+theorem not_imp_LD_039_065 : ¬ ImpliesOver Law024 Law039 Law065 :=
+  @not_impliesOver_of_witness Law024 Law039 Law065 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L065
+theorem not_imp_LD_039_066 : ¬ ImpliesOver Law024 Law039 Law066 :=
+  @not_impliesOver_of_witness Law024 Law039 Law066 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L066
+theorem not_imp_LD_039_067 : ¬ ImpliesOver Law024 Law039 Law067 :=
+  @not_impliesOver_of_witness Law024 Law039 Law067 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L067
+theorem not_imp_LD_039_068 : ¬ ImpliesOver Law024 Law039 Law068 :=
+  @not_impliesOver_of_witness Law024 Law039 Law068 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L068
+theorem not_imp_LD_039_069 : ¬ ImpliesOver Law024 Law039 Law069 :=
+  @not_impliesOver_of_witness Law024 Law039 Law069 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L069
+theorem not_imp_LD_039_070 : ¬ ImpliesOver Law024 Law039 Law070 :=
+  @not_impliesOver_of_witness Law024 Law039 Law070 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L070
+theorem not_imp_LD_039_071 : ¬ ImpliesOver Law024 Law039 Law071 :=
+  @not_impliesOver_of_witness Law024 Law039 Law071 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L071
+theorem not_imp_LD_039_072 : ¬ ImpliesOver Law024 Law039 Law072 :=
+  @not_impliesOver_of_witness Law024 Law039 Law072 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L072
+theorem not_imp_LD_039_073 : ¬ ImpliesOver Law024 Law039 Law073 :=
+  @not_impliesOver_of_witness Law024 Law039 Law073 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L073
+theorem not_imp_LD_039_074 : ¬ ImpliesOver Law024 Law039 Law074 :=
+  @not_impliesOver_of_witness Law024 Law039 Law074 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L074
+theorem not_imp_LD_039_075 : ¬ ImpliesOver Law024 Law039 Law075 :=
+  @not_impliesOver_of_witness Law024 Law039 Law075 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L075
+theorem not_imp_LD_039_076 : ¬ ImpliesOver Law024 Law039 Law076 :=
+  @not_impliesOver_of_witness Law024 Law039 Law076 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L076
+theorem not_imp_LD_039_077 : ¬ ImpliesOver Law024 Law039 Law077 :=
+  @not_impliesOver_of_witness Law024 Law039 Law077 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L077
+theorem not_imp_LD_039_078 : ¬ ImpliesOver Law024 Law039 Law078 :=
+  @not_impliesOver_of_witness Law024 Law039 Law078 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L078
+theorem not_imp_LD_039_079 : ¬ ImpliesOver Law024 Law039 Law079 :=
+  @not_impliesOver_of_witness Law024 Law039 Law079 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L079
+theorem not_imp_LD_039_080 : ¬ ImpliesOver Law024 Law039 Law080 :=
+  @not_impliesOver_of_witness Law024 Law039 Law080 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L080
+theorem not_imp_LD_039_081 : ¬ ImpliesOver Law024 Law039 Law081 :=
+  @not_impliesOver_of_witness Law024 Law039 Law081 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L081
+theorem not_imp_LD_039_082 : ¬ ImpliesOver Law024 Law039 Law082 :=
+  @not_impliesOver_of_witness Law024 Law039 Law082 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L082
+theorem not_imp_LD_039_083 : ¬ ImpliesOver Law024 Law039 Law083 :=
+  @not_impliesOver_of_witness Law024 Law039 Law083 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L083
+theorem not_imp_LD_039_084 : ¬ ImpliesOver Law024 Law039 Law084 :=
+  @not_impliesOver_of_witness Law024 Law039 Law084 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L084
+theorem not_imp_LD_039_085 : ¬ ImpliesOver Law024 Law039 Law085 :=
+  @not_impliesOver_of_witness Law024 Law039 Law085 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L085
+theorem not_imp_LD_039_086 : ¬ ImpliesOver Law024 Law039 Law086 :=
+  @not_impliesOver_of_witness Law024 Law039 Law086 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L086
+theorem not_imp_LD_039_087 : ¬ ImpliesOver Law024 Law039 Law087 :=
+  @not_impliesOver_of_witness Law024 Law039 Law087 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L087
+theorem not_imp_LD_039_088 : ¬ ImpliesOver Law024 Law039 Law088 :=
+  @not_impliesOver_of_witness Law024 Law039 Law088 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L088
+theorem not_imp_LD_039_089 : ¬ ImpliesOver Law024 Law039 Law089 :=
+  @not_impliesOver_of_witness Law024 Law039 Law089 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L039 w_LD_07_not_L089
+theorem not_imp_LD_039_090 : ¬ ImpliesOver Law024 Law039 Law090 :=
+  @not_impliesOver_of_witness Law024 Law039 Law090 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L039 w_LD_15_not_L090
+theorem not_imp_LD_039_091 : ¬ ImpliesOver Law024 Law039 Law091 :=
+  @not_impliesOver_of_witness Law024 Law039 Law091 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L091
+theorem not_imp_LD_039_092 : ¬ ImpliesOver Law024 Law039 Law092 :=
+  @not_impliesOver_of_witness Law024 Law039 Law092 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L092
+theorem not_imp_LD_039_093 : ¬ ImpliesOver Law024 Law039 Law093 :=
+  @not_impliesOver_of_witness Law024 Law039 Law093 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L093
+theorem not_imp_LD_039_094 : ¬ ImpliesOver Law024 Law039 Law094 :=
+  @not_impliesOver_of_witness Law024 Law039 Law094 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L094
+theorem not_imp_LD_039_095 : ¬ ImpliesOver Law024 Law039 Law095 :=
+  @not_impliesOver_of_witness Law024 Law039 Law095 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L095
+theorem not_imp_LD_039_096 : ¬ ImpliesOver Law024 Law039 Law096 :=
+  @not_impliesOver_of_witness Law024 Law039 Law096 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L096
+theorem not_imp_LD_039_097 : ¬ ImpliesOver Law024 Law039 Law097 :=
+  @not_impliesOver_of_witness Law024 Law039 Law097 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L097
+theorem not_imp_LD_039_098 : ¬ ImpliesOver Law024 Law039 Law098 :=
+  @not_impliesOver_of_witness Law024 Law039 Law098 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L098
+theorem not_imp_LD_039_099 : ¬ ImpliesOver Law024 Law039 Law099 :=
+  @not_impliesOver_of_witness Law024 Law039 Law099 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L099
+theorem not_imp_LD_039_100 : ¬ ImpliesOver Law024 Law039 Law100 :=
+  @not_impliesOver_of_witness Law024 Law039 Law100 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L100
+theorem not_imp_LD_039_101 : ¬ ImpliesOver Law024 Law039 Law101 :=
+  @not_impliesOver_of_witness Law024 Law039 Law101 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L101
+theorem not_imp_LD_039_102 : ¬ ImpliesOver Law024 Law039 Law102 :=
+  @not_impliesOver_of_witness Law024 Law039 Law102 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L102
+theorem not_imp_LD_039_103 : ¬ ImpliesOver Law024 Law039 Law103 :=
+  @not_impliesOver_of_witness Law024 Law039 Law103 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L039 w_LD_07_not_L103
+theorem not_imp_LD_039_104 : ¬ ImpliesOver Law024 Law039 Law104 :=
+  @not_impliesOver_of_witness Law024 Law039 Law104 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L039 w_LD_07_not_L104
+theorem not_imp_LD_039_105 : ¬ ImpliesOver Law024 Law039 Law105 :=
+  @not_impliesOver_of_witness Law024 Law039 Law105 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L105
+theorem not_imp_LD_039_106 : ¬ ImpliesOver Law024 Law039 Law106 :=
+  @not_impliesOver_of_witness Law024 Law039 Law106 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L039 w_LD_00_not_L106
+theorem not_imp_LD_039_107 : ¬ ImpliesOver Law024 Law039 Law107 :=
+  @not_impliesOver_of_witness Law024 Law039 Law107 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L039 w_LD_07_not_L107
+theorem not_imp_LD_039_108 : ¬ ImpliesOver Law024 Law039 Law108 :=
+  @not_impliesOver_of_witness Law024 Law039 Law108 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L039 w_LD_07_not_L108
+theorem not_imp_LD_039_109 : ¬ ImpliesOver Law024 Law039 Law109 :=
+  @not_impliesOver_of_witness Law024 Law039 Law109 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L109
+theorem not_imp_LD_039_110 : ¬ ImpliesOver Law024 Law039 Law110 :=
+  @not_impliesOver_of_witness Law024 Law039 Law110 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L039 w_LD_02_not_L110
+theorem imp_LD_039_111 : ImpliesOver Law024 Law039 Law111 := hasse_LD_039_111
+theorem not_imp_LD_040_000 : ¬ ImpliesOver Law024 Law040 Law000 :=
+  @not_impliesOver_of_witness Law024 Law040 Law000 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L000
+theorem not_imp_LD_040_001 : ¬ ImpliesOver Law024 Law040 Law001 :=
+  @not_impliesOver_of_witness Law024 Law040 Law001 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L001
+theorem not_imp_LD_040_002 : ¬ ImpliesOver Law024 Law040 Law002 :=
+  @not_impliesOver_of_witness Law024 Law040 Law002 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L002
+theorem not_imp_LD_040_003 : ¬ ImpliesOver Law024 Law040 Law003 :=
+  @not_impliesOver_of_witness Law024 Law040 Law003 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L003
+theorem not_imp_LD_040_004 : ¬ ImpliesOver Law024 Law040 Law004 :=
+  @not_impliesOver_of_witness Law024 Law040 Law004 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L004
+theorem not_imp_LD_040_005 : ¬ ImpliesOver Law024 Law040 Law005 :=
+  @not_impliesOver_of_witness Law024 Law040 Law005 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L005
+theorem not_imp_LD_040_006 : ¬ ImpliesOver Law024 Law040 Law006 :=
+  @not_impliesOver_of_witness Law024 Law040 Law006 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L040 w_LD_04_not_L006
+theorem not_imp_LD_040_007 : ¬ ImpliesOver Law024 Law040 Law007 :=
+  @not_impliesOver_of_witness Law024 Law040 Law007 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L007
+theorem not_imp_LD_040_008 : ¬ ImpliesOver Law024 Law040 Law008 :=
+  @not_impliesOver_of_witness Law024 Law040 Law008 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L040 w_LD_04_not_L008
+theorem not_imp_LD_040_009 : ¬ ImpliesOver Law024 Law040 Law009 :=
+  @not_impliesOver_of_witness Law024 Law040 Law009 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L040 w_LD_04_not_L009
+theorem not_imp_LD_040_010 : ¬ ImpliesOver Law024 Law040 Law010 :=
+  @not_impliesOver_of_witness Law024 Law040 Law010 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L040 w_LD_04_not_L010
+theorem not_imp_LD_040_011 : ¬ ImpliesOver Law024 Law040 Law011 :=
+  @not_impliesOver_of_witness Law024 Law040 Law011 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L040 w_LD_04_not_L011
+theorem not_imp_LD_040_012 : ¬ ImpliesOver Law024 Law040 Law012 :=
+  @not_impliesOver_of_witness Law024 Law040 Law012 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L040 w_LD_04_not_L012
+theorem not_imp_LD_040_013 : ¬ ImpliesOver Law024 Law040 Law013 :=
+  @not_impliesOver_of_witness Law024 Law040 Law013 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L040 w_LD_07_not_L013
+theorem not_imp_LD_040_014 : ¬ ImpliesOver Law024 Law040 Law014 :=
+  @not_impliesOver_of_witness Law024 Law040 Law014 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L040 w_LD_05_not_L014
+theorem not_imp_LD_040_015 : ¬ ImpliesOver Law024 Law040 Law015 :=
+  @not_impliesOver_of_witness Law024 Law040 Law015 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L040 w_LD_05_not_L015
+theorem not_imp_LD_040_016 : ¬ ImpliesOver Law024 Law040 Law016 :=
+  @not_impliesOver_of_witness Law024 Law040 Law016 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L016
+theorem not_imp_LD_040_017 : ¬ ImpliesOver Law024 Law040 Law017 :=
+  @not_impliesOver_of_witness Law024 Law040 Law017 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L017
+theorem not_imp_LD_040_018 : ¬ ImpliesOver Law024 Law040 Law018 :=
+  @not_impliesOver_of_witness Law024 Law040 Law018 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L040 w_LD_07_not_L018
+theorem not_imp_LD_040_019 : ¬ ImpliesOver Law024 Law040 Law019 :=
+  @not_impliesOver_of_witness Law024 Law040 Law019 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L040 w_LD_05_not_L019
+theorem not_imp_LD_040_020 : ¬ ImpliesOver Law024 Law040 Law020 :=
+  @not_impliesOver_of_witness Law024 Law040 Law020 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L020
+theorem not_imp_LD_040_021 : ¬ ImpliesOver Law024 Law040 Law021 :=
+  @not_impliesOver_of_witness Law024 Law040 Law021 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L021
+theorem not_imp_LD_040_022 : ¬ ImpliesOver Law024 Law040 Law022 :=
+  @not_impliesOver_of_witness Law024 Law040 Law022 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L040 w_LD_05_not_L022
+theorem not_imp_LD_040_023 : ¬ ImpliesOver Law024 Law040 Law023 :=
+  @not_impliesOver_of_witness Law024 Law040 Law023 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L040 w_LD_05_not_L023
+theorem imp_LD_040_024 : ImpliesOver Law024 Law040 Law024 := hasse_LD_040_024
+theorem not_imp_LD_040_025 : ¬ ImpliesOver Law024 Law040 Law025 :=
+  @not_impliesOver_of_witness Law024 Law040 Law025 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L040 w_LD_05_not_L025
+theorem not_imp_LD_040_026 : ¬ ImpliesOver Law024 Law040 Law026 :=
+  @not_impliesOver_of_witness Law024 Law040 Law026 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L026
+theorem not_imp_LD_040_027 : ¬ ImpliesOver Law024 Law040 Law027 :=
+  @not_impliesOver_of_witness Law024 Law040 Law027 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L027
+theorem not_imp_LD_040_028 : ¬ ImpliesOver Law024 Law040 Law028 :=
+  @not_impliesOver_of_witness Law024 Law040 Law028 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L040 w_LD_07_not_L028
+theorem not_imp_LD_040_029 : ¬ ImpliesOver Law024 Law040 Law029 :=
+  @not_impliesOver_of_witness Law024 Law040 Law029 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L029
+theorem not_imp_LD_040_030 : ¬ ImpliesOver Law024 Law040 Law030 :=
+  @not_impliesOver_of_witness Law024 Law040 Law030 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L040 w_LD_05_not_L030
+theorem not_imp_LD_040_031 : ¬ ImpliesOver Law024 Law040 Law031 :=
+  @not_impliesOver_of_witness Law024 Law040 Law031 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L031
+theorem not_imp_LD_040_032 : ¬ ImpliesOver Law024 Law040 Law032 :=
+  @not_impliesOver_of_witness Law024 Law040 Law032 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L032
+theorem not_imp_LD_040_033 : ¬ ImpliesOver Law024 Law040 Law033 :=
+  @not_impliesOver_of_witness Law024 Law040 Law033 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L033
+theorem not_imp_LD_040_034 : ¬ ImpliesOver Law024 Law040 Law034 :=
+  @not_impliesOver_of_witness Law024 Law040 Law034 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L040 w_LD_05_not_L034
+theorem not_imp_LD_040_035 : ¬ ImpliesOver Law024 Law040 Law035 :=
+  @not_impliesOver_of_witness Law024 Law040 Law035 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L035
+theorem not_imp_LD_040_036 : ¬ ImpliesOver Law024 Law040 Law036 :=
+  @not_impliesOver_of_witness Law024 Law040 Law036 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L036
+theorem not_imp_LD_040_037 : ¬ ImpliesOver Law024 Law040 Law037 :=
+  @not_impliesOver_of_witness Law024 Law040 Law037 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L037
+theorem not_imp_LD_040_038 : ¬ ImpliesOver Law024 Law040 Law038 :=
+  @not_impliesOver_of_witness Law024 Law040 Law038 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L038
+theorem not_imp_LD_040_039 : ¬ ImpliesOver Law024 Law040 Law039 :=
+  @not_impliesOver_of_witness Law024 Law040 Law039 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L040 w_LD_05_not_L039
+theorem imp_LD_040_040 : ImpliesOver Law024 Law040 Law040 := impliesOver_refl
+theorem not_imp_LD_040_041 : ¬ ImpliesOver Law024 Law040 Law041 :=
+  @not_impliesOver_of_witness Law024 Law040 Law041 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L040 w_LD_07_not_L041
+theorem not_imp_LD_040_042 : ¬ ImpliesOver Law024 Law040 Law042 :=
+  @not_impliesOver_of_witness Law024 Law040 Law042 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L042
+theorem not_imp_LD_040_043 : ¬ ImpliesOver Law024 Law040 Law043 :=
+  @not_impliesOver_of_witness Law024 Law040 Law043 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L040 w_LD_05_not_L043
+theorem not_imp_LD_040_044 : ¬ ImpliesOver Law024 Law040 Law044 :=
+  @not_impliesOver_of_witness Law024 Law040 Law044 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L040 w_LD_07_not_L044
+theorem not_imp_LD_040_045 : ¬ ImpliesOver Law024 Law040 Law045 :=
+  @not_impliesOver_of_witness Law024 Law040 Law045 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L045
+theorem not_imp_LD_040_046 : ¬ ImpliesOver Law024 Law040 Law046 :=
+  @not_impliesOver_of_witness Law024 Law040 Law046 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L046
+theorem not_imp_LD_040_047 : ¬ ImpliesOver Law024 Law040 Law047 :=
+  @not_impliesOver_of_witness Law024 Law040 Law047 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L040 w_LD_04_not_L047
+theorem not_imp_LD_040_048 : ¬ ImpliesOver Law024 Law040 Law048 :=
+  @not_impliesOver_of_witness Law024 Law040 Law048 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L048
+theorem not_imp_LD_040_049 : ¬ ImpliesOver Law024 Law040 Law049 :=
+  @not_impliesOver_of_witness Law024 Law040 Law049 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L049
+theorem not_imp_LD_040_050 : ¬ ImpliesOver Law024 Law040 Law050 :=
+  @not_impliesOver_of_witness Law024 Law040 Law050 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L040 w_LD_04_not_L050
+theorem not_imp_LD_040_051 : ¬ ImpliesOver Law024 Law040 Law051 :=
+  @not_impliesOver_of_witness Law024 Law040 Law051 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L040 w_LD_04_not_L051
+theorem not_imp_LD_040_052 : ¬ ImpliesOver Law024 Law040 Law052 :=
+  @not_impliesOver_of_witness Law024 Law040 Law052 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L052
+theorem not_imp_LD_040_053 : ¬ ImpliesOver Law024 Law040 Law053 :=
+  @not_impliesOver_of_witness Law024 Law040 Law053 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L053
+theorem not_imp_LD_040_054 : ¬ ImpliesOver Law024 Law040 Law054 :=
+  @not_impliesOver_of_witness Law024 Law040 Law054 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L054
+theorem not_imp_LD_040_055 : ¬ ImpliesOver Law024 Law040 Law055 :=
+  @not_impliesOver_of_witness Law024 Law040 Law055 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L055
+theorem not_imp_LD_040_056 : ¬ ImpliesOver Law024 Law040 Law056 :=
+  @not_impliesOver_of_witness Law024 Law040 Law056 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L056
+theorem not_imp_LD_040_057 : ¬ ImpliesOver Law024 Law040 Law057 :=
+  @not_impliesOver_of_witness Law024 Law040 Law057 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L040 w_LD_05_not_L057
+theorem not_imp_LD_040_058 : ¬ ImpliesOver Law024 Law040 Law058 :=
+  @not_impliesOver_of_witness Law024 Law040 Law058 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L058
+theorem not_imp_LD_040_059 : ¬ ImpliesOver Law024 Law040 Law059 :=
+  @not_impliesOver_of_witness Law024 Law040 Law059 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L040 w_LD_04_not_L059
+theorem not_imp_LD_040_060 : ¬ ImpliesOver Law024 Law040 Law060 :=
+  @not_impliesOver_of_witness Law024 Law040 Law060 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L060
+theorem not_imp_LD_040_061 : ¬ ImpliesOver Law024 Law040 Law061 :=
+  @not_impliesOver_of_witness Law024 Law040 Law061 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L061
+theorem imp_LD_040_062 : ImpliesOver Law024 Law040 Law062 := impliesOver_trans (hasse_LD_040_024) hasse_LD_024_062
+theorem not_imp_LD_040_063 : ¬ ImpliesOver Law024 Law040 Law063 :=
+  @not_impliesOver_of_witness Law024 Law040 Law063 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L040 w_LD_05_not_L063
+theorem not_imp_LD_040_064 : ¬ ImpliesOver Law024 Law040 Law064 :=
+  @not_impliesOver_of_witness Law024 Law040 Law064 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L064
+theorem not_imp_LD_040_065 : ¬ ImpliesOver Law024 Law040 Law065 :=
+  @not_impliesOver_of_witness Law024 Law040 Law065 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L065
+theorem not_imp_LD_040_066 : ¬ ImpliesOver Law024 Law040 Law066 :=
+  @not_impliesOver_of_witness Law024 Law040 Law066 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L066
+theorem not_imp_LD_040_067 : ¬ ImpliesOver Law024 Law040 Law067 :=
+  @not_impliesOver_of_witness Law024 Law040 Law067 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L067
+theorem not_imp_LD_040_068 : ¬ ImpliesOver Law024 Law040 Law068 :=
+  @not_impliesOver_of_witness Law024 Law040 Law068 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L068
+theorem not_imp_LD_040_069 : ¬ ImpliesOver Law024 Law040 Law069 :=
+  @not_impliesOver_of_witness Law024 Law040 Law069 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L069
+theorem not_imp_LD_040_070 : ¬ ImpliesOver Law024 Law040 Law070 :=
+  @not_impliesOver_of_witness Law024 Law040 Law070 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L070
+theorem not_imp_LD_040_071 : ¬ ImpliesOver Law024 Law040 Law071 :=
+  @not_impliesOver_of_witness Law024 Law040 Law071 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L071
+theorem not_imp_LD_040_072 : ¬ ImpliesOver Law024 Law040 Law072 :=
+  @not_impliesOver_of_witness Law024 Law040 Law072 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L072
+theorem not_imp_LD_040_073 : ¬ ImpliesOver Law024 Law040 Law073 :=
+  @not_impliesOver_of_witness Law024 Law040 Law073 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L073
+theorem not_imp_LD_040_074 : ¬ ImpliesOver Law024 Law040 Law074 :=
+  @not_impliesOver_of_witness Law024 Law040 Law074 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L074
+theorem not_imp_LD_040_075 : ¬ ImpliesOver Law024 Law040 Law075 :=
+  @not_impliesOver_of_witness Law024 Law040 Law075 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L075
+theorem not_imp_LD_040_076 : ¬ ImpliesOver Law024 Law040 Law076 :=
+  @not_impliesOver_of_witness Law024 Law040 Law076 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L076
+theorem not_imp_LD_040_077 : ¬ ImpliesOver Law024 Law040 Law077 :=
+  @not_impliesOver_of_witness Law024 Law040 Law077 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L077
+theorem not_imp_LD_040_078 : ¬ ImpliesOver Law024 Law040 Law078 :=
+  @not_impliesOver_of_witness Law024 Law040 Law078 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L078
+theorem not_imp_LD_040_079 : ¬ ImpliesOver Law024 Law040 Law079 :=
+  @not_impliesOver_of_witness Law024 Law040 Law079 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L079
+theorem not_imp_LD_040_080 : ¬ ImpliesOver Law024 Law040 Law080 :=
+  @not_impliesOver_of_witness Law024 Law040 Law080 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L080
+theorem not_imp_LD_040_081 : ¬ ImpliesOver Law024 Law040 Law081 :=
+  @not_impliesOver_of_witness Law024 Law040 Law081 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L081
+theorem not_imp_LD_040_082 : ¬ ImpliesOver Law024 Law040 Law082 :=
+  @not_impliesOver_of_witness Law024 Law040 Law082 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L082
+theorem not_imp_LD_040_083 : ¬ ImpliesOver Law024 Law040 Law083 :=
+  @not_impliesOver_of_witness Law024 Law040 Law083 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L083
+theorem not_imp_LD_040_084 : ¬ ImpliesOver Law024 Law040 Law084 :=
+  @not_impliesOver_of_witness Law024 Law040 Law084 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L084
+theorem not_imp_LD_040_085 : ¬ ImpliesOver Law024 Law040 Law085 :=
+  @not_impliesOver_of_witness Law024 Law040 Law085 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L085
+theorem not_imp_LD_040_086 : ¬ ImpliesOver Law024 Law040 Law086 :=
+  @not_impliesOver_of_witness Law024 Law040 Law086 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L086
+theorem not_imp_LD_040_087 : ¬ ImpliesOver Law024 Law040 Law087 :=
+  @not_impliesOver_of_witness Law024 Law040 Law087 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L087
+theorem not_imp_LD_040_088 : ¬ ImpliesOver Law024 Law040 Law088 :=
+  @not_impliesOver_of_witness Law024 Law040 Law088 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L088
+theorem not_imp_LD_040_089 : ¬ ImpliesOver Law024 Law040 Law089 :=
+  @not_impliesOver_of_witness Law024 Law040 Law089 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L040 w_LD_07_not_L089
+theorem not_imp_LD_040_090 : ¬ ImpliesOver Law024 Law040 Law090 :=
+  @not_impliesOver_of_witness Law024 Law040 Law090 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L040 w_LD_05_not_L090
+theorem not_imp_LD_040_091 : ¬ ImpliesOver Law024 Law040 Law091 :=
+  @not_impliesOver_of_witness Law024 Law040 Law091 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L091
+theorem not_imp_LD_040_092 : ¬ ImpliesOver Law024 Law040 Law092 :=
+  @not_impliesOver_of_witness Law024 Law040 Law092 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L092
+theorem not_imp_LD_040_093 : ¬ ImpliesOver Law024 Law040 Law093 :=
+  @not_impliesOver_of_witness Law024 Law040 Law093 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L093
+theorem not_imp_LD_040_094 : ¬ ImpliesOver Law024 Law040 Law094 :=
+  @not_impliesOver_of_witness Law024 Law040 Law094 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L094
+theorem not_imp_LD_040_095 : ¬ ImpliesOver Law024 Law040 Law095 :=
+  @not_impliesOver_of_witness Law024 Law040 Law095 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L095
+theorem not_imp_LD_040_096 : ¬ ImpliesOver Law024 Law040 Law096 :=
+  @not_impliesOver_of_witness Law024 Law040 Law096 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L096
+theorem not_imp_LD_040_097 : ¬ ImpliesOver Law024 Law040 Law097 :=
+  @not_impliesOver_of_witness Law024 Law040 Law097 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L097
+theorem not_imp_LD_040_098 : ¬ ImpliesOver Law024 Law040 Law098 :=
+  @not_impliesOver_of_witness Law024 Law040 Law098 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L098
+theorem not_imp_LD_040_099 : ¬ ImpliesOver Law024 Law040 Law099 :=
+  @not_impliesOver_of_witness Law024 Law040 Law099 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L099
+theorem not_imp_LD_040_100 : ¬ ImpliesOver Law024 Law040 Law100 :=
+  @not_impliesOver_of_witness Law024 Law040 Law100 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L100
+theorem not_imp_LD_040_101 : ¬ ImpliesOver Law024 Law040 Law101 :=
+  @not_impliesOver_of_witness Law024 Law040 Law101 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L101
+theorem not_imp_LD_040_102 : ¬ ImpliesOver Law024 Law040 Law102 :=
+  @not_impliesOver_of_witness Law024 Law040 Law102 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L102
+theorem not_imp_LD_040_103 : ¬ ImpliesOver Law024 Law040 Law103 :=
+  @not_impliesOver_of_witness Law024 Law040 Law103 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L040 w_LD_07_not_L103
+theorem not_imp_LD_040_104 : ¬ ImpliesOver Law024 Law040 Law104 :=
+  @not_impliesOver_of_witness Law024 Law040 Law104 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L040 w_LD_07_not_L104
+theorem not_imp_LD_040_105 : ¬ ImpliesOver Law024 Law040 Law105 :=
+  @not_impliesOver_of_witness Law024 Law040 Law105 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L105
+theorem not_imp_LD_040_106 : ¬ ImpliesOver Law024 Law040 Law106 :=
+  @not_impliesOver_of_witness Law024 Law040 Law106 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L040 w_LD_00_not_L106
+theorem not_imp_LD_040_107 : ¬ ImpliesOver Law024 Law040 Law107 :=
+  @not_impliesOver_of_witness Law024 Law040 Law107 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L040 w_LD_05_not_L107
+theorem not_imp_LD_040_108 : ¬ ImpliesOver Law024 Law040 Law108 :=
+  @not_impliesOver_of_witness Law024 Law040 Law108 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L040 w_LD_07_not_L108
+theorem not_imp_LD_040_109 : ¬ ImpliesOver Law024 Law040 Law109 :=
+  @not_impliesOver_of_witness Law024 Law040 Law109 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L109
+theorem not_imp_LD_040_110 : ¬ ImpliesOver Law024 Law040 Law110 :=
+  @not_impliesOver_of_witness Law024 Law040 Law110 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L040 w_LD_02_not_L110
+theorem not_imp_LD_040_111 : ¬ ImpliesOver Law024 Law040 Law111 :=
+  @not_impliesOver_of_witness Law024 Law040 Law111 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L040 w_LD_05_not_L111
+theorem not_imp_LD_041_000 : ¬ ImpliesOver Law024 Law041 Law000 :=
+  @not_impliesOver_of_witness Law024 Law041 Law000 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L000
+theorem not_imp_LD_041_001 : ¬ ImpliesOver Law024 Law041 Law001 :=
+  @not_impliesOver_of_witness Law024 Law041 Law001 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L001
+theorem not_imp_LD_041_002 : ¬ ImpliesOver Law024 Law041 Law002 :=
+  @not_impliesOver_of_witness Law024 Law041 Law002 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L002
+theorem not_imp_LD_041_003 : ¬ ImpliesOver Law024 Law041 Law003 :=
+  @not_impliesOver_of_witness Law024 Law041 Law003 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L003
+theorem not_imp_LD_041_004 : ¬ ImpliesOver Law024 Law041 Law004 :=
+  @not_impliesOver_of_witness Law024 Law041 Law004 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L004
+theorem not_imp_LD_041_005 : ¬ ImpliesOver Law024 Law041 Law005 :=
+  @not_impliesOver_of_witness Law024 Law041 Law005 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L005
+theorem not_imp_LD_041_006 : ¬ ImpliesOver Law024 Law041 Law006 :=
+  @not_impliesOver_of_witness Law024 Law041 Law006 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L041 w_LD_04_not_L006
+theorem not_imp_LD_041_007 : ¬ ImpliesOver Law024 Law041 Law007 :=
+  @not_impliesOver_of_witness Law024 Law041 Law007 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L007
+theorem not_imp_LD_041_008 : ¬ ImpliesOver Law024 Law041 Law008 :=
+  @not_impliesOver_of_witness Law024 Law041 Law008 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L041 w_LD_04_not_L008
+theorem not_imp_LD_041_009 : ¬ ImpliesOver Law024 Law041 Law009 :=
+  @not_impliesOver_of_witness Law024 Law041 Law009 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L041 w_LD_04_not_L009
+theorem not_imp_LD_041_010 : ¬ ImpliesOver Law024 Law041 Law010 :=
+  @not_impliesOver_of_witness Law024 Law041 Law010 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L041 w_LD_04_not_L010
+theorem not_imp_LD_041_011 : ¬ ImpliesOver Law024 Law041 Law011 :=
+  @not_impliesOver_of_witness Law024 Law041 Law011 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L041 w_LD_04_not_L011
+theorem not_imp_LD_041_012 : ¬ ImpliesOver Law024 Law041 Law012 :=
+  @not_impliesOver_of_witness Law024 Law041 Law012 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L041 w_LD_04_not_L012
+theorem imp_LD_041_013 : ImpliesOver Law024 Law041 Law013 := hasse_LD_041_013
+theorem not_imp_LD_041_014 : ¬ ImpliesOver Law024 Law041 Law014 :=
+  @not_impliesOver_of_witness Law024 Law041 Law014 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L041 w_LD_05_not_L014
+theorem not_imp_LD_041_015 : ¬ ImpliesOver Law024 Law041 Law015 :=
+  @not_impliesOver_of_witness Law024 Law041 Law015 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L041 w_LD_05_not_L015
+theorem not_imp_LD_041_016 : ¬ ImpliesOver Law024 Law041 Law016 :=
+  @not_impliesOver_of_witness Law024 Law041 Law016 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L016
+theorem not_imp_LD_041_017 : ¬ ImpliesOver Law024 Law041 Law017 :=
+  @not_impliesOver_of_witness Law024 Law041 Law017 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L017
+theorem not_imp_LD_041_018 : ¬ ImpliesOver Law024 Law041 Law018 :=
+  @not_impliesOver_of_witness Law024 Law041 Law018 w_LD_34_T w_LD_34_M w_LD_34_L024 w_LD_34_L041 w_LD_34_not_L018
+theorem not_imp_LD_041_019 : ¬ ImpliesOver Law024 Law041 Law019 :=
+  @not_impliesOver_of_witness Law024 Law041 Law019 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L041 w_LD_05_not_L019
+theorem not_imp_LD_041_020 : ¬ ImpliesOver Law024 Law041 Law020 :=
+  @not_impliesOver_of_witness Law024 Law041 Law020 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L020
+theorem not_imp_LD_041_021 : ¬ ImpliesOver Law024 Law041 Law021 :=
+  @not_impliesOver_of_witness Law024 Law041 Law021 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L021
+theorem not_imp_LD_041_022 : ¬ ImpliesOver Law024 Law041 Law022 :=
+  @not_impliesOver_of_witness Law024 Law041 Law022 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L041 w_LD_05_not_L022
+theorem not_imp_LD_041_023 : ¬ ImpliesOver Law024 Law041 Law023 :=
+  @not_impliesOver_of_witness Law024 Law041 Law023 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L041 w_LD_05_not_L023
+theorem imp_LD_041_024 : ImpliesOver Law024 Law041 Law024 := impliesOver_trans (hasse_LD_041_013) hasse_LD_013_024
+theorem not_imp_LD_041_025 : ¬ ImpliesOver Law024 Law041 Law025 :=
+  @not_impliesOver_of_witness Law024 Law041 Law025 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L041 w_LD_05_not_L025
+theorem not_imp_LD_041_026 : ¬ ImpliesOver Law024 Law041 Law026 :=
+  @not_impliesOver_of_witness Law024 Law041 Law026 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L026
+theorem not_imp_LD_041_027 : ¬ ImpliesOver Law024 Law041 Law027 :=
+  @not_impliesOver_of_witness Law024 Law041 Law027 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L027
+theorem not_imp_LD_041_028 : ¬ ImpliesOver Law024 Law041 Law028 :=
+  @not_impliesOver_of_witness Law024 Law041 Law028 w_LD_16_T w_LD_16_M w_LD_16_L024 w_LD_16_L041 w_LD_16_not_L028
+theorem not_imp_LD_041_029 : ¬ ImpliesOver Law024 Law041 Law029 :=
+  @not_impliesOver_of_witness Law024 Law041 Law029 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L029
+theorem not_imp_LD_041_030 : ¬ ImpliesOver Law024 Law041 Law030 :=
+  @not_impliesOver_of_witness Law024 Law041 Law030 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L041 w_LD_05_not_L030
+theorem not_imp_LD_041_031 : ¬ ImpliesOver Law024 Law041 Law031 :=
+  @not_impliesOver_of_witness Law024 Law041 Law031 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L031
+theorem not_imp_LD_041_032 : ¬ ImpliesOver Law024 Law041 Law032 :=
+  @not_impliesOver_of_witness Law024 Law041 Law032 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L032
+theorem not_imp_LD_041_033 : ¬ ImpliesOver Law024 Law041 Law033 :=
+  @not_impliesOver_of_witness Law024 Law041 Law033 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L033
+theorem not_imp_LD_041_034 : ¬ ImpliesOver Law024 Law041 Law034 :=
+  @not_impliesOver_of_witness Law024 Law041 Law034 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L041 w_LD_05_not_L034
+theorem not_imp_LD_041_035 : ¬ ImpliesOver Law024 Law041 Law035 :=
+  @not_impliesOver_of_witness Law024 Law041 Law035 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L035
+theorem not_imp_LD_041_036 : ¬ ImpliesOver Law024 Law041 Law036 :=
+  @not_impliesOver_of_witness Law024 Law041 Law036 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L036
+theorem not_imp_LD_041_037 : ¬ ImpliesOver Law024 Law041 Law037 :=
+  @not_impliesOver_of_witness Law024 Law041 Law037 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L037
+theorem not_imp_LD_041_038 : ¬ ImpliesOver Law024 Law041 Law038 :=
+  @not_impliesOver_of_witness Law024 Law041 Law038 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L038
+theorem not_imp_LD_041_039 : ¬ ImpliesOver Law024 Law041 Law039 :=
+  @not_impliesOver_of_witness Law024 Law041 Law039 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L041 w_LD_05_not_L039
+theorem not_imp_LD_041_040 : ¬ ImpliesOver Law024 Law041 Law040 :=
+  @not_impliesOver_of_witness Law024 Law041 Law040 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L041 w_LD_14_not_L040
+theorem imp_LD_041_041 : ImpliesOver Law024 Law041 Law041 := impliesOver_refl
+theorem not_imp_LD_041_042 : ¬ ImpliesOver Law024 Law041 Law042 :=
+  @not_impliesOver_of_witness Law024 Law041 Law042 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L042
+theorem not_imp_LD_041_043 : ¬ ImpliesOver Law024 Law041 Law043 :=
+  @not_impliesOver_of_witness Law024 Law041 Law043 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L041 w_LD_05_not_L043
+theorem not_imp_LD_041_044 : ¬ ImpliesOver Law024 Law041 Law044 :=
+  @not_impliesOver_of_witness Law024 Law041 Law044 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L041 w_LD_15_not_L044
+theorem not_imp_LD_041_045 : ¬ ImpliesOver Law024 Law041 Law045 :=
+  @not_impliesOver_of_witness Law024 Law041 Law045 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L045
+theorem not_imp_LD_041_046 : ¬ ImpliesOver Law024 Law041 Law046 :=
+  @not_impliesOver_of_witness Law024 Law041 Law046 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L046
+theorem not_imp_LD_041_047 : ¬ ImpliesOver Law024 Law041 Law047 :=
+  @not_impliesOver_of_witness Law024 Law041 Law047 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L041 w_LD_04_not_L047
+theorem not_imp_LD_041_048 : ¬ ImpliesOver Law024 Law041 Law048 :=
+  @not_impliesOver_of_witness Law024 Law041 Law048 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L048
+theorem not_imp_LD_041_049 : ¬ ImpliesOver Law024 Law041 Law049 :=
+  @not_impliesOver_of_witness Law024 Law041 Law049 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L049
+theorem not_imp_LD_041_050 : ¬ ImpliesOver Law024 Law041 Law050 :=
+  @not_impliesOver_of_witness Law024 Law041 Law050 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L041 w_LD_04_not_L050
+theorem not_imp_LD_041_051 : ¬ ImpliesOver Law024 Law041 Law051 :=
+  @not_impliesOver_of_witness Law024 Law041 Law051 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L041 w_LD_04_not_L051
+theorem not_imp_LD_041_052 : ¬ ImpliesOver Law024 Law041 Law052 :=
+  @not_impliesOver_of_witness Law024 Law041 Law052 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L052
+theorem not_imp_LD_041_053 : ¬ ImpliesOver Law024 Law041 Law053 :=
+  @not_impliesOver_of_witness Law024 Law041 Law053 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L053
+theorem not_imp_LD_041_054 : ¬ ImpliesOver Law024 Law041 Law054 :=
+  @not_impliesOver_of_witness Law024 Law041 Law054 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L054
+theorem not_imp_LD_041_055 : ¬ ImpliesOver Law024 Law041 Law055 :=
+  @not_impliesOver_of_witness Law024 Law041 Law055 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L055
+theorem not_imp_LD_041_056 : ¬ ImpliesOver Law024 Law041 Law056 :=
+  @not_impliesOver_of_witness Law024 Law041 Law056 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L056
+theorem not_imp_LD_041_057 : ¬ ImpliesOver Law024 Law041 Law057 :=
+  @not_impliesOver_of_witness Law024 Law041 Law057 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L041 w_LD_05_not_L057
+theorem not_imp_LD_041_058 : ¬ ImpliesOver Law024 Law041 Law058 :=
+  @not_impliesOver_of_witness Law024 Law041 Law058 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L058
+theorem not_imp_LD_041_059 : ¬ ImpliesOver Law024 Law041 Law059 :=
+  @not_impliesOver_of_witness Law024 Law041 Law059 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L041 w_LD_04_not_L059
+theorem not_imp_LD_041_060 : ¬ ImpliesOver Law024 Law041 Law060 :=
+  @not_impliesOver_of_witness Law024 Law041 Law060 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L060
+theorem not_imp_LD_041_061 : ¬ ImpliesOver Law024 Law041 Law061 :=
+  @not_impliesOver_of_witness Law024 Law041 Law061 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L061
+theorem imp_LD_041_062 : ImpliesOver Law024 Law041 Law062 := impliesOver_trans (impliesOver_trans (hasse_LD_041_013) hasse_LD_013_024) hasse_LD_024_062
+theorem not_imp_LD_041_063 : ¬ ImpliesOver Law024 Law041 Law063 :=
+  @not_impliesOver_of_witness Law024 Law041 Law063 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L041 w_LD_05_not_L063
+theorem not_imp_LD_041_064 : ¬ ImpliesOver Law024 Law041 Law064 :=
+  @not_impliesOver_of_witness Law024 Law041 Law064 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L064
+theorem not_imp_LD_041_065 : ¬ ImpliesOver Law024 Law041 Law065 :=
+  @not_impliesOver_of_witness Law024 Law041 Law065 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L065
+theorem not_imp_LD_041_066 : ¬ ImpliesOver Law024 Law041 Law066 :=
+  @not_impliesOver_of_witness Law024 Law041 Law066 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L066
+theorem not_imp_LD_041_067 : ¬ ImpliesOver Law024 Law041 Law067 :=
+  @not_impliesOver_of_witness Law024 Law041 Law067 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L067
+theorem not_imp_LD_041_068 : ¬ ImpliesOver Law024 Law041 Law068 :=
+  @not_impliesOver_of_witness Law024 Law041 Law068 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L068
+theorem not_imp_LD_041_069 : ¬ ImpliesOver Law024 Law041 Law069 :=
+  @not_impliesOver_of_witness Law024 Law041 Law069 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L069
+theorem not_imp_LD_041_070 : ¬ ImpliesOver Law024 Law041 Law070 :=
+  @not_impliesOver_of_witness Law024 Law041 Law070 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L070
+theorem not_imp_LD_041_071 : ¬ ImpliesOver Law024 Law041 Law071 :=
+  @not_impliesOver_of_witness Law024 Law041 Law071 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L071
+theorem not_imp_LD_041_072 : ¬ ImpliesOver Law024 Law041 Law072 :=
+  @not_impliesOver_of_witness Law024 Law041 Law072 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L072
+theorem not_imp_LD_041_073 : ¬ ImpliesOver Law024 Law041 Law073 :=
+  @not_impliesOver_of_witness Law024 Law041 Law073 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L073
+theorem not_imp_LD_041_074 : ¬ ImpliesOver Law024 Law041 Law074 :=
+  @not_impliesOver_of_witness Law024 Law041 Law074 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L074
+theorem not_imp_LD_041_075 : ¬ ImpliesOver Law024 Law041 Law075 :=
+  @not_impliesOver_of_witness Law024 Law041 Law075 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L075
+theorem not_imp_LD_041_076 : ¬ ImpliesOver Law024 Law041 Law076 :=
+  @not_impliesOver_of_witness Law024 Law041 Law076 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L076
+theorem not_imp_LD_041_077 : ¬ ImpliesOver Law024 Law041 Law077 :=
+  @not_impliesOver_of_witness Law024 Law041 Law077 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L077
+theorem not_imp_LD_041_078 : ¬ ImpliesOver Law024 Law041 Law078 :=
+  @not_impliesOver_of_witness Law024 Law041 Law078 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L078
+theorem not_imp_LD_041_079 : ¬ ImpliesOver Law024 Law041 Law079 :=
+  @not_impliesOver_of_witness Law024 Law041 Law079 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L079
+theorem not_imp_LD_041_080 : ¬ ImpliesOver Law024 Law041 Law080 :=
+  @not_impliesOver_of_witness Law024 Law041 Law080 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L080
+theorem not_imp_LD_041_081 : ¬ ImpliesOver Law024 Law041 Law081 :=
+  @not_impliesOver_of_witness Law024 Law041 Law081 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L081
+theorem not_imp_LD_041_082 : ¬ ImpliesOver Law024 Law041 Law082 :=
+  @not_impliesOver_of_witness Law024 Law041 Law082 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L082
+theorem not_imp_LD_041_083 : ¬ ImpliesOver Law024 Law041 Law083 :=
+  @not_impliesOver_of_witness Law024 Law041 Law083 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L083
+theorem not_imp_LD_041_084 : ¬ ImpliesOver Law024 Law041 Law084 :=
+  @not_impliesOver_of_witness Law024 Law041 Law084 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L084
+theorem not_imp_LD_041_085 : ¬ ImpliesOver Law024 Law041 Law085 :=
+  @not_impliesOver_of_witness Law024 Law041 Law085 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L085
+theorem not_imp_LD_041_086 : ¬ ImpliesOver Law024 Law041 Law086 :=
+  @not_impliesOver_of_witness Law024 Law041 Law086 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L086
+theorem not_imp_LD_041_087 : ¬ ImpliesOver Law024 Law041 Law087 :=
+  @not_impliesOver_of_witness Law024 Law041 Law087 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L087
+theorem not_imp_LD_041_088 : ¬ ImpliesOver Law024 Law041 Law088 :=
+  @not_impliesOver_of_witness Law024 Law041 Law088 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L088
+theorem not_imp_LD_041_089 : ¬ ImpliesOver Law024 Law041 Law089 :=
+  @not_impliesOver_of_witness Law024 Law041 Law089 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L041 w_LD_15_not_L089
+theorem not_imp_LD_041_090 : ¬ ImpliesOver Law024 Law041 Law090 :=
+  @not_impliesOver_of_witness Law024 Law041 Law090 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L041 w_LD_05_not_L090
+theorem not_imp_LD_041_091 : ¬ ImpliesOver Law024 Law041 Law091 :=
+  @not_impliesOver_of_witness Law024 Law041 Law091 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L091
+theorem not_imp_LD_041_092 : ¬ ImpliesOver Law024 Law041 Law092 :=
+  @not_impliesOver_of_witness Law024 Law041 Law092 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L092
+theorem not_imp_LD_041_093 : ¬ ImpliesOver Law024 Law041 Law093 :=
+  @not_impliesOver_of_witness Law024 Law041 Law093 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L093
+theorem not_imp_LD_041_094 : ¬ ImpliesOver Law024 Law041 Law094 :=
+  @not_impliesOver_of_witness Law024 Law041 Law094 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L094
+theorem not_imp_LD_041_095 : ¬ ImpliesOver Law024 Law041 Law095 :=
+  @not_impliesOver_of_witness Law024 Law041 Law095 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L095
+theorem not_imp_LD_041_096 : ¬ ImpliesOver Law024 Law041 Law096 :=
+  @not_impliesOver_of_witness Law024 Law041 Law096 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L096
+theorem not_imp_LD_041_097 : ¬ ImpliesOver Law024 Law041 Law097 :=
+  @not_impliesOver_of_witness Law024 Law041 Law097 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L097
+theorem not_imp_LD_041_098 : ¬ ImpliesOver Law024 Law041 Law098 :=
+  @not_impliesOver_of_witness Law024 Law041 Law098 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L098
+theorem not_imp_LD_041_099 : ¬ ImpliesOver Law024 Law041 Law099 :=
+  @not_impliesOver_of_witness Law024 Law041 Law099 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L099
+theorem not_imp_LD_041_100 : ¬ ImpliesOver Law024 Law041 Law100 :=
+  @not_impliesOver_of_witness Law024 Law041 Law100 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L100
+theorem not_imp_LD_041_101 : ¬ ImpliesOver Law024 Law041 Law101 :=
+  @not_impliesOver_of_witness Law024 Law041 Law101 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L101
+theorem not_imp_LD_041_102 : ¬ ImpliesOver Law024 Law041 Law102 :=
+  @not_impliesOver_of_witness Law024 Law041 Law102 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L102
+theorem not_imp_LD_041_103 : ¬ ImpliesOver Law024 Law041 Law103 :=
+  @not_impliesOver_of_witness Law024 Law041 Law103 w_LD_16_T w_LD_16_M w_LD_16_L024 w_LD_16_L041 w_LD_16_not_L103
+theorem not_imp_LD_041_104 : ¬ ImpliesOver Law024 Law041 Law104 :=
+  @not_impliesOver_of_witness Law024 Law041 Law104 w_LD_16_T w_LD_16_M w_LD_16_L024 w_LD_16_L041 w_LD_16_not_L104
+theorem not_imp_LD_041_105 : ¬ ImpliesOver Law024 Law041 Law105 :=
+  @not_impliesOver_of_witness Law024 Law041 Law105 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L105
+theorem not_imp_LD_041_106 : ¬ ImpliesOver Law024 Law041 Law106 :=
+  @not_impliesOver_of_witness Law024 Law041 Law106 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L041 w_LD_00_not_L106
+theorem not_imp_LD_041_107 : ¬ ImpliesOver Law024 Law041 Law107 :=
+  @not_impliesOver_of_witness Law024 Law041 Law107 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L041 w_LD_05_not_L107
+theorem not_imp_LD_041_108 : ¬ ImpliesOver Law024 Law041 Law108 :=
+  @not_impliesOver_of_witness Law024 Law041 Law108 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L041 w_LD_15_not_L108
+theorem not_imp_LD_041_109 : ¬ ImpliesOver Law024 Law041 Law109 :=
+  @not_impliesOver_of_witness Law024 Law041 Law109 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L109
+theorem not_imp_LD_041_110 : ¬ ImpliesOver Law024 Law041 Law110 :=
+  @not_impliesOver_of_witness Law024 Law041 Law110 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L041 w_LD_02_not_L110
+theorem not_imp_LD_041_111 : ¬ ImpliesOver Law024 Law041 Law111 :=
+  @not_impliesOver_of_witness Law024 Law041 Law111 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L041 w_LD_05_not_L111
+theorem not_imp_LD_042_000 : ¬ ImpliesOver Law024 Law042 Law000 :=
+  @not_impliesOver_of_witness Law024 Law042 Law000 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L000
+theorem not_imp_LD_042_001 : ¬ ImpliesOver Law024 Law042 Law001 :=
+  @not_impliesOver_of_witness Law024 Law042 Law001 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L001
+theorem not_imp_LD_042_002 : ¬ ImpliesOver Law024 Law042 Law002 :=
+  @not_impliesOver_of_witness Law024 Law042 Law002 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L042 w_LD_04_not_L002
+theorem not_imp_LD_042_003 : ¬ ImpliesOver Law024 Law042 Law003 :=
+  @not_impliesOver_of_witness Law024 Law042 Law003 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L003
+theorem not_imp_LD_042_004 : ¬ ImpliesOver Law024 Law042 Law004 :=
+  @not_impliesOver_of_witness Law024 Law042 Law004 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L004
+theorem not_imp_LD_042_005 : ¬ ImpliesOver Law024 Law042 Law005 :=
+  @not_impliesOver_of_witness Law024 Law042 Law005 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L042 w_LD_11_not_L005
+theorem not_imp_LD_042_006 : ¬ ImpliesOver Law024 Law042 Law006 :=
+  @not_impliesOver_of_witness Law024 Law042 Law006 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L042 w_LD_04_not_L006
+theorem not_imp_LD_042_007 : ¬ ImpliesOver Law024 Law042 Law007 :=
+  @not_impliesOver_of_witness Law024 Law042 Law007 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L007
+theorem not_imp_LD_042_008 : ¬ ImpliesOver Law024 Law042 Law008 :=
+  @not_impliesOver_of_witness Law024 Law042 Law008 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L042 w_LD_04_not_L008
+theorem not_imp_LD_042_009 : ¬ ImpliesOver Law024 Law042 Law009 :=
+  @not_impliesOver_of_witness Law024 Law042 Law009 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L042 w_LD_04_not_L009
+theorem not_imp_LD_042_010 : ¬ ImpliesOver Law024 Law042 Law010 :=
+  @not_impliesOver_of_witness Law024 Law042 Law010 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L042 w_LD_04_not_L010
+theorem not_imp_LD_042_011 : ¬ ImpliesOver Law024 Law042 Law011 :=
+  @not_impliesOver_of_witness Law024 Law042 Law011 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L042 w_LD_04_not_L011
+theorem not_imp_LD_042_012 : ¬ ImpliesOver Law024 Law042 Law012 :=
+  @not_impliesOver_of_witness Law024 Law042 Law012 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L042 w_LD_04_not_L012
+theorem imp_LD_042_013 : ImpliesOver Law024 Law042 Law013 := impliesOver_trans (hasse_LD_042_018) hasse_LD_018_013
+theorem not_imp_LD_042_014 : ¬ ImpliesOver Law024 Law042 Law014 :=
+  @not_impliesOver_of_witness Law024 Law042 Law014 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L042 w_LD_05_not_L014
+theorem not_imp_LD_042_015 : ¬ ImpliesOver Law024 Law042 Law015 :=
+  @not_impliesOver_of_witness Law024 Law042 Law015 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L042 w_LD_05_not_L015
+theorem not_imp_LD_042_016 : ¬ ImpliesOver Law024 Law042 Law016 :=
+  @not_impliesOver_of_witness Law024 Law042 Law016 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L042 w_LD_04_not_L016
+theorem not_imp_LD_042_017 : ¬ ImpliesOver Law024 Law042 Law017 :=
+  @not_impliesOver_of_witness Law024 Law042 Law017 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L017
+theorem imp_LD_042_018 : ImpliesOver Law024 Law042 Law018 := hasse_LD_042_018
+theorem not_imp_LD_042_019 : ¬ ImpliesOver Law024 Law042 Law019 :=
+  @not_impliesOver_of_witness Law024 Law042 Law019 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L042 w_LD_05_not_L019
+theorem not_imp_LD_042_020 : ¬ ImpliesOver Law024 Law042 Law020 :=
+  @not_impliesOver_of_witness Law024 Law042 Law020 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L042 w_LD_11_not_L020
+theorem not_imp_LD_042_021 : ¬ ImpliesOver Law024 Law042 Law021 :=
+  @not_impliesOver_of_witness Law024 Law042 Law021 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L021
+theorem not_imp_LD_042_022 : ¬ ImpliesOver Law024 Law042 Law022 :=
+  @not_impliesOver_of_witness Law024 Law042 Law022 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L042 w_LD_05_not_L022
+theorem not_imp_LD_042_023 : ¬ ImpliesOver Law024 Law042 Law023 :=
+  @not_impliesOver_of_witness Law024 Law042 Law023 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L042 w_LD_05_not_L023
+theorem imp_LD_042_024 : ImpliesOver Law024 Law042 Law024 := impliesOver_trans (impliesOver_trans (hasse_LD_042_018) hasse_LD_018_013) hasse_LD_013_024
+theorem not_imp_LD_042_025 : ¬ ImpliesOver Law024 Law042 Law025 :=
+  @not_impliesOver_of_witness Law024 Law042 Law025 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L042 w_LD_05_not_L025
+theorem imp_LD_042_026 : ImpliesOver Law024 Law042 Law026 := hasse_LD_042_026
+theorem not_imp_LD_042_027 : ¬ ImpliesOver Law024 Law042 Law027 :=
+  @not_impliesOver_of_witness Law024 Law042 Law027 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L027
+theorem imp_LD_042_028 : ImpliesOver Law024 Law042 Law028 := hasse_LD_042_028
+theorem not_imp_LD_042_029 : ¬ ImpliesOver Law024 Law042 Law029 :=
+  @not_impliesOver_of_witness Law024 Law042 Law029 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L029
+theorem not_imp_LD_042_030 : ¬ ImpliesOver Law024 Law042 Law030 :=
+  @not_impliesOver_of_witness Law024 Law042 Law030 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L042 w_LD_05_not_L030
+theorem not_imp_LD_042_031 : ¬ ImpliesOver Law024 Law042 Law031 :=
+  @not_impliesOver_of_witness Law024 Law042 Law031 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L031
+theorem imp_LD_042_032 : ImpliesOver Law024 Law042 Law032 := impliesOver_trans (hasse_LD_042_026) hasse_LD_026_032
+theorem not_imp_LD_042_033 : ¬ ImpliesOver Law024 Law042 Law033 :=
+  @not_impliesOver_of_witness Law024 Law042 Law033 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L033
+theorem not_imp_LD_042_034 : ¬ ImpliesOver Law024 Law042 Law034 :=
+  @not_impliesOver_of_witness Law024 Law042 Law034 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L042 w_LD_05_not_L034
+theorem not_imp_LD_042_035 : ¬ ImpliesOver Law024 Law042 Law035 :=
+  @not_impliesOver_of_witness Law024 Law042 Law035 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L042 w_LD_04_not_L035
+theorem not_imp_LD_042_036 : ¬ ImpliesOver Law024 Law042 Law036 :=
+  @not_impliesOver_of_witness Law024 Law042 Law036 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L036
+theorem not_imp_LD_042_037 : ¬ ImpliesOver Law024 Law042 Law037 :=
+  @not_impliesOver_of_witness Law024 Law042 Law037 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L042 w_LD_04_not_L037
+theorem not_imp_LD_042_038 : ¬ ImpliesOver Law024 Law042 Law038 :=
+  @not_impliesOver_of_witness Law024 Law042 Law038 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L042 w_LD_04_not_L038
+theorem not_imp_LD_042_039 : ¬ ImpliesOver Law024 Law042 Law039 :=
+  @not_impliesOver_of_witness Law024 Law042 Law039 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L042 w_LD_05_not_L039
+theorem not_imp_LD_042_040 : ¬ ImpliesOver Law024 Law042 Law040 :=
+  @not_impliesOver_of_witness Law024 Law042 Law040 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L042 w_LD_14_not_L040
+theorem not_imp_LD_042_041 : ¬ ImpliesOver Law024 Law042 Law041 :=
+  @not_impliesOver_of_witness Law024 Law042 Law041 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L042 w_LD_11_not_L041
+theorem imp_LD_042_042 : ImpliesOver Law024 Law042 Law042 := impliesOver_refl
+theorem not_imp_LD_042_043 : ¬ ImpliesOver Law024 Law042 Law043 :=
+  @not_impliesOver_of_witness Law024 Law042 Law043 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L042 w_LD_05_not_L043
+theorem not_imp_LD_042_044 : ¬ ImpliesOver Law024 Law042 Law044 :=
+  @not_impliesOver_of_witness Law024 Law042 Law044 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L042 w_LD_11_not_L044
+theorem not_imp_LD_042_045 : ¬ ImpliesOver Law024 Law042 Law045 :=
+  @not_impliesOver_of_witness Law024 Law042 Law045 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L042 w_LD_05_not_L045
+theorem not_imp_LD_042_046 : ¬ ImpliesOver Law024 Law042 Law046 :=
+  @not_impliesOver_of_witness Law024 Law042 Law046 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L046
+theorem not_imp_LD_042_047 : ¬ ImpliesOver Law024 Law042 Law047 :=
+  @not_impliesOver_of_witness Law024 Law042 Law047 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L042 w_LD_04_not_L047
+theorem not_imp_LD_042_048 : ¬ ImpliesOver Law024 Law042 Law048 :=
+  @not_impliesOver_of_witness Law024 Law042 Law048 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L048
+theorem not_imp_LD_042_049 : ¬ ImpliesOver Law024 Law042 Law049 :=
+  @not_impliesOver_of_witness Law024 Law042 Law049 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L049
+theorem not_imp_LD_042_050 : ¬ ImpliesOver Law024 Law042 Law050 :=
+  @not_impliesOver_of_witness Law024 Law042 Law050 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L042 w_LD_04_not_L050
+theorem not_imp_LD_042_051 : ¬ ImpliesOver Law024 Law042 Law051 :=
+  @not_impliesOver_of_witness Law024 Law042 Law051 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L042 w_LD_04_not_L051
+theorem not_imp_LD_042_052 : ¬ ImpliesOver Law024 Law042 Law052 :=
+  @not_impliesOver_of_witness Law024 Law042 Law052 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L052
+theorem not_imp_LD_042_053 : ¬ ImpliesOver Law024 Law042 Law053 :=
+  @not_impliesOver_of_witness Law024 Law042 Law053 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L042 w_LD_04_not_L053
+theorem not_imp_LD_042_054 : ¬ ImpliesOver Law024 Law042 Law054 :=
+  @not_impliesOver_of_witness Law024 Law042 Law054 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L054
+theorem not_imp_LD_042_055 : ¬ ImpliesOver Law024 Law042 Law055 :=
+  @not_impliesOver_of_witness Law024 Law042 Law055 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L055
+theorem not_imp_LD_042_056 : ¬ ImpliesOver Law024 Law042 Law056 :=
+  @not_impliesOver_of_witness Law024 Law042 Law056 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L042 w_LD_05_not_L056
+theorem not_imp_LD_042_057 : ¬ ImpliesOver Law024 Law042 Law057 :=
+  @not_impliesOver_of_witness Law024 Law042 Law057 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L042 w_LD_05_not_L057
+theorem not_imp_LD_042_058 : ¬ ImpliesOver Law024 Law042 Law058 :=
+  @not_impliesOver_of_witness Law024 Law042 Law058 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L058
+theorem not_imp_LD_042_059 : ¬ ImpliesOver Law024 Law042 Law059 :=
+  @not_impliesOver_of_witness Law024 Law042 Law059 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L042 w_LD_04_not_L059
+theorem not_imp_LD_042_060 : ¬ ImpliesOver Law024 Law042 Law060 :=
+  @not_impliesOver_of_witness Law024 Law042 Law060 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L060
+theorem not_imp_LD_042_061 : ¬ ImpliesOver Law024 Law042 Law061 :=
+  @not_impliesOver_of_witness Law024 Law042 Law061 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L061
+theorem imp_LD_042_062 : ImpliesOver Law024 Law042 Law062 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_042_018) hasse_LD_018_013) hasse_LD_013_024) hasse_LD_024_062
+theorem not_imp_LD_042_063 : ¬ ImpliesOver Law024 Law042 Law063 :=
+  @not_impliesOver_of_witness Law024 Law042 Law063 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L042 w_LD_05_not_L063
+theorem not_imp_LD_042_064 : ¬ ImpliesOver Law024 Law042 Law064 :=
+  @not_impliesOver_of_witness Law024 Law042 Law064 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L042 w_LD_05_not_L064
+theorem not_imp_LD_042_065 : ¬ ImpliesOver Law024 Law042 Law065 :=
+  @not_impliesOver_of_witness Law024 Law042 Law065 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L065
+theorem not_imp_LD_042_066 : ¬ ImpliesOver Law024 Law042 Law066 :=
+  @not_impliesOver_of_witness Law024 Law042 Law066 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L066
+theorem not_imp_LD_042_067 : ¬ ImpliesOver Law024 Law042 Law067 :=
+  @not_impliesOver_of_witness Law024 Law042 Law067 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L067
+theorem not_imp_LD_042_068 : ¬ ImpliesOver Law024 Law042 Law068 :=
+  @not_impliesOver_of_witness Law024 Law042 Law068 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L068
+theorem not_imp_LD_042_069 : ¬ ImpliesOver Law024 Law042 Law069 :=
+  @not_impliesOver_of_witness Law024 Law042 Law069 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L069
+theorem not_imp_LD_042_070 : ¬ ImpliesOver Law024 Law042 Law070 :=
+  @not_impliesOver_of_witness Law024 Law042 Law070 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L070
+theorem not_imp_LD_042_071 : ¬ ImpliesOver Law024 Law042 Law071 :=
+  @not_impliesOver_of_witness Law024 Law042 Law071 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L071
+theorem not_imp_LD_042_072 : ¬ ImpliesOver Law024 Law042 Law072 :=
+  @not_impliesOver_of_witness Law024 Law042 Law072 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L072
+theorem not_imp_LD_042_073 : ¬ ImpliesOver Law024 Law042 Law073 :=
+  @not_impliesOver_of_witness Law024 Law042 Law073 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L042 w_LD_11_not_L073
+theorem not_imp_LD_042_074 : ¬ ImpliesOver Law024 Law042 Law074 :=
+  @not_impliesOver_of_witness Law024 Law042 Law074 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L042 w_LD_05_not_L074
+theorem not_imp_LD_042_075 : ¬ ImpliesOver Law024 Law042 Law075 :=
+  @not_impliesOver_of_witness Law024 Law042 Law075 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L075
+theorem not_imp_LD_042_076 : ¬ ImpliesOver Law024 Law042 Law076 :=
+  @not_impliesOver_of_witness Law024 Law042 Law076 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L076
+theorem imp_LD_042_077 : ImpliesOver Law024 Law042 Law077 := hasse_LD_042_077
+theorem not_imp_LD_042_078 : ¬ ImpliesOver Law024 Law042 Law078 :=
+  @not_impliesOver_of_witness Law024 Law042 Law078 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L078
+theorem not_imp_LD_042_079 : ¬ ImpliesOver Law024 Law042 Law079 :=
+  @not_impliesOver_of_witness Law024 Law042 Law079 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L042 w_LD_04_not_L079
+theorem not_imp_LD_042_080 : ¬ ImpliesOver Law024 Law042 Law080 :=
+  @not_impliesOver_of_witness Law024 Law042 Law080 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L080
+theorem not_imp_LD_042_081 : ¬ ImpliesOver Law024 Law042 Law081 :=
+  @not_impliesOver_of_witness Law024 Law042 Law081 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L081
+theorem not_imp_LD_042_082 : ¬ ImpliesOver Law024 Law042 Law082 :=
+  @not_impliesOver_of_witness Law024 Law042 Law082 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L082
+theorem not_imp_LD_042_083 : ¬ ImpliesOver Law024 Law042 Law083 :=
+  @not_impliesOver_of_witness Law024 Law042 Law083 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L083
+theorem not_imp_LD_042_084 : ¬ ImpliesOver Law024 Law042 Law084 :=
+  @not_impliesOver_of_witness Law024 Law042 Law084 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L084
+theorem not_imp_LD_042_085 : ¬ ImpliesOver Law024 Law042 Law085 :=
+  @not_impliesOver_of_witness Law024 Law042 Law085 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L085
+theorem imp_LD_042_086 : ImpliesOver Law024 Law042 Law086 := hasse_LD_042_086
+theorem not_imp_LD_042_087 : ¬ ImpliesOver Law024 Law042 Law087 :=
+  @not_impliesOver_of_witness Law024 Law042 Law087 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L087
+theorem not_imp_LD_042_088 : ¬ ImpliesOver Law024 Law042 Law088 :=
+  @not_impliesOver_of_witness Law024 Law042 Law088 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L088
+theorem not_imp_LD_042_089 : ¬ ImpliesOver Law024 Law042 Law089 :=
+  @not_impliesOver_of_witness Law024 Law042 Law089 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L042 w_LD_11_not_L089
+theorem not_imp_LD_042_090 : ¬ ImpliesOver Law024 Law042 Law090 :=
+  @not_impliesOver_of_witness Law024 Law042 Law090 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L042 w_LD_05_not_L090
+theorem not_imp_LD_042_091 : ¬ ImpliesOver Law024 Law042 Law091 :=
+  @not_impliesOver_of_witness Law024 Law042 Law091 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L091
+theorem not_imp_LD_042_092 : ¬ ImpliesOver Law024 Law042 Law092 :=
+  @not_impliesOver_of_witness Law024 Law042 Law092 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L092
+theorem not_imp_LD_042_093 : ¬ ImpliesOver Law024 Law042 Law093 :=
+  @not_impliesOver_of_witness Law024 Law042 Law093 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L093
+theorem not_imp_LD_042_094 : ¬ ImpliesOver Law024 Law042 Law094 :=
+  @not_impliesOver_of_witness Law024 Law042 Law094 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L094
+theorem not_imp_LD_042_095 : ¬ ImpliesOver Law024 Law042 Law095 :=
+  @not_impliesOver_of_witness Law024 Law042 Law095 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L042 w_LD_04_not_L095
+theorem not_imp_LD_042_096 : ¬ ImpliesOver Law024 Law042 Law096 :=
+  @not_impliesOver_of_witness Law024 Law042 Law096 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L042 w_LD_04_not_L096
+theorem not_imp_LD_042_097 : ¬ ImpliesOver Law024 Law042 Law097 :=
+  @not_impliesOver_of_witness Law024 Law042 Law097 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L097
+theorem not_imp_LD_042_098 : ¬ ImpliesOver Law024 Law042 Law098 :=
+  @not_impliesOver_of_witness Law024 Law042 Law098 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L098
+theorem not_imp_LD_042_099 : ¬ ImpliesOver Law024 Law042 Law099 :=
+  @not_impliesOver_of_witness Law024 Law042 Law099 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L099
+theorem not_imp_LD_042_100 : ¬ ImpliesOver Law024 Law042 Law100 :=
+  @not_impliesOver_of_witness Law024 Law042 Law100 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L100
+theorem not_imp_LD_042_101 : ¬ ImpliesOver Law024 Law042 Law101 :=
+  @not_impliesOver_of_witness Law024 Law042 Law101 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L101
+theorem not_imp_LD_042_102 : ¬ ImpliesOver Law024 Law042 Law102 :=
+  @not_impliesOver_of_witness Law024 Law042 Law102 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L102
+theorem imp_LD_042_103 : ImpliesOver Law024 Law042 Law103 := impliesOver_trans (hasse_LD_042_028) hasse_LD_028_103
+theorem not_imp_LD_042_104 : ¬ ImpliesOver Law024 Law042 Law104 :=
+  @not_impliesOver_of_witness Law024 Law042 Law104 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L042 w_LD_11_not_L104
+theorem imp_LD_042_105 : ImpliesOver Law024 Law042 Law105 := impliesOver_trans (hasse_LD_042_106) hasse_LD_106_105
+theorem imp_LD_042_106 : ImpliesOver Law024 Law042 Law106 := hasse_LD_042_106
+theorem not_imp_LD_042_107 : ¬ ImpliesOver Law024 Law042 Law107 :=
+  @not_impliesOver_of_witness Law024 Law042 Law107 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L042 w_LD_05_not_L107
+theorem not_imp_LD_042_108 : ¬ ImpliesOver Law024 Law042 Law108 :=
+  @not_impliesOver_of_witness Law024 Law042 Law108 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L042 w_LD_11_not_L108
+theorem not_imp_LD_042_109 : ¬ ImpliesOver Law024 Law042 Law109 :=
+  @not_impliesOver_of_witness Law024 Law042 Law109 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L109
+theorem not_imp_LD_042_110 : ¬ ImpliesOver Law024 Law042 Law110 :=
+  @not_impliesOver_of_witness Law024 Law042 Law110 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L042 w_LD_02_not_L110
+theorem not_imp_LD_042_111 : ¬ ImpliesOver Law024 Law042 Law111 :=
+  @not_impliesOver_of_witness Law024 Law042 Law111 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L042 w_LD_05_not_L111
+theorem not_imp_LD_043_000 : ¬ ImpliesOver Law024 Law043 Law000 :=
+  @not_impliesOver_of_witness Law024 Law043 Law000 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L000
+theorem not_imp_LD_043_001 : ¬ ImpliesOver Law024 Law043 Law001 :=
+  @not_impliesOver_of_witness Law024 Law043 Law001 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L001
+theorem not_imp_LD_043_002 : ¬ ImpliesOver Law024 Law043 Law002 :=
+  @not_impliesOver_of_witness Law024 Law043 Law002 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L002
+theorem not_imp_LD_043_003 : ¬ ImpliesOver Law024 Law043 Law003 :=
+  @not_impliesOver_of_witness Law024 Law043 Law003 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L003
+theorem not_imp_LD_043_004 : ¬ ImpliesOver Law024 Law043 Law004 :=
+  @not_impliesOver_of_witness Law024 Law043 Law004 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L004
+theorem not_imp_LD_043_005 : ¬ ImpliesOver Law024 Law043 Law005 :=
+  @not_impliesOver_of_witness Law024 Law043 Law005 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L005
+theorem not_imp_LD_043_006 : ¬ ImpliesOver Law024 Law043 Law006 :=
+  @not_impliesOver_of_witness Law024 Law043 Law006 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L043 w_LD_04_not_L006
+theorem not_imp_LD_043_007 : ¬ ImpliesOver Law024 Law043 Law007 :=
+  @not_impliesOver_of_witness Law024 Law043 Law007 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L007
+theorem not_imp_LD_043_008 : ¬ ImpliesOver Law024 Law043 Law008 :=
+  @not_impliesOver_of_witness Law024 Law043 Law008 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L043 w_LD_04_not_L008
+theorem not_imp_LD_043_009 : ¬ ImpliesOver Law024 Law043 Law009 :=
+  @not_impliesOver_of_witness Law024 Law043 Law009 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L043 w_LD_04_not_L009
+theorem not_imp_LD_043_010 : ¬ ImpliesOver Law024 Law043 Law010 :=
+  @not_impliesOver_of_witness Law024 Law043 Law010 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L043 w_LD_04_not_L010
+theorem not_imp_LD_043_011 : ¬ ImpliesOver Law024 Law043 Law011 :=
+  @not_impliesOver_of_witness Law024 Law043 Law011 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L043 w_LD_04_not_L011
+theorem not_imp_LD_043_012 : ¬ ImpliesOver Law024 Law043 Law012 :=
+  @not_impliesOver_of_witness Law024 Law043 Law012 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L043 w_LD_04_not_L012
+theorem imp_LD_043_013 : ImpliesOver Law024 Law043 Law013 := impliesOver_trans (hasse_LD_043_019) hasse_LD_019_013
+theorem imp_LD_043_014 : ImpliesOver Law024 Law043 Law014 := impliesOver_trans (hasse_LD_043_019) hasse_LD_019_014
+theorem imp_LD_043_015 : ImpliesOver Law024 Law043 Law015 := impliesOver_trans (impliesOver_trans (hasse_LD_043_019) hasse_LD_019_014) hasse_LD_014_015
+theorem not_imp_LD_043_016 : ¬ ImpliesOver Law024 Law043 Law016 :=
+  @not_impliesOver_of_witness Law024 Law043 Law016 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L016
+theorem not_imp_LD_043_017 : ¬ ImpliesOver Law024 Law043 Law017 :=
+  @not_impliesOver_of_witness Law024 Law043 Law017 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L017
+theorem imp_LD_043_018 : ImpliesOver Law024 Law043 Law018 := impliesOver_trans (hasse_LD_043_044) hasse_LD_044_018
+theorem imp_LD_043_019 : ImpliesOver Law024 Law043 Law019 := hasse_LD_043_019
+theorem not_imp_LD_043_020 : ¬ ImpliesOver Law024 Law043 Law020 :=
+  @not_impliesOver_of_witness Law024 Law043 Law020 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L020
+theorem not_imp_LD_043_021 : ¬ ImpliesOver Law024 Law043 Law021 :=
+  @not_impliesOver_of_witness Law024 Law043 Law021 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L021
+theorem imp_LD_043_022 : ImpliesOver Law024 Law043 Law022 := impliesOver_trans (impliesOver_trans (hasse_LD_043_107) hasse_LD_107_030) hasse_LD_030_022
+theorem imp_LD_043_023 : ImpliesOver Law024 Law043 Law023 := impliesOver_trans (impliesOver_trans (hasse_LD_043_107) hasse_LD_107_030) hasse_LD_030_023
+theorem imp_LD_043_024 : ImpliesOver Law024 Law043 Law024 := impliesOver_trans (impliesOver_trans (hasse_LD_043_019) hasse_LD_019_014) hasse_LD_014_024
+theorem imp_LD_043_025 : ImpliesOver Law024 Law043 Law025 := hasse_LD_043_025
+theorem not_imp_LD_043_026 : ¬ ImpliesOver Law024 Law043 Law026 :=
+  @not_impliesOver_of_witness Law024 Law043 Law026 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L026
+theorem not_imp_LD_043_027 : ¬ ImpliesOver Law024 Law043 Law027 :=
+  @not_impliesOver_of_witness Law024 Law043 Law027 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L027
+theorem imp_LD_043_028 : ImpliesOver Law024 Law043 Law028 := impliesOver_trans (impliesOver_trans (hasse_LD_043_044) hasse_LD_044_108) hasse_LD_108_028
+theorem not_imp_LD_043_029 : ¬ ImpliesOver Law024 Law043 Law029 :=
+  @not_impliesOver_of_witness Law024 Law043 Law029 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L029
+theorem imp_LD_043_030 : ImpliesOver Law024 Law043 Law030 := impliesOver_trans (hasse_LD_043_107) hasse_LD_107_030
+theorem not_imp_LD_043_031 : ¬ ImpliesOver Law024 Law043 Law031 :=
+  @not_impliesOver_of_witness Law024 Law043 Law031 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L031
+theorem not_imp_LD_043_032 : ¬ ImpliesOver Law024 Law043 Law032 :=
+  @not_impliesOver_of_witness Law024 Law043 Law032 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L032
+theorem not_imp_LD_043_033 : ¬ ImpliesOver Law024 Law043 Law033 :=
+  @not_impliesOver_of_witness Law024 Law043 Law033 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L033
+theorem imp_LD_043_034 : ImpliesOver Law024 Law043 Law034 := impliesOver_trans (hasse_LD_043_019) hasse_LD_019_034
+theorem not_imp_LD_043_035 : ¬ ImpliesOver Law024 Law043 Law035 :=
+  @not_impliesOver_of_witness Law024 Law043 Law035 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L035
+theorem not_imp_LD_043_036 : ¬ ImpliesOver Law024 Law043 Law036 :=
+  @not_impliesOver_of_witness Law024 Law043 Law036 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L036
+theorem not_imp_LD_043_037 : ¬ ImpliesOver Law024 Law043 Law037 :=
+  @not_impliesOver_of_witness Law024 Law043 Law037 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L037
+theorem not_imp_LD_043_038 : ¬ ImpliesOver Law024 Law043 Law038 :=
+  @not_impliesOver_of_witness Law024 Law043 Law038 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L038
+theorem imp_LD_043_039 : ImpliesOver Law024 Law043 Law039 := hasse_LD_043_039
+theorem imp_LD_043_040 : ImpliesOver Law024 Law043 Law040 := impliesOver_trans (hasse_LD_043_039) hasse_LD_039_040
+theorem imp_LD_043_041 : ImpliesOver Law024 Law043 Law041 := impliesOver_trans (hasse_LD_043_044) hasse_LD_044_041
+theorem not_imp_LD_043_042 : ¬ ImpliesOver Law024 Law043 Law042 :=
+  @not_impliesOver_of_witness Law024 Law043 Law042 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L042
+theorem imp_LD_043_043 : ImpliesOver Law024 Law043 Law043 := impliesOver_refl
+theorem imp_LD_043_044 : ImpliesOver Law024 Law043 Law044 := hasse_LD_043_044
+theorem not_imp_LD_043_045 : ¬ ImpliesOver Law024 Law043 Law045 :=
+  @not_impliesOver_of_witness Law024 Law043 Law045 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L045
+theorem not_imp_LD_043_046 : ¬ ImpliesOver Law024 Law043 Law046 :=
+  @not_impliesOver_of_witness Law024 Law043 Law046 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L046
+theorem not_imp_LD_043_047 : ¬ ImpliesOver Law024 Law043 Law047 :=
+  @not_impliesOver_of_witness Law024 Law043 Law047 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L043 w_LD_04_not_L047
+theorem not_imp_LD_043_048 : ¬ ImpliesOver Law024 Law043 Law048 :=
+  @not_impliesOver_of_witness Law024 Law043 Law048 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L048
+theorem not_imp_LD_043_049 : ¬ ImpliesOver Law024 Law043 Law049 :=
+  @not_impliesOver_of_witness Law024 Law043 Law049 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L049
+theorem not_imp_LD_043_050 : ¬ ImpliesOver Law024 Law043 Law050 :=
+  @not_impliesOver_of_witness Law024 Law043 Law050 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L043 w_LD_04_not_L050
+theorem not_imp_LD_043_051 : ¬ ImpliesOver Law024 Law043 Law051 :=
+  @not_impliesOver_of_witness Law024 Law043 Law051 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L043 w_LD_04_not_L051
+theorem not_imp_LD_043_052 : ¬ ImpliesOver Law024 Law043 Law052 :=
+  @not_impliesOver_of_witness Law024 Law043 Law052 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L052
+theorem not_imp_LD_043_053 : ¬ ImpliesOver Law024 Law043 Law053 :=
+  @not_impliesOver_of_witness Law024 Law043 Law053 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L053
+theorem not_imp_LD_043_054 : ¬ ImpliesOver Law024 Law043 Law054 :=
+  @not_impliesOver_of_witness Law024 Law043 Law054 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L054
+theorem not_imp_LD_043_055 : ¬ ImpliesOver Law024 Law043 Law055 :=
+  @not_impliesOver_of_witness Law024 Law043 Law055 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L055
+theorem not_imp_LD_043_056 : ¬ ImpliesOver Law024 Law043 Law056 :=
+  @not_impliesOver_of_witness Law024 Law043 Law056 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L056
+theorem imp_LD_043_057 : ImpliesOver Law024 Law043 Law057 := hasse_LD_043_057
+theorem not_imp_LD_043_058 : ¬ ImpliesOver Law024 Law043 Law058 :=
+  @not_impliesOver_of_witness Law024 Law043 Law058 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L058
+theorem not_imp_LD_043_059 : ¬ ImpliesOver Law024 Law043 Law059 :=
+  @not_impliesOver_of_witness Law024 Law043 Law059 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L043 w_LD_04_not_L059
+theorem not_imp_LD_043_060 : ¬ ImpliesOver Law024 Law043 Law060 :=
+  @not_impliesOver_of_witness Law024 Law043 Law060 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L060
+theorem not_imp_LD_043_061 : ¬ ImpliesOver Law024 Law043 Law061 :=
+  @not_impliesOver_of_witness Law024 Law043 Law061 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L061
+theorem imp_LD_043_062 : ImpliesOver Law024 Law043 Law062 := impliesOver_trans (impliesOver_trans (hasse_LD_043_044) hasse_LD_044_104) hasse_LD_104_062
+theorem imp_LD_043_063 : ImpliesOver Law024 Law043 Law063 := impliesOver_trans (hasse_LD_043_025) hasse_LD_025_063
+theorem not_imp_LD_043_064 : ¬ ImpliesOver Law024 Law043 Law064 :=
+  @not_impliesOver_of_witness Law024 Law043 Law064 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L064
+theorem not_imp_LD_043_065 : ¬ ImpliesOver Law024 Law043 Law065 :=
+  @not_impliesOver_of_witness Law024 Law043 Law065 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L065
+theorem not_imp_LD_043_066 : ¬ ImpliesOver Law024 Law043 Law066 :=
+  @not_impliesOver_of_witness Law024 Law043 Law066 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L066
+theorem not_imp_LD_043_067 : ¬ ImpliesOver Law024 Law043 Law067 :=
+  @not_impliesOver_of_witness Law024 Law043 Law067 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L067
+theorem not_imp_LD_043_068 : ¬ ImpliesOver Law024 Law043 Law068 :=
+  @not_impliesOver_of_witness Law024 Law043 Law068 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L068
+theorem not_imp_LD_043_069 : ¬ ImpliesOver Law024 Law043 Law069 :=
+  @not_impliesOver_of_witness Law024 Law043 Law069 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L069
+theorem not_imp_LD_043_070 : ¬ ImpliesOver Law024 Law043 Law070 :=
+  @not_impliesOver_of_witness Law024 Law043 Law070 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L070
+theorem not_imp_LD_043_071 : ¬ ImpliesOver Law024 Law043 Law071 :=
+  @not_impliesOver_of_witness Law024 Law043 Law071 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L071
+theorem not_imp_LD_043_072 : ¬ ImpliesOver Law024 Law043 Law072 :=
+  @not_impliesOver_of_witness Law024 Law043 Law072 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L072
+theorem not_imp_LD_043_073 : ¬ ImpliesOver Law024 Law043 Law073 :=
+  @not_impliesOver_of_witness Law024 Law043 Law073 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L073
+theorem not_imp_LD_043_074 : ¬ ImpliesOver Law024 Law043 Law074 :=
+  @not_impliesOver_of_witness Law024 Law043 Law074 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L074
+theorem not_imp_LD_043_075 : ¬ ImpliesOver Law024 Law043 Law075 :=
+  @not_impliesOver_of_witness Law024 Law043 Law075 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L075
+theorem not_imp_LD_043_076 : ¬ ImpliesOver Law024 Law043 Law076 :=
+  @not_impliesOver_of_witness Law024 Law043 Law076 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L076
+theorem not_imp_LD_043_077 : ¬ ImpliesOver Law024 Law043 Law077 :=
+  @not_impliesOver_of_witness Law024 Law043 Law077 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L077
+theorem not_imp_LD_043_078 : ¬ ImpliesOver Law024 Law043 Law078 :=
+  @not_impliesOver_of_witness Law024 Law043 Law078 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L078
+theorem not_imp_LD_043_079 : ¬ ImpliesOver Law024 Law043 Law079 :=
+  @not_impliesOver_of_witness Law024 Law043 Law079 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L079
+theorem not_imp_LD_043_080 : ¬ ImpliesOver Law024 Law043 Law080 :=
+  @not_impliesOver_of_witness Law024 Law043 Law080 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L080
+theorem not_imp_LD_043_081 : ¬ ImpliesOver Law024 Law043 Law081 :=
+  @not_impliesOver_of_witness Law024 Law043 Law081 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L081
+theorem not_imp_LD_043_082 : ¬ ImpliesOver Law024 Law043 Law082 :=
+  @not_impliesOver_of_witness Law024 Law043 Law082 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L082
+theorem not_imp_LD_043_083 : ¬ ImpliesOver Law024 Law043 Law083 :=
+  @not_impliesOver_of_witness Law024 Law043 Law083 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L083
+theorem not_imp_LD_043_084 : ¬ ImpliesOver Law024 Law043 Law084 :=
+  @not_impliesOver_of_witness Law024 Law043 Law084 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L084
+theorem not_imp_LD_043_085 : ¬ ImpliesOver Law024 Law043 Law085 :=
+  @not_impliesOver_of_witness Law024 Law043 Law085 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L085
+theorem not_imp_LD_043_086 : ¬ ImpliesOver Law024 Law043 Law086 :=
+  @not_impliesOver_of_witness Law024 Law043 Law086 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L086
+theorem not_imp_LD_043_087 : ¬ ImpliesOver Law024 Law043 Law087 :=
+  @not_impliesOver_of_witness Law024 Law043 Law087 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L087
+theorem not_imp_LD_043_088 : ¬ ImpliesOver Law024 Law043 Law088 :=
+  @not_impliesOver_of_witness Law024 Law043 Law088 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L088
+theorem imp_LD_043_089 : ImpliesOver Law024 Law043 Law089 := impliesOver_trans (hasse_LD_043_044) hasse_LD_044_089
+theorem imp_LD_043_090 : ImpliesOver Law024 Law043 Law090 := hasse_LD_043_090
+theorem not_imp_LD_043_091 : ¬ ImpliesOver Law024 Law043 Law091 :=
+  @not_impliesOver_of_witness Law024 Law043 Law091 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L091
+theorem not_imp_LD_043_092 : ¬ ImpliesOver Law024 Law043 Law092 :=
+  @not_impliesOver_of_witness Law024 Law043 Law092 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L092
+theorem not_imp_LD_043_093 : ¬ ImpliesOver Law024 Law043 Law093 :=
+  @not_impliesOver_of_witness Law024 Law043 Law093 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L093
+theorem not_imp_LD_043_094 : ¬ ImpliesOver Law024 Law043 Law094 :=
+  @not_impliesOver_of_witness Law024 Law043 Law094 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L094
+theorem not_imp_LD_043_095 : ¬ ImpliesOver Law024 Law043 Law095 :=
+  @not_impliesOver_of_witness Law024 Law043 Law095 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L095
+theorem not_imp_LD_043_096 : ¬ ImpliesOver Law024 Law043 Law096 :=
+  @not_impliesOver_of_witness Law024 Law043 Law096 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L096
+theorem not_imp_LD_043_097 : ¬ ImpliesOver Law024 Law043 Law097 :=
+  @not_impliesOver_of_witness Law024 Law043 Law097 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L097
+theorem not_imp_LD_043_098 : ¬ ImpliesOver Law024 Law043 Law098 :=
+  @not_impliesOver_of_witness Law024 Law043 Law098 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L098
+theorem not_imp_LD_043_099 : ¬ ImpliesOver Law024 Law043 Law099 :=
+  @not_impliesOver_of_witness Law024 Law043 Law099 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L099
+theorem not_imp_LD_043_100 : ¬ ImpliesOver Law024 Law043 Law100 :=
+  @not_impliesOver_of_witness Law024 Law043 Law100 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L100
+theorem not_imp_LD_043_101 : ¬ ImpliesOver Law024 Law043 Law101 :=
+  @not_impliesOver_of_witness Law024 Law043 Law101 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L101
+theorem not_imp_LD_043_102 : ¬ ImpliesOver Law024 Law043 Law102 :=
+  @not_impliesOver_of_witness Law024 Law043 Law102 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L102
+theorem imp_LD_043_103 : ImpliesOver Law024 Law043 Law103 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_043_044) hasse_LD_044_108) hasse_LD_108_028) hasse_LD_028_103
+theorem imp_LD_043_104 : ImpliesOver Law024 Law043 Law104 := impliesOver_trans (hasse_LD_043_044) hasse_LD_044_104
+theorem not_imp_LD_043_105 : ¬ ImpliesOver Law024 Law043 Law105 :=
+  @not_impliesOver_of_witness Law024 Law043 Law105 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L105
+theorem not_imp_LD_043_106 : ¬ ImpliesOver Law024 Law043 Law106 :=
+  @not_impliesOver_of_witness Law024 Law043 Law106 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L043 w_LD_00_not_L106
+theorem imp_LD_043_107 : ImpliesOver Law024 Law043 Law107 := hasse_LD_043_107
+theorem imp_LD_043_108 : ImpliesOver Law024 Law043 Law108 := impliesOver_trans (hasse_LD_043_044) hasse_LD_044_108
+theorem not_imp_LD_043_109 : ¬ ImpliesOver Law024 Law043 Law109 :=
+  @not_impliesOver_of_witness Law024 Law043 Law109 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L109
+theorem not_imp_LD_043_110 : ¬ ImpliesOver Law024 Law043 Law110 :=
+  @not_impliesOver_of_witness Law024 Law043 Law110 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L043 w_LD_02_not_L110
+theorem imp_LD_043_111 : ImpliesOver Law024 Law043 Law111 := impliesOver_trans (hasse_LD_043_039) hasse_LD_039_111
+theorem not_imp_LD_044_000 : ¬ ImpliesOver Law024 Law044 Law000 :=
+  @not_impliesOver_of_witness Law024 Law044 Law000 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L000
+theorem not_imp_LD_044_001 : ¬ ImpliesOver Law024 Law044 Law001 :=
+  @not_impliesOver_of_witness Law024 Law044 Law001 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L001
+theorem not_imp_LD_044_002 : ¬ ImpliesOver Law024 Law044 Law002 :=
+  @not_impliesOver_of_witness Law024 Law044 Law002 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L002
+theorem not_imp_LD_044_003 : ¬ ImpliesOver Law024 Law044 Law003 :=
+  @not_impliesOver_of_witness Law024 Law044 Law003 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L003
+theorem not_imp_LD_044_004 : ¬ ImpliesOver Law024 Law044 Law004 :=
+  @not_impliesOver_of_witness Law024 Law044 Law004 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L004
+theorem not_imp_LD_044_005 : ¬ ImpliesOver Law024 Law044 Law005 :=
+  @not_impliesOver_of_witness Law024 Law044 Law005 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L005
+theorem not_imp_LD_044_006 : ¬ ImpliesOver Law024 Law044 Law006 :=
+  @not_impliesOver_of_witness Law024 Law044 Law006 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L044 w_LD_04_not_L006
+theorem not_imp_LD_044_007 : ¬ ImpliesOver Law024 Law044 Law007 :=
+  @not_impliesOver_of_witness Law024 Law044 Law007 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L007
+theorem not_imp_LD_044_008 : ¬ ImpliesOver Law024 Law044 Law008 :=
+  @not_impliesOver_of_witness Law024 Law044 Law008 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L044 w_LD_04_not_L008
+theorem not_imp_LD_044_009 : ¬ ImpliesOver Law024 Law044 Law009 :=
+  @not_impliesOver_of_witness Law024 Law044 Law009 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L044 w_LD_04_not_L009
+theorem not_imp_LD_044_010 : ¬ ImpliesOver Law024 Law044 Law010 :=
+  @not_impliesOver_of_witness Law024 Law044 Law010 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L044 w_LD_04_not_L010
+theorem not_imp_LD_044_011 : ¬ ImpliesOver Law024 Law044 Law011 :=
+  @not_impliesOver_of_witness Law024 Law044 Law011 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L044 w_LD_04_not_L011
+theorem not_imp_LD_044_012 : ¬ ImpliesOver Law024 Law044 Law012 :=
+  @not_impliesOver_of_witness Law024 Law044 Law012 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L044 w_LD_04_not_L012
+theorem imp_LD_044_013 : ImpliesOver Law024 Law044 Law013 := impliesOver_trans (hasse_LD_044_018) hasse_LD_018_013
+theorem not_imp_LD_044_014 : ¬ ImpliesOver Law024 Law044 Law014 :=
+  @not_impliesOver_of_witness Law024 Law044 Law014 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L044 w_LD_05_not_L014
+theorem not_imp_LD_044_015 : ¬ ImpliesOver Law024 Law044 Law015 :=
+  @not_impliesOver_of_witness Law024 Law044 Law015 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L044 w_LD_05_not_L015
+theorem not_imp_LD_044_016 : ¬ ImpliesOver Law024 Law044 Law016 :=
+  @not_impliesOver_of_witness Law024 Law044 Law016 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L016
+theorem not_imp_LD_044_017 : ¬ ImpliesOver Law024 Law044 Law017 :=
+  @not_impliesOver_of_witness Law024 Law044 Law017 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L017
+theorem imp_LD_044_018 : ImpliesOver Law024 Law044 Law018 := hasse_LD_044_018
+theorem not_imp_LD_044_019 : ¬ ImpliesOver Law024 Law044 Law019 :=
+  @not_impliesOver_of_witness Law024 Law044 Law019 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L044 w_LD_05_not_L019
+theorem not_imp_LD_044_020 : ¬ ImpliesOver Law024 Law044 Law020 :=
+  @not_impliesOver_of_witness Law024 Law044 Law020 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L020
+theorem not_imp_LD_044_021 : ¬ ImpliesOver Law024 Law044 Law021 :=
+  @not_impliesOver_of_witness Law024 Law044 Law021 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L021
+theorem not_imp_LD_044_022 : ¬ ImpliesOver Law024 Law044 Law022 :=
+  @not_impliesOver_of_witness Law024 Law044 Law022 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L044 w_LD_05_not_L022
+theorem not_imp_LD_044_023 : ¬ ImpliesOver Law024 Law044 Law023 :=
+  @not_impliesOver_of_witness Law024 Law044 Law023 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L044 w_LD_05_not_L023
+theorem imp_LD_044_024 : ImpliesOver Law024 Law044 Law024 := impliesOver_trans (impliesOver_trans (hasse_LD_044_018) hasse_LD_018_013) hasse_LD_013_024
+theorem not_imp_LD_044_025 : ¬ ImpliesOver Law024 Law044 Law025 :=
+  @not_impliesOver_of_witness Law024 Law044 Law025 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L044 w_LD_05_not_L025
+theorem not_imp_LD_044_026 : ¬ ImpliesOver Law024 Law044 Law026 :=
+  @not_impliesOver_of_witness Law024 Law044 Law026 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L026
+theorem not_imp_LD_044_027 : ¬ ImpliesOver Law024 Law044 Law027 :=
+  @not_impliesOver_of_witness Law024 Law044 Law027 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L027
+theorem imp_LD_044_028 : ImpliesOver Law024 Law044 Law028 := impliesOver_trans (hasse_LD_044_108) hasse_LD_108_028
+theorem not_imp_LD_044_029 : ¬ ImpliesOver Law024 Law044 Law029 :=
+  @not_impliesOver_of_witness Law024 Law044 Law029 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L029
+theorem not_imp_LD_044_030 : ¬ ImpliesOver Law024 Law044 Law030 :=
+  @not_impliesOver_of_witness Law024 Law044 Law030 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L044 w_LD_05_not_L030
+theorem not_imp_LD_044_031 : ¬ ImpliesOver Law024 Law044 Law031 :=
+  @not_impliesOver_of_witness Law024 Law044 Law031 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L031
+theorem not_imp_LD_044_032 : ¬ ImpliesOver Law024 Law044 Law032 :=
+  @not_impliesOver_of_witness Law024 Law044 Law032 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L032
+theorem not_imp_LD_044_033 : ¬ ImpliesOver Law024 Law044 Law033 :=
+  @not_impliesOver_of_witness Law024 Law044 Law033 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L033
+theorem not_imp_LD_044_034 : ¬ ImpliesOver Law024 Law044 Law034 :=
+  @not_impliesOver_of_witness Law024 Law044 Law034 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L044 w_LD_05_not_L034
+theorem not_imp_LD_044_035 : ¬ ImpliesOver Law024 Law044 Law035 :=
+  @not_impliesOver_of_witness Law024 Law044 Law035 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L035
+theorem not_imp_LD_044_036 : ¬ ImpliesOver Law024 Law044 Law036 :=
+  @not_impliesOver_of_witness Law024 Law044 Law036 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L036
+theorem not_imp_LD_044_037 : ¬ ImpliesOver Law024 Law044 Law037 :=
+  @not_impliesOver_of_witness Law024 Law044 Law037 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L037
+theorem not_imp_LD_044_038 : ¬ ImpliesOver Law024 Law044 Law038 :=
+  @not_impliesOver_of_witness Law024 Law044 Law038 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L038
+theorem not_imp_LD_044_039 : ¬ ImpliesOver Law024 Law044 Law039 :=
+  @not_impliesOver_of_witness Law024 Law044 Law039 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L044 w_LD_05_not_L039
+theorem not_imp_LD_044_040 : ¬ ImpliesOver Law024 Law044 Law040 :=
+  @not_impliesOver_of_witness Law024 Law044 Law040 w_LD_14_T w_LD_14_M w_LD_14_L024 w_LD_14_L044 w_LD_14_not_L040
+theorem imp_LD_044_041 : ImpliesOver Law024 Law044 Law041 := hasse_LD_044_041
+theorem not_imp_LD_044_042 : ¬ ImpliesOver Law024 Law044 Law042 :=
+  @not_impliesOver_of_witness Law024 Law044 Law042 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L042
+theorem not_imp_LD_044_043 : ¬ ImpliesOver Law024 Law044 Law043 :=
+  @not_impliesOver_of_witness Law024 Law044 Law043 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L044 w_LD_05_not_L043
+theorem imp_LD_044_044 : ImpliesOver Law024 Law044 Law044 := impliesOver_refl
+theorem not_imp_LD_044_045 : ¬ ImpliesOver Law024 Law044 Law045 :=
+  @not_impliesOver_of_witness Law024 Law044 Law045 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L045
+theorem not_imp_LD_044_046 : ¬ ImpliesOver Law024 Law044 Law046 :=
+  @not_impliesOver_of_witness Law024 Law044 Law046 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L046
+theorem not_imp_LD_044_047 : ¬ ImpliesOver Law024 Law044 Law047 :=
+  @not_impliesOver_of_witness Law024 Law044 Law047 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L044 w_LD_04_not_L047
+theorem not_imp_LD_044_048 : ¬ ImpliesOver Law024 Law044 Law048 :=
+  @not_impliesOver_of_witness Law024 Law044 Law048 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L048
+theorem not_imp_LD_044_049 : ¬ ImpliesOver Law024 Law044 Law049 :=
+  @not_impliesOver_of_witness Law024 Law044 Law049 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L049
+theorem not_imp_LD_044_050 : ¬ ImpliesOver Law024 Law044 Law050 :=
+  @not_impliesOver_of_witness Law024 Law044 Law050 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L044 w_LD_04_not_L050
+theorem not_imp_LD_044_051 : ¬ ImpliesOver Law024 Law044 Law051 :=
+  @not_impliesOver_of_witness Law024 Law044 Law051 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L044 w_LD_04_not_L051
+theorem not_imp_LD_044_052 : ¬ ImpliesOver Law024 Law044 Law052 :=
+  @not_impliesOver_of_witness Law024 Law044 Law052 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L052
+theorem not_imp_LD_044_053 : ¬ ImpliesOver Law024 Law044 Law053 :=
+  @not_impliesOver_of_witness Law024 Law044 Law053 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L053
+theorem not_imp_LD_044_054 : ¬ ImpliesOver Law024 Law044 Law054 :=
+  @not_impliesOver_of_witness Law024 Law044 Law054 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L054
+theorem not_imp_LD_044_055 : ¬ ImpliesOver Law024 Law044 Law055 :=
+  @not_impliesOver_of_witness Law024 Law044 Law055 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L055
+theorem not_imp_LD_044_056 : ¬ ImpliesOver Law024 Law044 Law056 :=
+  @not_impliesOver_of_witness Law024 Law044 Law056 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L056
+theorem not_imp_LD_044_057 : ¬ ImpliesOver Law024 Law044 Law057 :=
+  @not_impliesOver_of_witness Law024 Law044 Law057 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L044 w_LD_05_not_L057
+theorem not_imp_LD_044_058 : ¬ ImpliesOver Law024 Law044 Law058 :=
+  @not_impliesOver_of_witness Law024 Law044 Law058 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L058
+theorem not_imp_LD_044_059 : ¬ ImpliesOver Law024 Law044 Law059 :=
+  @not_impliesOver_of_witness Law024 Law044 Law059 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L044 w_LD_04_not_L059
+theorem not_imp_LD_044_060 : ¬ ImpliesOver Law024 Law044 Law060 :=
+  @not_impliesOver_of_witness Law024 Law044 Law060 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L060
+theorem not_imp_LD_044_061 : ¬ ImpliesOver Law024 Law044 Law061 :=
+  @not_impliesOver_of_witness Law024 Law044 Law061 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L061
+theorem imp_LD_044_062 : ImpliesOver Law024 Law044 Law062 := impliesOver_trans (hasse_LD_044_104) hasse_LD_104_062
+theorem not_imp_LD_044_063 : ¬ ImpliesOver Law024 Law044 Law063 :=
+  @not_impliesOver_of_witness Law024 Law044 Law063 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L044 w_LD_05_not_L063
+theorem not_imp_LD_044_064 : ¬ ImpliesOver Law024 Law044 Law064 :=
+  @not_impliesOver_of_witness Law024 Law044 Law064 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L064
+theorem not_imp_LD_044_065 : ¬ ImpliesOver Law024 Law044 Law065 :=
+  @not_impliesOver_of_witness Law024 Law044 Law065 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L065
+theorem not_imp_LD_044_066 : ¬ ImpliesOver Law024 Law044 Law066 :=
+  @not_impliesOver_of_witness Law024 Law044 Law066 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L066
+theorem not_imp_LD_044_067 : ¬ ImpliesOver Law024 Law044 Law067 :=
+  @not_impliesOver_of_witness Law024 Law044 Law067 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L067
+theorem not_imp_LD_044_068 : ¬ ImpliesOver Law024 Law044 Law068 :=
+  @not_impliesOver_of_witness Law024 Law044 Law068 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L068
+theorem not_imp_LD_044_069 : ¬ ImpliesOver Law024 Law044 Law069 :=
+  @not_impliesOver_of_witness Law024 Law044 Law069 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L069
+theorem not_imp_LD_044_070 : ¬ ImpliesOver Law024 Law044 Law070 :=
+  @not_impliesOver_of_witness Law024 Law044 Law070 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L070
+theorem not_imp_LD_044_071 : ¬ ImpliesOver Law024 Law044 Law071 :=
+  @not_impliesOver_of_witness Law024 Law044 Law071 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L071
+theorem not_imp_LD_044_072 : ¬ ImpliesOver Law024 Law044 Law072 :=
+  @not_impliesOver_of_witness Law024 Law044 Law072 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L072
+theorem not_imp_LD_044_073 : ¬ ImpliesOver Law024 Law044 Law073 :=
+  @not_impliesOver_of_witness Law024 Law044 Law073 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L073
+theorem not_imp_LD_044_074 : ¬ ImpliesOver Law024 Law044 Law074 :=
+  @not_impliesOver_of_witness Law024 Law044 Law074 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L074
+theorem not_imp_LD_044_075 : ¬ ImpliesOver Law024 Law044 Law075 :=
+  @not_impliesOver_of_witness Law024 Law044 Law075 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L075
+theorem not_imp_LD_044_076 : ¬ ImpliesOver Law024 Law044 Law076 :=
+  @not_impliesOver_of_witness Law024 Law044 Law076 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L076
+theorem not_imp_LD_044_077 : ¬ ImpliesOver Law024 Law044 Law077 :=
+  @not_impliesOver_of_witness Law024 Law044 Law077 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L077
+theorem not_imp_LD_044_078 : ¬ ImpliesOver Law024 Law044 Law078 :=
+  @not_impliesOver_of_witness Law024 Law044 Law078 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L078
+theorem not_imp_LD_044_079 : ¬ ImpliesOver Law024 Law044 Law079 :=
+  @not_impliesOver_of_witness Law024 Law044 Law079 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L079
+theorem not_imp_LD_044_080 : ¬ ImpliesOver Law024 Law044 Law080 :=
+  @not_impliesOver_of_witness Law024 Law044 Law080 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L080
+theorem not_imp_LD_044_081 : ¬ ImpliesOver Law024 Law044 Law081 :=
+  @not_impliesOver_of_witness Law024 Law044 Law081 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L081
+theorem not_imp_LD_044_082 : ¬ ImpliesOver Law024 Law044 Law082 :=
+  @not_impliesOver_of_witness Law024 Law044 Law082 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L082
+theorem not_imp_LD_044_083 : ¬ ImpliesOver Law024 Law044 Law083 :=
+  @not_impliesOver_of_witness Law024 Law044 Law083 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L083
+theorem not_imp_LD_044_084 : ¬ ImpliesOver Law024 Law044 Law084 :=
+  @not_impliesOver_of_witness Law024 Law044 Law084 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L084
+theorem not_imp_LD_044_085 : ¬ ImpliesOver Law024 Law044 Law085 :=
+  @not_impliesOver_of_witness Law024 Law044 Law085 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L085
+theorem not_imp_LD_044_086 : ¬ ImpliesOver Law024 Law044 Law086 :=
+  @not_impliesOver_of_witness Law024 Law044 Law086 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L086
+theorem not_imp_LD_044_087 : ¬ ImpliesOver Law024 Law044 Law087 :=
+  @not_impliesOver_of_witness Law024 Law044 Law087 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L087
+theorem not_imp_LD_044_088 : ¬ ImpliesOver Law024 Law044 Law088 :=
+  @not_impliesOver_of_witness Law024 Law044 Law088 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L088
+theorem imp_LD_044_089 : ImpliesOver Law024 Law044 Law089 := hasse_LD_044_089
+theorem not_imp_LD_044_090 : ¬ ImpliesOver Law024 Law044 Law090 :=
+  @not_impliesOver_of_witness Law024 Law044 Law090 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L044 w_LD_05_not_L090
+theorem not_imp_LD_044_091 : ¬ ImpliesOver Law024 Law044 Law091 :=
+  @not_impliesOver_of_witness Law024 Law044 Law091 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L091
+theorem not_imp_LD_044_092 : ¬ ImpliesOver Law024 Law044 Law092 :=
+  @not_impliesOver_of_witness Law024 Law044 Law092 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L092
+theorem not_imp_LD_044_093 : ¬ ImpliesOver Law024 Law044 Law093 :=
+  @not_impliesOver_of_witness Law024 Law044 Law093 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L093
+theorem not_imp_LD_044_094 : ¬ ImpliesOver Law024 Law044 Law094 :=
+  @not_impliesOver_of_witness Law024 Law044 Law094 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L094
+theorem not_imp_LD_044_095 : ¬ ImpliesOver Law024 Law044 Law095 :=
+  @not_impliesOver_of_witness Law024 Law044 Law095 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L095
+theorem not_imp_LD_044_096 : ¬ ImpliesOver Law024 Law044 Law096 :=
+  @not_impliesOver_of_witness Law024 Law044 Law096 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L096
+theorem not_imp_LD_044_097 : ¬ ImpliesOver Law024 Law044 Law097 :=
+  @not_impliesOver_of_witness Law024 Law044 Law097 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L097
+theorem not_imp_LD_044_098 : ¬ ImpliesOver Law024 Law044 Law098 :=
+  @not_impliesOver_of_witness Law024 Law044 Law098 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L098
+theorem not_imp_LD_044_099 : ¬ ImpliesOver Law024 Law044 Law099 :=
+  @not_impliesOver_of_witness Law024 Law044 Law099 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L099
+theorem not_imp_LD_044_100 : ¬ ImpliesOver Law024 Law044 Law100 :=
+  @not_impliesOver_of_witness Law024 Law044 Law100 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L100
+theorem not_imp_LD_044_101 : ¬ ImpliesOver Law024 Law044 Law101 :=
+  @not_impliesOver_of_witness Law024 Law044 Law101 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L101
+theorem not_imp_LD_044_102 : ¬ ImpliesOver Law024 Law044 Law102 :=
+  @not_impliesOver_of_witness Law024 Law044 Law102 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L102
+theorem imp_LD_044_103 : ImpliesOver Law024 Law044 Law103 := impliesOver_trans (impliesOver_trans (hasse_LD_044_108) hasse_LD_108_028) hasse_LD_028_103
+theorem imp_LD_044_104 : ImpliesOver Law024 Law044 Law104 := hasse_LD_044_104
+theorem not_imp_LD_044_105 : ¬ ImpliesOver Law024 Law044 Law105 :=
+  @not_impliesOver_of_witness Law024 Law044 Law105 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L105
+theorem not_imp_LD_044_106 : ¬ ImpliesOver Law024 Law044 Law106 :=
+  @not_impliesOver_of_witness Law024 Law044 Law106 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L044 w_LD_00_not_L106
+theorem not_imp_LD_044_107 : ¬ ImpliesOver Law024 Law044 Law107 :=
+  @not_impliesOver_of_witness Law024 Law044 Law107 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L044 w_LD_05_not_L107
+theorem imp_LD_044_108 : ImpliesOver Law024 Law044 Law108 := hasse_LD_044_108
+theorem not_imp_LD_044_109 : ¬ ImpliesOver Law024 Law044 Law109 :=
+  @not_impliesOver_of_witness Law024 Law044 Law109 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L109
+theorem not_imp_LD_044_110 : ¬ ImpliesOver Law024 Law044 Law110 :=
+  @not_impliesOver_of_witness Law024 Law044 Law110 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L044 w_LD_02_not_L110
+theorem not_imp_LD_044_111 : ¬ ImpliesOver Law024 Law044 Law111 :=
+  @not_impliesOver_of_witness Law024 Law044 Law111 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L044 w_LD_05_not_L111
+theorem not_imp_LD_045_000 : ¬ ImpliesOver Law024 Law045 Law000 :=
+  @not_impliesOver_of_witness Law024 Law045 Law000 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L000
+theorem not_imp_LD_045_001 : ¬ ImpliesOver Law024 Law045 Law001 :=
+  @not_impliesOver_of_witness Law024 Law045 Law001 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L001
+theorem not_imp_LD_045_002 : ¬ ImpliesOver Law024 Law045 Law002 :=
+  @not_impliesOver_of_witness Law024 Law045 Law002 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L045 w_LD_04_not_L002
+theorem not_imp_LD_045_003 : ¬ ImpliesOver Law024 Law045 Law003 :=
+  @not_impliesOver_of_witness Law024 Law045 Law003 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L003
+theorem not_imp_LD_045_004 : ¬ ImpliesOver Law024 Law045 Law004 :=
+  @not_impliesOver_of_witness Law024 Law045 Law004 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L004
+theorem imp_LD_045_005 : ImpliesOver Law024 Law045 Law005 := hasse_LD_045_005
+theorem not_imp_LD_045_006 : ¬ ImpliesOver Law024 Law045 Law006 :=
+  @not_impliesOver_of_witness Law024 Law045 Law006 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L045 w_LD_04_not_L006
+theorem not_imp_LD_045_007 : ¬ ImpliesOver Law024 Law045 Law007 :=
+  @not_impliesOver_of_witness Law024 Law045 Law007 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L007
+theorem not_imp_LD_045_008 : ¬ ImpliesOver Law024 Law045 Law008 :=
+  @not_impliesOver_of_witness Law024 Law045 Law008 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L045 w_LD_04_not_L008
+theorem not_imp_LD_045_009 : ¬ ImpliesOver Law024 Law045 Law009 :=
+  @not_impliesOver_of_witness Law024 Law045 Law009 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L045 w_LD_04_not_L009
+theorem not_imp_LD_045_010 : ¬ ImpliesOver Law024 Law045 Law010 :=
+  @not_impliesOver_of_witness Law024 Law045 Law010 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L045 w_LD_04_not_L010
+theorem not_imp_LD_045_011 : ¬ ImpliesOver Law024 Law045 Law011 :=
+  @not_impliesOver_of_witness Law024 Law045 Law011 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L045 w_LD_04_not_L011
+theorem not_imp_LD_045_012 : ¬ ImpliesOver Law024 Law045 Law012 :=
+  @not_impliesOver_of_witness Law024 Law045 Law012 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L045 w_LD_04_not_L012
+theorem imp_LD_045_013 : ImpliesOver Law024 Law045 Law013 := impliesOver_trans (impliesOver_trans (hasse_LD_045_074) hasse_LD_074_019) hasse_LD_019_013
+theorem imp_LD_045_014 : ImpliesOver Law024 Law045 Law014 := impliesOver_trans (hasse_LD_045_056) hasse_LD_056_014
+theorem imp_LD_045_015 : ImpliesOver Law024 Law045 Law015 := impliesOver_trans (impliesOver_trans (hasse_LD_045_056) hasse_LD_056_014) hasse_LD_014_015
+theorem not_imp_LD_045_016 : ¬ ImpliesOver Law024 Law045 Law016 :=
+  @not_impliesOver_of_witness Law024 Law045 Law016 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L045 w_LD_04_not_L016
+theorem not_imp_LD_045_017 : ¬ ImpliesOver Law024 Law045 Law017 :=
+  @not_impliesOver_of_witness Law024 Law045 Law017 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L017
+theorem imp_LD_045_018 : ImpliesOver Law024 Law045 Law018 := impliesOver_trans (hasse_LD_045_074) hasse_LD_074_018
+theorem imp_LD_045_019 : ImpliesOver Law024 Law045 Law019 := impliesOver_trans (hasse_LD_045_074) hasse_LD_074_019
+theorem imp_LD_045_020 : ImpliesOver Law024 Law045 Law020 := impliesOver_trans (hasse_LD_045_005) hasse_LD_005_020
+theorem not_imp_LD_045_021 : ¬ ImpliesOver Law024 Law045 Law021 :=
+  @not_impliesOver_of_witness Law024 Law045 Law021 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L021
+theorem imp_LD_045_022 : ImpliesOver Law024 Law045 Law022 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_045_043) hasse_LD_043_107) hasse_LD_107_030) hasse_LD_030_022
+theorem imp_LD_045_023 : ImpliesOver Law024 Law045 Law023 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_045_043) hasse_LD_043_107) hasse_LD_107_030) hasse_LD_030_023
+theorem imp_LD_045_024 : ImpliesOver Law024 Law045 Law024 := impliesOver_trans (impliesOver_trans (hasse_LD_045_074) hasse_LD_074_063) hasse_LD_063_024
+theorem imp_LD_045_025 : ImpliesOver Law024 Law045 Law025 := impliesOver_trans (hasse_LD_045_043) hasse_LD_043_025
+theorem imp_LD_045_026 : ImpliesOver Law024 Law045 Law026 := impliesOver_trans (impliesOver_trans (hasse_LD_045_005) hasse_LD_005_042) hasse_LD_042_026
+theorem not_imp_LD_045_027 : ¬ ImpliesOver Law024 Law045 Law027 :=
+  @not_impliesOver_of_witness Law024 Law045 Law027 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L027
+theorem imp_LD_045_028 : ImpliesOver Law024 Law045 Law028 := impliesOver_trans (impliesOver_trans (hasse_LD_045_005) hasse_LD_005_042) hasse_LD_042_028
+theorem not_imp_LD_045_029 : ¬ ImpliesOver Law024 Law045 Law029 :=
+  @not_impliesOver_of_witness Law024 Law045 Law029 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L029
+theorem imp_LD_045_030 : ImpliesOver Law024 Law045 Law030 := impliesOver_trans (impliesOver_trans (hasse_LD_045_043) hasse_LD_043_107) hasse_LD_107_030
+theorem not_imp_LD_045_031 : ¬ ImpliesOver Law024 Law045 Law031 :=
+  @not_impliesOver_of_witness Law024 Law045 Law031 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L031
+theorem imp_LD_045_032 : ImpliesOver Law024 Law045 Law032 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_045_005) hasse_LD_005_042) hasse_LD_042_026) hasse_LD_026_032
+theorem not_imp_LD_045_033 : ¬ ImpliesOver Law024 Law045 Law033 :=
+  @not_impliesOver_of_witness Law024 Law045 Law033 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L033
+theorem imp_LD_045_034 : ImpliesOver Law024 Law045 Law034 := impliesOver_trans (impliesOver_trans (hasse_LD_045_074) hasse_LD_074_019) hasse_LD_019_034
+theorem not_imp_LD_045_035 : ¬ ImpliesOver Law024 Law045 Law035 :=
+  @not_impliesOver_of_witness Law024 Law045 Law035 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L045 w_LD_04_not_L035
+theorem not_imp_LD_045_036 : ¬ ImpliesOver Law024 Law045 Law036 :=
+  @not_impliesOver_of_witness Law024 Law045 Law036 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L036
+theorem not_imp_LD_045_037 : ¬ ImpliesOver Law024 Law045 Law037 :=
+  @not_impliesOver_of_witness Law024 Law045 Law037 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L045 w_LD_04_not_L037
+theorem not_imp_LD_045_038 : ¬ ImpliesOver Law024 Law045 Law038 :=
+  @not_impliesOver_of_witness Law024 Law045 Law038 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L045 w_LD_04_not_L038
+theorem imp_LD_045_039 : ImpliesOver Law024 Law045 Law039 := impliesOver_trans (hasse_LD_045_043) hasse_LD_043_039
+theorem imp_LD_045_040 : ImpliesOver Law024 Law045 Law040 := impliesOver_trans (impliesOver_trans (hasse_LD_045_043) hasse_LD_043_039) hasse_LD_039_040
+theorem imp_LD_045_041 : ImpliesOver Law024 Law045 Law041 := impliesOver_trans (impliesOver_trans (hasse_LD_045_043) hasse_LD_043_044) hasse_LD_044_041
+theorem imp_LD_045_042 : ImpliesOver Law024 Law045 Law042 := impliesOver_trans (hasse_LD_045_005) hasse_LD_005_042
+theorem imp_LD_045_043 : ImpliesOver Law024 Law045 Law043 := hasse_LD_045_043
+theorem imp_LD_045_044 : ImpliesOver Law024 Law045 Law044 := impliesOver_trans (hasse_LD_045_043) hasse_LD_043_044
+theorem imp_LD_045_045 : ImpliesOver Law024 Law045 Law045 := impliesOver_refl
+theorem not_imp_LD_045_046 : ¬ ImpliesOver Law024 Law045 Law046 :=
+  @not_impliesOver_of_witness Law024 Law045 Law046 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L046
+theorem not_imp_LD_045_047 : ¬ ImpliesOver Law024 Law045 Law047 :=
+  @not_impliesOver_of_witness Law024 Law045 Law047 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L045 w_LD_04_not_L047
+theorem not_imp_LD_045_048 : ¬ ImpliesOver Law024 Law045 Law048 :=
+  @not_impliesOver_of_witness Law024 Law045 Law048 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L048
+theorem not_imp_LD_045_049 : ¬ ImpliesOver Law024 Law045 Law049 :=
+  @not_impliesOver_of_witness Law024 Law045 Law049 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L049
+theorem not_imp_LD_045_050 : ¬ ImpliesOver Law024 Law045 Law050 :=
+  @not_impliesOver_of_witness Law024 Law045 Law050 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L045 w_LD_04_not_L050
+theorem not_imp_LD_045_051 : ¬ ImpliesOver Law024 Law045 Law051 :=
+  @not_impliesOver_of_witness Law024 Law045 Law051 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L045 w_LD_04_not_L051
+theorem not_imp_LD_045_052 : ¬ ImpliesOver Law024 Law045 Law052 :=
+  @not_impliesOver_of_witness Law024 Law045 Law052 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L052
+theorem not_imp_LD_045_053 : ¬ ImpliesOver Law024 Law045 Law053 :=
+  @not_impliesOver_of_witness Law024 Law045 Law053 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L045 w_LD_04_not_L053
+theorem not_imp_LD_045_054 : ¬ ImpliesOver Law024 Law045 Law054 :=
+  @not_impliesOver_of_witness Law024 Law045 Law054 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L054
+theorem not_imp_LD_045_055 : ¬ ImpliesOver Law024 Law045 Law055 :=
+  @not_impliesOver_of_witness Law024 Law045 Law055 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L055
+theorem imp_LD_045_056 : ImpliesOver Law024 Law045 Law056 := hasse_LD_045_056
+theorem imp_LD_045_057 : ImpliesOver Law024 Law045 Law057 := impliesOver_trans (hasse_LD_045_043) hasse_LD_043_057
+theorem not_imp_LD_045_058 : ¬ ImpliesOver Law024 Law045 Law058 :=
+  @not_impliesOver_of_witness Law024 Law045 Law058 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L058
+theorem not_imp_LD_045_059 : ¬ ImpliesOver Law024 Law045 Law059 :=
+  @not_impliesOver_of_witness Law024 Law045 Law059 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L045 w_LD_04_not_L059
+theorem not_imp_LD_045_060 : ¬ ImpliesOver Law024 Law045 Law060 :=
+  @not_impliesOver_of_witness Law024 Law045 Law060 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L060
+theorem not_imp_LD_045_061 : ¬ ImpliesOver Law024 Law045 Law061 :=
+  @not_impliesOver_of_witness Law024 Law045 Law061 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L061
+theorem imp_LD_045_062 : ImpliesOver Law024 Law045 Law062 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_045_074) hasse_LD_074_063) hasse_LD_063_024) hasse_LD_024_062
+theorem imp_LD_045_063 : ImpliesOver Law024 Law045 Law063 := impliesOver_trans (hasse_LD_045_074) hasse_LD_074_063
+theorem imp_LD_045_064 : ImpliesOver Law024 Law045 Law064 := hasse_LD_045_064
+theorem not_imp_LD_045_065 : ¬ ImpliesOver Law024 Law045 Law065 :=
+  @not_impliesOver_of_witness Law024 Law045 Law065 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L065
+theorem not_imp_LD_045_066 : ¬ ImpliesOver Law024 Law045 Law066 :=
+  @not_impliesOver_of_witness Law024 Law045 Law066 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L066
+theorem not_imp_LD_045_067 : ¬ ImpliesOver Law024 Law045 Law067 :=
+  @not_impliesOver_of_witness Law024 Law045 Law067 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L067
+theorem not_imp_LD_045_068 : ¬ ImpliesOver Law024 Law045 Law068 :=
+  @not_impliesOver_of_witness Law024 Law045 Law068 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L068
+theorem not_imp_LD_045_069 : ¬ ImpliesOver Law024 Law045 Law069 :=
+  @not_impliesOver_of_witness Law024 Law045 Law069 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L069
+theorem not_imp_LD_045_070 : ¬ ImpliesOver Law024 Law045 Law070 :=
+  @not_impliesOver_of_witness Law024 Law045 Law070 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L070
+theorem not_imp_LD_045_071 : ¬ ImpliesOver Law024 Law045 Law071 :=
+  @not_impliesOver_of_witness Law024 Law045 Law071 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L071
+theorem not_imp_LD_045_072 : ¬ ImpliesOver Law024 Law045 Law072 :=
+  @not_impliesOver_of_witness Law024 Law045 Law072 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L072
+theorem imp_LD_045_073 : ImpliesOver Law024 Law045 Law073 := impliesOver_trans (hasse_LD_045_005) hasse_LD_005_073
+theorem imp_LD_045_074 : ImpliesOver Law024 Law045 Law074 := hasse_LD_045_074
+theorem not_imp_LD_045_075 : ¬ ImpliesOver Law024 Law045 Law075 :=
+  @not_impliesOver_of_witness Law024 Law045 Law075 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L075
+theorem not_imp_LD_045_076 : ¬ ImpliesOver Law024 Law045 Law076 :=
+  @not_impliesOver_of_witness Law024 Law045 Law076 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L076
+theorem imp_LD_045_077 : ImpliesOver Law024 Law045 Law077 := impliesOver_trans (hasse_LD_045_074) hasse_LD_074_077
+theorem not_imp_LD_045_078 : ¬ ImpliesOver Law024 Law045 Law078 :=
+  @not_impliesOver_of_witness Law024 Law045 Law078 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L078
+theorem not_imp_LD_045_079 : ¬ ImpliesOver Law024 Law045 Law079 :=
+  @not_impliesOver_of_witness Law024 Law045 Law079 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L045 w_LD_04_not_L079
+theorem not_imp_LD_045_080 : ¬ ImpliesOver Law024 Law045 Law080 :=
+  @not_impliesOver_of_witness Law024 Law045 Law080 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L080
+theorem not_imp_LD_045_081 : ¬ ImpliesOver Law024 Law045 Law081 :=
+  @not_impliesOver_of_witness Law024 Law045 Law081 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L081
+theorem not_imp_LD_045_082 : ¬ ImpliesOver Law024 Law045 Law082 :=
+  @not_impliesOver_of_witness Law024 Law045 Law082 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L082
+theorem not_imp_LD_045_083 : ¬ ImpliesOver Law024 Law045 Law083 :=
+  @not_impliesOver_of_witness Law024 Law045 Law083 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L083
+theorem not_imp_LD_045_084 : ¬ ImpliesOver Law024 Law045 Law084 :=
+  @not_impliesOver_of_witness Law024 Law045 Law084 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L084
+theorem not_imp_LD_045_085 : ¬ ImpliesOver Law024 Law045 Law085 :=
+  @not_impliesOver_of_witness Law024 Law045 Law085 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L085
+theorem imp_LD_045_086 : ImpliesOver Law024 Law045 Law086 := impliesOver_trans (impliesOver_trans (hasse_LD_045_005) hasse_LD_005_042) hasse_LD_042_086
+theorem not_imp_LD_045_087 : ¬ ImpliesOver Law024 Law045 Law087 :=
+  @not_impliesOver_of_witness Law024 Law045 Law087 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L087
+theorem not_imp_LD_045_088 : ¬ ImpliesOver Law024 Law045 Law088 :=
+  @not_impliesOver_of_witness Law024 Law045 Law088 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L088
+theorem imp_LD_045_089 : ImpliesOver Law024 Law045 Law089 := impliesOver_trans (impliesOver_trans (hasse_LD_045_043) hasse_LD_043_044) hasse_LD_044_089
+theorem imp_LD_045_090 : ImpliesOver Law024 Law045 Law090 := impliesOver_trans (hasse_LD_045_043) hasse_LD_043_090
+theorem not_imp_LD_045_091 : ¬ ImpliesOver Law024 Law045 Law091 :=
+  @not_impliesOver_of_witness Law024 Law045 Law091 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L091
+theorem not_imp_LD_045_092 : ¬ ImpliesOver Law024 Law045 Law092 :=
+  @not_impliesOver_of_witness Law024 Law045 Law092 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L092
+theorem not_imp_LD_045_093 : ¬ ImpliesOver Law024 Law045 Law093 :=
+  @not_impliesOver_of_witness Law024 Law045 Law093 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L093
+theorem not_imp_LD_045_094 : ¬ ImpliesOver Law024 Law045 Law094 :=
+  @not_impliesOver_of_witness Law024 Law045 Law094 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L094
+theorem not_imp_LD_045_095 : ¬ ImpliesOver Law024 Law045 Law095 :=
+  @not_impliesOver_of_witness Law024 Law045 Law095 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L045 w_LD_04_not_L095
+theorem not_imp_LD_045_096 : ¬ ImpliesOver Law024 Law045 Law096 :=
+  @not_impliesOver_of_witness Law024 Law045 Law096 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L045 w_LD_04_not_L096
+theorem not_imp_LD_045_097 : ¬ ImpliesOver Law024 Law045 Law097 :=
+  @not_impliesOver_of_witness Law024 Law045 Law097 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L097
+theorem not_imp_LD_045_098 : ¬ ImpliesOver Law024 Law045 Law098 :=
+  @not_impliesOver_of_witness Law024 Law045 Law098 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L098
+theorem not_imp_LD_045_099 : ¬ ImpliesOver Law024 Law045 Law099 :=
+  @not_impliesOver_of_witness Law024 Law045 Law099 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L099
+theorem not_imp_LD_045_100 : ¬ ImpliesOver Law024 Law045 Law100 :=
+  @not_impliesOver_of_witness Law024 Law045 Law100 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L100
+theorem not_imp_LD_045_101 : ¬ ImpliesOver Law024 Law045 Law101 :=
+  @not_impliesOver_of_witness Law024 Law045 Law101 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L101
+theorem not_imp_LD_045_102 : ¬ ImpliesOver Law024 Law045 Law102 :=
+  @not_impliesOver_of_witness Law024 Law045 Law102 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L102
+theorem imp_LD_045_103 : ImpliesOver Law024 Law045 Law103 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_045_005) hasse_LD_005_042) hasse_LD_042_028) hasse_LD_028_103
+theorem imp_LD_045_104 : ImpliesOver Law024 Law045 Law104 := impliesOver_trans (impliesOver_trans (hasse_LD_045_043) hasse_LD_043_044) hasse_LD_044_104
+theorem imp_LD_045_105 : ImpliesOver Law024 Law045 Law105 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_045_005) hasse_LD_005_042) hasse_LD_042_106) hasse_LD_106_105
+theorem imp_LD_045_106 : ImpliesOver Law024 Law045 Law106 := impliesOver_trans (impliesOver_trans (hasse_LD_045_005) hasse_LD_005_042) hasse_LD_042_106
+theorem imp_LD_045_107 : ImpliesOver Law024 Law045 Law107 := impliesOver_trans (hasse_LD_045_043) hasse_LD_043_107
+theorem imp_LD_045_108 : ImpliesOver Law024 Law045 Law108 := impliesOver_trans (impliesOver_trans (hasse_LD_045_043) hasse_LD_043_044) hasse_LD_044_108
+theorem not_imp_LD_045_109 : ¬ ImpliesOver Law024 Law045 Law109 :=
+  @not_impliesOver_of_witness Law024 Law045 Law109 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L109
+theorem not_imp_LD_045_110 : ¬ ImpliesOver Law024 Law045 Law110 :=
+  @not_impliesOver_of_witness Law024 Law045 Law110 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L045 w_LD_02_not_L110
+theorem imp_LD_045_111 : ImpliesOver Law024 Law045 Law111 := impliesOver_trans (impliesOver_trans (hasse_LD_045_043) hasse_LD_043_039) hasse_LD_039_111
+theorem imp_LD_046_000 : ImpliesOver Law024 Law046 Law000 := impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000
+theorem imp_LD_046_001 : ImpliesOver Law024 Law046 Law001 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001
+theorem imp_LD_046_002 : ImpliesOver Law024 Law046 Law002 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002
+theorem imp_LD_046_003 : ImpliesOver Law024 Law046 Law003 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003
+theorem imp_LD_046_004 : ImpliesOver Law024 Law046 Law004 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_004
+theorem imp_LD_046_005 : ImpliesOver Law024 Law046 Law005 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_045) hasse_LD_045_005
+theorem imp_LD_046_006 : ImpliesOver Law024 Law046 Law006 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_048) hasse_LD_048_006
+theorem imp_LD_046_007 : ImpliesOver Law024 Law046 Law007 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_007
+theorem imp_LD_046_008 : ImpliesOver Law024 Law046 Law008 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_051) hasse_LD_051_008
+theorem imp_LD_046_009 : ImpliesOver Law024 Law046 Law009 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_048) hasse_LD_048_006) hasse_LD_006_009
+theorem imp_LD_046_010 : ImpliesOver Law024 Law046 Law010 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_048) hasse_LD_048_006) hasse_LD_006_009) hasse_LD_009_010
+theorem imp_LD_046_011 : ImpliesOver Law024 Law046 Law011 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_048) hasse_LD_048_006) hasse_LD_006_011
+theorem imp_LD_046_012 : ImpliesOver Law024 Law046 Law012 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_037) hasse_LD_037_012
+theorem imp_LD_046_013 : ImpliesOver Law024 Law046 Law013 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_048) hasse_LD_048_087) hasse_LD_087_013
+theorem imp_LD_046_014 : ImpliesOver Law024 Law046 Law014 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_058) hasse_LD_058_014
+theorem imp_LD_046_015 : ImpliesOver Law024 Law046 Law015 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_058) hasse_LD_058_014) hasse_LD_014_015
+theorem imp_LD_046_016 : ImpliesOver Law024 Law046 Law016 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_016
+theorem imp_LD_046_017 : ImpliesOver Law024 Law046 Law017 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_017
+theorem imp_LD_046_018 : ImpliesOver Law024 Law046 Law018 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_037) hasse_LD_037_018
+theorem imp_LD_046_019 : ImpliesOver Law024 Law046 Law019 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_048) hasse_LD_048_006) hasse_LD_006_019
+theorem imp_LD_046_020 : ImpliesOver Law024 Law046 Law020 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_045) hasse_LD_045_005) hasse_LD_005_020
+theorem imp_LD_046_021 : ImpliesOver Law024 Law046 Law021 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_004) hasse_LD_004_021
+theorem imp_LD_046_022 : ImpliesOver Law024 Law046 Law022 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_004) hasse_LD_004_043) hasse_LD_043_107) hasse_LD_107_030) hasse_LD_030_022
+theorem imp_LD_046_023 : ImpliesOver Law024 Law046 Law023 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_004) hasse_LD_004_043) hasse_LD_043_107) hasse_LD_107_030) hasse_LD_030_023
+theorem imp_LD_046_024 : ImpliesOver Law024 Law046 Law024 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_048) hasse_LD_048_103) hasse_LD_103_024
+theorem imp_LD_046_025 : ImpliesOver Law024 Law046 Law025 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_048) hasse_LD_048_025
+theorem imp_LD_046_026 : ImpliesOver Law024 Law046 Law026 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_026
+theorem imp_LD_046_027 : ImpliesOver Law024 Law046 Law027 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_004) hasse_LD_004_033) hasse_LD_033_027
+theorem imp_LD_046_028 : ImpliesOver Law024 Law046 Law028 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_068) hasse_LD_068_028
+theorem imp_LD_046_029 : ImpliesOver Law024 Law046 Law029 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_029
+theorem imp_LD_046_030 : ImpliesOver Law024 Law046 Law030 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_004) hasse_LD_004_043) hasse_LD_043_107) hasse_LD_107_030
+theorem imp_LD_046_031 : ImpliesOver Law024 Law046 Law031 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_083) hasse_LD_083_031
+theorem imp_LD_046_032 : ImpliesOver Law024 Law046 Law032 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_026) hasse_LD_026_032
+theorem imp_LD_046_033 : ImpliesOver Law024 Law046 Law033 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_004) hasse_LD_004_033
+theorem imp_LD_046_034 : ImpliesOver Law024 Law046 Law034 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_048) hasse_LD_048_025) hasse_LD_025_034
+theorem imp_LD_046_035 : ImpliesOver Law024 Law046 Law035 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_079) hasse_LD_079_035
+theorem imp_LD_046_036 : ImpliesOver Law024 Law046 Law036 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_036
+theorem imp_LD_046_037 : ImpliesOver Law024 Law046 Law037 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_037
+theorem imp_LD_046_038 : ImpliesOver Law024 Law046 Law038 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_079) hasse_LD_079_035) hasse_LD_035_038
+theorem imp_LD_046_039 : ImpliesOver Law024 Law046 Law039 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_051) hasse_LD_051_039
+theorem imp_LD_046_040 : ImpliesOver Law024 Law046 Law040 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_047) hasse_LD_047_050) hasse_LD_050_040
+theorem imp_LD_046_041 : ImpliesOver Law024 Law046 Law041 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_047) hasse_LD_047_050) hasse_LD_050_041
+theorem imp_LD_046_042 : ImpliesOver Law024 Law046 Law042 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_045) hasse_LD_045_005) hasse_LD_005_042
+theorem imp_LD_046_043 : ImpliesOver Law024 Law046 Law043 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_004) hasse_LD_004_043
+theorem imp_LD_046_044 : ImpliesOver Law024 Law046 Law044 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_047) hasse_LD_047_044
+theorem imp_LD_046_045 : ImpliesOver Law024 Law046 Law045 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_045
+theorem imp_LD_046_046 : ImpliesOver Law024 Law046 Law046 := impliesOver_refl
+theorem imp_LD_046_047 : ImpliesOver Law024 Law046 Law047 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_047
+theorem imp_LD_046_048 : ImpliesOver Law024 Law046 Law048 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_048
+theorem imp_LD_046_049 : ImpliesOver Law024 Law046 Law049 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_048) hasse_LD_048_049
+theorem imp_LD_046_050 : ImpliesOver Law024 Law046 Law050 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_047) hasse_LD_047_050
+theorem imp_LD_046_051 : ImpliesOver Law024 Law046 Law051 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_051
+theorem imp_LD_046_052 : ImpliesOver Law024 Law046 Law052 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_052
+theorem imp_LD_046_053 : ImpliesOver Law024 Law046 Law053 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_053
+theorem imp_LD_046_054 : ImpliesOver Law024 Law046 Law054 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_054
+theorem imp_LD_046_055 : ImpliesOver Law024 Law046 Law055 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_083) hasse_LD_083_055
+theorem imp_LD_046_056 : ImpliesOver Law024 Law046 Law056 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_045) hasse_LD_045_056
+theorem imp_LD_046_057 : ImpliesOver Law024 Law046 Law057 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_004) hasse_LD_004_043) hasse_LD_043_057
+theorem imp_LD_046_058 : ImpliesOver Law024 Law046 Law058 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_058
+theorem imp_LD_046_059 : ImpliesOver Law024 Law046 Law059 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_047) hasse_LD_047_050) hasse_LD_050_059
+theorem imp_LD_046_060 : ImpliesOver Law024 Law046 Law060 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_060
+theorem imp_LD_046_061 : ImpliesOver Law024 Law046 Law061 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_007) hasse_LD_007_061
+theorem imp_LD_046_062 : ImpliesOver Law024 Law046 Law062 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_054) hasse_LD_054_062
+theorem imp_LD_046_063 : ImpliesOver Law024 Law046 Law063 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_048) hasse_LD_048_006) hasse_LD_006_063
+theorem imp_LD_046_064 : ImpliesOver Law024 Law046 Law064 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_045) hasse_LD_045_064
+theorem imp_LD_046_065 : ImpliesOver Law024 Law046 Law065 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_065
+theorem imp_LD_046_066 : ImpliesOver Law024 Law046 Law066 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_004) hasse_LD_004_066
+theorem imp_LD_046_067 : ImpliesOver Law024 Law046 Law067 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_065) hasse_LD_065_067
+theorem imp_LD_046_068 : ImpliesOver Law024 Law046 Law068 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_068
+theorem imp_LD_046_069 : ImpliesOver Law024 Law046 Law069 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_069
+theorem imp_LD_046_070 : ImpliesOver Law024 Law046 Law070 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_083) hasse_LD_083_031) hasse_LD_031_070
+theorem imp_LD_046_071 : ImpliesOver Law024 Law046 Law071 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_083) hasse_LD_083_031) hasse_LD_031_070) hasse_LD_070_071
+theorem imp_LD_046_072 : ImpliesOver Law024 Law046 Law072 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_004) hasse_LD_004_072
+theorem imp_LD_046_073 : ImpliesOver Law024 Law046 Law073 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_045) hasse_LD_045_005) hasse_LD_005_073
+theorem imp_LD_046_074 : ImpliesOver Law024 Law046 Law074 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_045) hasse_LD_045_074
+theorem imp_LD_046_075 : ImpliesOver Law024 Law046 Law075 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_052) hasse_LD_052_075
+theorem imp_LD_046_076 : ImpliesOver Law024 Law046 Law076 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_052) hasse_LD_052_075) hasse_LD_075_076
+theorem imp_LD_046_077 : ImpliesOver Law024 Law046 Law077 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_045) hasse_LD_045_074) hasse_LD_074_077
+theorem imp_LD_046_078 : ImpliesOver Law024 Law046 Law078 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_078
+theorem imp_LD_046_079 : ImpliesOver Law024 Law046 Law079 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_079
+theorem imp_LD_046_080 : ImpliesOver Law024 Law046 Law080 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_017) hasse_LD_017_080
+theorem imp_LD_046_081 : ImpliesOver Law024 Law046 Law081 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_081
+theorem imp_LD_046_082 : ImpliesOver Law024 Law046 Law082 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_082
+theorem imp_LD_046_083 : ImpliesOver Law024 Law046 Law083 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_083
+theorem imp_LD_046_084 : ImpliesOver Law024 Law046 Law084 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_083) hasse_LD_083_084
+theorem imp_LD_046_085 : ImpliesOver Law024 Law046 Law085 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_052) hasse_LD_052_085
+theorem imp_LD_046_086 : ImpliesOver Law024 Law046 Law086 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_053) hasse_LD_053_086
+theorem imp_LD_046_087 : ImpliesOver Law024 Law046 Law087 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_048) hasse_LD_048_087
+theorem imp_LD_046_088 : ImpliesOver Law024 Law046 Law088 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_048) hasse_LD_048_087) hasse_LD_087_088
+theorem imp_LD_046_089 : ImpliesOver Law024 Law046 Law089 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_047) hasse_LD_047_050) hasse_LD_050_089
+theorem imp_LD_046_090 : ImpliesOver Law024 Law046 Law090 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_051) hasse_LD_051_090
+theorem imp_LD_046_091 : ImpliesOver Law024 Law046 Law091 := hasse_LD_046_091
+theorem imp_LD_046_092 : ImpliesOver Law024 Law046 Law092 := impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092
+theorem imp_LD_046_093 : ImpliesOver Law024 Law046 Law093 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_017) hasse_LD_017_080) hasse_LD_080_093
+theorem imp_LD_046_094 : ImpliesOver Law024 Law046 Law094 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_017) hasse_LD_017_080) hasse_LD_080_093) hasse_LD_093_094
+theorem imp_LD_046_095 : ImpliesOver Law024 Law046 Law095 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_079) hasse_LD_079_095
+theorem imp_LD_046_096 : ImpliesOver Law024 Law046 Law096 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_096
+theorem imp_LD_046_097 : ImpliesOver Law024 Law046 Law097 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_052) hasse_LD_052_097
+theorem imp_LD_046_098 : ImpliesOver Law024 Law046 Law098 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_004) hasse_LD_004_066) hasse_LD_066_098
+theorem imp_LD_046_099 : ImpliesOver Law024 Law046 Law099 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_065) hasse_LD_065_067) hasse_LD_067_099
+theorem imp_LD_046_100 : ImpliesOver Law024 Law046 Law100 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_065) hasse_LD_065_067) hasse_LD_067_099) hasse_LD_099_100
+theorem imp_LD_046_101 : ImpliesOver Law024 Law046 Law101 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_065) hasse_LD_065_067) hasse_LD_067_099) hasse_LD_099_100) hasse_LD_100_101
+theorem imp_LD_046_102 : ImpliesOver Law024 Law046 Law102 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_003) hasse_LD_003_065) hasse_LD_065_067) hasse_LD_067_099) hasse_LD_099_100) hasse_LD_100_101) hasse_LD_101_102
+theorem imp_LD_046_103 : ImpliesOver Law024 Law046 Law103 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_048) hasse_LD_048_103
+theorem imp_LD_046_104 : ImpliesOver Law024 Law046 Law104 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_004) hasse_LD_004_033) hasse_LD_033_104
+theorem imp_LD_046_105 : ImpliesOver Law024 Law046 Law105 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_026) hasse_LD_026_105
+theorem imp_LD_046_106 : ImpliesOver Law024 Law046 Law106 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_002) hasse_LD_002_045) hasse_LD_045_005) hasse_LD_005_042) hasse_LD_042_106
+theorem imp_LD_046_107 : ImpliesOver Law024 Law046 Law107 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_004) hasse_LD_004_043) hasse_LD_043_107
+theorem imp_LD_046_108 : ImpliesOver Law024 Law046 Law108 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_047) hasse_LD_047_044) hasse_LD_044_108
+theorem imp_LD_046_109 : ImpliesOver Law024 Law046 Law109 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_109
+theorem imp_LD_046_110 : ImpliesOver Law024 Law046 Law110 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_052) hasse_LD_052_075) hasse_LD_075_076) hasse_LD_076_110
+theorem imp_LD_046_111 : ImpliesOver Law024 Law046 Law111 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_046_091) hasse_LD_091_092) hasse_LD_092_000) hasse_LD_000_001) hasse_LD_001_051) hasse_LD_051_039) hasse_LD_039_111
+theorem not_imp_LD_047_000 : ¬ ImpliesOver Law024 Law047 Law000 :=
+  @not_impliesOver_of_witness Law024 Law047 Law000 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L000
+theorem not_imp_LD_047_001 : ¬ ImpliesOver Law024 Law047 Law001 :=
+  @not_impliesOver_of_witness Law024 Law047 Law001 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L001
+theorem not_imp_LD_047_002 : ¬ ImpliesOver Law024 Law047 Law002 :=
+  @not_impliesOver_of_witness Law024 Law047 Law002 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L002
+theorem not_imp_LD_047_003 : ¬ ImpliesOver Law024 Law047 Law003 :=
+  @not_impliesOver_of_witness Law024 Law047 Law003 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L003
+theorem not_imp_LD_047_004 : ¬ ImpliesOver Law024 Law047 Law004 :=
+  @not_impliesOver_of_witness Law024 Law047 Law004 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L004
+theorem not_imp_LD_047_005 : ¬ ImpliesOver Law024 Law047 Law005 :=
+  @not_impliesOver_of_witness Law024 Law047 Law005 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L005
+theorem not_imp_LD_047_006 : ¬ ImpliesOver Law024 Law047 Law006 :=
+  @not_impliesOver_of_witness Law024 Law047 Law006 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L006
+theorem not_imp_LD_047_007 : ¬ ImpliesOver Law024 Law047 Law007 :=
+  @not_impliesOver_of_witness Law024 Law047 Law007 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L007
+theorem not_imp_LD_047_008 : ¬ ImpliesOver Law024 Law047 Law008 :=
+  @not_impliesOver_of_witness Law024 Law047 Law008 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L008
+theorem imp_LD_047_009 : ImpliesOver Law024 Law047 Law009 := impliesOver_trans (impliesOver_trans (hasse_LD_047_050) hasse_LD_050_059) hasse_LD_059_009
+theorem imp_LD_047_010 : ImpliesOver Law024 Law047 Law010 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_047_050) hasse_LD_050_059) hasse_LD_059_009) hasse_LD_009_010
+theorem not_imp_LD_047_011 : ¬ ImpliesOver Law024 Law047 Law011 :=
+  @not_impliesOver_of_witness Law024 Law047 Law011 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L011
+theorem not_imp_LD_047_012 : ¬ ImpliesOver Law024 Law047 Law012 :=
+  @not_impliesOver_of_witness Law024 Law047 Law012 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L012
+theorem imp_LD_047_013 : ImpliesOver Law024 Law047 Law013 := impliesOver_trans (impliesOver_trans (hasse_LD_047_050) hasse_LD_050_041) hasse_LD_041_013
+theorem not_imp_LD_047_014 : ¬ ImpliesOver Law024 Law047 Law014 :=
+  @not_impliesOver_of_witness Law024 Law047 Law014 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L014
+theorem not_imp_LD_047_015 : ¬ ImpliesOver Law024 Law047 Law015 :=
+  @not_impliesOver_of_witness Law024 Law047 Law015 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L015
+theorem not_imp_LD_047_016 : ¬ ImpliesOver Law024 Law047 Law016 :=
+  @not_impliesOver_of_witness Law024 Law047 Law016 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L016
+theorem not_imp_LD_047_017 : ¬ ImpliesOver Law024 Law047 Law017 :=
+  @not_impliesOver_of_witness Law024 Law047 Law017 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L017
+theorem imp_LD_047_018 : ImpliesOver Law024 Law047 Law018 := impliesOver_trans (hasse_LD_047_050) hasse_LD_050_018
+theorem not_imp_LD_047_019 : ¬ ImpliesOver Law024 Law047 Law019 :=
+  @not_impliesOver_of_witness Law024 Law047 Law019 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L019
+theorem not_imp_LD_047_020 : ¬ ImpliesOver Law024 Law047 Law020 :=
+  @not_impliesOver_of_witness Law024 Law047 Law020 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L020
+theorem not_imp_LD_047_021 : ¬ ImpliesOver Law024 Law047 Law021 :=
+  @not_impliesOver_of_witness Law024 Law047 Law021 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L021
+theorem not_imp_LD_047_022 : ¬ ImpliesOver Law024 Law047 Law022 :=
+  @not_impliesOver_of_witness Law024 Law047 Law022 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L022
+theorem not_imp_LD_047_023 : ¬ ImpliesOver Law024 Law047 Law023 :=
+  @not_impliesOver_of_witness Law024 Law047 Law023 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L023
+theorem imp_LD_047_024 : ImpliesOver Law024 Law047 Law024 := impliesOver_trans (impliesOver_trans (hasse_LD_047_050) hasse_LD_050_040) hasse_LD_040_024
+theorem not_imp_LD_047_025 : ¬ ImpliesOver Law024 Law047 Law025 :=
+  @not_impliesOver_of_witness Law024 Law047 Law025 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L025
+theorem not_imp_LD_047_026 : ¬ ImpliesOver Law024 Law047 Law026 :=
+  @not_impliesOver_of_witness Law024 Law047 Law026 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L026
+theorem not_imp_LD_047_027 : ¬ ImpliesOver Law024 Law047 Law027 :=
+  @not_impliesOver_of_witness Law024 Law047 Law027 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L027
+theorem imp_LD_047_028 : ImpliesOver Law024 Law047 Law028 := impliesOver_trans (impliesOver_trans (hasse_LD_047_044) hasse_LD_044_108) hasse_LD_108_028
+theorem not_imp_LD_047_029 : ¬ ImpliesOver Law024 Law047 Law029 :=
+  @not_impliesOver_of_witness Law024 Law047 Law029 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L029
+theorem not_imp_LD_047_030 : ¬ ImpliesOver Law024 Law047 Law030 :=
+  @not_impliesOver_of_witness Law024 Law047 Law030 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L030
+theorem not_imp_LD_047_031 : ¬ ImpliesOver Law024 Law047 Law031 :=
+  @not_impliesOver_of_witness Law024 Law047 Law031 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L031
+theorem not_imp_LD_047_032 : ¬ ImpliesOver Law024 Law047 Law032 :=
+  @not_impliesOver_of_witness Law024 Law047 Law032 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L032
+theorem not_imp_LD_047_033 : ¬ ImpliesOver Law024 Law047 Law033 :=
+  @not_impliesOver_of_witness Law024 Law047 Law033 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L033
+theorem not_imp_LD_047_034 : ¬ ImpliesOver Law024 Law047 Law034 :=
+  @not_impliesOver_of_witness Law024 Law047 Law034 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L034
+theorem not_imp_LD_047_035 : ¬ ImpliesOver Law024 Law047 Law035 :=
+  @not_impliesOver_of_witness Law024 Law047 Law035 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L035
+theorem not_imp_LD_047_036 : ¬ ImpliesOver Law024 Law047 Law036 :=
+  @not_impliesOver_of_witness Law024 Law047 Law036 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L036
+theorem not_imp_LD_047_037 : ¬ ImpliesOver Law024 Law047 Law037 :=
+  @not_impliesOver_of_witness Law024 Law047 Law037 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L037
+theorem not_imp_LD_047_038 : ¬ ImpliesOver Law024 Law047 Law038 :=
+  @not_impliesOver_of_witness Law024 Law047 Law038 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L038
+theorem not_imp_LD_047_039 : ¬ ImpliesOver Law024 Law047 Law039 :=
+  @not_impliesOver_of_witness Law024 Law047 Law039 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L039
+theorem imp_LD_047_040 : ImpliesOver Law024 Law047 Law040 := impliesOver_trans (hasse_LD_047_050) hasse_LD_050_040
+theorem imp_LD_047_041 : ImpliesOver Law024 Law047 Law041 := impliesOver_trans (hasse_LD_047_050) hasse_LD_050_041
+theorem not_imp_LD_047_042 : ¬ ImpliesOver Law024 Law047 Law042 :=
+  @not_impliesOver_of_witness Law024 Law047 Law042 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L042
+theorem not_imp_LD_047_043 : ¬ ImpliesOver Law024 Law047 Law043 :=
+  @not_impliesOver_of_witness Law024 Law047 Law043 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L043
+theorem imp_LD_047_044 : ImpliesOver Law024 Law047 Law044 := hasse_LD_047_044
+theorem not_imp_LD_047_045 : ¬ ImpliesOver Law024 Law047 Law045 :=
+  @not_impliesOver_of_witness Law024 Law047 Law045 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L045
+theorem not_imp_LD_047_046 : ¬ ImpliesOver Law024 Law047 Law046 :=
+  @not_impliesOver_of_witness Law024 Law047 Law046 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L046
+theorem imp_LD_047_047 : ImpliesOver Law024 Law047 Law047 := impliesOver_refl
+theorem not_imp_LD_047_048 : ¬ ImpliesOver Law024 Law047 Law048 :=
+  @not_impliesOver_of_witness Law024 Law047 Law048 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L048
+theorem not_imp_LD_047_049 : ¬ ImpliesOver Law024 Law047 Law049 :=
+  @not_impliesOver_of_witness Law024 Law047 Law049 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L049
+theorem imp_LD_047_050 : ImpliesOver Law024 Law047 Law050 := hasse_LD_047_050
+theorem not_imp_LD_047_051 : ¬ ImpliesOver Law024 Law047 Law051 :=
+  @not_impliesOver_of_witness Law024 Law047 Law051 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L051
+theorem not_imp_LD_047_052 : ¬ ImpliesOver Law024 Law047 Law052 :=
+  @not_impliesOver_of_witness Law024 Law047 Law052 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L052
+theorem not_imp_LD_047_053 : ¬ ImpliesOver Law024 Law047 Law053 :=
+  @not_impliesOver_of_witness Law024 Law047 Law053 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L053
+theorem not_imp_LD_047_054 : ¬ ImpliesOver Law024 Law047 Law054 :=
+  @not_impliesOver_of_witness Law024 Law047 Law054 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L054
+theorem not_imp_LD_047_055 : ¬ ImpliesOver Law024 Law047 Law055 :=
+  @not_impliesOver_of_witness Law024 Law047 Law055 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L055
+theorem not_imp_LD_047_056 : ¬ ImpliesOver Law024 Law047 Law056 :=
+  @not_impliesOver_of_witness Law024 Law047 Law056 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L056
+theorem not_imp_LD_047_057 : ¬ ImpliesOver Law024 Law047 Law057 :=
+  @not_impliesOver_of_witness Law024 Law047 Law057 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L057
+theorem not_imp_LD_047_058 : ¬ ImpliesOver Law024 Law047 Law058 :=
+  @not_impliesOver_of_witness Law024 Law047 Law058 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L058
+theorem imp_LD_047_059 : ImpliesOver Law024 Law047 Law059 := impliesOver_trans (hasse_LD_047_050) hasse_LD_050_059
+theorem not_imp_LD_047_060 : ¬ ImpliesOver Law024 Law047 Law060 :=
+  @not_impliesOver_of_witness Law024 Law047 Law060 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L060
+theorem not_imp_LD_047_061 : ¬ ImpliesOver Law024 Law047 Law061 :=
+  @not_impliesOver_of_witness Law024 Law047 Law061 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L061
+theorem imp_LD_047_062 : ImpliesOver Law024 Law047 Law062 := impliesOver_trans (impliesOver_trans (hasse_LD_047_044) hasse_LD_044_104) hasse_LD_104_062
+theorem not_imp_LD_047_063 : ¬ ImpliesOver Law024 Law047 Law063 :=
+  @not_impliesOver_of_witness Law024 Law047 Law063 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L063
+theorem not_imp_LD_047_064 : ¬ ImpliesOver Law024 Law047 Law064 :=
+  @not_impliesOver_of_witness Law024 Law047 Law064 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L064
+theorem not_imp_LD_047_065 : ¬ ImpliesOver Law024 Law047 Law065 :=
+  @not_impliesOver_of_witness Law024 Law047 Law065 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L065
+theorem not_imp_LD_047_066 : ¬ ImpliesOver Law024 Law047 Law066 :=
+  @not_impliesOver_of_witness Law024 Law047 Law066 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L066
+theorem not_imp_LD_047_067 : ¬ ImpliesOver Law024 Law047 Law067 :=
+  @not_impliesOver_of_witness Law024 Law047 Law067 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L067
+theorem not_imp_LD_047_068 : ¬ ImpliesOver Law024 Law047 Law068 :=
+  @not_impliesOver_of_witness Law024 Law047 Law068 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L068
+theorem not_imp_LD_047_069 : ¬ ImpliesOver Law024 Law047 Law069 :=
+  @not_impliesOver_of_witness Law024 Law047 Law069 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L069
+theorem not_imp_LD_047_070 : ¬ ImpliesOver Law024 Law047 Law070 :=
+  @not_impliesOver_of_witness Law024 Law047 Law070 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L070
+theorem not_imp_LD_047_071 : ¬ ImpliesOver Law024 Law047 Law071 :=
+  @not_impliesOver_of_witness Law024 Law047 Law071 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L071
+theorem not_imp_LD_047_072 : ¬ ImpliesOver Law024 Law047 Law072 :=
+  @not_impliesOver_of_witness Law024 Law047 Law072 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L072
+theorem not_imp_LD_047_073 : ¬ ImpliesOver Law024 Law047 Law073 :=
+  @not_impliesOver_of_witness Law024 Law047 Law073 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L073
+theorem not_imp_LD_047_074 : ¬ ImpliesOver Law024 Law047 Law074 :=
+  @not_impliesOver_of_witness Law024 Law047 Law074 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L074
+theorem not_imp_LD_047_075 : ¬ ImpliesOver Law024 Law047 Law075 :=
+  @not_impliesOver_of_witness Law024 Law047 Law075 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L075
+theorem not_imp_LD_047_076 : ¬ ImpliesOver Law024 Law047 Law076 :=
+  @not_impliesOver_of_witness Law024 Law047 Law076 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L076
+theorem not_imp_LD_047_077 : ¬ ImpliesOver Law024 Law047 Law077 :=
+  @not_impliesOver_of_witness Law024 Law047 Law077 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L077
+theorem not_imp_LD_047_078 : ¬ ImpliesOver Law024 Law047 Law078 :=
+  @not_impliesOver_of_witness Law024 Law047 Law078 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L078
+theorem not_imp_LD_047_079 : ¬ ImpliesOver Law024 Law047 Law079 :=
+  @not_impliesOver_of_witness Law024 Law047 Law079 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L079
+theorem not_imp_LD_047_080 : ¬ ImpliesOver Law024 Law047 Law080 :=
+  @not_impliesOver_of_witness Law024 Law047 Law080 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L080
+theorem not_imp_LD_047_081 : ¬ ImpliesOver Law024 Law047 Law081 :=
+  @not_impliesOver_of_witness Law024 Law047 Law081 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L081
+theorem not_imp_LD_047_082 : ¬ ImpliesOver Law024 Law047 Law082 :=
+  @not_impliesOver_of_witness Law024 Law047 Law082 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L082
+theorem not_imp_LD_047_083 : ¬ ImpliesOver Law024 Law047 Law083 :=
+  @not_impliesOver_of_witness Law024 Law047 Law083 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L083
+theorem not_imp_LD_047_084 : ¬ ImpliesOver Law024 Law047 Law084 :=
+  @not_impliesOver_of_witness Law024 Law047 Law084 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L084
+theorem not_imp_LD_047_085 : ¬ ImpliesOver Law024 Law047 Law085 :=
+  @not_impliesOver_of_witness Law024 Law047 Law085 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L085
+theorem not_imp_LD_047_086 : ¬ ImpliesOver Law024 Law047 Law086 :=
+  @not_impliesOver_of_witness Law024 Law047 Law086 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L086
+theorem not_imp_LD_047_087 : ¬ ImpliesOver Law024 Law047 Law087 :=
+  @not_impliesOver_of_witness Law024 Law047 Law087 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L087
+theorem not_imp_LD_047_088 : ¬ ImpliesOver Law024 Law047 Law088 :=
+  @not_impliesOver_of_witness Law024 Law047 Law088 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L088
+theorem imp_LD_047_089 : ImpliesOver Law024 Law047 Law089 := impliesOver_trans (hasse_LD_047_050) hasse_LD_050_089
+theorem not_imp_LD_047_090 : ¬ ImpliesOver Law024 Law047 Law090 :=
+  @not_impliesOver_of_witness Law024 Law047 Law090 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L090
+theorem not_imp_LD_047_091 : ¬ ImpliesOver Law024 Law047 Law091 :=
+  @not_impliesOver_of_witness Law024 Law047 Law091 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L091
+theorem not_imp_LD_047_092 : ¬ ImpliesOver Law024 Law047 Law092 :=
+  @not_impliesOver_of_witness Law024 Law047 Law092 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L092
+theorem not_imp_LD_047_093 : ¬ ImpliesOver Law024 Law047 Law093 :=
+  @not_impliesOver_of_witness Law024 Law047 Law093 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L093
+theorem not_imp_LD_047_094 : ¬ ImpliesOver Law024 Law047 Law094 :=
+  @not_impliesOver_of_witness Law024 Law047 Law094 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L094
+theorem not_imp_LD_047_095 : ¬ ImpliesOver Law024 Law047 Law095 :=
+  @not_impliesOver_of_witness Law024 Law047 Law095 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L095
+theorem not_imp_LD_047_096 : ¬ ImpliesOver Law024 Law047 Law096 :=
+  @not_impliesOver_of_witness Law024 Law047 Law096 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L096
+theorem not_imp_LD_047_097 : ¬ ImpliesOver Law024 Law047 Law097 :=
+  @not_impliesOver_of_witness Law024 Law047 Law097 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L097
+theorem not_imp_LD_047_098 : ¬ ImpliesOver Law024 Law047 Law098 :=
+  @not_impliesOver_of_witness Law024 Law047 Law098 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L098
+theorem not_imp_LD_047_099 : ¬ ImpliesOver Law024 Law047 Law099 :=
+  @not_impliesOver_of_witness Law024 Law047 Law099 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L099
+theorem not_imp_LD_047_100 : ¬ ImpliesOver Law024 Law047 Law100 :=
+  @not_impliesOver_of_witness Law024 Law047 Law100 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L100
+theorem not_imp_LD_047_101 : ¬ ImpliesOver Law024 Law047 Law101 :=
+  @not_impliesOver_of_witness Law024 Law047 Law101 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L101
+theorem not_imp_LD_047_102 : ¬ ImpliesOver Law024 Law047 Law102 :=
+  @not_impliesOver_of_witness Law024 Law047 Law102 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L102
+theorem imp_LD_047_103 : ImpliesOver Law024 Law047 Law103 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_047_044) hasse_LD_044_108) hasse_LD_108_028) hasse_LD_028_103
+theorem imp_LD_047_104 : ImpliesOver Law024 Law047 Law104 := impliesOver_trans (hasse_LD_047_044) hasse_LD_044_104
+theorem not_imp_LD_047_105 : ¬ ImpliesOver Law024 Law047 Law105 :=
+  @not_impliesOver_of_witness Law024 Law047 Law105 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L105
+theorem not_imp_LD_047_106 : ¬ ImpliesOver Law024 Law047 Law106 :=
+  @not_impliesOver_of_witness Law024 Law047 Law106 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L047 w_LD_00_not_L106
+theorem not_imp_LD_047_107 : ¬ ImpliesOver Law024 Law047 Law107 :=
+  @not_impliesOver_of_witness Law024 Law047 Law107 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L107
+theorem imp_LD_047_108 : ImpliesOver Law024 Law047 Law108 := impliesOver_trans (hasse_LD_047_044) hasse_LD_044_108
+theorem not_imp_LD_047_109 : ¬ ImpliesOver Law024 Law047 Law109 :=
+  @not_impliesOver_of_witness Law024 Law047 Law109 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L109
+theorem not_imp_LD_047_110 : ¬ ImpliesOver Law024 Law047 Law110 :=
+  @not_impliesOver_of_witness Law024 Law047 Law110 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L047 w_LD_02_not_L110
+theorem not_imp_LD_047_111 : ¬ ImpliesOver Law024 Law047 Law111 :=
+  @not_impliesOver_of_witness Law024 Law047 Law111 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L047 w_LD_05_not_L111
+theorem not_imp_LD_048_000 : ¬ ImpliesOver Law024 Law048 Law000 :=
+  @not_impliesOver_of_witness Law024 Law048 Law000 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L000
+theorem not_imp_LD_048_001 : ¬ ImpliesOver Law024 Law048 Law001 :=
+  @not_impliesOver_of_witness Law024 Law048 Law001 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L001
+theorem not_imp_LD_048_002 : ¬ ImpliesOver Law024 Law048 Law002 :=
+  @not_impliesOver_of_witness Law024 Law048 Law002 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L002
+theorem not_imp_LD_048_003 : ¬ ImpliesOver Law024 Law048 Law003 :=
+  @not_impliesOver_of_witness Law024 Law048 Law003 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L003
+theorem not_imp_LD_048_004 : ¬ ImpliesOver Law024 Law048 Law004 :=
+  @not_impliesOver_of_witness Law024 Law048 Law004 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L004
+theorem not_imp_LD_048_005 : ¬ ImpliesOver Law024 Law048 Law005 :=
+  @not_impliesOver_of_witness Law024 Law048 Law005 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L005
+theorem imp_LD_048_006 : ImpliesOver Law024 Law048 Law006 := hasse_LD_048_006
+theorem not_imp_LD_048_007 : ¬ ImpliesOver Law024 Law048 Law007 :=
+  @not_impliesOver_of_witness Law024 Law048 Law007 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L007
+theorem imp_LD_048_008 : ImpliesOver Law024 Law048 Law008 := impliesOver_trans (hasse_LD_048_006) hasse_LD_006_008
+theorem imp_LD_048_009 : ImpliesOver Law024 Law048 Law009 := impliesOver_trans (hasse_LD_048_006) hasse_LD_006_009
+theorem imp_LD_048_010 : ImpliesOver Law024 Law048 Law010 := impliesOver_trans (impliesOver_trans (hasse_LD_048_006) hasse_LD_006_009) hasse_LD_009_010
+theorem imp_LD_048_011 : ImpliesOver Law024 Law048 Law011 := impliesOver_trans (hasse_LD_048_006) hasse_LD_006_011
+theorem imp_LD_048_012 : ImpliesOver Law024 Law048 Law012 := impliesOver_trans (hasse_LD_048_006) hasse_LD_006_012
+theorem imp_LD_048_013 : ImpliesOver Law024 Law048 Law013 := impliesOver_trans (hasse_LD_048_087) hasse_LD_087_013
+theorem imp_LD_048_014 : ImpliesOver Law024 Law048 Law014 := impliesOver_trans (impliesOver_trans (hasse_LD_048_006) hasse_LD_006_019) hasse_LD_019_014
+theorem imp_LD_048_015 : ImpliesOver Law024 Law048 Law015 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_048_006) hasse_LD_006_019) hasse_LD_019_014) hasse_LD_014_015
+theorem not_imp_LD_048_016 : ¬ ImpliesOver Law024 Law048 Law016 :=
+  @not_impliesOver_of_witness Law024 Law048 Law016 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L016
+theorem not_imp_LD_048_017 : ¬ ImpliesOver Law024 Law048 Law017 :=
+  @not_impliesOver_of_witness Law024 Law048 Law017 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L017
+theorem imp_LD_048_018 : ImpliesOver Law024 Law048 Law018 := impliesOver_trans (hasse_LD_048_006) hasse_LD_006_018
+theorem imp_LD_048_019 : ImpliesOver Law024 Law048 Law019 := impliesOver_trans (hasse_LD_048_006) hasse_LD_006_019
+theorem not_imp_LD_048_020 : ¬ ImpliesOver Law024 Law048 Law020 :=
+  @not_impliesOver_of_witness Law024 Law048 Law020 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L020
+theorem not_imp_LD_048_021 : ¬ ImpliesOver Law024 Law048 Law021 :=
+  @not_impliesOver_of_witness Law024 Law048 Law021 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L021
+theorem not_imp_LD_048_022 : ¬ ImpliesOver Law024 Law048 Law022 :=
+  @not_impliesOver_of_witness Law024 Law048 Law022 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L022
+theorem not_imp_LD_048_023 : ¬ ImpliesOver Law024 Law048 Law023 :=
+  @not_impliesOver_of_witness Law024 Law048 Law023 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L023
+theorem imp_LD_048_024 : ImpliesOver Law024 Law048 Law024 := impliesOver_trans (hasse_LD_048_103) hasse_LD_103_024
+theorem imp_LD_048_025 : ImpliesOver Law024 Law048 Law025 := hasse_LD_048_025
+theorem not_imp_LD_048_026 : ¬ ImpliesOver Law024 Law048 Law026 :=
+  @not_impliesOver_of_witness Law024 Law048 Law026 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L026
+theorem not_imp_LD_048_027 : ¬ ImpliesOver Law024 Law048 Law027 :=
+  @not_impliesOver_of_witness Law024 Law048 Law027 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L027
+theorem not_imp_LD_048_028 : ¬ ImpliesOver Law024 Law048 Law028 :=
+  @not_impliesOver_of_witness Law024 Law048 Law028 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L048 w_LD_03_not_L028
+theorem not_imp_LD_048_029 : ¬ ImpliesOver Law024 Law048 Law029 :=
+  @not_impliesOver_of_witness Law024 Law048 Law029 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L029
+theorem not_imp_LD_048_030 : ¬ ImpliesOver Law024 Law048 Law030 :=
+  @not_impliesOver_of_witness Law024 Law048 Law030 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L030
+theorem not_imp_LD_048_031 : ¬ ImpliesOver Law024 Law048 Law031 :=
+  @not_impliesOver_of_witness Law024 Law048 Law031 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L031
+theorem not_imp_LD_048_032 : ¬ ImpliesOver Law024 Law048 Law032 :=
+  @not_impliesOver_of_witness Law024 Law048 Law032 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L032
+theorem not_imp_LD_048_033 : ¬ ImpliesOver Law024 Law048 Law033 :=
+  @not_impliesOver_of_witness Law024 Law048 Law033 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L033
+theorem imp_LD_048_034 : ImpliesOver Law024 Law048 Law034 := impliesOver_trans (hasse_LD_048_025) hasse_LD_025_034
+theorem not_imp_LD_048_035 : ¬ ImpliesOver Law024 Law048 Law035 :=
+  @not_impliesOver_of_witness Law024 Law048 Law035 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L035
+theorem not_imp_LD_048_036 : ¬ ImpliesOver Law024 Law048 Law036 :=
+  @not_impliesOver_of_witness Law024 Law048 Law036 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L036
+theorem not_imp_LD_048_037 : ¬ ImpliesOver Law024 Law048 Law037 :=
+  @not_impliesOver_of_witness Law024 Law048 Law037 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L048 w_LD_03_not_L037
+theorem not_imp_LD_048_038 : ¬ ImpliesOver Law024 Law048 Law038 :=
+  @not_impliesOver_of_witness Law024 Law048 Law038 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L038
+theorem not_imp_LD_048_039 : ¬ ImpliesOver Law024 Law048 Law039 :=
+  @not_impliesOver_of_witness Law024 Law048 Law039 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L039
+theorem not_imp_LD_048_040 : ¬ ImpliesOver Law024 Law048 Law040 :=
+  @not_impliesOver_of_witness Law024 Law048 Law040 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L040
+theorem not_imp_LD_048_041 : ¬ ImpliesOver Law024 Law048 Law041 :=
+  @not_impliesOver_of_witness Law024 Law048 Law041 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L041
+theorem not_imp_LD_048_042 : ¬ ImpliesOver Law024 Law048 Law042 :=
+  @not_impliesOver_of_witness Law024 Law048 Law042 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L042
+theorem not_imp_LD_048_043 : ¬ ImpliesOver Law024 Law048 Law043 :=
+  @not_impliesOver_of_witness Law024 Law048 Law043 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L043
+theorem not_imp_LD_048_044 : ¬ ImpliesOver Law024 Law048 Law044 :=
+  @not_impliesOver_of_witness Law024 Law048 Law044 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L044
+theorem not_imp_LD_048_045 : ¬ ImpliesOver Law024 Law048 Law045 :=
+  @not_impliesOver_of_witness Law024 Law048 Law045 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L045
+theorem not_imp_LD_048_046 : ¬ ImpliesOver Law024 Law048 Law046 :=
+  @not_impliesOver_of_witness Law024 Law048 Law046 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L046
+theorem not_imp_LD_048_047 : ¬ ImpliesOver Law024 Law048 Law047 :=
+  @not_impliesOver_of_witness Law024 Law048 Law047 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L047
+theorem imp_LD_048_048 : ImpliesOver Law024 Law048 Law048 := impliesOver_refl
+theorem imp_LD_048_049 : ImpliesOver Law024 Law048 Law049 := hasse_LD_048_049
+theorem not_imp_LD_048_050 : ¬ ImpliesOver Law024 Law048 Law050 :=
+  @not_impliesOver_of_witness Law024 Law048 Law050 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L050
+theorem not_imp_LD_048_051 : ¬ ImpliesOver Law024 Law048 Law051 :=
+  @not_impliesOver_of_witness Law024 Law048 Law051 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L051
+theorem not_imp_LD_048_052 : ¬ ImpliesOver Law024 Law048 Law052 :=
+  @not_impliesOver_of_witness Law024 Law048 Law052 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L052
+theorem not_imp_LD_048_053 : ¬ ImpliesOver Law024 Law048 Law053 :=
+  @not_impliesOver_of_witness Law024 Law048 Law053 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L053
+theorem not_imp_LD_048_054 : ¬ ImpliesOver Law024 Law048 Law054 :=
+  @not_impliesOver_of_witness Law024 Law048 Law054 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L054
+theorem not_imp_LD_048_055 : ¬ ImpliesOver Law024 Law048 Law055 :=
+  @not_impliesOver_of_witness Law024 Law048 Law055 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L055
+theorem not_imp_LD_048_056 : ¬ ImpliesOver Law024 Law048 Law056 :=
+  @not_impliesOver_of_witness Law024 Law048 Law056 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L056
+theorem not_imp_LD_048_057 : ¬ ImpliesOver Law024 Law048 Law057 :=
+  @not_impliesOver_of_witness Law024 Law048 Law057 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L048 w_LD_03_not_L057
+theorem not_imp_LD_048_058 : ¬ ImpliesOver Law024 Law048 Law058 :=
+  @not_impliesOver_of_witness Law024 Law048 Law058 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L058
+theorem not_imp_LD_048_059 : ¬ ImpliesOver Law024 Law048 Law059 :=
+  @not_impliesOver_of_witness Law024 Law048 Law059 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L048 w_LD_03_not_L059
+theorem not_imp_LD_048_060 : ¬ ImpliesOver Law024 Law048 Law060 :=
+  @not_impliesOver_of_witness Law024 Law048 Law060 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L060
+theorem not_imp_LD_048_061 : ¬ ImpliesOver Law024 Law048 Law061 :=
+  @not_impliesOver_of_witness Law024 Law048 Law061 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L061
+theorem imp_LD_048_062 : ImpliesOver Law024 Law048 Law062 := impliesOver_trans (impliesOver_trans (hasse_LD_048_006) hasse_LD_006_011) hasse_LD_011_062
+theorem imp_LD_048_063 : ImpliesOver Law024 Law048 Law063 := impliesOver_trans (hasse_LD_048_006) hasse_LD_006_063
+theorem not_imp_LD_048_064 : ¬ ImpliesOver Law024 Law048 Law064 :=
+  @not_impliesOver_of_witness Law024 Law048 Law064 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L064
+theorem not_imp_LD_048_065 : ¬ ImpliesOver Law024 Law048 Law065 :=
+  @not_impliesOver_of_witness Law024 Law048 Law065 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L065
+theorem not_imp_LD_048_066 : ¬ ImpliesOver Law024 Law048 Law066 :=
+  @not_impliesOver_of_witness Law024 Law048 Law066 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L066
+theorem not_imp_LD_048_067 : ¬ ImpliesOver Law024 Law048 Law067 :=
+  @not_impliesOver_of_witness Law024 Law048 Law067 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L067
+theorem not_imp_LD_048_068 : ¬ ImpliesOver Law024 Law048 Law068 :=
+  @not_impliesOver_of_witness Law024 Law048 Law068 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L048 w_LD_03_not_L068
+theorem not_imp_LD_048_069 : ¬ ImpliesOver Law024 Law048 Law069 :=
+  @not_impliesOver_of_witness Law024 Law048 Law069 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L048 w_LD_03_not_L069
+theorem not_imp_LD_048_070 : ¬ ImpliesOver Law024 Law048 Law070 :=
+  @not_impliesOver_of_witness Law024 Law048 Law070 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L070
+theorem not_imp_LD_048_071 : ¬ ImpliesOver Law024 Law048 Law071 :=
+  @not_impliesOver_of_witness Law024 Law048 Law071 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L071
+theorem not_imp_LD_048_072 : ¬ ImpliesOver Law024 Law048 Law072 :=
+  @not_impliesOver_of_witness Law024 Law048 Law072 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L072
+theorem not_imp_LD_048_073 : ¬ ImpliesOver Law024 Law048 Law073 :=
+  @not_impliesOver_of_witness Law024 Law048 Law073 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L073
+theorem not_imp_LD_048_074 : ¬ ImpliesOver Law024 Law048 Law074 :=
+  @not_impliesOver_of_witness Law024 Law048 Law074 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L074
+theorem not_imp_LD_048_075 : ¬ ImpliesOver Law024 Law048 Law075 :=
+  @not_impliesOver_of_witness Law024 Law048 Law075 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L075
+theorem not_imp_LD_048_076 : ¬ ImpliesOver Law024 Law048 Law076 :=
+  @not_impliesOver_of_witness Law024 Law048 Law076 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L076
+theorem not_imp_LD_048_077 : ¬ ImpliesOver Law024 Law048 Law077 :=
+  @not_impliesOver_of_witness Law024 Law048 Law077 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L077
+theorem not_imp_LD_048_078 : ¬ ImpliesOver Law024 Law048 Law078 :=
+  @not_impliesOver_of_witness Law024 Law048 Law078 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L078
+theorem not_imp_LD_048_079 : ¬ ImpliesOver Law024 Law048 Law079 :=
+  @not_impliesOver_of_witness Law024 Law048 Law079 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L079
+theorem not_imp_LD_048_080 : ¬ ImpliesOver Law024 Law048 Law080 :=
+  @not_impliesOver_of_witness Law024 Law048 Law080 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L080
+theorem not_imp_LD_048_081 : ¬ ImpliesOver Law024 Law048 Law081 :=
+  @not_impliesOver_of_witness Law024 Law048 Law081 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L048 w_LD_03_not_L081
+theorem not_imp_LD_048_082 : ¬ ImpliesOver Law024 Law048 Law082 :=
+  @not_impliesOver_of_witness Law024 Law048 Law082 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L048 w_LD_03_not_L082
+theorem not_imp_LD_048_083 : ¬ ImpliesOver Law024 Law048 Law083 :=
+  @not_impliesOver_of_witness Law024 Law048 Law083 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L083
+theorem not_imp_LD_048_084 : ¬ ImpliesOver Law024 Law048 Law084 :=
+  @not_impliesOver_of_witness Law024 Law048 Law084 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L084
+theorem not_imp_LD_048_085 : ¬ ImpliesOver Law024 Law048 Law085 :=
+  @not_impliesOver_of_witness Law024 Law048 Law085 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L085
+theorem not_imp_LD_048_086 : ¬ ImpliesOver Law024 Law048 Law086 :=
+  @not_impliesOver_of_witness Law024 Law048 Law086 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L086
+theorem imp_LD_048_087 : ImpliesOver Law024 Law048 Law087 := hasse_LD_048_087
+theorem imp_LD_048_088 : ImpliesOver Law024 Law048 Law088 := impliesOver_trans (hasse_LD_048_087) hasse_LD_087_088
+theorem not_imp_LD_048_089 : ¬ ImpliesOver Law024 Law048 Law089 :=
+  @not_impliesOver_of_witness Law024 Law048 Law089 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L089
+theorem not_imp_LD_048_090 : ¬ ImpliesOver Law024 Law048 Law090 :=
+  @not_impliesOver_of_witness Law024 Law048 Law090 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L090
+theorem not_imp_LD_048_091 : ¬ ImpliesOver Law024 Law048 Law091 :=
+  @not_impliesOver_of_witness Law024 Law048 Law091 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L091
+theorem not_imp_LD_048_092 : ¬ ImpliesOver Law024 Law048 Law092 :=
+  @not_impliesOver_of_witness Law024 Law048 Law092 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L092
+theorem not_imp_LD_048_093 : ¬ ImpliesOver Law024 Law048 Law093 :=
+  @not_impliesOver_of_witness Law024 Law048 Law093 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L093
+theorem not_imp_LD_048_094 : ¬ ImpliesOver Law024 Law048 Law094 :=
+  @not_impliesOver_of_witness Law024 Law048 Law094 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L094
+theorem not_imp_LD_048_095 : ¬ ImpliesOver Law024 Law048 Law095 :=
+  @not_impliesOver_of_witness Law024 Law048 Law095 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L095
+theorem not_imp_LD_048_096 : ¬ ImpliesOver Law024 Law048 Law096 :=
+  @not_impliesOver_of_witness Law024 Law048 Law096 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L096
+theorem not_imp_LD_048_097 : ¬ ImpliesOver Law024 Law048 Law097 :=
+  @not_impliesOver_of_witness Law024 Law048 Law097 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L097
+theorem not_imp_LD_048_098 : ¬ ImpliesOver Law024 Law048 Law098 :=
+  @not_impliesOver_of_witness Law024 Law048 Law098 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L098
+theorem not_imp_LD_048_099 : ¬ ImpliesOver Law024 Law048 Law099 :=
+  @not_impliesOver_of_witness Law024 Law048 Law099 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L099
+theorem not_imp_LD_048_100 : ¬ ImpliesOver Law024 Law048 Law100 :=
+  @not_impliesOver_of_witness Law024 Law048 Law100 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L100
+theorem not_imp_LD_048_101 : ¬ ImpliesOver Law024 Law048 Law101 :=
+  @not_impliesOver_of_witness Law024 Law048 Law101 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L101
+theorem not_imp_LD_048_102 : ¬ ImpliesOver Law024 Law048 Law102 :=
+  @not_impliesOver_of_witness Law024 Law048 Law102 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L102
+theorem imp_LD_048_103 : ImpliesOver Law024 Law048 Law103 := hasse_LD_048_103
+theorem not_imp_LD_048_104 : ¬ ImpliesOver Law024 Law048 Law104 :=
+  @not_impliesOver_of_witness Law024 Law048 Law104 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L104
+theorem not_imp_LD_048_105 : ¬ ImpliesOver Law024 Law048 Law105 :=
+  @not_impliesOver_of_witness Law024 Law048 Law105 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L105
+theorem not_imp_LD_048_106 : ¬ ImpliesOver Law024 Law048 Law106 :=
+  @not_impliesOver_of_witness Law024 Law048 Law106 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L106
+theorem not_imp_LD_048_107 : ¬ ImpliesOver Law024 Law048 Law107 :=
+  @not_impliesOver_of_witness Law024 Law048 Law107 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L107
+theorem not_imp_LD_048_108 : ¬ ImpliesOver Law024 Law048 Law108 :=
+  @not_impliesOver_of_witness Law024 Law048 Law108 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L108
+theorem not_imp_LD_048_109 : ¬ ImpliesOver Law024 Law048 Law109 :=
+  @not_impliesOver_of_witness Law024 Law048 Law109 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L048 w_LD_03_not_L109
+theorem not_imp_LD_048_110 : ¬ ImpliesOver Law024 Law048 Law110 :=
+  @not_impliesOver_of_witness Law024 Law048 Law110 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L110
+theorem not_imp_LD_048_111 : ¬ ImpliesOver Law024 Law048 Law111 :=
+  @not_impliesOver_of_witness Law024 Law048 Law111 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L048 w_LD_06_not_L111
+theorem not_imp_LD_049_000 : ¬ ImpliesOver Law024 Law049 Law000 :=
+  @not_impliesOver_of_witness Law024 Law049 Law000 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L000
+theorem not_imp_LD_049_001 : ¬ ImpliesOver Law024 Law049 Law001 :=
+  @not_impliesOver_of_witness Law024 Law049 Law001 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L001
+theorem not_imp_LD_049_002 : ¬ ImpliesOver Law024 Law049 Law002 :=
+  @not_impliesOver_of_witness Law024 Law049 Law002 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L002
+theorem not_imp_LD_049_003 : ¬ ImpliesOver Law024 Law049 Law003 :=
+  @not_impliesOver_of_witness Law024 Law049 Law003 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L003
+theorem not_imp_LD_049_004 : ¬ ImpliesOver Law024 Law049 Law004 :=
+  @not_impliesOver_of_witness Law024 Law049 Law004 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L004
+theorem not_imp_LD_049_005 : ¬ ImpliesOver Law024 Law049 Law005 :=
+  @not_impliesOver_of_witness Law024 Law049 Law005 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L005
+theorem imp_LD_049_006 : ImpliesOver Law024 Law049 Law006 := impliesOver_trans (hasse_LD_049_048) hasse_LD_048_006
+theorem not_imp_LD_049_007 : ¬ ImpliesOver Law024 Law049 Law007 :=
+  @not_impliesOver_of_witness Law024 Law049 Law007 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L007
+theorem imp_LD_049_008 : ImpliesOver Law024 Law049 Law008 := impliesOver_trans (impliesOver_trans (hasse_LD_049_048) hasse_LD_048_006) hasse_LD_006_008
+theorem imp_LD_049_009 : ImpliesOver Law024 Law049 Law009 := impliesOver_trans (impliesOver_trans (hasse_LD_049_048) hasse_LD_048_006) hasse_LD_006_009
+theorem imp_LD_049_010 : ImpliesOver Law024 Law049 Law010 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_049_048) hasse_LD_048_006) hasse_LD_006_009) hasse_LD_009_010
+theorem imp_LD_049_011 : ImpliesOver Law024 Law049 Law011 := impliesOver_trans (impliesOver_trans (hasse_LD_049_048) hasse_LD_048_006) hasse_LD_006_011
+theorem imp_LD_049_012 : ImpliesOver Law024 Law049 Law012 := impliesOver_trans (impliesOver_trans (hasse_LD_049_048) hasse_LD_048_006) hasse_LD_006_012
+theorem imp_LD_049_013 : ImpliesOver Law024 Law049 Law013 := impliesOver_trans (impliesOver_trans (hasse_LD_049_048) hasse_LD_048_087) hasse_LD_087_013
+theorem imp_LD_049_014 : ImpliesOver Law024 Law049 Law014 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_049_048) hasse_LD_048_006) hasse_LD_006_019) hasse_LD_019_014
+theorem imp_LD_049_015 : ImpliesOver Law024 Law049 Law015 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_049_048) hasse_LD_048_006) hasse_LD_006_019) hasse_LD_019_014) hasse_LD_014_015
+theorem not_imp_LD_049_016 : ¬ ImpliesOver Law024 Law049 Law016 :=
+  @not_impliesOver_of_witness Law024 Law049 Law016 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L016
+theorem not_imp_LD_049_017 : ¬ ImpliesOver Law024 Law049 Law017 :=
+  @not_impliesOver_of_witness Law024 Law049 Law017 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L017
+theorem imp_LD_049_018 : ImpliesOver Law024 Law049 Law018 := impliesOver_trans (impliesOver_trans (hasse_LD_049_048) hasse_LD_048_006) hasse_LD_006_018
+theorem imp_LD_049_019 : ImpliesOver Law024 Law049 Law019 := impliesOver_trans (impliesOver_trans (hasse_LD_049_048) hasse_LD_048_006) hasse_LD_006_019
+theorem not_imp_LD_049_020 : ¬ ImpliesOver Law024 Law049 Law020 :=
+  @not_impliesOver_of_witness Law024 Law049 Law020 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L020
+theorem not_imp_LD_049_021 : ¬ ImpliesOver Law024 Law049 Law021 :=
+  @not_impliesOver_of_witness Law024 Law049 Law021 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L021
+theorem not_imp_LD_049_022 : ¬ ImpliesOver Law024 Law049 Law022 :=
+  @not_impliesOver_of_witness Law024 Law049 Law022 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L022
+theorem not_imp_LD_049_023 : ¬ ImpliesOver Law024 Law049 Law023 :=
+  @not_impliesOver_of_witness Law024 Law049 Law023 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L023
+theorem imp_LD_049_024 : ImpliesOver Law024 Law049 Law024 := impliesOver_trans (impliesOver_trans (hasse_LD_049_048) hasse_LD_048_103) hasse_LD_103_024
+theorem imp_LD_049_025 : ImpliesOver Law024 Law049 Law025 := impliesOver_trans (hasse_LD_049_048) hasse_LD_048_025
+theorem not_imp_LD_049_026 : ¬ ImpliesOver Law024 Law049 Law026 :=
+  @not_impliesOver_of_witness Law024 Law049 Law026 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L026
+theorem not_imp_LD_049_027 : ¬ ImpliesOver Law024 Law049 Law027 :=
+  @not_impliesOver_of_witness Law024 Law049 Law027 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L027
+theorem not_imp_LD_049_028 : ¬ ImpliesOver Law024 Law049 Law028 :=
+  @not_impliesOver_of_witness Law024 Law049 Law028 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L049 w_LD_03_not_L028
+theorem not_imp_LD_049_029 : ¬ ImpliesOver Law024 Law049 Law029 :=
+  @not_impliesOver_of_witness Law024 Law049 Law029 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L029
+theorem not_imp_LD_049_030 : ¬ ImpliesOver Law024 Law049 Law030 :=
+  @not_impliesOver_of_witness Law024 Law049 Law030 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L030
+theorem not_imp_LD_049_031 : ¬ ImpliesOver Law024 Law049 Law031 :=
+  @not_impliesOver_of_witness Law024 Law049 Law031 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L031
+theorem not_imp_LD_049_032 : ¬ ImpliesOver Law024 Law049 Law032 :=
+  @not_impliesOver_of_witness Law024 Law049 Law032 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L032
+theorem not_imp_LD_049_033 : ¬ ImpliesOver Law024 Law049 Law033 :=
+  @not_impliesOver_of_witness Law024 Law049 Law033 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L033
+theorem imp_LD_049_034 : ImpliesOver Law024 Law049 Law034 := impliesOver_trans (impliesOver_trans (hasse_LD_049_048) hasse_LD_048_025) hasse_LD_025_034
+theorem not_imp_LD_049_035 : ¬ ImpliesOver Law024 Law049 Law035 :=
+  @not_impliesOver_of_witness Law024 Law049 Law035 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L035
+theorem not_imp_LD_049_036 : ¬ ImpliesOver Law024 Law049 Law036 :=
+  @not_impliesOver_of_witness Law024 Law049 Law036 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L036
+theorem not_imp_LD_049_037 : ¬ ImpliesOver Law024 Law049 Law037 :=
+  @not_impliesOver_of_witness Law024 Law049 Law037 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L049 w_LD_03_not_L037
+theorem not_imp_LD_049_038 : ¬ ImpliesOver Law024 Law049 Law038 :=
+  @not_impliesOver_of_witness Law024 Law049 Law038 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L038
+theorem not_imp_LD_049_039 : ¬ ImpliesOver Law024 Law049 Law039 :=
+  @not_impliesOver_of_witness Law024 Law049 Law039 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L039
+theorem not_imp_LD_049_040 : ¬ ImpliesOver Law024 Law049 Law040 :=
+  @not_impliesOver_of_witness Law024 Law049 Law040 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L040
+theorem not_imp_LD_049_041 : ¬ ImpliesOver Law024 Law049 Law041 :=
+  @not_impliesOver_of_witness Law024 Law049 Law041 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L041
+theorem not_imp_LD_049_042 : ¬ ImpliesOver Law024 Law049 Law042 :=
+  @not_impliesOver_of_witness Law024 Law049 Law042 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L042
+theorem not_imp_LD_049_043 : ¬ ImpliesOver Law024 Law049 Law043 :=
+  @not_impliesOver_of_witness Law024 Law049 Law043 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L043
+theorem not_imp_LD_049_044 : ¬ ImpliesOver Law024 Law049 Law044 :=
+  @not_impliesOver_of_witness Law024 Law049 Law044 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L044
+theorem not_imp_LD_049_045 : ¬ ImpliesOver Law024 Law049 Law045 :=
+  @not_impliesOver_of_witness Law024 Law049 Law045 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L045
+theorem not_imp_LD_049_046 : ¬ ImpliesOver Law024 Law049 Law046 :=
+  @not_impliesOver_of_witness Law024 Law049 Law046 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L046
+theorem not_imp_LD_049_047 : ¬ ImpliesOver Law024 Law049 Law047 :=
+  @not_impliesOver_of_witness Law024 Law049 Law047 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L047
+theorem imp_LD_049_048 : ImpliesOver Law024 Law049 Law048 := hasse_LD_049_048
+theorem imp_LD_049_049 : ImpliesOver Law024 Law049 Law049 := impliesOver_refl
+theorem not_imp_LD_049_050 : ¬ ImpliesOver Law024 Law049 Law050 :=
+  @not_impliesOver_of_witness Law024 Law049 Law050 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L050
+theorem not_imp_LD_049_051 : ¬ ImpliesOver Law024 Law049 Law051 :=
+  @not_impliesOver_of_witness Law024 Law049 Law051 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L051
+theorem not_imp_LD_049_052 : ¬ ImpliesOver Law024 Law049 Law052 :=
+  @not_impliesOver_of_witness Law024 Law049 Law052 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L052
+theorem not_imp_LD_049_053 : ¬ ImpliesOver Law024 Law049 Law053 :=
+  @not_impliesOver_of_witness Law024 Law049 Law053 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L053
+theorem not_imp_LD_049_054 : ¬ ImpliesOver Law024 Law049 Law054 :=
+  @not_impliesOver_of_witness Law024 Law049 Law054 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L054
+theorem not_imp_LD_049_055 : ¬ ImpliesOver Law024 Law049 Law055 :=
+  @not_impliesOver_of_witness Law024 Law049 Law055 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L055
+theorem not_imp_LD_049_056 : ¬ ImpliesOver Law024 Law049 Law056 :=
+  @not_impliesOver_of_witness Law024 Law049 Law056 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L056
+theorem not_imp_LD_049_057 : ¬ ImpliesOver Law024 Law049 Law057 :=
+  @not_impliesOver_of_witness Law024 Law049 Law057 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L049 w_LD_03_not_L057
+theorem not_imp_LD_049_058 : ¬ ImpliesOver Law024 Law049 Law058 :=
+  @not_impliesOver_of_witness Law024 Law049 Law058 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L058
+theorem not_imp_LD_049_059 : ¬ ImpliesOver Law024 Law049 Law059 :=
+  @not_impliesOver_of_witness Law024 Law049 Law059 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L049 w_LD_03_not_L059
+theorem not_imp_LD_049_060 : ¬ ImpliesOver Law024 Law049 Law060 :=
+  @not_impliesOver_of_witness Law024 Law049 Law060 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L060
+theorem not_imp_LD_049_061 : ¬ ImpliesOver Law024 Law049 Law061 :=
+  @not_impliesOver_of_witness Law024 Law049 Law061 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L061
+theorem imp_LD_049_062 : ImpliesOver Law024 Law049 Law062 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_049_048) hasse_LD_048_006) hasse_LD_006_011) hasse_LD_011_062
+theorem imp_LD_049_063 : ImpliesOver Law024 Law049 Law063 := impliesOver_trans (impliesOver_trans (hasse_LD_049_048) hasse_LD_048_006) hasse_LD_006_063
+theorem not_imp_LD_049_064 : ¬ ImpliesOver Law024 Law049 Law064 :=
+  @not_impliesOver_of_witness Law024 Law049 Law064 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L064
+theorem not_imp_LD_049_065 : ¬ ImpliesOver Law024 Law049 Law065 :=
+  @not_impliesOver_of_witness Law024 Law049 Law065 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L065
+theorem not_imp_LD_049_066 : ¬ ImpliesOver Law024 Law049 Law066 :=
+  @not_impliesOver_of_witness Law024 Law049 Law066 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L066
+theorem not_imp_LD_049_067 : ¬ ImpliesOver Law024 Law049 Law067 :=
+  @not_impliesOver_of_witness Law024 Law049 Law067 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L067
+theorem not_imp_LD_049_068 : ¬ ImpliesOver Law024 Law049 Law068 :=
+  @not_impliesOver_of_witness Law024 Law049 Law068 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L049 w_LD_03_not_L068
+theorem not_imp_LD_049_069 : ¬ ImpliesOver Law024 Law049 Law069 :=
+  @not_impliesOver_of_witness Law024 Law049 Law069 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L049 w_LD_03_not_L069
+theorem not_imp_LD_049_070 : ¬ ImpliesOver Law024 Law049 Law070 :=
+  @not_impliesOver_of_witness Law024 Law049 Law070 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L070
+theorem not_imp_LD_049_071 : ¬ ImpliesOver Law024 Law049 Law071 :=
+  @not_impliesOver_of_witness Law024 Law049 Law071 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L071
+theorem not_imp_LD_049_072 : ¬ ImpliesOver Law024 Law049 Law072 :=
+  @not_impliesOver_of_witness Law024 Law049 Law072 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L072
+theorem not_imp_LD_049_073 : ¬ ImpliesOver Law024 Law049 Law073 :=
+  @not_impliesOver_of_witness Law024 Law049 Law073 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L073
+theorem not_imp_LD_049_074 : ¬ ImpliesOver Law024 Law049 Law074 :=
+  @not_impliesOver_of_witness Law024 Law049 Law074 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L074
+theorem not_imp_LD_049_075 : ¬ ImpliesOver Law024 Law049 Law075 :=
+  @not_impliesOver_of_witness Law024 Law049 Law075 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L075
+theorem not_imp_LD_049_076 : ¬ ImpliesOver Law024 Law049 Law076 :=
+  @not_impliesOver_of_witness Law024 Law049 Law076 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L076
+theorem not_imp_LD_049_077 : ¬ ImpliesOver Law024 Law049 Law077 :=
+  @not_impliesOver_of_witness Law024 Law049 Law077 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L077
+theorem not_imp_LD_049_078 : ¬ ImpliesOver Law024 Law049 Law078 :=
+  @not_impliesOver_of_witness Law024 Law049 Law078 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L078
+theorem not_imp_LD_049_079 : ¬ ImpliesOver Law024 Law049 Law079 :=
+  @not_impliesOver_of_witness Law024 Law049 Law079 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L079
+theorem not_imp_LD_049_080 : ¬ ImpliesOver Law024 Law049 Law080 :=
+  @not_impliesOver_of_witness Law024 Law049 Law080 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L080
+theorem not_imp_LD_049_081 : ¬ ImpliesOver Law024 Law049 Law081 :=
+  @not_impliesOver_of_witness Law024 Law049 Law081 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L049 w_LD_03_not_L081
+theorem not_imp_LD_049_082 : ¬ ImpliesOver Law024 Law049 Law082 :=
+  @not_impliesOver_of_witness Law024 Law049 Law082 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L049 w_LD_03_not_L082
+theorem not_imp_LD_049_083 : ¬ ImpliesOver Law024 Law049 Law083 :=
+  @not_impliesOver_of_witness Law024 Law049 Law083 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L083
+theorem not_imp_LD_049_084 : ¬ ImpliesOver Law024 Law049 Law084 :=
+  @not_impliesOver_of_witness Law024 Law049 Law084 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L084
+theorem not_imp_LD_049_085 : ¬ ImpliesOver Law024 Law049 Law085 :=
+  @not_impliesOver_of_witness Law024 Law049 Law085 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L085
+theorem not_imp_LD_049_086 : ¬ ImpliesOver Law024 Law049 Law086 :=
+  @not_impliesOver_of_witness Law024 Law049 Law086 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L086
+theorem imp_LD_049_087 : ImpliesOver Law024 Law049 Law087 := impliesOver_trans (hasse_LD_049_048) hasse_LD_048_087
+theorem imp_LD_049_088 : ImpliesOver Law024 Law049 Law088 := impliesOver_trans (impliesOver_trans (hasse_LD_049_048) hasse_LD_048_087) hasse_LD_087_088
+theorem not_imp_LD_049_089 : ¬ ImpliesOver Law024 Law049 Law089 :=
+  @not_impliesOver_of_witness Law024 Law049 Law089 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L089
+theorem not_imp_LD_049_090 : ¬ ImpliesOver Law024 Law049 Law090 :=
+  @not_impliesOver_of_witness Law024 Law049 Law090 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L090
+theorem not_imp_LD_049_091 : ¬ ImpliesOver Law024 Law049 Law091 :=
+  @not_impliesOver_of_witness Law024 Law049 Law091 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L091
+theorem not_imp_LD_049_092 : ¬ ImpliesOver Law024 Law049 Law092 :=
+  @not_impliesOver_of_witness Law024 Law049 Law092 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L092
+theorem not_imp_LD_049_093 : ¬ ImpliesOver Law024 Law049 Law093 :=
+  @not_impliesOver_of_witness Law024 Law049 Law093 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L093
+theorem not_imp_LD_049_094 : ¬ ImpliesOver Law024 Law049 Law094 :=
+  @not_impliesOver_of_witness Law024 Law049 Law094 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L094
+theorem not_imp_LD_049_095 : ¬ ImpliesOver Law024 Law049 Law095 :=
+  @not_impliesOver_of_witness Law024 Law049 Law095 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L095
+theorem not_imp_LD_049_096 : ¬ ImpliesOver Law024 Law049 Law096 :=
+  @not_impliesOver_of_witness Law024 Law049 Law096 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L096
+theorem not_imp_LD_049_097 : ¬ ImpliesOver Law024 Law049 Law097 :=
+  @not_impliesOver_of_witness Law024 Law049 Law097 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L097
+theorem not_imp_LD_049_098 : ¬ ImpliesOver Law024 Law049 Law098 :=
+  @not_impliesOver_of_witness Law024 Law049 Law098 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L098
+theorem not_imp_LD_049_099 : ¬ ImpliesOver Law024 Law049 Law099 :=
+  @not_impliesOver_of_witness Law024 Law049 Law099 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L099
+theorem not_imp_LD_049_100 : ¬ ImpliesOver Law024 Law049 Law100 :=
+  @not_impliesOver_of_witness Law024 Law049 Law100 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L100
+theorem not_imp_LD_049_101 : ¬ ImpliesOver Law024 Law049 Law101 :=
+  @not_impliesOver_of_witness Law024 Law049 Law101 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L101
+theorem not_imp_LD_049_102 : ¬ ImpliesOver Law024 Law049 Law102 :=
+  @not_impliesOver_of_witness Law024 Law049 Law102 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L102
+theorem imp_LD_049_103 : ImpliesOver Law024 Law049 Law103 := impliesOver_trans (hasse_LD_049_048) hasse_LD_048_103
+theorem not_imp_LD_049_104 : ¬ ImpliesOver Law024 Law049 Law104 :=
+  @not_impliesOver_of_witness Law024 Law049 Law104 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L104
+theorem not_imp_LD_049_105 : ¬ ImpliesOver Law024 Law049 Law105 :=
+  @not_impliesOver_of_witness Law024 Law049 Law105 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L105
+theorem not_imp_LD_049_106 : ¬ ImpliesOver Law024 Law049 Law106 :=
+  @not_impliesOver_of_witness Law024 Law049 Law106 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L106
+theorem not_imp_LD_049_107 : ¬ ImpliesOver Law024 Law049 Law107 :=
+  @not_impliesOver_of_witness Law024 Law049 Law107 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L107
+theorem not_imp_LD_049_108 : ¬ ImpliesOver Law024 Law049 Law108 :=
+  @not_impliesOver_of_witness Law024 Law049 Law108 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L108
+theorem not_imp_LD_049_109 : ¬ ImpliesOver Law024 Law049 Law109 :=
+  @not_impliesOver_of_witness Law024 Law049 Law109 w_LD_03_T w_LD_03_M w_LD_03_L024 w_LD_03_L049 w_LD_03_not_L109
+theorem not_imp_LD_049_110 : ¬ ImpliesOver Law024 Law049 Law110 :=
+  @not_impliesOver_of_witness Law024 Law049 Law110 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L110
+theorem not_imp_LD_049_111 : ¬ ImpliesOver Law024 Law049 Law111 :=
+  @not_impliesOver_of_witness Law024 Law049 Law111 w_LD_06_T w_LD_06_M w_LD_06_L024 w_LD_06_L049 w_LD_06_not_L111
+theorem not_imp_LD_050_000 : ¬ ImpliesOver Law024 Law050 Law000 :=
+  @not_impliesOver_of_witness Law024 Law050 Law000 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L000
+theorem not_imp_LD_050_001 : ¬ ImpliesOver Law024 Law050 Law001 :=
+  @not_impliesOver_of_witness Law024 Law050 Law001 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L001
+theorem not_imp_LD_050_002 : ¬ ImpliesOver Law024 Law050 Law002 :=
+  @not_impliesOver_of_witness Law024 Law050 Law002 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L002
+theorem not_imp_LD_050_003 : ¬ ImpliesOver Law024 Law050 Law003 :=
+  @not_impliesOver_of_witness Law024 Law050 Law003 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L003
+theorem not_imp_LD_050_004 : ¬ ImpliesOver Law024 Law050 Law004 :=
+  @not_impliesOver_of_witness Law024 Law050 Law004 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L004
+theorem not_imp_LD_050_005 : ¬ ImpliesOver Law024 Law050 Law005 :=
+  @not_impliesOver_of_witness Law024 Law050 Law005 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L005
+theorem not_imp_LD_050_006 : ¬ ImpliesOver Law024 Law050 Law006 :=
+  @not_impliesOver_of_witness Law024 Law050 Law006 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L006
+theorem not_imp_LD_050_007 : ¬ ImpliesOver Law024 Law050 Law007 :=
+  @not_impliesOver_of_witness Law024 Law050 Law007 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L007
+theorem not_imp_LD_050_008 : ¬ ImpliesOver Law024 Law050 Law008 :=
+  @not_impliesOver_of_witness Law024 Law050 Law008 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L008
+theorem imp_LD_050_009 : ImpliesOver Law024 Law050 Law009 := impliesOver_trans (hasse_LD_050_059) hasse_LD_059_009
+theorem imp_LD_050_010 : ImpliesOver Law024 Law050 Law010 := impliesOver_trans (impliesOver_trans (hasse_LD_050_059) hasse_LD_059_009) hasse_LD_009_010
+theorem not_imp_LD_050_011 : ¬ ImpliesOver Law024 Law050 Law011 :=
+  @not_impliesOver_of_witness Law024 Law050 Law011 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L011
+theorem not_imp_LD_050_012 : ¬ ImpliesOver Law024 Law050 Law012 :=
+  @not_impliesOver_of_witness Law024 Law050 Law012 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L012
+theorem imp_LD_050_013 : ImpliesOver Law024 Law050 Law013 := impliesOver_trans (hasse_LD_050_041) hasse_LD_041_013
+theorem not_imp_LD_050_014 : ¬ ImpliesOver Law024 Law050 Law014 :=
+  @not_impliesOver_of_witness Law024 Law050 Law014 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L014
+theorem not_imp_LD_050_015 : ¬ ImpliesOver Law024 Law050 Law015 :=
+  @not_impliesOver_of_witness Law024 Law050 Law015 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L015
+theorem not_imp_LD_050_016 : ¬ ImpliesOver Law024 Law050 Law016 :=
+  @not_impliesOver_of_witness Law024 Law050 Law016 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L016
+theorem not_imp_LD_050_017 : ¬ ImpliesOver Law024 Law050 Law017 :=
+  @not_impliesOver_of_witness Law024 Law050 Law017 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L017
+theorem imp_LD_050_018 : ImpliesOver Law024 Law050 Law018 := hasse_LD_050_018
+theorem not_imp_LD_050_019 : ¬ ImpliesOver Law024 Law050 Law019 :=
+  @not_impliesOver_of_witness Law024 Law050 Law019 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L019
+theorem not_imp_LD_050_020 : ¬ ImpliesOver Law024 Law050 Law020 :=
+  @not_impliesOver_of_witness Law024 Law050 Law020 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L020
+theorem not_imp_LD_050_021 : ¬ ImpliesOver Law024 Law050 Law021 :=
+  @not_impliesOver_of_witness Law024 Law050 Law021 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L021
+theorem not_imp_LD_050_022 : ¬ ImpliesOver Law024 Law050 Law022 :=
+  @not_impliesOver_of_witness Law024 Law050 Law022 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L022
+theorem not_imp_LD_050_023 : ¬ ImpliesOver Law024 Law050 Law023 :=
+  @not_impliesOver_of_witness Law024 Law050 Law023 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L023
+theorem imp_LD_050_024 : ImpliesOver Law024 Law050 Law024 := impliesOver_trans (hasse_LD_050_040) hasse_LD_040_024
+theorem not_imp_LD_050_025 : ¬ ImpliesOver Law024 Law050 Law025 :=
+  @not_impliesOver_of_witness Law024 Law050 Law025 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L025
+theorem not_imp_LD_050_026 : ¬ ImpliesOver Law024 Law050 Law026 :=
+  @not_impliesOver_of_witness Law024 Law050 Law026 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L026
+theorem not_imp_LD_050_027 : ¬ ImpliesOver Law024 Law050 Law027 :=
+  @not_impliesOver_of_witness Law024 Law050 Law027 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L027
+theorem not_imp_LD_050_028 : ¬ ImpliesOver Law024 Law050 Law028 :=
+  @not_impliesOver_of_witness Law024 Law050 Law028 w_LD_16_T w_LD_16_M w_LD_16_L024 w_LD_16_L050 w_LD_16_not_L028
+theorem not_imp_LD_050_029 : ¬ ImpliesOver Law024 Law050 Law029 :=
+  @not_impliesOver_of_witness Law024 Law050 Law029 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L029
+theorem not_imp_LD_050_030 : ¬ ImpliesOver Law024 Law050 Law030 :=
+  @not_impliesOver_of_witness Law024 Law050 Law030 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L030
+theorem not_imp_LD_050_031 : ¬ ImpliesOver Law024 Law050 Law031 :=
+  @not_impliesOver_of_witness Law024 Law050 Law031 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L031
+theorem not_imp_LD_050_032 : ¬ ImpliesOver Law024 Law050 Law032 :=
+  @not_impliesOver_of_witness Law024 Law050 Law032 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L032
+theorem not_imp_LD_050_033 : ¬ ImpliesOver Law024 Law050 Law033 :=
+  @not_impliesOver_of_witness Law024 Law050 Law033 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L033
+theorem not_imp_LD_050_034 : ¬ ImpliesOver Law024 Law050 Law034 :=
+  @not_impliesOver_of_witness Law024 Law050 Law034 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L034
+theorem not_imp_LD_050_035 : ¬ ImpliesOver Law024 Law050 Law035 :=
+  @not_impliesOver_of_witness Law024 Law050 Law035 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L035
+theorem not_imp_LD_050_036 : ¬ ImpliesOver Law024 Law050 Law036 :=
+  @not_impliesOver_of_witness Law024 Law050 Law036 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L036
+theorem not_imp_LD_050_037 : ¬ ImpliesOver Law024 Law050 Law037 :=
+  @not_impliesOver_of_witness Law024 Law050 Law037 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L037
+theorem not_imp_LD_050_038 : ¬ ImpliesOver Law024 Law050 Law038 :=
+  @not_impliesOver_of_witness Law024 Law050 Law038 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L038
+theorem not_imp_LD_050_039 : ¬ ImpliesOver Law024 Law050 Law039 :=
+  @not_impliesOver_of_witness Law024 Law050 Law039 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L039
+theorem imp_LD_050_040 : ImpliesOver Law024 Law050 Law040 := hasse_LD_050_040
+theorem imp_LD_050_041 : ImpliesOver Law024 Law050 Law041 := hasse_LD_050_041
+theorem not_imp_LD_050_042 : ¬ ImpliesOver Law024 Law050 Law042 :=
+  @not_impliesOver_of_witness Law024 Law050 Law042 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L042
+theorem not_imp_LD_050_043 : ¬ ImpliesOver Law024 Law050 Law043 :=
+  @not_impliesOver_of_witness Law024 Law050 Law043 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L043
+theorem not_imp_LD_050_044 : ¬ ImpliesOver Law024 Law050 Law044 :=
+  @not_impliesOver_of_witness Law024 Law050 Law044 w_LD_16_T w_LD_16_M w_LD_16_L024 w_LD_16_L050 w_LD_16_not_L044
+theorem not_imp_LD_050_045 : ¬ ImpliesOver Law024 Law050 Law045 :=
+  @not_impliesOver_of_witness Law024 Law050 Law045 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L045
+theorem not_imp_LD_050_046 : ¬ ImpliesOver Law024 Law050 Law046 :=
+  @not_impliesOver_of_witness Law024 Law050 Law046 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L046
+theorem not_imp_LD_050_047 : ¬ ImpliesOver Law024 Law050 Law047 :=
+  @not_impliesOver_of_witness Law024 Law050 Law047 w_LD_16_T w_LD_16_M w_LD_16_L024 w_LD_16_L050 w_LD_16_not_L047
+theorem not_imp_LD_050_048 : ¬ ImpliesOver Law024 Law050 Law048 :=
+  @not_impliesOver_of_witness Law024 Law050 Law048 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L048
+theorem not_imp_LD_050_049 : ¬ ImpliesOver Law024 Law050 Law049 :=
+  @not_impliesOver_of_witness Law024 Law050 Law049 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L049
+theorem imp_LD_050_050 : ImpliesOver Law024 Law050 Law050 := impliesOver_refl
+theorem not_imp_LD_050_051 : ¬ ImpliesOver Law024 Law050 Law051 :=
+  @not_impliesOver_of_witness Law024 Law050 Law051 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L051
+theorem not_imp_LD_050_052 : ¬ ImpliesOver Law024 Law050 Law052 :=
+  @not_impliesOver_of_witness Law024 Law050 Law052 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L052
+theorem not_imp_LD_050_053 : ¬ ImpliesOver Law024 Law050 Law053 :=
+  @not_impliesOver_of_witness Law024 Law050 Law053 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L053
+theorem not_imp_LD_050_054 : ¬ ImpliesOver Law024 Law050 Law054 :=
+  @not_impliesOver_of_witness Law024 Law050 Law054 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L054
+theorem not_imp_LD_050_055 : ¬ ImpliesOver Law024 Law050 Law055 :=
+  @not_impliesOver_of_witness Law024 Law050 Law055 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L055
+theorem not_imp_LD_050_056 : ¬ ImpliesOver Law024 Law050 Law056 :=
+  @not_impliesOver_of_witness Law024 Law050 Law056 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L056
+theorem not_imp_LD_050_057 : ¬ ImpliesOver Law024 Law050 Law057 :=
+  @not_impliesOver_of_witness Law024 Law050 Law057 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L057
+theorem not_imp_LD_050_058 : ¬ ImpliesOver Law024 Law050 Law058 :=
+  @not_impliesOver_of_witness Law024 Law050 Law058 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L058
+theorem imp_LD_050_059 : ImpliesOver Law024 Law050 Law059 := hasse_LD_050_059
+theorem not_imp_LD_050_060 : ¬ ImpliesOver Law024 Law050 Law060 :=
+  @not_impliesOver_of_witness Law024 Law050 Law060 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L060
+theorem not_imp_LD_050_061 : ¬ ImpliesOver Law024 Law050 Law061 :=
+  @not_impliesOver_of_witness Law024 Law050 Law061 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L061
+theorem imp_LD_050_062 : ImpliesOver Law024 Law050 Law062 := impliesOver_trans (impliesOver_trans (hasse_LD_050_040) hasse_LD_040_024) hasse_LD_024_062
+theorem not_imp_LD_050_063 : ¬ ImpliesOver Law024 Law050 Law063 :=
+  @not_impliesOver_of_witness Law024 Law050 Law063 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L063
+theorem not_imp_LD_050_064 : ¬ ImpliesOver Law024 Law050 Law064 :=
+  @not_impliesOver_of_witness Law024 Law050 Law064 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L064
+theorem not_imp_LD_050_065 : ¬ ImpliesOver Law024 Law050 Law065 :=
+  @not_impliesOver_of_witness Law024 Law050 Law065 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L065
+theorem not_imp_LD_050_066 : ¬ ImpliesOver Law024 Law050 Law066 :=
+  @not_impliesOver_of_witness Law024 Law050 Law066 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L066
+theorem not_imp_LD_050_067 : ¬ ImpliesOver Law024 Law050 Law067 :=
+  @not_impliesOver_of_witness Law024 Law050 Law067 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L067
+theorem not_imp_LD_050_068 : ¬ ImpliesOver Law024 Law050 Law068 :=
+  @not_impliesOver_of_witness Law024 Law050 Law068 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L068
+theorem not_imp_LD_050_069 : ¬ ImpliesOver Law024 Law050 Law069 :=
+  @not_impliesOver_of_witness Law024 Law050 Law069 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L069
+theorem not_imp_LD_050_070 : ¬ ImpliesOver Law024 Law050 Law070 :=
+  @not_impliesOver_of_witness Law024 Law050 Law070 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L070
+theorem not_imp_LD_050_071 : ¬ ImpliesOver Law024 Law050 Law071 :=
+  @not_impliesOver_of_witness Law024 Law050 Law071 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L071
+theorem not_imp_LD_050_072 : ¬ ImpliesOver Law024 Law050 Law072 :=
+  @not_impliesOver_of_witness Law024 Law050 Law072 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L072
+theorem not_imp_LD_050_073 : ¬ ImpliesOver Law024 Law050 Law073 :=
+  @not_impliesOver_of_witness Law024 Law050 Law073 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L073
+theorem not_imp_LD_050_074 : ¬ ImpliesOver Law024 Law050 Law074 :=
+  @not_impliesOver_of_witness Law024 Law050 Law074 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L074
+theorem not_imp_LD_050_075 : ¬ ImpliesOver Law024 Law050 Law075 :=
+  @not_impliesOver_of_witness Law024 Law050 Law075 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L075
+theorem not_imp_LD_050_076 : ¬ ImpliesOver Law024 Law050 Law076 :=
+  @not_impliesOver_of_witness Law024 Law050 Law076 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L076
+theorem not_imp_LD_050_077 : ¬ ImpliesOver Law024 Law050 Law077 :=
+  @not_impliesOver_of_witness Law024 Law050 Law077 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L077
+theorem not_imp_LD_050_078 : ¬ ImpliesOver Law024 Law050 Law078 :=
+  @not_impliesOver_of_witness Law024 Law050 Law078 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L078
+theorem not_imp_LD_050_079 : ¬ ImpliesOver Law024 Law050 Law079 :=
+  @not_impliesOver_of_witness Law024 Law050 Law079 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L079
+theorem not_imp_LD_050_080 : ¬ ImpliesOver Law024 Law050 Law080 :=
+  @not_impliesOver_of_witness Law024 Law050 Law080 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L080
+theorem not_imp_LD_050_081 : ¬ ImpliesOver Law024 Law050 Law081 :=
+  @not_impliesOver_of_witness Law024 Law050 Law081 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L081
+theorem not_imp_LD_050_082 : ¬ ImpliesOver Law024 Law050 Law082 :=
+  @not_impliesOver_of_witness Law024 Law050 Law082 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L082
+theorem not_imp_LD_050_083 : ¬ ImpliesOver Law024 Law050 Law083 :=
+  @not_impliesOver_of_witness Law024 Law050 Law083 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L083
+theorem not_imp_LD_050_084 : ¬ ImpliesOver Law024 Law050 Law084 :=
+  @not_impliesOver_of_witness Law024 Law050 Law084 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L084
+theorem not_imp_LD_050_085 : ¬ ImpliesOver Law024 Law050 Law085 :=
+  @not_impliesOver_of_witness Law024 Law050 Law085 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L085
+theorem not_imp_LD_050_086 : ¬ ImpliesOver Law024 Law050 Law086 :=
+  @not_impliesOver_of_witness Law024 Law050 Law086 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L086
+theorem not_imp_LD_050_087 : ¬ ImpliesOver Law024 Law050 Law087 :=
+  @not_impliesOver_of_witness Law024 Law050 Law087 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L087
+theorem not_imp_LD_050_088 : ¬ ImpliesOver Law024 Law050 Law088 :=
+  @not_impliesOver_of_witness Law024 Law050 Law088 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L088
+theorem imp_LD_050_089 : ImpliesOver Law024 Law050 Law089 := hasse_LD_050_089
+theorem not_imp_LD_050_090 : ¬ ImpliesOver Law024 Law050 Law090 :=
+  @not_impliesOver_of_witness Law024 Law050 Law090 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L090
+theorem not_imp_LD_050_091 : ¬ ImpliesOver Law024 Law050 Law091 :=
+  @not_impliesOver_of_witness Law024 Law050 Law091 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L091
+theorem not_imp_LD_050_092 : ¬ ImpliesOver Law024 Law050 Law092 :=
+  @not_impliesOver_of_witness Law024 Law050 Law092 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L092
+theorem not_imp_LD_050_093 : ¬ ImpliesOver Law024 Law050 Law093 :=
+  @not_impliesOver_of_witness Law024 Law050 Law093 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L093
+theorem not_imp_LD_050_094 : ¬ ImpliesOver Law024 Law050 Law094 :=
+  @not_impliesOver_of_witness Law024 Law050 Law094 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L094
+theorem not_imp_LD_050_095 : ¬ ImpliesOver Law024 Law050 Law095 :=
+  @not_impliesOver_of_witness Law024 Law050 Law095 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L095
+theorem not_imp_LD_050_096 : ¬ ImpliesOver Law024 Law050 Law096 :=
+  @not_impliesOver_of_witness Law024 Law050 Law096 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L096
+theorem not_imp_LD_050_097 : ¬ ImpliesOver Law024 Law050 Law097 :=
+  @not_impliesOver_of_witness Law024 Law050 Law097 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L097
+theorem not_imp_LD_050_098 : ¬ ImpliesOver Law024 Law050 Law098 :=
+  @not_impliesOver_of_witness Law024 Law050 Law098 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L098
+theorem not_imp_LD_050_099 : ¬ ImpliesOver Law024 Law050 Law099 :=
+  @not_impliesOver_of_witness Law024 Law050 Law099 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L099
+theorem not_imp_LD_050_100 : ¬ ImpliesOver Law024 Law050 Law100 :=
+  @not_impliesOver_of_witness Law024 Law050 Law100 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L100
+theorem not_imp_LD_050_101 : ¬ ImpliesOver Law024 Law050 Law101 :=
+  @not_impliesOver_of_witness Law024 Law050 Law101 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L101
+theorem not_imp_LD_050_102 : ¬ ImpliesOver Law024 Law050 Law102 :=
+  @not_impliesOver_of_witness Law024 Law050 Law102 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L102
+theorem not_imp_LD_050_103 : ¬ ImpliesOver Law024 Law050 Law103 :=
+  @not_impliesOver_of_witness Law024 Law050 Law103 w_LD_16_T w_LD_16_M w_LD_16_L024 w_LD_16_L050 w_LD_16_not_L103
+theorem not_imp_LD_050_104 : ¬ ImpliesOver Law024 Law050 Law104 :=
+  @not_impliesOver_of_witness Law024 Law050 Law104 w_LD_16_T w_LD_16_M w_LD_16_L024 w_LD_16_L050 w_LD_16_not_L104
+theorem not_imp_LD_050_105 : ¬ ImpliesOver Law024 Law050 Law105 :=
+  @not_impliesOver_of_witness Law024 Law050 Law105 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L105
+theorem not_imp_LD_050_106 : ¬ ImpliesOver Law024 Law050 Law106 :=
+  @not_impliesOver_of_witness Law024 Law050 Law106 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L050 w_LD_00_not_L106
+theorem not_imp_LD_050_107 : ¬ ImpliesOver Law024 Law050 Law107 :=
+  @not_impliesOver_of_witness Law024 Law050 Law107 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L107
+theorem not_imp_LD_050_108 : ¬ ImpliesOver Law024 Law050 Law108 :=
+  @not_impliesOver_of_witness Law024 Law050 Law108 w_LD_16_T w_LD_16_M w_LD_16_L024 w_LD_16_L050 w_LD_16_not_L108
+theorem not_imp_LD_050_109 : ¬ ImpliesOver Law024 Law050 Law109 :=
+  @not_impliesOver_of_witness Law024 Law050 Law109 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L109
+theorem not_imp_LD_050_110 : ¬ ImpliesOver Law024 Law050 Law110 :=
+  @not_impliesOver_of_witness Law024 Law050 Law110 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L050 w_LD_02_not_L110
+theorem not_imp_LD_050_111 : ¬ ImpliesOver Law024 Law050 Law111 :=
+  @not_impliesOver_of_witness Law024 Law050 Law111 w_LD_05_T w_LD_05_M w_LD_05_L024 w_LD_05_L050 w_LD_05_not_L111
+theorem not_imp_LD_051_000 : ¬ ImpliesOver Law024 Law051 Law000 :=
+  @not_impliesOver_of_witness Law024 Law051 Law000 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L000
+theorem not_imp_LD_051_001 : ¬ ImpliesOver Law024 Law051 Law001 :=
+  @not_impliesOver_of_witness Law024 Law051 Law001 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L001
+theorem not_imp_LD_051_002 : ¬ ImpliesOver Law024 Law051 Law002 :=
+  @not_impliesOver_of_witness Law024 Law051 Law002 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L002
+theorem not_imp_LD_051_003 : ¬ ImpliesOver Law024 Law051 Law003 :=
+  @not_impliesOver_of_witness Law024 Law051 Law003 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L003
+theorem not_imp_LD_051_004 : ¬ ImpliesOver Law024 Law051 Law004 :=
+  @not_impliesOver_of_witness Law024 Law051 Law004 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L004
+theorem not_imp_LD_051_005 : ¬ ImpliesOver Law024 Law051 Law005 :=
+  @not_impliesOver_of_witness Law024 Law051 Law005 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L005
+theorem not_imp_LD_051_006 : ¬ ImpliesOver Law024 Law051 Law006 :=
+  @not_impliesOver_of_witness Law024 Law051 Law006 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L006
+theorem not_imp_LD_051_007 : ¬ ImpliesOver Law024 Law051 Law007 :=
+  @not_impliesOver_of_witness Law024 Law051 Law007 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L007
+theorem imp_LD_051_008 : ImpliesOver Law024 Law051 Law008 := hasse_LD_051_008
+theorem not_imp_LD_051_009 : ¬ ImpliesOver Law024 Law051 Law009 :=
+  @not_impliesOver_of_witness Law024 Law051 Law009 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L009
+theorem not_imp_LD_051_010 : ¬ ImpliesOver Law024 Law051 Law010 :=
+  @not_impliesOver_of_witness Law024 Law051 Law010 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L010
+theorem not_imp_LD_051_011 : ¬ ImpliesOver Law024 Law051 Law011 :=
+  @not_impliesOver_of_witness Law024 Law051 Law011 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L011
+theorem not_imp_LD_051_012 : ¬ ImpliesOver Law024 Law051 Law012 :=
+  @not_impliesOver_of_witness Law024 Law051 Law012 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L012
+theorem not_imp_LD_051_013 : ¬ ImpliesOver Law024 Law051 Law013 :=
+  @not_impliesOver_of_witness Law024 Law051 Law013 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L013
+theorem imp_LD_051_014 : ImpliesOver Law024 Law051 Law014 := impliesOver_trans (hasse_LD_051_008) hasse_LD_008_014
+theorem imp_LD_051_015 : ImpliesOver Law024 Law051 Law015 := impliesOver_trans (impliesOver_trans (hasse_LD_051_008) hasse_LD_008_014) hasse_LD_014_015
+theorem not_imp_LD_051_016 : ¬ ImpliesOver Law024 Law051 Law016 :=
+  @not_impliesOver_of_witness Law024 Law051 Law016 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L016
+theorem not_imp_LD_051_017 : ¬ ImpliesOver Law024 Law051 Law017 :=
+  @not_impliesOver_of_witness Law024 Law051 Law017 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L017
+theorem not_imp_LD_051_018 : ¬ ImpliesOver Law024 Law051 Law018 :=
+  @not_impliesOver_of_witness Law024 Law051 Law018 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L018
+theorem not_imp_LD_051_019 : ¬ ImpliesOver Law024 Law051 Law019 :=
+  @not_impliesOver_of_witness Law024 Law051 Law019 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L019
+theorem not_imp_LD_051_020 : ¬ ImpliesOver Law024 Law051 Law020 :=
+  @not_impliesOver_of_witness Law024 Law051 Law020 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L020
+theorem not_imp_LD_051_021 : ¬ ImpliesOver Law024 Law051 Law021 :=
+  @not_impliesOver_of_witness Law024 Law051 Law021 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L021
+theorem not_imp_LD_051_022 : ¬ ImpliesOver Law024 Law051 Law022 :=
+  @not_impliesOver_of_witness Law024 Law051 Law022 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L022
+theorem not_imp_LD_051_023 : ¬ ImpliesOver Law024 Law051 Law023 :=
+  @not_impliesOver_of_witness Law024 Law051 Law023 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L023
+theorem imp_LD_051_024 : ImpliesOver Law024 Law051 Law024 := impliesOver_trans (impliesOver_trans (hasse_LD_051_008) hasse_LD_008_014) hasse_LD_014_024
+theorem not_imp_LD_051_025 : ¬ ImpliesOver Law024 Law051 Law025 :=
+  @not_impliesOver_of_witness Law024 Law051 Law025 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L025
+theorem not_imp_LD_051_026 : ¬ ImpliesOver Law024 Law051 Law026 :=
+  @not_impliesOver_of_witness Law024 Law051 Law026 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L026
+theorem not_imp_LD_051_027 : ¬ ImpliesOver Law024 Law051 Law027 :=
+  @not_impliesOver_of_witness Law024 Law051 Law027 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L027
+theorem not_imp_LD_051_028 : ¬ ImpliesOver Law024 Law051 Law028 :=
+  @not_impliesOver_of_witness Law024 Law051 Law028 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L028
+theorem not_imp_LD_051_029 : ¬ ImpliesOver Law024 Law051 Law029 :=
+  @not_impliesOver_of_witness Law024 Law051 Law029 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L029
+theorem not_imp_LD_051_030 : ¬ ImpliesOver Law024 Law051 Law030 :=
+  @not_impliesOver_of_witness Law024 Law051 Law030 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L030
+theorem not_imp_LD_051_031 : ¬ ImpliesOver Law024 Law051 Law031 :=
+  @not_impliesOver_of_witness Law024 Law051 Law031 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L031
+theorem not_imp_LD_051_032 : ¬ ImpliesOver Law024 Law051 Law032 :=
+  @not_impliesOver_of_witness Law024 Law051 Law032 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L032
+theorem not_imp_LD_051_033 : ¬ ImpliesOver Law024 Law051 Law033 :=
+  @not_impliesOver_of_witness Law024 Law051 Law033 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L033
+theorem not_imp_LD_051_034 : ¬ ImpliesOver Law024 Law051 Law034 :=
+  @not_impliesOver_of_witness Law024 Law051 Law034 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L034
+theorem not_imp_LD_051_035 : ¬ ImpliesOver Law024 Law051 Law035 :=
+  @not_impliesOver_of_witness Law024 Law051 Law035 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L035
+theorem not_imp_LD_051_036 : ¬ ImpliesOver Law024 Law051 Law036 :=
+  @not_impliesOver_of_witness Law024 Law051 Law036 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L036
+theorem not_imp_LD_051_037 : ¬ ImpliesOver Law024 Law051 Law037 :=
+  @not_impliesOver_of_witness Law024 Law051 Law037 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L037
+theorem not_imp_LD_051_038 : ¬ ImpliesOver Law024 Law051 Law038 :=
+  @not_impliesOver_of_witness Law024 Law051 Law038 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L038
+theorem imp_LD_051_039 : ImpliesOver Law024 Law051 Law039 := hasse_LD_051_039
+theorem imp_LD_051_040 : ImpliesOver Law024 Law051 Law040 := impliesOver_trans (hasse_LD_051_039) hasse_LD_039_040
+theorem not_imp_LD_051_041 : ¬ ImpliesOver Law024 Law051 Law041 :=
+  @not_impliesOver_of_witness Law024 Law051 Law041 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L041
+theorem not_imp_LD_051_042 : ¬ ImpliesOver Law024 Law051 Law042 :=
+  @not_impliesOver_of_witness Law024 Law051 Law042 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L042
+theorem not_imp_LD_051_043 : ¬ ImpliesOver Law024 Law051 Law043 :=
+  @not_impliesOver_of_witness Law024 Law051 Law043 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L043
+theorem not_imp_LD_051_044 : ¬ ImpliesOver Law024 Law051 Law044 :=
+  @not_impliesOver_of_witness Law024 Law051 Law044 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L044
+theorem not_imp_LD_051_045 : ¬ ImpliesOver Law024 Law051 Law045 :=
+  @not_impliesOver_of_witness Law024 Law051 Law045 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L045
+theorem not_imp_LD_051_046 : ¬ ImpliesOver Law024 Law051 Law046 :=
+  @not_impliesOver_of_witness Law024 Law051 Law046 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L046
+theorem not_imp_LD_051_047 : ¬ ImpliesOver Law024 Law051 Law047 :=
+  @not_impliesOver_of_witness Law024 Law051 Law047 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L047
+theorem not_imp_LD_051_048 : ¬ ImpliesOver Law024 Law051 Law048 :=
+  @not_impliesOver_of_witness Law024 Law051 Law048 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L048
+theorem not_imp_LD_051_049 : ¬ ImpliesOver Law024 Law051 Law049 :=
+  @not_impliesOver_of_witness Law024 Law051 Law049 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L049
+theorem not_imp_LD_051_050 : ¬ ImpliesOver Law024 Law051 Law050 :=
+  @not_impliesOver_of_witness Law024 Law051 Law050 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L050
+theorem imp_LD_051_051 : ImpliesOver Law024 Law051 Law051 := impliesOver_refl
+theorem not_imp_LD_051_052 : ¬ ImpliesOver Law024 Law051 Law052 :=
+  @not_impliesOver_of_witness Law024 Law051 Law052 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L052
+theorem not_imp_LD_051_053 : ¬ ImpliesOver Law024 Law051 Law053 :=
+  @not_impliesOver_of_witness Law024 Law051 Law053 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L053
+theorem not_imp_LD_051_054 : ¬ ImpliesOver Law024 Law051 Law054 :=
+  @not_impliesOver_of_witness Law024 Law051 Law054 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L054
+theorem not_imp_LD_051_055 : ¬ ImpliesOver Law024 Law051 Law055 :=
+  @not_impliesOver_of_witness Law024 Law051 Law055 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L055
+theorem not_imp_LD_051_056 : ¬ ImpliesOver Law024 Law051 Law056 :=
+  @not_impliesOver_of_witness Law024 Law051 Law056 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L056
+theorem not_imp_LD_051_057 : ¬ ImpliesOver Law024 Law051 Law057 :=
+  @not_impliesOver_of_witness Law024 Law051 Law057 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L057
+theorem not_imp_LD_051_058 : ¬ ImpliesOver Law024 Law051 Law058 :=
+  @not_impliesOver_of_witness Law024 Law051 Law058 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L058
+theorem not_imp_LD_051_059 : ¬ ImpliesOver Law024 Law051 Law059 :=
+  @not_impliesOver_of_witness Law024 Law051 Law059 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L059
+theorem not_imp_LD_051_060 : ¬ ImpliesOver Law024 Law051 Law060 :=
+  @not_impliesOver_of_witness Law024 Law051 Law060 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L060
+theorem not_imp_LD_051_061 : ¬ ImpliesOver Law024 Law051 Law061 :=
+  @not_impliesOver_of_witness Law024 Law051 Law061 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L061
+theorem imp_LD_051_062 : ImpliesOver Law024 Law051 Law062 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_051_008) hasse_LD_008_014) hasse_LD_014_024) hasse_LD_024_062
+theorem not_imp_LD_051_063 : ¬ ImpliesOver Law024 Law051 Law063 :=
+  @not_impliesOver_of_witness Law024 Law051 Law063 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L063
+theorem not_imp_LD_051_064 : ¬ ImpliesOver Law024 Law051 Law064 :=
+  @not_impliesOver_of_witness Law024 Law051 Law064 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L064
+theorem not_imp_LD_051_065 : ¬ ImpliesOver Law024 Law051 Law065 :=
+  @not_impliesOver_of_witness Law024 Law051 Law065 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L065
+theorem not_imp_LD_051_066 : ¬ ImpliesOver Law024 Law051 Law066 :=
+  @not_impliesOver_of_witness Law024 Law051 Law066 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L066
+theorem not_imp_LD_051_067 : ¬ ImpliesOver Law024 Law051 Law067 :=
+  @not_impliesOver_of_witness Law024 Law051 Law067 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L067
+theorem not_imp_LD_051_068 : ¬ ImpliesOver Law024 Law051 Law068 :=
+  @not_impliesOver_of_witness Law024 Law051 Law068 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L068
+theorem not_imp_LD_051_069 : ¬ ImpliesOver Law024 Law051 Law069 :=
+  @not_impliesOver_of_witness Law024 Law051 Law069 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L069
+theorem not_imp_LD_051_070 : ¬ ImpliesOver Law024 Law051 Law070 :=
+  @not_impliesOver_of_witness Law024 Law051 Law070 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L070
+theorem not_imp_LD_051_071 : ¬ ImpliesOver Law024 Law051 Law071 :=
+  @not_impliesOver_of_witness Law024 Law051 Law071 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L071
+theorem not_imp_LD_051_072 : ¬ ImpliesOver Law024 Law051 Law072 :=
+  @not_impliesOver_of_witness Law024 Law051 Law072 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L072
+theorem not_imp_LD_051_073 : ¬ ImpliesOver Law024 Law051 Law073 :=
+  @not_impliesOver_of_witness Law024 Law051 Law073 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L073
+theorem not_imp_LD_051_074 : ¬ ImpliesOver Law024 Law051 Law074 :=
+  @not_impliesOver_of_witness Law024 Law051 Law074 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L074
+theorem not_imp_LD_051_075 : ¬ ImpliesOver Law024 Law051 Law075 :=
+  @not_impliesOver_of_witness Law024 Law051 Law075 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L075
+theorem not_imp_LD_051_076 : ¬ ImpliesOver Law024 Law051 Law076 :=
+  @not_impliesOver_of_witness Law024 Law051 Law076 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L076
+theorem not_imp_LD_051_077 : ¬ ImpliesOver Law024 Law051 Law077 :=
+  @not_impliesOver_of_witness Law024 Law051 Law077 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L077
+theorem not_imp_LD_051_078 : ¬ ImpliesOver Law024 Law051 Law078 :=
+  @not_impliesOver_of_witness Law024 Law051 Law078 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L078
+theorem not_imp_LD_051_079 : ¬ ImpliesOver Law024 Law051 Law079 :=
+  @not_impliesOver_of_witness Law024 Law051 Law079 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L079
+theorem not_imp_LD_051_080 : ¬ ImpliesOver Law024 Law051 Law080 :=
+  @not_impliesOver_of_witness Law024 Law051 Law080 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L080
+theorem not_imp_LD_051_081 : ¬ ImpliesOver Law024 Law051 Law081 :=
+  @not_impliesOver_of_witness Law024 Law051 Law081 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L081
+theorem not_imp_LD_051_082 : ¬ ImpliesOver Law024 Law051 Law082 :=
+  @not_impliesOver_of_witness Law024 Law051 Law082 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L082
+theorem not_imp_LD_051_083 : ¬ ImpliesOver Law024 Law051 Law083 :=
+  @not_impliesOver_of_witness Law024 Law051 Law083 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L083
+theorem not_imp_LD_051_084 : ¬ ImpliesOver Law024 Law051 Law084 :=
+  @not_impliesOver_of_witness Law024 Law051 Law084 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L084
+theorem not_imp_LD_051_085 : ¬ ImpliesOver Law024 Law051 Law085 :=
+  @not_impliesOver_of_witness Law024 Law051 Law085 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L085
+theorem not_imp_LD_051_086 : ¬ ImpliesOver Law024 Law051 Law086 :=
+  @not_impliesOver_of_witness Law024 Law051 Law086 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L086
+theorem not_imp_LD_051_087 : ¬ ImpliesOver Law024 Law051 Law087 :=
+  @not_impliesOver_of_witness Law024 Law051 Law087 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L087
+theorem not_imp_LD_051_088 : ¬ ImpliesOver Law024 Law051 Law088 :=
+  @not_impliesOver_of_witness Law024 Law051 Law088 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L088
+theorem not_imp_LD_051_089 : ¬ ImpliesOver Law024 Law051 Law089 :=
+  @not_impliesOver_of_witness Law024 Law051 Law089 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L089
+theorem imp_LD_051_090 : ImpliesOver Law024 Law051 Law090 := hasse_LD_051_090
+theorem not_imp_LD_051_091 : ¬ ImpliesOver Law024 Law051 Law091 :=
+  @not_impliesOver_of_witness Law024 Law051 Law091 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L091
+theorem not_imp_LD_051_092 : ¬ ImpliesOver Law024 Law051 Law092 :=
+  @not_impliesOver_of_witness Law024 Law051 Law092 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L092
+theorem not_imp_LD_051_093 : ¬ ImpliesOver Law024 Law051 Law093 :=
+  @not_impliesOver_of_witness Law024 Law051 Law093 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L093
+theorem not_imp_LD_051_094 : ¬ ImpliesOver Law024 Law051 Law094 :=
+  @not_impliesOver_of_witness Law024 Law051 Law094 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L094
+theorem not_imp_LD_051_095 : ¬ ImpliesOver Law024 Law051 Law095 :=
+  @not_impliesOver_of_witness Law024 Law051 Law095 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L095
+theorem not_imp_LD_051_096 : ¬ ImpliesOver Law024 Law051 Law096 :=
+  @not_impliesOver_of_witness Law024 Law051 Law096 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L096
+theorem not_imp_LD_051_097 : ¬ ImpliesOver Law024 Law051 Law097 :=
+  @not_impliesOver_of_witness Law024 Law051 Law097 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L097
+theorem not_imp_LD_051_098 : ¬ ImpliesOver Law024 Law051 Law098 :=
+  @not_impliesOver_of_witness Law024 Law051 Law098 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L098
+theorem not_imp_LD_051_099 : ¬ ImpliesOver Law024 Law051 Law099 :=
+  @not_impliesOver_of_witness Law024 Law051 Law099 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L099
+theorem not_imp_LD_051_100 : ¬ ImpliesOver Law024 Law051 Law100 :=
+  @not_impliesOver_of_witness Law024 Law051 Law100 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L100
+theorem not_imp_LD_051_101 : ¬ ImpliesOver Law024 Law051 Law101 :=
+  @not_impliesOver_of_witness Law024 Law051 Law101 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L101
+theorem not_imp_LD_051_102 : ¬ ImpliesOver Law024 Law051 Law102 :=
+  @not_impliesOver_of_witness Law024 Law051 Law102 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L102
+theorem not_imp_LD_051_103 : ¬ ImpliesOver Law024 Law051 Law103 :=
+  @not_impliesOver_of_witness Law024 Law051 Law103 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L103
+theorem not_imp_LD_051_104 : ¬ ImpliesOver Law024 Law051 Law104 :=
+  @not_impliesOver_of_witness Law024 Law051 Law104 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L104
+theorem not_imp_LD_051_105 : ¬ ImpliesOver Law024 Law051 Law105 :=
+  @not_impliesOver_of_witness Law024 Law051 Law105 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L105
+theorem not_imp_LD_051_106 : ¬ ImpliesOver Law024 Law051 Law106 :=
+  @not_impliesOver_of_witness Law024 Law051 Law106 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L051 w_LD_00_not_L106
+theorem not_imp_LD_051_107 : ¬ ImpliesOver Law024 Law051 Law107 :=
+  @not_impliesOver_of_witness Law024 Law051 Law107 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L107
+theorem not_imp_LD_051_108 : ¬ ImpliesOver Law024 Law051 Law108 :=
+  @not_impliesOver_of_witness Law024 Law051 Law108 w_LD_07_T w_LD_07_M w_LD_07_L024 w_LD_07_L051 w_LD_07_not_L108
+theorem not_imp_LD_051_109 : ¬ ImpliesOver Law024 Law051 Law109 :=
+  @not_impliesOver_of_witness Law024 Law051 Law109 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L109
+theorem not_imp_LD_051_110 : ¬ ImpliesOver Law024 Law051 Law110 :=
+  @not_impliesOver_of_witness Law024 Law051 Law110 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L051 w_LD_02_not_L110
+theorem imp_LD_051_111 : ImpliesOver Law024 Law051 Law111 := impliesOver_trans (hasse_LD_051_039) hasse_LD_039_111
+theorem not_imp_LD_052_000 : ¬ ImpliesOver Law024 Law052 Law000 :=
+  @not_impliesOver_of_witness Law024 Law052 Law000 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L000
+theorem not_imp_LD_052_001 : ¬ ImpliesOver Law024 Law052 Law001 :=
+  @not_impliesOver_of_witness Law024 Law052 Law001 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L001
+theorem not_imp_LD_052_002 : ¬ ImpliesOver Law024 Law052 Law002 :=
+  @not_impliesOver_of_witness Law024 Law052 Law002 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L002
+theorem not_imp_LD_052_003 : ¬ ImpliesOver Law024 Law052 Law003 :=
+  @not_impliesOver_of_witness Law024 Law052 Law003 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L003
+theorem not_imp_LD_052_004 : ¬ ImpliesOver Law024 Law052 Law004 :=
+  @not_impliesOver_of_witness Law024 Law052 Law004 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L004
+theorem not_imp_LD_052_005 : ¬ ImpliesOver Law024 Law052 Law005 :=
+  @not_impliesOver_of_witness Law024 Law052 Law005 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L005
+theorem imp_LD_052_006 : ImpliesOver Law024 Law052 Law006 := hasse_LD_052_006
+theorem not_imp_LD_052_007 : ¬ ImpliesOver Law024 Law052 Law007 :=
+  @not_impliesOver_of_witness Law024 Law052 Law007 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L007
+theorem imp_LD_052_008 : ImpliesOver Law024 Law052 Law008 := impliesOver_trans (hasse_LD_052_006) hasse_LD_006_008
+theorem imp_LD_052_009 : ImpliesOver Law024 Law052 Law009 := impliesOver_trans (hasse_LD_052_006) hasse_LD_006_009
+theorem imp_LD_052_010 : ImpliesOver Law024 Law052 Law010 := impliesOver_trans (impliesOver_trans (hasse_LD_052_006) hasse_LD_006_009) hasse_LD_009_010
+theorem imp_LD_052_011 : ImpliesOver Law024 Law052 Law011 := impliesOver_trans (hasse_LD_052_006) hasse_LD_006_011
+theorem imp_LD_052_012 : ImpliesOver Law024 Law052 Law012 := impliesOver_trans (hasse_LD_052_006) hasse_LD_006_012
+theorem imp_LD_052_013 : ImpliesOver Law024 Law052 Law013 := impliesOver_trans (impliesOver_trans (hasse_LD_052_006) hasse_LD_006_019) hasse_LD_019_013
+theorem imp_LD_052_014 : ImpliesOver Law024 Law052 Law014 := impliesOver_trans (hasse_LD_052_085) hasse_LD_085_014
+theorem imp_LD_052_015 : ImpliesOver Law024 Law052 Law015 := impliesOver_trans (impliesOver_trans (hasse_LD_052_085) hasse_LD_085_014) hasse_LD_014_015
+theorem not_imp_LD_052_016 : ¬ ImpliesOver Law024 Law052 Law016 :=
+  @not_impliesOver_of_witness Law024 Law052 Law016 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L016
+theorem not_imp_LD_052_017 : ¬ ImpliesOver Law024 Law052 Law017 :=
+  @not_impliesOver_of_witness Law024 Law052 Law017 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L017
+theorem imp_LD_052_018 : ImpliesOver Law024 Law052 Law018 := impliesOver_trans (hasse_LD_052_006) hasse_LD_006_018
+theorem imp_LD_052_019 : ImpliesOver Law024 Law052 Law019 := impliesOver_trans (hasse_LD_052_006) hasse_LD_006_019
+theorem not_imp_LD_052_020 : ¬ ImpliesOver Law024 Law052 Law020 :=
+  @not_impliesOver_of_witness Law024 Law052 Law020 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L020
+theorem not_imp_LD_052_021 : ¬ ImpliesOver Law024 Law052 Law021 :=
+  @not_impliesOver_of_witness Law024 Law052 Law021 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L021
+theorem not_imp_LD_052_022 : ¬ ImpliesOver Law024 Law052 Law022 :=
+  @not_impliesOver_of_witness Law024 Law052 Law022 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L022
+theorem not_imp_LD_052_023 : ¬ ImpliesOver Law024 Law052 Law023 :=
+  @not_impliesOver_of_witness Law024 Law052 Law023 w_LD_29_T w_LD_29_M w_LD_29_L024 w_LD_29_L052 w_LD_29_not_L023
+theorem imp_LD_052_024 : ImpliesOver Law024 Law052 Law024 := impliesOver_trans (impliesOver_trans (hasse_LD_052_085) hasse_LD_085_014) hasse_LD_014_024
+theorem not_imp_LD_052_025 : ¬ ImpliesOver Law024 Law052 Law025 :=
+  @not_impliesOver_of_witness Law024 Law052 Law025 w_LD_29_T w_LD_29_M w_LD_29_L024 w_LD_29_L052 w_LD_29_not_L025
+theorem not_imp_LD_052_026 : ¬ ImpliesOver Law024 Law052 Law026 :=
+  @not_impliesOver_of_witness Law024 Law052 Law026 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L026
+theorem not_imp_LD_052_027 : ¬ ImpliesOver Law024 Law052 Law027 :=
+  @not_impliesOver_of_witness Law024 Law052 Law027 w_LD_29_T w_LD_29_M w_LD_29_L024 w_LD_29_L052 w_LD_29_not_L027
+theorem not_imp_LD_052_028 : ¬ ImpliesOver Law024 Law052 Law028 :=
+  @not_impliesOver_of_witness Law024 Law052 Law028 w_LD_29_T w_LD_29_M w_LD_29_L024 w_LD_29_L052 w_LD_29_not_L028
+theorem not_imp_LD_052_029 : ¬ ImpliesOver Law024 Law052 Law029 :=
+  @not_impliesOver_of_witness Law024 Law052 Law029 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L029
+theorem not_imp_LD_052_030 : ¬ ImpliesOver Law024 Law052 Law030 :=
+  @not_impliesOver_of_witness Law024 Law052 Law030 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L030
+theorem not_imp_LD_052_031 : ¬ ImpliesOver Law024 Law052 Law031 :=
+  @not_impliesOver_of_witness Law024 Law052 Law031 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L031
+theorem not_imp_LD_052_032 : ¬ ImpliesOver Law024 Law052 Law032 :=
+  @not_impliesOver_of_witness Law024 Law052 Law032 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L032
+theorem not_imp_LD_052_033 : ¬ ImpliesOver Law024 Law052 Law033 :=
+  @not_impliesOver_of_witness Law024 Law052 Law033 w_LD_29_T w_LD_29_M w_LD_29_L024 w_LD_29_L052 w_LD_29_not_L033
+theorem imp_LD_052_034 : ImpliesOver Law024 Law052 Law034 := impliesOver_trans (impliesOver_trans (hasse_LD_052_006) hasse_LD_006_019) hasse_LD_019_034
+theorem not_imp_LD_052_035 : ¬ ImpliesOver Law024 Law052 Law035 :=
+  @not_impliesOver_of_witness Law024 Law052 Law035 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L035
+theorem not_imp_LD_052_036 : ¬ ImpliesOver Law024 Law052 Law036 :=
+  @not_impliesOver_of_witness Law024 Law052 Law036 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L036
+theorem not_imp_LD_052_037 : ¬ ImpliesOver Law024 Law052 Law037 :=
+  @not_impliesOver_of_witness Law024 Law052 Law037 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L037
+theorem not_imp_LD_052_038 : ¬ ImpliesOver Law024 Law052 Law038 :=
+  @not_impliesOver_of_witness Law024 Law052 Law038 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L038
+theorem not_imp_LD_052_039 : ¬ ImpliesOver Law024 Law052 Law039 :=
+  @not_impliesOver_of_witness Law024 Law052 Law039 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L039
+theorem not_imp_LD_052_040 : ¬ ImpliesOver Law024 Law052 Law040 :=
+  @not_impliesOver_of_witness Law024 Law052 Law040 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L040
+theorem not_imp_LD_052_041 : ¬ ImpliesOver Law024 Law052 Law041 :=
+  @not_impliesOver_of_witness Law024 Law052 Law041 w_LD_29_T w_LD_29_M w_LD_29_L024 w_LD_29_L052 w_LD_29_not_L041
+theorem not_imp_LD_052_042 : ¬ ImpliesOver Law024 Law052 Law042 :=
+  @not_impliesOver_of_witness Law024 Law052 Law042 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L042
+theorem not_imp_LD_052_043 : ¬ ImpliesOver Law024 Law052 Law043 :=
+  @not_impliesOver_of_witness Law024 Law052 Law043 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L043
+theorem not_imp_LD_052_044 : ¬ ImpliesOver Law024 Law052 Law044 :=
+  @not_impliesOver_of_witness Law024 Law052 Law044 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L044
+theorem not_imp_LD_052_045 : ¬ ImpliesOver Law024 Law052 Law045 :=
+  @not_impliesOver_of_witness Law024 Law052 Law045 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L045
+theorem not_imp_LD_052_046 : ¬ ImpliesOver Law024 Law052 Law046 :=
+  @not_impliesOver_of_witness Law024 Law052 Law046 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L046
+theorem not_imp_LD_052_047 : ¬ ImpliesOver Law024 Law052 Law047 :=
+  @not_impliesOver_of_witness Law024 Law052 Law047 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L047
+theorem not_imp_LD_052_048 : ¬ ImpliesOver Law024 Law052 Law048 :=
+  @not_impliesOver_of_witness Law024 Law052 Law048 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L048
+theorem not_imp_LD_052_049 : ¬ ImpliesOver Law024 Law052 Law049 :=
+  @not_impliesOver_of_witness Law024 Law052 Law049 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L049
+theorem not_imp_LD_052_050 : ¬ ImpliesOver Law024 Law052 Law050 :=
+  @not_impliesOver_of_witness Law024 Law052 Law050 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L050
+theorem not_imp_LD_052_051 : ¬ ImpliesOver Law024 Law052 Law051 :=
+  @not_impliesOver_of_witness Law024 Law052 Law051 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L051
+theorem imp_LD_052_052 : ImpliesOver Law024 Law052 Law052 := impliesOver_refl
+theorem not_imp_LD_052_053 : ¬ ImpliesOver Law024 Law052 Law053 :=
+  @not_impliesOver_of_witness Law024 Law052 Law053 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L053
+theorem not_imp_LD_052_054 : ¬ ImpliesOver Law024 Law052 Law054 :=
+  @not_impliesOver_of_witness Law024 Law052 Law054 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L054
+theorem not_imp_LD_052_055 : ¬ ImpliesOver Law024 Law052 Law055 :=
+  @not_impliesOver_of_witness Law024 Law052 Law055 w_LD_29_T w_LD_29_M w_LD_29_L024 w_LD_29_L052 w_LD_29_not_L055
+theorem not_imp_LD_052_056 : ¬ ImpliesOver Law024 Law052 Law056 :=
+  @not_impliesOver_of_witness Law024 Law052 Law056 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L056
+theorem not_imp_LD_052_057 : ¬ ImpliesOver Law024 Law052 Law057 :=
+  @not_impliesOver_of_witness Law024 Law052 Law057 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L057
+theorem not_imp_LD_052_058 : ¬ ImpliesOver Law024 Law052 Law058 :=
+  @not_impliesOver_of_witness Law024 Law052 Law058 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L058
+theorem not_imp_LD_052_059 : ¬ ImpliesOver Law024 Law052 Law059 :=
+  @not_impliesOver_of_witness Law024 Law052 Law059 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L059
+theorem not_imp_LD_052_060 : ¬ ImpliesOver Law024 Law052 Law060 :=
+  @not_impliesOver_of_witness Law024 Law052 Law060 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L060
+theorem not_imp_LD_052_061 : ¬ ImpliesOver Law024 Law052 Law061 :=
+  @not_impliesOver_of_witness Law024 Law052 Law061 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L061
+theorem imp_LD_052_062 : ImpliesOver Law024 Law052 Law062 := impliesOver_trans (impliesOver_trans (hasse_LD_052_006) hasse_LD_006_011) hasse_LD_011_062
+theorem imp_LD_052_063 : ImpliesOver Law024 Law052 Law063 := impliesOver_trans (hasse_LD_052_006) hasse_LD_006_063
+theorem not_imp_LD_052_064 : ¬ ImpliesOver Law024 Law052 Law064 :=
+  @not_impliesOver_of_witness Law024 Law052 Law064 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L064
+theorem not_imp_LD_052_065 : ¬ ImpliesOver Law024 Law052 Law065 :=
+  @not_impliesOver_of_witness Law024 Law052 Law065 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L065
+theorem not_imp_LD_052_066 : ¬ ImpliesOver Law024 Law052 Law066 :=
+  @not_impliesOver_of_witness Law024 Law052 Law066 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L066
+theorem not_imp_LD_052_067 : ¬ ImpliesOver Law024 Law052 Law067 :=
+  @not_impliesOver_of_witness Law024 Law052 Law067 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L067
+theorem not_imp_LD_052_068 : ¬ ImpliesOver Law024 Law052 Law068 :=
+  @not_impliesOver_of_witness Law024 Law052 Law068 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L068
+theorem not_imp_LD_052_069 : ¬ ImpliesOver Law024 Law052 Law069 :=
+  @not_impliesOver_of_witness Law024 Law052 Law069 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L069
+theorem not_imp_LD_052_070 : ¬ ImpliesOver Law024 Law052 Law070 :=
+  @not_impliesOver_of_witness Law024 Law052 Law070 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L070
+theorem not_imp_LD_052_071 : ¬ ImpliesOver Law024 Law052 Law071 :=
+  @not_impliesOver_of_witness Law024 Law052 Law071 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L071
+theorem not_imp_LD_052_072 : ¬ ImpliesOver Law024 Law052 Law072 :=
+  @not_impliesOver_of_witness Law024 Law052 Law072 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L072
+theorem not_imp_LD_052_073 : ¬ ImpliesOver Law024 Law052 Law073 :=
+  @not_impliesOver_of_witness Law024 Law052 Law073 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L073
+theorem not_imp_LD_052_074 : ¬ ImpliesOver Law024 Law052 Law074 :=
+  @not_impliesOver_of_witness Law024 Law052 Law074 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L074
+theorem imp_LD_052_075 : ImpliesOver Law024 Law052 Law075 := hasse_LD_052_075
+theorem imp_LD_052_076 : ImpliesOver Law024 Law052 Law076 := impliesOver_trans (hasse_LD_052_075) hasse_LD_075_076
+theorem not_imp_LD_052_077 : ¬ ImpliesOver Law024 Law052 Law077 :=
+  @not_impliesOver_of_witness Law024 Law052 Law077 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L077
+theorem not_imp_LD_052_078 : ¬ ImpliesOver Law024 Law052 Law078 :=
+  @not_impliesOver_of_witness Law024 Law052 Law078 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L078
+theorem not_imp_LD_052_079 : ¬ ImpliesOver Law024 Law052 Law079 :=
+  @not_impliesOver_of_witness Law024 Law052 Law079 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L079
+theorem not_imp_LD_052_080 : ¬ ImpliesOver Law024 Law052 Law080 :=
+  @not_impliesOver_of_witness Law024 Law052 Law080 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L080
+theorem not_imp_LD_052_081 : ¬ ImpliesOver Law024 Law052 Law081 :=
+  @not_impliesOver_of_witness Law024 Law052 Law081 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L081
+theorem not_imp_LD_052_082 : ¬ ImpliesOver Law024 Law052 Law082 :=
+  @not_impliesOver_of_witness Law024 Law052 Law082 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L082
+theorem not_imp_LD_052_083 : ¬ ImpliesOver Law024 Law052 Law083 :=
+  @not_impliesOver_of_witness Law024 Law052 Law083 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L083
+theorem not_imp_LD_052_084 : ¬ ImpliesOver Law024 Law052 Law084 :=
+  @not_impliesOver_of_witness Law024 Law052 Law084 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L084
+theorem imp_LD_052_085 : ImpliesOver Law024 Law052 Law085 := hasse_LD_052_085
+theorem not_imp_LD_052_086 : ¬ ImpliesOver Law024 Law052 Law086 :=
+  @not_impliesOver_of_witness Law024 Law052 Law086 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L086
+theorem not_imp_LD_052_087 : ¬ ImpliesOver Law024 Law052 Law087 :=
+  @not_impliesOver_of_witness Law024 Law052 Law087 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L087
+theorem not_imp_LD_052_088 : ¬ ImpliesOver Law024 Law052 Law088 :=
+  @not_impliesOver_of_witness Law024 Law052 Law088 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L088
+theorem not_imp_LD_052_089 : ¬ ImpliesOver Law024 Law052 Law089 :=
+  @not_impliesOver_of_witness Law024 Law052 Law089 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L089
+theorem not_imp_LD_052_090 : ¬ ImpliesOver Law024 Law052 Law090 :=
+  @not_impliesOver_of_witness Law024 Law052 Law090 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L090
+theorem not_imp_LD_052_091 : ¬ ImpliesOver Law024 Law052 Law091 :=
+  @not_impliesOver_of_witness Law024 Law052 Law091 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L091
+theorem not_imp_LD_052_092 : ¬ ImpliesOver Law024 Law052 Law092 :=
+  @not_impliesOver_of_witness Law024 Law052 Law092 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L092
+theorem not_imp_LD_052_093 : ¬ ImpliesOver Law024 Law052 Law093 :=
+  @not_impliesOver_of_witness Law024 Law052 Law093 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L093
+theorem not_imp_LD_052_094 : ¬ ImpliesOver Law024 Law052 Law094 :=
+  @not_impliesOver_of_witness Law024 Law052 Law094 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L094
+theorem not_imp_LD_052_095 : ¬ ImpliesOver Law024 Law052 Law095 :=
+  @not_impliesOver_of_witness Law024 Law052 Law095 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L095
+theorem not_imp_LD_052_096 : ¬ ImpliesOver Law024 Law052 Law096 :=
+  @not_impliesOver_of_witness Law024 Law052 Law096 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L096
+theorem imp_LD_052_097 : ImpliesOver Law024 Law052 Law097 := hasse_LD_052_097
+theorem not_imp_LD_052_098 : ¬ ImpliesOver Law024 Law052 Law098 :=
+  @not_impliesOver_of_witness Law024 Law052 Law098 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L098
+theorem not_imp_LD_052_099 : ¬ ImpliesOver Law024 Law052 Law099 :=
+  @not_impliesOver_of_witness Law024 Law052 Law099 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L099
+theorem not_imp_LD_052_100 : ¬ ImpliesOver Law024 Law052 Law100 :=
+  @not_impliesOver_of_witness Law024 Law052 Law100 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L100
+theorem not_imp_LD_052_101 : ¬ ImpliesOver Law024 Law052 Law101 :=
+  @not_impliesOver_of_witness Law024 Law052 Law101 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L101
+theorem not_imp_LD_052_102 : ¬ ImpliesOver Law024 Law052 Law102 :=
+  @not_impliesOver_of_witness Law024 Law052 Law102 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L102
+theorem not_imp_LD_052_103 : ¬ ImpliesOver Law024 Law052 Law103 :=
+  @not_impliesOver_of_witness Law024 Law052 Law103 w_LD_29_T w_LD_29_M w_LD_29_L024 w_LD_29_L052 w_LD_29_not_L103
+theorem not_imp_LD_052_104 : ¬ ImpliesOver Law024 Law052 Law104 :=
+  @not_impliesOver_of_witness Law024 Law052 Law104 w_LD_29_T w_LD_29_M w_LD_29_L024 w_LD_29_L052 w_LD_29_not_L104
+theorem not_imp_LD_052_105 : ¬ ImpliesOver Law024 Law052 Law105 :=
+  @not_impliesOver_of_witness Law024 Law052 Law105 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L105
+theorem not_imp_LD_052_106 : ¬ ImpliesOver Law024 Law052 Law106 :=
+  @not_impliesOver_of_witness Law024 Law052 Law106 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L052 w_LD_00_not_L106
+theorem not_imp_LD_052_107 : ¬ ImpliesOver Law024 Law052 Law107 :=
+  @not_impliesOver_of_witness Law024 Law052 Law107 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L107
+theorem not_imp_LD_052_108 : ¬ ImpliesOver Law024 Law052 Law108 :=
+  @not_impliesOver_of_witness Law024 Law052 Law108 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L108
+theorem not_imp_LD_052_109 : ¬ ImpliesOver Law024 Law052 Law109 :=
+  @not_impliesOver_of_witness Law024 Law052 Law109 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L109
+theorem imp_LD_052_110 : ImpliesOver Law024 Law052 Law110 := impliesOver_trans (impliesOver_trans (hasse_LD_052_075) hasse_LD_075_076) hasse_LD_076_110
+theorem not_imp_LD_052_111 : ¬ ImpliesOver Law024 Law052 Law111 :=
+  @not_impliesOver_of_witness Law024 Law052 Law111 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L052 w_LD_26_not_L111
+theorem not_imp_LD_053_000 : ¬ ImpliesOver Law024 Law053 Law000 :=
+  @not_impliesOver_of_witness Law024 Law053 Law000 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L000
+theorem not_imp_LD_053_001 : ¬ ImpliesOver Law024 Law053 Law001 :=
+  @not_impliesOver_of_witness Law024 Law053 Law001 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L001
+theorem not_imp_LD_053_002 : ¬ ImpliesOver Law024 Law053 Law002 :=
+  @not_impliesOver_of_witness Law024 Law053 Law002 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L002
+theorem not_imp_LD_053_003 : ¬ ImpliesOver Law024 Law053 Law003 :=
+  @not_impliesOver_of_witness Law024 Law053 Law003 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L003
+theorem not_imp_LD_053_004 : ¬ ImpliesOver Law024 Law053 Law004 :=
+  @not_impliesOver_of_witness Law024 Law053 Law004 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L004
+theorem not_imp_LD_053_005 : ¬ ImpliesOver Law024 Law053 Law005 :=
+  @not_impliesOver_of_witness Law024 Law053 Law005 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L005
+theorem imp_LD_053_006 : ImpliesOver Law024 Law053 Law006 := hasse_LD_053_006
+theorem not_imp_LD_053_007 : ¬ ImpliesOver Law024 Law053 Law007 :=
+  @not_impliesOver_of_witness Law024 Law053 Law007 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L007
+theorem imp_LD_053_008 : ImpliesOver Law024 Law053 Law008 := impliesOver_trans (hasse_LD_053_006) hasse_LD_006_008
+theorem imp_LD_053_009 : ImpliesOver Law024 Law053 Law009 := impliesOver_trans (hasse_LD_053_006) hasse_LD_006_009
+theorem imp_LD_053_010 : ImpliesOver Law024 Law053 Law010 := impliesOver_trans (impliesOver_trans (hasse_LD_053_006) hasse_LD_006_009) hasse_LD_009_010
+theorem imp_LD_053_011 : ImpliesOver Law024 Law053 Law011 := impliesOver_trans (hasse_LD_053_006) hasse_LD_006_011
+theorem imp_LD_053_012 : ImpliesOver Law024 Law053 Law012 := impliesOver_trans (hasse_LD_053_006) hasse_LD_006_012
+theorem imp_LD_053_013 : ImpliesOver Law024 Law053 Law013 := impliesOver_trans (hasse_LD_053_086) hasse_LD_086_013
+theorem imp_LD_053_014 : ImpliesOver Law024 Law053 Law014 := impliesOver_trans (impliesOver_trans (hasse_LD_053_006) hasse_LD_006_019) hasse_LD_019_014
+theorem imp_LD_053_015 : ImpliesOver Law024 Law053 Law015 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_053_006) hasse_LD_006_019) hasse_LD_019_014) hasse_LD_014_015
+theorem not_imp_LD_053_016 : ¬ ImpliesOver Law024 Law053 Law016 :=
+  @not_impliesOver_of_witness Law024 Law053 Law016 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L016
+theorem not_imp_LD_053_017 : ¬ ImpliesOver Law024 Law053 Law017 :=
+  @not_impliesOver_of_witness Law024 Law053 Law017 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L017
+theorem imp_LD_053_018 : ImpliesOver Law024 Law053 Law018 := impliesOver_trans (hasse_LD_053_006) hasse_LD_006_018
+theorem imp_LD_053_019 : ImpliesOver Law024 Law053 Law019 := impliesOver_trans (hasse_LD_053_006) hasse_LD_006_019
+theorem not_imp_LD_053_020 : ¬ ImpliesOver Law024 Law053 Law020 :=
+  @not_impliesOver_of_witness Law024 Law053 Law020 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L020
+theorem not_imp_LD_053_021 : ¬ ImpliesOver Law024 Law053 Law021 :=
+  @not_impliesOver_of_witness Law024 Law053 Law021 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L021
+theorem not_imp_LD_053_022 : ¬ ImpliesOver Law024 Law053 Law022 :=
+  @not_impliesOver_of_witness Law024 Law053 Law022 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L022
+theorem not_imp_LD_053_023 : ¬ ImpliesOver Law024 Law053 Law023 :=
+  @not_impliesOver_of_witness Law024 Law053 Law023 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L023
+theorem imp_LD_053_024 : ImpliesOver Law024 Law053 Law024 := impliesOver_trans (impliesOver_trans (hasse_LD_053_086) hasse_LD_086_013) hasse_LD_013_024
+theorem not_imp_LD_053_025 : ¬ ImpliesOver Law024 Law053 Law025 :=
+  @not_impliesOver_of_witness Law024 Law053 Law025 w_LD_19_T w_LD_19_M w_LD_19_L024 w_LD_19_L053 w_LD_19_not_L025
+theorem not_imp_LD_053_027 : ¬ ImpliesOver Law024 Law053 Law027 :=
+  @not_impliesOver_of_witness Law024 Law053 Law027 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L027
+theorem not_imp_LD_053_028 : ¬ ImpliesOver Law024 Law053 Law028 :=
+  @not_impliesOver_of_witness Law024 Law053 Law028 w_LD_19_T w_LD_19_M w_LD_19_L024 w_LD_19_L053 w_LD_19_not_L028
+theorem not_imp_LD_053_029 : ¬ ImpliesOver Law024 Law053 Law029 :=
+  @not_impliesOver_of_witness Law024 Law053 Law029 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L029
+theorem not_imp_LD_053_030 : ¬ ImpliesOver Law024 Law053 Law030 :=
+  @not_impliesOver_of_witness Law024 Law053 Law030 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L030
+theorem not_imp_LD_053_031 : ¬ ImpliesOver Law024 Law053 Law031 :=
+  @not_impliesOver_of_witness Law024 Law053 Law031 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L031
+theorem not_imp_LD_053_033 : ¬ ImpliesOver Law024 Law053 Law033 :=
+  @not_impliesOver_of_witness Law024 Law053 Law033 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L033
+theorem imp_LD_053_034 : ImpliesOver Law024 Law053 Law034 := impliesOver_trans (impliesOver_trans (hasse_LD_053_006) hasse_LD_006_019) hasse_LD_019_034
+theorem not_imp_LD_053_035 : ¬ ImpliesOver Law024 Law053 Law035 :=
+  @not_impliesOver_of_witness Law024 Law053 Law035 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L035
+theorem not_imp_LD_053_036 : ¬ ImpliesOver Law024 Law053 Law036 :=
+  @not_impliesOver_of_witness Law024 Law053 Law036 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L036
+theorem not_imp_LD_053_037 : ¬ ImpliesOver Law024 Law053 Law037 :=
+  @not_impliesOver_of_witness Law024 Law053 Law037 w_LD_19_T w_LD_19_M w_LD_19_L024 w_LD_19_L053 w_LD_19_not_L037
+theorem not_imp_LD_053_038 : ¬ ImpliesOver Law024 Law053 Law038 :=
+  @not_impliesOver_of_witness Law024 Law053 Law038 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L038
+theorem not_imp_LD_053_039 : ¬ ImpliesOver Law024 Law053 Law039 :=
+  @not_impliesOver_of_witness Law024 Law053 Law039 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L039
+theorem not_imp_LD_053_040 : ¬ ImpliesOver Law024 Law053 Law040 :=
+  @not_impliesOver_of_witness Law024 Law053 Law040 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L040
+theorem not_imp_LD_053_041 : ¬ ImpliesOver Law024 Law053 Law041 :=
+  @not_impliesOver_of_witness Law024 Law053 Law041 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L041
+theorem not_imp_LD_053_042 : ¬ ImpliesOver Law024 Law053 Law042 :=
+  @not_impliesOver_of_witness Law024 Law053 Law042 w_LD_19_T w_LD_19_M w_LD_19_L024 w_LD_19_L053 w_LD_19_not_L042
+theorem not_imp_LD_053_043 : ¬ ImpliesOver Law024 Law053 Law043 :=
+  @not_impliesOver_of_witness Law024 Law053 Law043 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L043
+theorem not_imp_LD_053_044 : ¬ ImpliesOver Law024 Law053 Law044 :=
+  @not_impliesOver_of_witness Law024 Law053 Law044 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L044
+theorem not_imp_LD_053_045 : ¬ ImpliesOver Law024 Law053 Law045 :=
+  @not_impliesOver_of_witness Law024 Law053 Law045 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L045
+theorem not_imp_LD_053_046 : ¬ ImpliesOver Law024 Law053 Law046 :=
+  @not_impliesOver_of_witness Law024 Law053 Law046 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L046
+theorem not_imp_LD_053_047 : ¬ ImpliesOver Law024 Law053 Law047 :=
+  @not_impliesOver_of_witness Law024 Law053 Law047 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L047
+theorem not_imp_LD_053_048 : ¬ ImpliesOver Law024 Law053 Law048 :=
+  @not_impliesOver_of_witness Law024 Law053 Law048 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L048
+theorem not_imp_LD_053_049 : ¬ ImpliesOver Law024 Law053 Law049 :=
+  @not_impliesOver_of_witness Law024 Law053 Law049 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L049
+theorem not_imp_LD_053_050 : ¬ ImpliesOver Law024 Law053 Law050 :=
+  @not_impliesOver_of_witness Law024 Law053 Law050 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L050
+theorem not_imp_LD_053_051 : ¬ ImpliesOver Law024 Law053 Law051 :=
+  @not_impliesOver_of_witness Law024 Law053 Law051 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L051
+theorem not_imp_LD_053_052 : ¬ ImpliesOver Law024 Law053 Law052 :=
+  @not_impliesOver_of_witness Law024 Law053 Law052 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L052
+theorem imp_LD_053_053 : ImpliesOver Law024 Law053 Law053 := impliesOver_refl
+theorem not_imp_LD_053_054 : ¬ ImpliesOver Law024 Law053 Law054 :=
+  @not_impliesOver_of_witness Law024 Law053 Law054 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L054
+theorem not_imp_LD_053_055 : ¬ ImpliesOver Law024 Law053 Law055 :=
+  @not_impliesOver_of_witness Law024 Law053 Law055 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L055
+theorem not_imp_LD_053_056 : ¬ ImpliesOver Law024 Law053 Law056 :=
+  @not_impliesOver_of_witness Law024 Law053 Law056 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L056
+theorem not_imp_LD_053_057 : ¬ ImpliesOver Law024 Law053 Law057 :=
+  @not_impliesOver_of_witness Law024 Law053 Law057 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L057
+theorem not_imp_LD_053_058 : ¬ ImpliesOver Law024 Law053 Law058 :=
+  @not_impliesOver_of_witness Law024 Law053 Law058 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L058
+theorem not_imp_LD_053_059 : ¬ ImpliesOver Law024 Law053 Law059 :=
+  @not_impliesOver_of_witness Law024 Law053 Law059 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L059
+theorem not_imp_LD_053_060 : ¬ ImpliesOver Law024 Law053 Law060 :=
+  @not_impliesOver_of_witness Law024 Law053 Law060 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L060
+theorem not_imp_LD_053_061 : ¬ ImpliesOver Law024 Law053 Law061 :=
+  @not_impliesOver_of_witness Law024 Law053 Law061 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L061
+theorem imp_LD_053_062 : ImpliesOver Law024 Law053 Law062 := impliesOver_trans (impliesOver_trans (hasse_LD_053_006) hasse_LD_006_011) hasse_LD_011_062
+theorem imp_LD_053_063 : ImpliesOver Law024 Law053 Law063 := impliesOver_trans (hasse_LD_053_006) hasse_LD_006_063
+theorem not_imp_LD_053_064 : ¬ ImpliesOver Law024 Law053 Law064 :=
+  @not_impliesOver_of_witness Law024 Law053 Law064 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L064
+theorem not_imp_LD_053_065 : ¬ ImpliesOver Law024 Law053 Law065 :=
+  @not_impliesOver_of_witness Law024 Law053 Law065 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L065
+theorem not_imp_LD_053_066 : ¬ ImpliesOver Law024 Law053 Law066 :=
+  @not_impliesOver_of_witness Law024 Law053 Law066 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L066
+theorem not_imp_LD_053_067 : ¬ ImpliesOver Law024 Law053 Law067 :=
+  @not_impliesOver_of_witness Law024 Law053 Law067 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L067
+theorem not_imp_LD_053_068 : ¬ ImpliesOver Law024 Law053 Law068 :=
+  @not_impliesOver_of_witness Law024 Law053 Law068 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L068
+theorem not_imp_LD_053_069 : ¬ ImpliesOver Law024 Law053 Law069 :=
+  @not_impliesOver_of_witness Law024 Law053 Law069 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L069
+theorem not_imp_LD_053_070 : ¬ ImpliesOver Law024 Law053 Law070 :=
+  @not_impliesOver_of_witness Law024 Law053 Law070 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L070
+theorem not_imp_LD_053_071 : ¬ ImpliesOver Law024 Law053 Law071 :=
+  @not_impliesOver_of_witness Law024 Law053 Law071 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L071
+theorem not_imp_LD_053_072 : ¬ ImpliesOver Law024 Law053 Law072 :=
+  @not_impliesOver_of_witness Law024 Law053 Law072 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L072
+theorem not_imp_LD_053_073 : ¬ ImpliesOver Law024 Law053 Law073 :=
+  @not_impliesOver_of_witness Law024 Law053 Law073 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L073
+theorem imp_LD_053_074 : ImpliesOver Law024 Law053 Law074 := hasse_LD_053_074
+theorem not_imp_LD_053_075 : ¬ ImpliesOver Law024 Law053 Law075 :=
+  @not_impliesOver_of_witness Law024 Law053 Law075 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L075
+theorem not_imp_LD_053_076 : ¬ ImpliesOver Law024 Law053 Law076 :=
+  @not_impliesOver_of_witness Law024 Law053 Law076 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L076
+theorem imp_LD_053_077 : ImpliesOver Law024 Law053 Law077 := impliesOver_trans (hasse_LD_053_074) hasse_LD_074_077
+theorem not_imp_LD_053_078 : ¬ ImpliesOver Law024 Law053 Law078 :=
+  @not_impliesOver_of_witness Law024 Law053 Law078 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L078
+theorem not_imp_LD_053_079 : ¬ ImpliesOver Law024 Law053 Law079 :=
+  @not_impliesOver_of_witness Law024 Law053 Law079 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L079
+theorem not_imp_LD_053_080 : ¬ ImpliesOver Law024 Law053 Law080 :=
+  @not_impliesOver_of_witness Law024 Law053 Law080 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L080
+theorem not_imp_LD_053_081 : ¬ ImpliesOver Law024 Law053 Law081 :=
+  @not_impliesOver_of_witness Law024 Law053 Law081 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L081
+theorem not_imp_LD_053_082 : ¬ ImpliesOver Law024 Law053 Law082 :=
+  @not_impliesOver_of_witness Law024 Law053 Law082 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L082
+theorem not_imp_LD_053_083 : ¬ ImpliesOver Law024 Law053 Law083 :=
+  @not_impliesOver_of_witness Law024 Law053 Law083 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L083
+theorem not_imp_LD_053_084 : ¬ ImpliesOver Law024 Law053 Law084 :=
+  @not_impliesOver_of_witness Law024 Law053 Law084 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L084
+theorem not_imp_LD_053_085 : ¬ ImpliesOver Law024 Law053 Law085 :=
+  @not_impliesOver_of_witness Law024 Law053 Law085 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L085
+theorem imp_LD_053_086 : ImpliesOver Law024 Law053 Law086 := hasse_LD_053_086
+theorem not_imp_LD_053_087 : ¬ ImpliesOver Law024 Law053 Law087 :=
+  @not_impliesOver_of_witness Law024 Law053 Law087 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L087
+theorem not_imp_LD_053_088 : ¬ ImpliesOver Law024 Law053 Law088 :=
+  @not_impliesOver_of_witness Law024 Law053 Law088 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L088
+theorem not_imp_LD_053_089 : ¬ ImpliesOver Law024 Law053 Law089 :=
+  @not_impliesOver_of_witness Law024 Law053 Law089 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L089
+theorem not_imp_LD_053_090 : ¬ ImpliesOver Law024 Law053 Law090 :=
+  @not_impliesOver_of_witness Law024 Law053 Law090 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L090
+theorem not_imp_LD_053_091 : ¬ ImpliesOver Law024 Law053 Law091 :=
+  @not_impliesOver_of_witness Law024 Law053 Law091 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L091
+theorem not_imp_LD_053_092 : ¬ ImpliesOver Law024 Law053 Law092 :=
+  @not_impliesOver_of_witness Law024 Law053 Law092 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L092
+theorem not_imp_LD_053_093 : ¬ ImpliesOver Law024 Law053 Law093 :=
+  @not_impliesOver_of_witness Law024 Law053 Law093 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L093
+theorem not_imp_LD_053_094 : ¬ ImpliesOver Law024 Law053 Law094 :=
+  @not_impliesOver_of_witness Law024 Law053 Law094 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L094
+theorem not_imp_LD_053_095 : ¬ ImpliesOver Law024 Law053 Law095 :=
+  @not_impliesOver_of_witness Law024 Law053 Law095 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L095
+theorem not_imp_LD_053_096 : ¬ ImpliesOver Law024 Law053 Law096 :=
+  @not_impliesOver_of_witness Law024 Law053 Law096 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L096
+theorem not_imp_LD_053_097 : ¬ ImpliesOver Law024 Law053 Law097 :=
+  @not_impliesOver_of_witness Law024 Law053 Law097 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L097
+theorem not_imp_LD_053_098 : ¬ ImpliesOver Law024 Law053 Law098 :=
+  @not_impliesOver_of_witness Law024 Law053 Law098 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L098
+theorem not_imp_LD_053_099 : ¬ ImpliesOver Law024 Law053 Law099 :=
+  @not_impliesOver_of_witness Law024 Law053 Law099 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L099
+theorem not_imp_LD_053_100 : ¬ ImpliesOver Law024 Law053 Law100 :=
+  @not_impliesOver_of_witness Law024 Law053 Law100 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L100
+theorem not_imp_LD_053_101 : ¬ ImpliesOver Law024 Law053 Law101 :=
+  @not_impliesOver_of_witness Law024 Law053 Law101 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L101
+theorem not_imp_LD_053_102 : ¬ ImpliesOver Law024 Law053 Law102 :=
+  @not_impliesOver_of_witness Law024 Law053 Law102 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L102
+theorem not_imp_LD_053_104 : ¬ ImpliesOver Law024 Law053 Law104 :=
+  @not_impliesOver_of_witness Law024 Law053 Law104 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L104
+theorem not_imp_LD_053_106 : ¬ ImpliesOver Law024 Law053 Law106 :=
+  @not_impliesOver_of_witness Law024 Law053 Law106 w_LD_19_T w_LD_19_M w_LD_19_L024 w_LD_19_L053 w_LD_19_not_L106
+theorem not_imp_LD_053_107 : ¬ ImpliesOver Law024 Law053 Law107 :=
+  @not_impliesOver_of_witness Law024 Law053 Law107 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L107
+theorem not_imp_LD_053_108 : ¬ ImpliesOver Law024 Law053 Law108 :=
+  @not_impliesOver_of_witness Law024 Law053 Law108 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L108
+theorem not_imp_LD_053_109 : ¬ ImpliesOver Law024 Law053 Law109 :=
+  @not_impliesOver_of_witness Law024 Law053 Law109 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L109
+theorem not_imp_LD_053_110 : ¬ ImpliesOver Law024 Law053 Law110 :=
+  @not_impliesOver_of_witness Law024 Law053 Law110 w_LD_02_T w_LD_02_M w_LD_02_L024 w_LD_02_L053 w_LD_02_not_L110
+theorem not_imp_LD_053_111 : ¬ ImpliesOver Law024 Law053 Law111 :=
+  @not_impliesOver_of_witness Law024 Law053 Law111 w_LD_11_T w_LD_11_M w_LD_11_L024 w_LD_11_L053 w_LD_11_not_L111
+theorem not_imp_LD_054_000 : ¬ ImpliesOver Law024 Law054 Law000 :=
+  @not_impliesOver_of_witness Law024 Law054 Law000 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L000
+theorem not_imp_LD_054_001 : ¬ ImpliesOver Law024 Law054 Law001 :=
+  @not_impliesOver_of_witness Law024 Law054 Law001 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L001
+theorem not_imp_LD_054_002 : ¬ ImpliesOver Law024 Law054 Law002 :=
+  @not_impliesOver_of_witness Law024 Law054 Law002 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L002
+theorem not_imp_LD_054_003 : ¬ ImpliesOver Law024 Law054 Law003 :=
+  @not_impliesOver_of_witness Law024 Law054 Law003 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L003
+theorem not_imp_LD_054_004 : ¬ ImpliesOver Law024 Law054 Law004 :=
+  @not_impliesOver_of_witness Law024 Law054 Law004 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L004
+theorem not_imp_LD_054_005 : ¬ ImpliesOver Law024 Law054 Law005 :=
+  @not_impliesOver_of_witness Law024 Law054 Law005 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L005
+theorem not_imp_LD_054_006 : ¬ ImpliesOver Law024 Law054 Law006 :=
+  @not_impliesOver_of_witness Law024 Law054 Law006 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L006
+theorem not_imp_LD_054_007 : ¬ ImpliesOver Law024 Law054 Law007 :=
+  @not_impliesOver_of_witness Law024 Law054 Law007 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L007
+theorem not_imp_LD_054_008 : ¬ ImpliesOver Law024 Law054 Law008 :=
+  @not_impliesOver_of_witness Law024 Law054 Law008 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L008
+theorem not_imp_LD_054_009 : ¬ ImpliesOver Law024 Law054 Law009 :=
+  @not_impliesOver_of_witness Law024 Law054 Law009 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L009
+theorem not_imp_LD_054_010 : ¬ ImpliesOver Law024 Law054 Law010 :=
+  @not_impliesOver_of_witness Law024 Law054 Law010 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L010
+theorem not_imp_LD_054_011 : ¬ ImpliesOver Law024 Law054 Law011 :=
+  @not_impliesOver_of_witness Law024 Law054 Law011 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L011
+theorem not_imp_LD_054_012 : ¬ ImpliesOver Law024 Law054 Law012 :=
+  @not_impliesOver_of_witness Law024 Law054 Law012 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L012
+theorem not_imp_LD_054_013 : ¬ ImpliesOver Law024 Law054 Law013 :=
+  @not_impliesOver_of_witness Law024 Law054 Law013 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L013
+theorem not_imp_LD_054_014 : ¬ ImpliesOver Law024 Law054 Law014 :=
+  @not_impliesOver_of_witness Law024 Law054 Law014 w_LD_10_T w_LD_10_M w_LD_10_L024 w_LD_10_L054 w_LD_10_not_L014
+theorem not_imp_LD_054_015 : ¬ ImpliesOver Law024 Law054 Law015 :=
+  @not_impliesOver_of_witness Law024 Law054 Law015 w_LD_10_T w_LD_10_M w_LD_10_L024 w_LD_10_L054 w_LD_10_not_L015
+theorem not_imp_LD_054_016 : ¬ ImpliesOver Law024 Law054 Law016 :=
+  @not_impliesOver_of_witness Law024 Law054 Law016 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L016
+theorem not_imp_LD_054_017 : ¬ ImpliesOver Law024 Law054 Law017 :=
+  @not_impliesOver_of_witness Law024 Law054 Law017 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L017
+theorem not_imp_LD_054_018 : ¬ ImpliesOver Law024 Law054 Law018 :=
+  @not_impliesOver_of_witness Law024 Law054 Law018 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L018
+theorem not_imp_LD_054_019 : ¬ ImpliesOver Law024 Law054 Law019 :=
+  @not_impliesOver_of_witness Law024 Law054 Law019 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L019
+theorem not_imp_LD_054_020 : ¬ ImpliesOver Law024 Law054 Law020 :=
+  @not_impliesOver_of_witness Law024 Law054 Law020 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L020
+theorem not_imp_LD_054_021 : ¬ ImpliesOver Law024 Law054 Law021 :=
+  @not_impliesOver_of_witness Law024 Law054 Law021 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L021
+theorem not_imp_LD_054_022 : ¬ ImpliesOver Law024 Law054 Law022 :=
+  @not_impliesOver_of_witness Law024 Law054 Law022 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L022
+theorem not_imp_LD_054_023 : ¬ ImpliesOver Law024 Law054 Law023 :=
+  @not_impliesOver_of_witness Law024 Law054 Law023 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L023
+theorem imp_LD_054_024 : ImpliesOver Law024 Law054 Law024 := impliesOver_trans (hasse_LD_054_062) hasse_LD_062_024
+theorem not_imp_LD_054_025 : ¬ ImpliesOver Law024 Law054 Law025 :=
+  @not_impliesOver_of_witness Law024 Law054 Law025 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L025
+theorem not_imp_LD_054_026 : ¬ ImpliesOver Law024 Law054 Law026 :=
+  @not_impliesOver_of_witness Law024 Law054 Law026 w_LD_22_T w_LD_22_M w_LD_22_L024 w_LD_22_L054 w_LD_22_not_L026
+theorem not_imp_LD_054_027 : ¬ ImpliesOver Law024 Law054 Law027 :=
+  @not_impliesOver_of_witness Law024 Law054 Law027 w_LD_22_T w_LD_22_M w_LD_22_L024 w_LD_22_L054 w_LD_22_not_L027
+theorem not_imp_LD_054_029 : ¬ ImpliesOver Law024 Law054 Law029 :=
+  @not_impliesOver_of_witness Law024 Law054 Law029 w_LD_22_T w_LD_22_M w_LD_22_L024 w_LD_22_L054 w_LD_22_not_L029
+theorem not_imp_LD_054_030 : ¬ ImpliesOver Law024 Law054 Law030 :=
+  @not_impliesOver_of_witness Law024 Law054 Law030 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L030
+theorem not_imp_LD_054_031 : ¬ ImpliesOver Law024 Law054 Law031 :=
+  @not_impliesOver_of_witness Law024 Law054 Law031 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L031
+theorem not_imp_LD_054_032 : ¬ ImpliesOver Law024 Law054 Law032 :=
+  @not_impliesOver_of_witness Law024 Law054 Law032 w_LD_22_T w_LD_22_M w_LD_22_L024 w_LD_22_L054 w_LD_22_not_L032
+theorem not_imp_LD_054_033 : ¬ ImpliesOver Law024 Law054 Law033 :=
+  @not_impliesOver_of_witness Law024 Law054 Law033 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L033
+theorem not_imp_LD_054_034 : ¬ ImpliesOver Law024 Law054 Law034 :=
+  @not_impliesOver_of_witness Law024 Law054 Law034 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L034
+theorem not_imp_LD_054_035 : ¬ ImpliesOver Law024 Law054 Law035 :=
+  @not_impliesOver_of_witness Law024 Law054 Law035 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L035
+theorem not_imp_LD_054_036 : ¬ ImpliesOver Law024 Law054 Law036 :=
+  @not_impliesOver_of_witness Law024 Law054 Law036 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L036
+theorem not_imp_LD_054_037 : ¬ ImpliesOver Law024 Law054 Law037 :=
+  @not_impliesOver_of_witness Law024 Law054 Law037 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L037
+theorem not_imp_LD_054_038 : ¬ ImpliesOver Law024 Law054 Law038 :=
+  @not_impliesOver_of_witness Law024 Law054 Law038 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L038
+theorem not_imp_LD_054_039 : ¬ ImpliesOver Law024 Law054 Law039 :=
+  @not_impliesOver_of_witness Law024 Law054 Law039 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L039
+theorem not_imp_LD_054_040 : ¬ ImpliesOver Law024 Law054 Law040 :=
+  @not_impliesOver_of_witness Law024 Law054 Law040 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L040
+theorem not_imp_LD_054_041 : ¬ ImpliesOver Law024 Law054 Law041 :=
+  @not_impliesOver_of_witness Law024 Law054 Law041 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L041
+theorem not_imp_LD_054_042 : ¬ ImpliesOver Law024 Law054 Law042 :=
+  @not_impliesOver_of_witness Law024 Law054 Law042 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L042
+theorem not_imp_LD_054_043 : ¬ ImpliesOver Law024 Law054 Law043 :=
+  @not_impliesOver_of_witness Law024 Law054 Law043 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L043
+theorem not_imp_LD_054_044 : ¬ ImpliesOver Law024 Law054 Law044 :=
+  @not_impliesOver_of_witness Law024 Law054 Law044 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L044
+theorem not_imp_LD_054_045 : ¬ ImpliesOver Law024 Law054 Law045 :=
+  @not_impliesOver_of_witness Law024 Law054 Law045 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L045
+theorem not_imp_LD_054_046 : ¬ ImpliesOver Law024 Law054 Law046 :=
+  @not_impliesOver_of_witness Law024 Law054 Law046 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L046
+theorem not_imp_LD_054_047 : ¬ ImpliesOver Law024 Law054 Law047 :=
+  @not_impliesOver_of_witness Law024 Law054 Law047 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L047
+theorem not_imp_LD_054_048 : ¬ ImpliesOver Law024 Law054 Law048 :=
+  @not_impliesOver_of_witness Law024 Law054 Law048 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L048
+theorem not_imp_LD_054_049 : ¬ ImpliesOver Law024 Law054 Law049 :=
+  @not_impliesOver_of_witness Law024 Law054 Law049 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L049
+theorem not_imp_LD_054_050 : ¬ ImpliesOver Law024 Law054 Law050 :=
+  @not_impliesOver_of_witness Law024 Law054 Law050 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L050
+theorem not_imp_LD_054_051 : ¬ ImpliesOver Law024 Law054 Law051 :=
+  @not_impliesOver_of_witness Law024 Law054 Law051 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L051
+theorem not_imp_LD_054_052 : ¬ ImpliesOver Law024 Law054 Law052 :=
+  @not_impliesOver_of_witness Law024 Law054 Law052 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L052
+theorem not_imp_LD_054_053 : ¬ ImpliesOver Law024 Law054 Law053 :=
+  @not_impliesOver_of_witness Law024 Law054 Law053 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L053
+theorem imp_LD_054_054 : ImpliesOver Law024 Law054 Law054 := impliesOver_refl
+theorem not_imp_LD_054_055 : ¬ ImpliesOver Law024 Law054 Law055 :=
+  @not_impliesOver_of_witness Law024 Law054 Law055 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L055
+theorem not_imp_LD_054_056 : ¬ ImpliesOver Law024 Law054 Law056 :=
+  @not_impliesOver_of_witness Law024 Law054 Law056 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L056
+theorem not_imp_LD_054_057 : ¬ ImpliesOver Law024 Law054 Law057 :=
+  @not_impliesOver_of_witness Law024 Law054 Law057 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L057
+theorem not_imp_LD_054_058 : ¬ ImpliesOver Law024 Law054 Law058 :=
+  @not_impliesOver_of_witness Law024 Law054 Law058 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L058
+theorem not_imp_LD_054_059 : ¬ ImpliesOver Law024 Law054 Law059 :=
+  @not_impliesOver_of_witness Law024 Law054 Law059 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L059
+theorem not_imp_LD_054_060 : ¬ ImpliesOver Law024 Law054 Law060 :=
+  @not_impliesOver_of_witness Law024 Law054 Law060 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L060
+theorem not_imp_LD_054_061 : ¬ ImpliesOver Law024 Law054 Law061 :=
+  @not_impliesOver_of_witness Law024 Law054 Law061 w_LD_22_T w_LD_22_M w_LD_22_L024 w_LD_22_L054 w_LD_22_not_L061
+theorem imp_LD_054_062 : ImpliesOver Law024 Law054 Law062 := hasse_LD_054_062
+theorem not_imp_LD_054_063 : ¬ ImpliesOver Law024 Law054 Law063 :=
+  @not_impliesOver_of_witness Law024 Law054 Law063 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L063
+theorem not_imp_LD_054_064 : ¬ ImpliesOver Law024 Law054 Law064 :=
+  @not_impliesOver_of_witness Law024 Law054 Law064 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L064
+theorem not_imp_LD_054_065 : ¬ ImpliesOver Law024 Law054 Law065 :=
+  @not_impliesOver_of_witness Law024 Law054 Law065 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L065
+theorem not_imp_LD_054_066 : ¬ ImpliesOver Law024 Law054 Law066 :=
+  @not_impliesOver_of_witness Law024 Law054 Law066 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L066
+theorem not_imp_LD_054_067 : ¬ ImpliesOver Law024 Law054 Law067 :=
+  @not_impliesOver_of_witness Law024 Law054 Law067 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L067
+theorem not_imp_LD_054_068 : ¬ ImpliesOver Law024 Law054 Law068 :=
+  @not_impliesOver_of_witness Law024 Law054 Law068 w_LD_22_T w_LD_22_M w_LD_22_L024 w_LD_22_L054 w_LD_22_not_L068
+theorem not_imp_LD_054_069 : ¬ ImpliesOver Law024 Law054 Law069 :=
+  @not_impliesOver_of_witness Law024 Law054 Law069 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L069
+theorem not_imp_LD_054_070 : ¬ ImpliesOver Law024 Law054 Law070 :=
+  @not_impliesOver_of_witness Law024 Law054 Law070 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L070
+theorem not_imp_LD_054_071 : ¬ ImpliesOver Law024 Law054 Law071 :=
+  @not_impliesOver_of_witness Law024 Law054 Law071 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L071
+theorem not_imp_LD_054_072 : ¬ ImpliesOver Law024 Law054 Law072 :=
+  @not_impliesOver_of_witness Law024 Law054 Law072 w_LD_22_T w_LD_22_M w_LD_22_L024 w_LD_22_L054 w_LD_22_not_L072
+theorem not_imp_LD_054_073 : ¬ ImpliesOver Law024 Law054 Law073 :=
+  @not_impliesOver_of_witness Law024 Law054 Law073 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L073
+theorem not_imp_LD_054_074 : ¬ ImpliesOver Law024 Law054 Law074 :=
+  @not_impliesOver_of_witness Law024 Law054 Law074 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L074
+theorem not_imp_LD_054_075 : ¬ ImpliesOver Law024 Law054 Law075 :=
+  @not_impliesOver_of_witness Law024 Law054 Law075 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L075
+theorem not_imp_LD_054_076 : ¬ ImpliesOver Law024 Law054 Law076 :=
+  @not_impliesOver_of_witness Law024 Law054 Law076 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L076
+theorem not_imp_LD_054_077 : ¬ ImpliesOver Law024 Law054 Law077 :=
+  @not_impliesOver_of_witness Law024 Law054 Law077 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L077
+theorem not_imp_LD_054_078 : ¬ ImpliesOver Law024 Law054 Law078 :=
+  @not_impliesOver_of_witness Law024 Law054 Law078 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L078
+theorem not_imp_LD_054_079 : ¬ ImpliesOver Law024 Law054 Law079 :=
+  @not_impliesOver_of_witness Law024 Law054 Law079 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L079
+theorem not_imp_LD_054_080 : ¬ ImpliesOver Law024 Law054 Law080 :=
+  @not_impliesOver_of_witness Law024 Law054 Law080 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L080
+theorem not_imp_LD_054_081 : ¬ ImpliesOver Law024 Law054 Law081 :=
+  @not_impliesOver_of_witness Law024 Law054 Law081 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L081
+theorem not_imp_LD_054_082 : ¬ ImpliesOver Law024 Law054 Law082 :=
+  @not_impliesOver_of_witness Law024 Law054 Law082 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L082
+theorem not_imp_LD_054_083 : ¬ ImpliesOver Law024 Law054 Law083 :=
+  @not_impliesOver_of_witness Law024 Law054 Law083 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L083
+theorem not_imp_LD_054_084 : ¬ ImpliesOver Law024 Law054 Law084 :=
+  @not_impliesOver_of_witness Law024 Law054 Law084 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L084
+theorem not_imp_LD_054_085 : ¬ ImpliesOver Law024 Law054 Law085 :=
+  @not_impliesOver_of_witness Law024 Law054 Law085 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L085
+theorem not_imp_LD_054_086 : ¬ ImpliesOver Law024 Law054 Law086 :=
+  @not_impliesOver_of_witness Law024 Law054 Law086 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L086
+theorem not_imp_LD_054_087 : ¬ ImpliesOver Law024 Law054 Law087 :=
+  @not_impliesOver_of_witness Law024 Law054 Law087 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L087
+theorem not_imp_LD_054_088 : ¬ ImpliesOver Law024 Law054 Law088 :=
+  @not_impliesOver_of_witness Law024 Law054 Law088 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L088
+theorem not_imp_LD_054_089 : ¬ ImpliesOver Law024 Law054 Law089 :=
+  @not_impliesOver_of_witness Law024 Law054 Law089 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L089
+theorem not_imp_LD_054_090 : ¬ ImpliesOver Law024 Law054 Law090 :=
+  @not_impliesOver_of_witness Law024 Law054 Law090 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L090
+theorem not_imp_LD_054_091 : ¬ ImpliesOver Law024 Law054 Law091 :=
+  @not_impliesOver_of_witness Law024 Law054 Law091 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L091
+theorem not_imp_LD_054_092 : ¬ ImpliesOver Law024 Law054 Law092 :=
+  @not_impliesOver_of_witness Law024 Law054 Law092 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L092
+theorem not_imp_LD_054_093 : ¬ ImpliesOver Law024 Law054 Law093 :=
+  @not_impliesOver_of_witness Law024 Law054 Law093 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L093
+theorem not_imp_LD_054_094 : ¬ ImpliesOver Law024 Law054 Law094 :=
+  @not_impliesOver_of_witness Law024 Law054 Law094 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L094
+theorem not_imp_LD_054_095 : ¬ ImpliesOver Law024 Law054 Law095 :=
+  @not_impliesOver_of_witness Law024 Law054 Law095 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L095
+theorem not_imp_LD_054_096 : ¬ ImpliesOver Law024 Law054 Law096 :=
+  @not_impliesOver_of_witness Law024 Law054 Law096 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L096
+theorem not_imp_LD_054_097 : ¬ ImpliesOver Law024 Law054 Law097 :=
+  @not_impliesOver_of_witness Law024 Law054 Law097 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L097
+theorem not_imp_LD_054_098 : ¬ ImpliesOver Law024 Law054 Law098 :=
+  @not_impliesOver_of_witness Law024 Law054 Law098 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L098
+theorem not_imp_LD_054_099 : ¬ ImpliesOver Law024 Law054 Law099 :=
+  @not_impliesOver_of_witness Law024 Law054 Law099 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L099
+theorem not_imp_LD_054_100 : ¬ ImpliesOver Law024 Law054 Law100 :=
+  @not_impliesOver_of_witness Law024 Law054 Law100 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L100
+theorem not_imp_LD_054_101 : ¬ ImpliesOver Law024 Law054 Law101 :=
+  @not_impliesOver_of_witness Law024 Law054 Law101 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L101
+theorem not_imp_LD_054_102 : ¬ ImpliesOver Law024 Law054 Law102 :=
+  @not_impliesOver_of_witness Law024 Law054 Law102 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L102
+theorem not_imp_LD_054_104 : ¬ ImpliesOver Law024 Law054 Law104 :=
+  @not_impliesOver_of_witness Law024 Law054 Law104 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L104
+theorem not_imp_LD_054_105 : ¬ ImpliesOver Law024 Law054 Law105 :=
+  @not_impliesOver_of_witness Law024 Law054 Law105 w_LD_22_T w_LD_22_M w_LD_22_L024 w_LD_22_L054 w_LD_22_not_L105
+theorem not_imp_LD_054_106 : ¬ ImpliesOver Law024 Law054 Law106 :=
+  @not_impliesOver_of_witness Law024 Law054 Law106 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L106
+theorem not_imp_LD_054_107 : ¬ ImpliesOver Law024 Law054 Law107 :=
+  @not_impliesOver_of_witness Law024 Law054 Law107 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L107
+theorem not_imp_LD_054_108 : ¬ ImpliesOver Law024 Law054 Law108 :=
+  @not_impliesOver_of_witness Law024 Law054 Law108 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L054 w_LD_15_not_L108
+theorem not_imp_LD_054_109 : ¬ ImpliesOver Law024 Law054 Law109 :=
+  @not_impliesOver_of_witness Law024 Law054 Law109 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L054 w_LD_04_not_L109
+theorem not_imp_LD_054_110 : ¬ ImpliesOver Law024 Law054 Law110 :=
+  @not_impliesOver_of_witness Law024 Law054 Law110 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L110
+theorem not_imp_LD_054_111 : ¬ ImpliesOver Law024 Law054 Law111 :=
+  @not_impliesOver_of_witness Law024 Law054 Law111 w_LD_13_T w_LD_13_M w_LD_13_L024 w_LD_13_L054 w_LD_13_not_L111
+theorem not_imp_LD_055_000 : ¬ ImpliesOver Law024 Law055 Law000 :=
+  @not_impliesOver_of_witness Law024 Law055 Law000 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L000
+theorem not_imp_LD_055_001 : ¬ ImpliesOver Law024 Law055 Law001 :=
+  @not_impliesOver_of_witness Law024 Law055 Law001 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L055 w_LD_04_not_L001
+theorem not_imp_LD_055_002 : ¬ ImpliesOver Law024 Law055 Law002 :=
+  @not_impliesOver_of_witness Law024 Law055 Law002 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L002
+theorem not_imp_LD_055_003 : ¬ ImpliesOver Law024 Law055 Law003 :=
+  @not_impliesOver_of_witness Law024 Law055 Law003 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L003
+theorem not_imp_LD_055_004 : ¬ ImpliesOver Law024 Law055 Law004 :=
+  @not_impliesOver_of_witness Law024 Law055 Law004 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L055 w_LD_15_not_L004
+theorem not_imp_LD_055_005 : ¬ ImpliesOver Law024 Law055 Law005 :=
+  @not_impliesOver_of_witness Law024 Law055 Law005 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L005
+theorem not_imp_LD_055_006 : ¬ ImpliesOver Law024 Law055 Law006 :=
+  @not_impliesOver_of_witness Law024 Law055 Law006 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L055 w_LD_04_not_L006
+theorem not_imp_LD_055_007 : ¬ ImpliesOver Law024 Law055 Law007 :=
+  @not_impliesOver_of_witness Law024 Law055 Law007 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L007
+theorem not_imp_LD_055_008 : ¬ ImpliesOver Law024 Law055 Law008 :=
+  @not_impliesOver_of_witness Law024 Law055 Law008 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L055 w_LD_04_not_L008
+theorem not_imp_LD_055_009 : ¬ ImpliesOver Law024 Law055 Law009 :=
+  @not_impliesOver_of_witness Law024 Law055 Law009 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L055 w_LD_04_not_L009
+theorem not_imp_LD_055_010 : ¬ ImpliesOver Law024 Law055 Law010 :=
+  @not_impliesOver_of_witness Law024 Law055 Law010 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L055 w_LD_04_not_L010
+theorem not_imp_LD_055_011 : ¬ ImpliesOver Law024 Law055 Law011 :=
+  @not_impliesOver_of_witness Law024 Law055 Law011 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L055 w_LD_04_not_L011
+theorem not_imp_LD_055_012 : ¬ ImpliesOver Law024 Law055 Law012 :=
+  @not_impliesOver_of_witness Law024 Law055 Law012 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L055 w_LD_04_not_L012
+theorem imp_LD_055_013 : ImpliesOver Law024 Law055 Law013 := impliesOver_trans (hasse_LD_055_019) hasse_LD_019_013
+theorem imp_LD_055_014 : ImpliesOver Law024 Law055 Law014 := impliesOver_trans (hasse_LD_055_019) hasse_LD_019_014
+theorem imp_LD_055_015 : ImpliesOver Law024 Law055 Law015 := impliesOver_trans (impliesOver_trans (hasse_LD_055_019) hasse_LD_019_014) hasse_LD_014_015
+theorem not_imp_LD_055_016 : ¬ ImpliesOver Law024 Law055 Law016 :=
+  @not_impliesOver_of_witness Law024 Law055 Law016 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L016
+theorem not_imp_LD_055_017 : ¬ ImpliesOver Law024 Law055 Law017 :=
+  @not_impliesOver_of_witness Law024 Law055 Law017 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L055 w_LD_04_not_L017
+theorem not_imp_LD_055_018 : ¬ ImpliesOver Law024 Law055 Law018 :=
+  @not_impliesOver_of_witness Law024 Law055 Law018 w_LD_12_T w_LD_12_M w_LD_12_L024 w_LD_12_L055 w_LD_12_not_L018
+theorem imp_LD_055_019 : ImpliesOver Law024 Law055 Law019 := hasse_LD_055_019
+theorem not_imp_LD_055_020 : ¬ ImpliesOver Law024 Law055 Law020 :=
+  @not_impliesOver_of_witness Law024 Law055 Law020 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L020
+theorem not_imp_LD_055_021 : ¬ ImpliesOver Law024 Law055 Law021 :=
+  @not_impliesOver_of_witness Law024 Law055 Law021 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L055 w_LD_15_not_L021
+theorem not_imp_LD_055_022 : ¬ ImpliesOver Law024 Law055 Law022 :=
+  @not_impliesOver_of_witness Law024 Law055 Law022 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L055 w_LD_26_not_L022
+theorem not_imp_LD_055_023 : ¬ ImpliesOver Law024 Law055 Law023 :=
+  @not_impliesOver_of_witness Law024 Law055 Law023 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L055 w_LD_17_not_L023
+theorem imp_LD_055_024 : ImpliesOver Law024 Law055 Law024 := impliesOver_trans (impliesOver_trans (hasse_LD_055_019) hasse_LD_019_014) hasse_LD_014_024
+theorem not_imp_LD_055_025 : ¬ ImpliesOver Law024 Law055 Law025 :=
+  @not_impliesOver_of_witness Law024 Law055 Law025 w_LD_12_T w_LD_12_M w_LD_12_L024 w_LD_12_L055 w_LD_12_not_L025
+theorem not_imp_LD_055_026 : ¬ ImpliesOver Law024 Law055 Law026 :=
+  @not_impliesOver_of_witness Law024 Law055 Law026 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L026
+theorem not_imp_LD_055_027 : ¬ ImpliesOver Law024 Law055 Law027 :=
+  @not_impliesOver_of_witness Law024 Law055 Law027 w_LD_12_T w_LD_12_M w_LD_12_L024 w_LD_12_L055 w_LD_12_not_L027
+theorem not_imp_LD_055_028 : ¬ ImpliesOver Law024 Law055 Law028 :=
+  @not_impliesOver_of_witness Law024 Law055 Law028 w_LD_12_T w_LD_12_M w_LD_12_L024 w_LD_12_L055 w_LD_12_not_L028
+theorem not_imp_LD_055_029 : ¬ ImpliesOver Law024 Law055 Law029 :=
+  @not_impliesOver_of_witness Law024 Law055 Law029 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L029
+theorem not_imp_LD_055_030 : ¬ ImpliesOver Law024 Law055 Law030 :=
+  @not_impliesOver_of_witness Law024 Law055 Law030 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L055 w_LD_26_not_L030
+theorem not_imp_LD_055_031 : ¬ ImpliesOver Law024 Law055 Law031 :=
+  @not_impliesOver_of_witness Law024 Law055 Law031 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L031
+theorem not_imp_LD_055_032 : ¬ ImpliesOver Law024 Law055 Law032 :=
+  @not_impliesOver_of_witness Law024 Law055 Law032 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L032
+theorem not_imp_LD_055_033 : ¬ ImpliesOver Law024 Law055 Law033 :=
+  @not_impliesOver_of_witness Law024 Law055 Law033 w_LD_12_T w_LD_12_M w_LD_12_L024 w_LD_12_L055 w_LD_12_not_L033
+theorem imp_LD_055_034 : ImpliesOver Law024 Law055 Law034 := impliesOver_trans (hasse_LD_055_019) hasse_LD_019_034
+theorem not_imp_LD_055_035 : ¬ ImpliesOver Law024 Law055 Law035 :=
+  @not_impliesOver_of_witness Law024 Law055 Law035 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L035
+theorem not_imp_LD_055_036 : ¬ ImpliesOver Law024 Law055 Law036 :=
+  @not_impliesOver_of_witness Law024 Law055 Law036 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L055 w_LD_04_not_L036
+theorem not_imp_LD_055_037 : ¬ ImpliesOver Law024 Law055 Law037 :=
+  @not_impliesOver_of_witness Law024 Law055 Law037 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L037
+theorem not_imp_LD_055_038 : ¬ ImpliesOver Law024 Law055 Law038 :=
+  @not_impliesOver_of_witness Law024 Law055 Law038 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L038
+theorem not_imp_LD_055_039 : ¬ ImpliesOver Law024 Law055 Law039 :=
+  @not_impliesOver_of_witness Law024 Law055 Law039 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L055 w_LD_26_not_L039
+theorem not_imp_LD_055_040 : ¬ ImpliesOver Law024 Law055 Law040 :=
+  @not_impliesOver_of_witness Law024 Law055 Law040 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L055 w_LD_26_not_L040
+theorem not_imp_LD_055_041 : ¬ ImpliesOver Law024 Law055 Law041 :=
+  @not_impliesOver_of_witness Law024 Law055 Law041 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L055 w_LD_17_not_L041
+theorem not_imp_LD_055_042 : ¬ ImpliesOver Law024 Law055 Law042 :=
+  @not_impliesOver_of_witness Law024 Law055 Law042 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L042
+theorem not_imp_LD_055_043 : ¬ ImpliesOver Law024 Law055 Law043 :=
+  @not_impliesOver_of_witness Law024 Law055 Law043 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L055 w_LD_15_not_L043
+theorem not_imp_LD_055_044 : ¬ ImpliesOver Law024 Law055 Law044 :=
+  @not_impliesOver_of_witness Law024 Law055 Law044 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L055 w_LD_15_not_L044
+theorem not_imp_LD_055_045 : ¬ ImpliesOver Law024 Law055 Law045 :=
+  @not_impliesOver_of_witness Law024 Law055 Law045 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L045
+theorem not_imp_LD_055_046 : ¬ ImpliesOver Law024 Law055 Law046 :=
+  @not_impliesOver_of_witness Law024 Law055 Law046 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L046
+theorem not_imp_LD_055_047 : ¬ ImpliesOver Law024 Law055 Law047 :=
+  @not_impliesOver_of_witness Law024 Law055 Law047 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L055 w_LD_04_not_L047
+theorem not_imp_LD_055_048 : ¬ ImpliesOver Law024 Law055 Law048 :=
+  @not_impliesOver_of_witness Law024 Law055 Law048 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L048
+theorem not_imp_LD_055_049 : ¬ ImpliesOver Law024 Law055 Law049 :=
+  @not_impliesOver_of_witness Law024 Law055 Law049 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L049
+theorem not_imp_LD_055_050 : ¬ ImpliesOver Law024 Law055 Law050 :=
+  @not_impliesOver_of_witness Law024 Law055 Law050 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L055 w_LD_04_not_L050
+theorem not_imp_LD_055_051 : ¬ ImpliesOver Law024 Law055 Law051 :=
+  @not_impliesOver_of_witness Law024 Law055 Law051 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L055 w_LD_04_not_L051
+theorem not_imp_LD_055_052 : ¬ ImpliesOver Law024 Law055 Law052 :=
+  @not_impliesOver_of_witness Law024 Law055 Law052 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L055 w_LD_04_not_L052
+theorem not_imp_LD_055_053 : ¬ ImpliesOver Law024 Law055 Law053 :=
+  @not_impliesOver_of_witness Law024 Law055 Law053 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L053
+theorem not_imp_LD_055_054 : ¬ ImpliesOver Law024 Law055 Law054 :=
+  @not_impliesOver_of_witness Law024 Law055 Law054 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L054
+theorem imp_LD_055_055 : ImpliesOver Law024 Law055 Law055 := impliesOver_refl
+theorem not_imp_LD_055_056 : ¬ ImpliesOver Law024 Law055 Law056 :=
+  @not_impliesOver_of_witness Law024 Law055 Law056 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L056
+theorem not_imp_LD_055_057 : ¬ ImpliesOver Law024 Law055 Law057 :=
+  @not_impliesOver_of_witness Law024 Law055 Law057 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L055 w_LD_15_not_L057
+theorem not_imp_LD_055_058 : ¬ ImpliesOver Law024 Law055 Law058 :=
+  @not_impliesOver_of_witness Law024 Law055 Law058 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L058
+theorem not_imp_LD_055_059 : ¬ ImpliesOver Law024 Law055 Law059 :=
+  @not_impliesOver_of_witness Law024 Law055 Law059 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L055 w_LD_04_not_L059
+theorem not_imp_LD_055_060 : ¬ ImpliesOver Law024 Law055 Law060 :=
+  @not_impliesOver_of_witness Law024 Law055 Law060 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L060
+theorem not_imp_LD_055_061 : ¬ ImpliesOver Law024 Law055 Law061 :=
+  @not_impliesOver_of_witness Law024 Law055 Law061 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L061
+theorem imp_LD_055_062 : ImpliesOver Law024 Law055 Law062 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_LD_055_019) hasse_LD_019_014) hasse_LD_014_024) hasse_LD_024_062
+theorem not_imp_LD_055_063 : ¬ ImpliesOver Law024 Law055 Law063 :=
+  @not_impliesOver_of_witness Law024 Law055 Law063 w_LD_12_T w_LD_12_M w_LD_12_L024 w_LD_12_L055 w_LD_12_not_L063
+theorem not_imp_LD_055_064 : ¬ ImpliesOver Law024 Law055 Law064 :=
+  @not_impliesOver_of_witness Law024 Law055 Law064 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L064
+theorem not_imp_LD_055_065 : ¬ ImpliesOver Law024 Law055 Law065 :=
+  @not_impliesOver_of_witness Law024 Law055 Law065 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L065
+theorem not_imp_LD_055_066 : ¬ ImpliesOver Law024 Law055 Law066 :=
+  @not_impliesOver_of_witness Law024 Law055 Law066 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L055 w_LD_15_not_L066
+theorem not_imp_LD_055_067 : ¬ ImpliesOver Law024 Law055 Law067 :=
+  @not_impliesOver_of_witness Law024 Law055 Law067 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L067
+theorem not_imp_LD_055_068 : ¬ ImpliesOver Law024 Law055 Law068 :=
+  @not_impliesOver_of_witness Law024 Law055 Law068 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L068
+theorem not_imp_LD_055_069 : ¬ ImpliesOver Law024 Law055 Law069 :=
+  @not_impliesOver_of_witness Law024 Law055 Law069 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L069
+theorem not_imp_LD_055_070 : ¬ ImpliesOver Law024 Law055 Law070 :=
+  @not_impliesOver_of_witness Law024 Law055 Law070 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L070
+theorem not_imp_LD_055_071 : ¬ ImpliesOver Law024 Law055 Law071 :=
+  @not_impliesOver_of_witness Law024 Law055 Law071 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L071
+theorem not_imp_LD_055_072 : ¬ ImpliesOver Law024 Law055 Law072 :=
+  @not_impliesOver_of_witness Law024 Law055 Law072 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L055 w_LD_26_not_L072
+theorem not_imp_LD_055_073 : ¬ ImpliesOver Law024 Law055 Law073 :=
+  @not_impliesOver_of_witness Law024 Law055 Law073 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L073
+theorem not_imp_LD_055_074 : ¬ ImpliesOver Law024 Law055 Law074 :=
+  @not_impliesOver_of_witness Law024 Law055 Law074 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L074
+theorem not_imp_LD_055_075 : ¬ ImpliesOver Law024 Law055 Law075 :=
+  @not_impliesOver_of_witness Law024 Law055 Law075 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L055 w_LD_17_not_L075
+theorem not_imp_LD_055_076 : ¬ ImpliesOver Law024 Law055 Law076 :=
+  @not_impliesOver_of_witness Law024 Law055 Law076 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L055 w_LD_17_not_L076
+theorem not_imp_LD_055_077 : ¬ ImpliesOver Law024 Law055 Law077 :=
+  @not_impliesOver_of_witness Law024 Law055 Law077 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L077
+theorem not_imp_LD_055_078 : ¬ ImpliesOver Law024 Law055 Law078 :=
+  @not_impliesOver_of_witness Law024 Law055 Law078 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L078
+theorem not_imp_LD_055_079 : ¬ ImpliesOver Law024 Law055 Law079 :=
+  @not_impliesOver_of_witness Law024 Law055 Law079 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L079
+theorem not_imp_LD_055_080 : ¬ ImpliesOver Law024 Law055 Law080 :=
+  @not_impliesOver_of_witness Law024 Law055 Law080 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L055 w_LD_04_not_L080
+theorem not_imp_LD_055_081 : ¬ ImpliesOver Law024 Law055 Law081 :=
+  @not_impliesOver_of_witness Law024 Law055 Law081 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L081
+theorem not_imp_LD_055_082 : ¬ ImpliesOver Law024 Law055 Law082 :=
+  @not_impliesOver_of_witness Law024 Law055 Law082 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L082
+theorem not_imp_LD_055_083 : ¬ ImpliesOver Law024 Law055 Law083 :=
+  @not_impliesOver_of_witness Law024 Law055 Law083 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L083
+theorem not_imp_LD_055_084 : ¬ ImpliesOver Law024 Law055 Law084 :=
+  @not_impliesOver_of_witness Law024 Law055 Law084 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L084
+theorem not_imp_LD_055_085 : ¬ ImpliesOver Law024 Law055 Law085 :=
+  @not_impliesOver_of_witness Law024 Law055 Law085 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L055 w_LD_15_not_L085
+theorem not_imp_LD_055_086 : ¬ ImpliesOver Law024 Law055 Law086 :=
+  @not_impliesOver_of_witness Law024 Law055 Law086 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L086
+theorem not_imp_LD_055_087 : ¬ ImpliesOver Law024 Law055 Law087 :=
+  @not_impliesOver_of_witness Law024 Law055 Law087 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L087
+theorem not_imp_LD_055_088 : ¬ ImpliesOver Law024 Law055 Law088 :=
+  @not_impliesOver_of_witness Law024 Law055 Law088 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L088
+theorem not_imp_LD_055_089 : ¬ ImpliesOver Law024 Law055 Law089 :=
+  @not_impliesOver_of_witness Law024 Law055 Law089 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L055 w_LD_15_not_L089
+theorem not_imp_LD_055_090 : ¬ ImpliesOver Law024 Law055 Law090 :=
+  @not_impliesOver_of_witness Law024 Law055 Law090 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L055 w_LD_15_not_L090
+theorem not_imp_LD_055_091 : ¬ ImpliesOver Law024 Law055 Law091 :=
+  @not_impliesOver_of_witness Law024 Law055 Law091 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L091
+theorem not_imp_LD_055_092 : ¬ ImpliesOver Law024 Law055 Law092 :=
+  @not_impliesOver_of_witness Law024 Law055 Law092 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L092
+theorem not_imp_LD_055_093 : ¬ ImpliesOver Law024 Law055 Law093 :=
+  @not_impliesOver_of_witness Law024 Law055 Law093 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L055 w_LD_04_not_L093
+theorem not_imp_LD_055_094 : ¬ ImpliesOver Law024 Law055 Law094 :=
+  @not_impliesOver_of_witness Law024 Law055 Law094 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L055 w_LD_04_not_L094
+theorem not_imp_LD_055_095 : ¬ ImpliesOver Law024 Law055 Law095 :=
+  @not_impliesOver_of_witness Law024 Law055 Law095 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L095
+theorem not_imp_LD_055_096 : ¬ ImpliesOver Law024 Law055 Law096 :=
+  @not_impliesOver_of_witness Law024 Law055 Law096 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L096
+theorem not_imp_LD_055_097 : ¬ ImpliesOver Law024 Law055 Law097 :=
+  @not_impliesOver_of_witness Law024 Law055 Law097 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L055 w_LD_15_not_L097
+theorem not_imp_LD_055_098 : ¬ ImpliesOver Law024 Law055 Law098 :=
+  @not_impliesOver_of_witness Law024 Law055 Law098 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L055 w_LD_15_not_L098
+theorem not_imp_LD_055_099 : ¬ ImpliesOver Law024 Law055 Law099 :=
+  @not_impliesOver_of_witness Law024 Law055 Law099 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L099
+theorem not_imp_LD_055_100 : ¬ ImpliesOver Law024 Law055 Law100 :=
+  @not_impliesOver_of_witness Law024 Law055 Law100 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L100
+theorem not_imp_LD_055_101 : ¬ ImpliesOver Law024 Law055 Law101 :=
+  @not_impliesOver_of_witness Law024 Law055 Law101 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L101
+theorem not_imp_LD_055_102 : ¬ ImpliesOver Law024 Law055 Law102 :=
+  @not_impliesOver_of_witness Law024 Law055 Law102 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L102
+theorem not_imp_LD_055_103 : ¬ ImpliesOver Law024 Law055 Law103 :=
+  @not_impliesOver_of_witness Law024 Law055 Law103 w_LD_12_T w_LD_12_M w_LD_12_L024 w_LD_12_L055 w_LD_12_not_L103
+theorem not_imp_LD_055_104 : ¬ ImpliesOver Law024 Law055 Law104 :=
+  @not_impliesOver_of_witness Law024 Law055 Law104 w_LD_12_T w_LD_12_M w_LD_12_L024 w_LD_12_L055 w_LD_12_not_L104
+theorem not_imp_LD_055_105 : ¬ ImpliesOver Law024 Law055 Law105 :=
+  @not_impliesOver_of_witness Law024 Law055 Law105 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L105
+theorem not_imp_LD_055_106 : ¬ ImpliesOver Law024 Law055 Law106 :=
+  @not_impliesOver_of_witness Law024 Law055 Law106 w_LD_00_T w_LD_00_M w_LD_00_L024 w_LD_00_L055 w_LD_00_not_L106
+theorem not_imp_LD_055_107 : ¬ ImpliesOver Law024 Law055 Law107 :=
+  @not_impliesOver_of_witness Law024 Law055 Law107 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L055 w_LD_15_not_L107
+theorem not_imp_LD_055_108 : ¬ ImpliesOver Law024 Law055 Law108 :=
+  @not_impliesOver_of_witness Law024 Law055 Law108 w_LD_15_T w_LD_15_M w_LD_15_L024 w_LD_15_L055 w_LD_15_not_L108
+theorem not_imp_LD_055_109 : ¬ ImpliesOver Law024 Law055 Law109 :=
+  @not_impliesOver_of_witness Law024 Law055 Law109 w_LD_04_T w_LD_04_M w_LD_04_L024 w_LD_04_L055 w_LD_04_not_L109
+theorem not_imp_LD_055_110 : ¬ ImpliesOver Law024 Law055 Law110 :=
+  @not_impliesOver_of_witness Law024 Law055 Law110 w_LD_17_T w_LD_17_M w_LD_17_L024 w_LD_17_L055 w_LD_17_not_L110
+theorem not_imp_LD_055_111 : ¬ ImpliesOver Law024 Law055 Law111 :=
+  @not_impliesOver_of_witness Law024 Law055 Law111 w_LD_26_T w_LD_26_M w_LD_26_L024 w_LD_26_L055 w_LD_26_not_L111
+
+end YBEAtlas

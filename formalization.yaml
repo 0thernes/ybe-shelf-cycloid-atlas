@@ -1,0 +1,40 @@
+schema_version: "1.0"
+title: "The Yang-Baxter, Shelf, and Cycloid Equational Implication Atlas"
+version: "1.0.0"
+date: "2026-12-03"
+author:
+  name: "Alexander Stephen Donahue"
+  orcid: "0009-0006-8168-9648"
+  email: "0_0@0thernes.art"
+  affiliation: "Independent Researcher, Spokane, WA, USA"
+licenses:
+  code: "Apache-2.0"
+  documentation: "CC-BY-4.0"
+peer_review_status: "Not peer reviewed"
+toolchain:
+  lean: "leanprover/lean4:v4.35.0"
+  mathlib: "none (zero-Mathlib)"
+verification:
+  total_verified_theorems: 42864
+  atlas_atomic_theorems: 37356
+  atlas_total_pairs: 37632
+  atlas_resolution_percent: 99.27
+  atlas_open_frontier_pairs: 276
+  sorry_count_default_targets: 0
+  classical_choice_used_in_headline_theorems: false
+  permitted_axioms_headline: ["propext", "Quot.sound"]
+  independent_kernels_passed:
+    - "lean.exe (v4.35.0)"
+    - "leanchecker --fresh"
+    - "leanchecker-paranoid --fresh"
+    - "con-leche --verified"
+    - "con-ron --verified"
+    - "nanoda_bin"
+  negative_tamper_test: "PASS"
+  challenge_contract: "lean/Challenge.lean"
+  solution_module: "lean/Solution.lean"
+  axioms_audit_module: "lean/VerifyAxioms.lean"
+  statement_fidelity: "lean/STATEMENT_FIDELITY.md"
+mega_atlas_status:
+  retired_grand_open_problems: "0 / 2,000"
+  note: "Tao ETP Problem 8.1 is unconditionally resolved inside all Left Self-Distributive shelves (zero axioms), while remaining open for general non-LD finite magmas."

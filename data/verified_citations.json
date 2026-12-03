@@ -1,0 +1,241 @@
+{
+  "rump2005": {
+    "title": "A decomposition theorem for square-free unitary solutions of the quantum Yang-Baxter equation",
+    "authors": [
+      "Rump, Wolfgang"
+    ],
+    "year": 2005,
+    "journal": "Advances in Mathematics",
+    "volume": "193",
+    "pages": "40-55",
+    "doi": "10.1016/j.aim.2004.03.019"
+  },
+  "ess1999": {
+    "title": "Set-theoretical solutions to the quantum Yang-Baxter equation",
+    "authors": [
+      "Etingof, Pavel",
+      "Schedler, Travis",
+      "Soloviev, Alexandre"
+    ],
+    "year": 1999,
+    "journal": "Duke Mathematical Journal",
+    "volume": "100",
+    "pages": "169-209",
+    "doi": "10.1215/s0012-7094-99-10007-x"
+  },
+  "vendramin2016": {
+    "title": "Extensions of set-theoretic solutions of the Yang\u2013Baxter equation and a conjecture of Gateva-Ivanova",
+    "authors": [
+      "Vendramin, L."
+    ],
+    "year": 2016,
+    "journal": "Journal of Pure and Applied Algebra",
+    "volume": "220",
+    "pages": "2064-2076",
+    "doi": "10.1016/j.jpaa.2015.10.018"
+  },
+  "gateva2018": {
+    "title": "Set-theoretic solutions of the Yang\u2013Baxter equation, braces and symmetric groups",
+    "authors": [
+      "Gateva-Ivanova, Tatiana"
+    ],
+    "year": 2018,
+    "journal": "Advances in Mathematics",
+    "volume": "338",
+    "pages": "649-701",
+    "doi": "10.1016/j.aim.2018.09.005"
+  },
+  "joyce1982": {
+    "title": "A classifying invariant of knots, the knot quandle",
+    "authors": [
+      "Joyce, David"
+    ],
+    "year": 1982,
+    "journal": "Journal of Pure and Applied Algebra",
+    "volume": "23",
+    "pages": "37-65",
+    "doi": "10.1016/0022-4049(82)90077-9"
+  },
+  "fennrourke1992": {
+    "title": "RACKS AND LINKS IN CODIMENSION TWO",
+    "authors": [
+      "FENN, ROGER",
+      "ROURKE, COLIN"
+    ],
+    "year": 1992,
+    "journal": "Journal of Knot Theory and Its Ramifications",
+    "volume": "01",
+    "pages": "343-406",
+    "doi": "10.1142/s0218216592000203"
+  },
+  "laver1992": {
+    "title": "The left distributive law and the freeness of an algebra of elementary embeddings",
+    "authors": [
+      "Laver, Richard"
+    ],
+    "year": 1992,
+    "journal": "Advances in Mathematics",
+    "volume": "91",
+    "pages": "209-231",
+    "doi": "10.1016/0001-8708(92)90016-e"
+  },
+  "hall1960": {
+    "title": "Automorphisms of Steiner Triple Systems",
+    "authors": [
+      "Hall, Marshall"
+    ],
+    "year": 1960,
+    "journal": "IBM Journal of Research and Development",
+    "volume": "4",
+    "pages": "460-472",
+    "doi": "10.1147/rd.45.0460"
+  },
+  "toyoda1941": {
+    "title": "On axioms of linear functions",
+    "authors": [
+      "Toyoda, K\u00f4shichi"
+    ],
+    "year": 1941,
+    "journal": "Proceedings of the Japan Academy, Series A, Mathematical Sciences",
+    "volume": "17",
+    "pages": "221-227",
+    "doi": "10.3792/pia/1195578751"
+  },
+  "ces2004": {
+    "title": "Homology theory for the set-theoretic Yang\u2013Baxter equation and knot invariants from generalizations of quandles",
+    "authors": [
+      "Carter, J. Scott",
+      "Elhamdadi, Mohamed",
+      "Saito, Masahico"
+    ],
+    "year": 2004,
+    "journal": "Fundamenta Mathematicae",
+    "volume": "184",
+    "pages": "31-54",
+    "doi": "10.4064/fm184-0-3"
+  },
+  "lebedvendramin2016": {
+    "title": "Cohomology and extensions of braces",
+    "authors": [
+      "Lebed, Victoria",
+      "Vendramin, Leandro"
+    ],
+    "year": 2016,
+    "journal": "Pacific Journal of Mathematics",
+    "volume": "284",
+    "pages": "191-212",
+    "doi": "10.2140/pjm.2016.284.191"
+  },
+  "willsey2021": {
+    "title": "egg: Fast and Extensible Equality Saturation",
+    "authors": [
+      "Willsey, Max",
+      "Nandi, Chandrakana",
+      "Wang, Yisu Remy",
+      "Flatt, Oliver",
+      "Tatlock, Zachary",
+      "Panchekha, Pavel"
+    ],
+    "year": 2026,
+    "journal": "Communications of the ACM",
+    "volume": "69",
+    "pages": "105-113",
+    "doi": "10.1145/3815481"
+  },
+  "moura2021": {
+    "title": "The Lean 4 Theorem Prover and Programming Language",
+    "authors": [
+      "Moura, Leonardo de",
+      "Ullrich, Sebastian"
+    ],
+    "year": 2021,
+    "journal": "Lecture Notes in Computer Science",
+    "volume": "",
+    "pages": "625-635",
+    "doi": "10.1007/978-3-030-79876-5_37"
+  },
+  "jedlicka2015": {
+    "title": "Distributive groupoids and symmetry-by-mediality",
+    "authors": [
+      "Je\u017eek, J.",
+      "Kepka, T."
+    ],
+    "year": 1984,
+    "journal": "Algebra Universalis",
+    "volume": "19",
+    "pages": "208-216",
+    "doi": "10.1007/bf01190430"
+  },
+  "rump2007": {
+    "title": "Braces, radical rings, and the quantum Yang\u2013Baxter equation",
+    "authors": [
+      "Rump, Wolfgang"
+    ],
+    "year": 2007,
+    "journal": "Journal of Algebra",
+    "volume": "307",
+    "pages": "153-170",
+    "doi": "10.1016/j.jalgebra.2006.03.040"
+  },
+  "dehornoy2000": {
+    "title": "Braids and Self-Distributivity",
+    "authors": [
+      "Dehornoy, Patrick"
+    ],
+    "year": 2000,
+    "journal": "",
+    "volume": "",
+    "pages": "",
+    "doi": "10.1007/978-3-0348-8442-6"
+  },
+  "willsey2021popl": {
+    "title": "egg: Fast and extensible equality saturation",
+    "authors": [
+      "Willsey, Max",
+      "Nandi, Chandrakana",
+      "Wang, Yisu Remy",
+      "Flatt, Oliver",
+      "Tatlock, Zachary",
+      "Panchekha, Pavel"
+    ],
+    "year": 2021,
+    "journal": "Proceedings of the ACM on Programming Languages",
+    "volume": "5",
+    "pages": "1-29",
+    "doi": "10.1145/3434304"
+  },
+  "matveev1982": {
+    "title": "DISTRIBUTIVE GROUPOIDS IN KNOT THEORY",
+    "authors": [
+      "Matveev, S V"
+    ],
+    "year": 1984,
+    "journal": "Mathematics of the USSR-Sbornik",
+    "volume": "47",
+    "pages": "73-83",
+    "doi": "10.1070/sm1984v047n01abeh002630"
+  },
+  "gateva2004": {
+    "title": "A combinatorial approach to noninvolutive set-theoretic solutions of the Yang-Baxter equation",
+    "authors": [
+      "Gateva-Ivanova, Tatiana"
+    ],
+    "year": 2021,
+    "journal": "Publicacions Matem\u00e0tiques",
+    "volume": "65",
+    "pages": "747-808",
+    "doi": "10.5565/publmat6522111"
+  },
+  "provost1980": {
+    "title": "Riemannian structure on manifolds of quantum states",
+    "authors": [
+      "Provost, J. P.",
+      "Vallee, G."
+    ],
+    "year": 1980,
+    "journal": "Communications in Mathematical Physics",
+    "volume": "76",
+    "pages": "289-301",
+    "doi": "10.1007/bf02193559"
+  }
+}

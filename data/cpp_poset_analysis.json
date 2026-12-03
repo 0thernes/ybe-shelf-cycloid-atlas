@@ -1,0 +1,29 @@
+{
+  "LD": {
+    "proved_pairs": 2362,
+    "refuted_pairs": 10143,
+    "unresolved_pairs": 39,
+    "true_pairs": 2362,
+    "scc_classes": 84,
+    "hasse_covers": 191,
+    "longest_chain": 9
+  },
+  "CYC": {
+    "proved_pairs": 3056,
+    "refuted_pairs": 9253,
+    "unresolved_pairs": 235,
+    "true_pairs": 3056,
+    "scc_classes": 82,
+    "hasse_covers": 191,
+    "longest_chain": 9
+  },
+  "MED": {
+    "proved_pairs": 1922,
+    "refuted_pairs": 10620,
+    "unresolved_pairs": 2,
+    "true_pairs": 1922,
+    "scc_classes": 98,
+    "hasse_covers": 231,
+    "longest_chain": 9
+  }
+}

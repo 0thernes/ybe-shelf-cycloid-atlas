@@ -1,0 +1,43 @@
+'YBEAtlas.rumpMap_nondeg_involutive_ybe' does not depend on any axioms
+'YBEAtlas.rumpMap_cycleSetOfYBE' does not depend on any axioms
+'YBEAtlas.rump_finite_nondegeneracy' depends on axioms: [propext, Quot.sound]
+'YBEAtlas.rump_infinite_separation' depends on axioms: [propext, Quot.sound]
+'YBEAtlas.rump_infinite_ybe_right_degenerate' depends on axioms: [propext, Quot.sound]
+'YBEAtlas.shelfYBE_iff_isShelf' does not depend on any axioms
+'YBEAtlas.rack_and_cycleSet_collapses_to_twoReductive_and_medial' does not depend on any axioms
+'YBEAtlas.irretractable_rack_and_cycloid_collapses' does not depend on any axioms
+'YBEAtlas.quandle_and_cycleSet_nontrivial_witness' does not depend on any axioms
+'YBEAtlas.retract_isCycloid' depends on axioms: [Quot.sound]
+'YBEAtlas.cycleSet_fin2_retractable' depends on axioms: [propext]
+'YBEAtlas.minimal_irretractable_n4' depends on axioms: [propext, Quot.sound]
+'YBEAtlas.vendramin_gateva_ivanova_refutation_n8' does not depend on any axioms
+'YBEAtlas.laver_table_unique_all_n' depends on axioms: [propext, Quot.sound]
+'YBEAtlas.laverA5_period_eq_8' depends on axioms: [propext]
+'YBEAtlas.laverA2_separates_from_rack_cycloid_medial' does not depend on any axioms
+'YBEAtlas.zassenhaus81_separates_ld_comm_from_medial' depends on axioms: [propext, Quot.sound]
+'YBEAtlas.ld_equation677_implies_idempotent' does not depend on any axioms
+'YBEAtlas.ld_equation677_implies_equation255' does not depend on any axioms
+'YBEAtlas.etp677_order5_shelf_witness' does not depend on any axioms
+'YBEAtlas.etp677_order7_nonidemp_medial_witness' does not depend on any axioms
+'YBEAtlas.phaseTwistedYBE_holds' depends on axioms: [propext, Quot.sound]
+'YBEAtlas.coboundary_is_ybe2Cocycle' depends on axioms: [propext, Quot.sound]
+'YBEAtlas.cs4Irretr_nontrivial_cocycle' depends on axioms: [propext, Quot.sound]
+'YBEAtlas.atlas_phase_transition_landmarks' depends on axioms: [propext, Quot.sound]
+'YBEAtlas.Challenge.rump_finite_nondegeneracy_contract' depends on axioms: [propext, Quot.sound]
+'YBEAtlas.Challenge.rump_infinite_separation_contract' depends on axioms: [propext, Quot.sound]
+'YBEAtlas.Challenge.irretractable_rack_and_cycloid_collapses_contract' does not depend on any axioms
+'YBEAtlas.Challenge.quandle_and_cycleSet_sharpness_contract' does not depend on any axioms
+'YBEAtlas.Challenge.cycleSet_fin2_retractable_contract' depends on axioms: [propext]
+'YBEAtlas.Challenge.gateva_ivanova_refutation_n8_contract' does not depend on any axioms
+'YBEAtlas.Challenge.laver_table_unique_all_n_contract' depends on axioms: [propext, Quot.sound]
+'YBEAtlas.Challenge.zassenhaus81_separation_contract' depends on axioms: [propext, Quot.sound]
+'YBEAtlas.Challenge.ld_equation677_resolution_contract' does not depend on any axioms
+'YBEAtlas.Challenge.medial_equation677_nonidempotent_contract' does not depend on any axioms
+'YBEAtlas.Challenge.ybe_2cocycle_braid_and_nontrivial_h2_contract' depends on axioms: [propext, Quot.sound]
+'YBEAtlas.Challenge.atlas_phase_transition_landmarks_contract' depends on axioms: [propext, Quot.sound]
+'YBEAtlas.adv_infinite_cycleSet_not_always_nondeg' depends on axioms: [propext, Quot.sound]
+'YBEAtlas.adv_quandle_and_cycleSet_not_always_trivial' does not depend on any axioms
+'YBEAtlas.adv_gateva_ivanova_strong_retractability_false' does not depend on any axioms
+'YBEAtlas.adv_shelf_not_rack_not_cycloid_not_medial' does not depend on any axioms
+'YBEAtlas.adv_steiner_distributive_quasigroup_not_medial' depends on axioms: [propext, Quot.sound]
+'YBEAtlas.adv_medial_equation677_not_idempotent' does not depend on any axioms

@@ -1,0 +1,71 @@
+;; SPDX-License-Identifier: Apache-2.0
+;; Eshkol v1.3.6-evolve symbolic verification & exact dual-number automatic differentiation
+;; for Yang-Baxter 2-cocycle entangling power and Rump infinite degenerate cycle set.
+
+;; 1. Verify Rump's infinite degenerate cycle set x * y = y + max(0, -x) on [-6, 6]^3
+(define (inf-cyc-op x y)
+  (+ y (if (< x 0) (- 0 x) 0)))
+
+(define (check-inf-cyc-range lo hi)
+  (let loop-x ((x lo) (ok 1))
+    (if (> x hi)
+        ok
+        (let loop-y ((y lo) (oky ok))
+          (if (> y hi)
+              (loop-x (+ x 1) oky)
+              (let loop-z ((z lo) (okz oky))
+                (if (> z hi)
+                    (loop-y (+ y 1) okz)
+                    (let ((lhs (inf-cyc-op (inf-cyc-op x y) (inf-cyc-op x z)))
+                          (rhs (inf-cyc-op (inf-cyc-op y x) (inf-cyc-op y z))))
+                      (loop-z (+ z 1) (if (= lhs rhs) okz 0))))))))))
+
+;; 2. Dual-number exact forward-mode automatic differentiation (value . deriv)
+(define (dual v d) (cons v d))
+(define (dval z) (car z))
+(define (dder z) (cdr z))
+
+(define (d+ a b) (dual (+ (dval a) (dval b)) (+ (dder a) (dder b))))
+(define (d- a b) (dual (- (dval a) (dval b)) (- (dder a) (dder b))))
+(define (d* a b)
+  (dual (* (dval a) (dval b))
+        (+ (* (dder a) (dval b)) (* (dval a) (dder b)))))
+(define (dsin a)
+  (dual (sin (dval a)) (* (cos (dval a)) (dder a))))
+(define (dcos a)
+  (dual (cos (dval a)) (* (- 0.0 (sin (dval a))) (dder a))))
+
+;; Exact linear entropy S_L(theta) = 0.5 * sin^2(theta / 2) for 2-cocycle YBE braid gate
+;; and multi-frequency 4-element irretractable YBE phase-twist entropy functional:
+;;   S_L4(theta) = 0.75 - 0.25 * (cos^2(theta/2) + cos^2(theta) + cos^2(3*theta/2))
+(define (ybe-linear-entropy-d2 theta)
+  (let ((s (dsin (d* (dual 0.5 0.0) theta))))
+    (d* (dual 0.5 0.0) (d* s s))))
+
+(define (ybe-linear-entropy-d4-irretr theta)
+  (let* ((c1 (dcos (d* (dual 0.5 0.0) theta)))
+         (c2 (dcos theta))
+         (c3 (dcos (d* (dual 1.5 0.0) theta)))
+         (sum-sq (d+ (d* c1 c1) (d+ (d* c2 c2) (d* c3 c3)))))
+    (d- (dual 0.75 0.0) (d* (dual 0.25 0.0) sum-sq))))
+
+(define pi 3.141592653589793)
+
+(define inf-ok (check-inf-cyc-range -6 6))
+(display "ESHKOL_INF_CYC_CHECK_2197_TRIPLES=") (display inf-ok) (newline)
+
+;; Evaluate exact value and exact derivative at key angles 0, pi/4, pi/2, pi
+(define (report-angle name th)
+  (let ((r2 (ybe-linear-entropy-d2 (dual th 1.0)))
+        (r4 (ybe-linear-entropy-d4-irretr (dual th 1.0))))
+    (display "ESHKOL_AD ") (display name)
+    (display " d2_SL=") (display (dval r2))
+    (display " d2_dSL=") (display (dder r2))
+    (display " d4_SL=") (display (dval r4))
+    (display " d4_dSL=") (display (dder r4))
+    (newline)))
+
+(report-angle "0" 0.0)
+(report-angle "pi/4" (/ pi 4.0))
+(report-angle "pi/2" (/ pi 2.0))
+(report-angle "pi" pi)

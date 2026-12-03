@@ -1,0 +1,6 @@
+{
+  "total_phase_flip_pairs": 1871,
+  "ld_vs_cyc_flips": 1314,
+  "ld_vs_med_flips": 855,
+  "cyc_vs_med_flips": 1516
+}

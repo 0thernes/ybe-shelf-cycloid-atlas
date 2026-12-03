@@ -1,0 +1,5697 @@
+/-
+Copyright (c) 2026 Alexander Stephen Donahue.
+SPDX-License-Identifier: Apache-2.0
+-/
+module
+
+public import YBEAtlas.Proofs.HasseCYC
+public import YBEAtlas.Witnesses.FiniteModelsCYC
+
+/-!
+# Equational Implication Atlas — Universe `CYC` Shard 1/4 (`Law000..Law027`)
+
+Every resolved pair `(i, j)` in this shard is an individual named, kernel-checked Lean 4.35.0 theorem.
+-/
+
+@[expose] public section
+
+namespace YBEAtlas
+
+theorem imp_CYC_000_000 : ImpliesOver Law026 Law000 Law000 := impliesOver_refl
+theorem imp_CYC_000_001 : ImpliesOver Law026 Law000 Law001 := hasse_CYC_000_001
+theorem imp_CYC_000_002 : ImpliesOver Law026 Law000 Law002 := hasse_CYC_000_002
+theorem imp_CYC_000_003 : ImpliesOver Law026 Law000 Law003 := hasse_CYC_000_003
+theorem imp_CYC_000_004 : ImpliesOver Law026 Law000 Law004 := impliesOver_trans (hasse_CYC_000_003) hasse_CYC_003_004
+theorem imp_CYC_000_005 : ImpliesOver Law026 Law000 Law005 := impliesOver_trans (hasse_CYC_000_050) hasse_CYC_050_005
+theorem imp_CYC_000_006 : ImpliesOver Law026 Law000 Law006 := impliesOver_trans (hasse_CYC_000_001) hasse_CYC_001_006
+theorem imp_CYC_000_007 : ImpliesOver Law026 Law000 Law007 := hasse_CYC_000_007
+theorem imp_CYC_000_008 : ImpliesOver Law026 Law000 Law008 := impliesOver_trans (hasse_CYC_000_016) hasse_CYC_016_008
+theorem imp_CYC_000_009 : ImpliesOver Law026 Law000 Law009 := impliesOver_trans (hasse_CYC_000_035) hasse_CYC_035_009
+theorem imp_CYC_000_010 : ImpliesOver Law026 Law000 Law010 := impliesOver_trans (hasse_CYC_000_060) hasse_CYC_060_010
+theorem imp_CYC_000_011 : ImpliesOver Law026 Law000 Law011 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_001) hasse_CYC_001_006) hasse_CYC_006_011
+theorem imp_CYC_000_012 : ImpliesOver Law026 Law000 Law012 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_001) hasse_CYC_001_006) hasse_CYC_006_012
+theorem imp_CYC_000_013 : ImpliesOver Law026 Law000 Law013 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_003) hasse_CYC_003_087) hasse_CYC_087_013
+theorem imp_CYC_000_014 : ImpliesOver Law026 Law000 Law014 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_003) hasse_CYC_003_088) hasse_CYC_088_014
+theorem imp_CYC_000_015 : ImpliesOver Law026 Law000 Law015 := impliesOver_trans (hasse_CYC_000_007) hasse_CYC_007_015
+theorem imp_CYC_000_016 : ImpliesOver Law026 Law000 Law016 := hasse_CYC_000_016
+theorem imp_CYC_000_017 : ImpliesOver Law026 Law000 Law017 := impliesOver_trans (hasse_CYC_000_001) hasse_CYC_001_017
+theorem imp_CYC_000_018 : ImpliesOver Law026 Law000 Law018 := impliesOver_trans (hasse_CYC_000_083) hasse_CYC_083_018
+theorem imp_CYC_000_019 : ImpliesOver Law026 Law000 Law019 := impliesOver_trans (hasse_CYC_000_083) hasse_CYC_083_019
+theorem imp_CYC_000_020 : ImpliesOver Law026 Law000 Law020 := impliesOver_trans (hasse_CYC_000_101) hasse_CYC_101_020
+theorem imp_CYC_000_021 : ImpliesOver Law026 Law000 Law021 := impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_021
+theorem imp_CYC_000_022 : ImpliesOver Law026 Law000 Law022 := impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_022
+theorem imp_CYC_000_023 : ImpliesOver Law026 Law000 Law023 := impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_023
+theorem imp_CYC_000_024 : ImpliesOver Law026 Law000 Law024 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_075) hasse_CYC_075_024
+theorem imp_CYC_000_025 : ImpliesOver Law026 Law000 Law025 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_075) hasse_CYC_075_025
+theorem imp_CYC_000_026 : ImpliesOver Law026 Law000 Law026 := impliesOver_trans (hasse_CYC_000_054) hasse_CYC_054_026
+theorem imp_CYC_000_027 : ImpliesOver Law026 Law000 Law027 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_027
+theorem imp_CYC_000_028 : ImpliesOver Law026 Law000 Law028 := impliesOver_trans (hasse_CYC_000_068) hasse_CYC_068_028
+theorem imp_CYC_000_029 : ImpliesOver Law026 Law000 Law029 := hasse_CYC_000_029
+theorem imp_CYC_000_030 : ImpliesOver Law026 Law000 Law030 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_075) hasse_CYC_075_030
+theorem imp_CYC_000_031 : ImpliesOver Law026 Law000 Law031 := impliesOver_trans (hasse_CYC_000_083) hasse_CYC_083_031
+theorem imp_CYC_000_032 : ImpliesOver Law026 Law000 Law032 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_075) hasse_CYC_075_024) hasse_CYC_024_032
+theorem imp_CYC_000_033 : ImpliesOver Law026 Law000 Law033 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_033
+theorem imp_CYC_000_034 : ImpliesOver Law026 Law000 Law034 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_074) hasse_CYC_074_034
+theorem imp_CYC_000_035 : ImpliesOver Law026 Law000 Law035 := hasse_CYC_000_035
+theorem imp_CYC_000_036 : ImpliesOver Law026 Law000 Law036 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_001) hasse_CYC_001_017) hasse_CYC_017_036
+theorem imp_CYC_000_037 : ImpliesOver Law026 Law000 Law037 := impliesOver_trans (hasse_CYC_000_002) hasse_CYC_002_037
+theorem imp_CYC_000_038 : ImpliesOver Law026 Law000 Law038 := impliesOver_trans (hasse_CYC_000_035) hasse_CYC_035_038
+theorem imp_CYC_000_039 : ImpliesOver Law026 Law000 Law039 := impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_039
+theorem imp_CYC_000_040 : ImpliesOver Law026 Law000 Law040 := impliesOver_trans (hasse_CYC_000_035) hasse_CYC_035_040
+theorem imp_CYC_000_041 : ImpliesOver Law026 Law000 Law041 := impliesOver_trans (hasse_CYC_000_101) hasse_CYC_101_041
+theorem imp_CYC_000_042 : ImpliesOver Law026 Law000 Law042 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_050) hasse_CYC_050_005) hasse_CYC_005_042
+theorem imp_CYC_000_043 : ImpliesOver Law026 Law000 Law043 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_043
+theorem imp_CYC_000_044 : ImpliesOver Law026 Law000 Law044 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_050) hasse_CYC_050_005) hasse_CYC_005_044
+theorem imp_CYC_000_045 : ImpliesOver Law026 Law000 Law045 := impliesOver_trans (hasse_CYC_000_002) hasse_CYC_002_045
+theorem imp_CYC_000_046 : ImpliesOver Law026 Law000 Law046 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_000_001) hasse_CYC_001_017) hasse_CYC_017_036) hasse_CYC_036_046
+theorem imp_CYC_000_047 : ImpliesOver Law026 Law000 Law047 := impliesOver_trans (hasse_CYC_000_002) hasse_CYC_002_047
+theorem imp_CYC_000_048 : ImpliesOver Law026 Law000 Law048 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_000_001) hasse_CYC_001_017) hasse_CYC_017_036) hasse_CYC_036_046) hasse_CYC_046_048
+theorem imp_CYC_000_049 : ImpliesOver Law026 Law000 Law049 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_000_001) hasse_CYC_001_017) hasse_CYC_017_036) hasse_CYC_036_046) hasse_CYC_046_048) hasse_CYC_048_049
+theorem imp_CYC_000_050 : ImpliesOver Law026 Law000 Law050 := hasse_CYC_000_050
+theorem imp_CYC_000_051 : ImpliesOver Law026 Law000 Law051 := impliesOver_trans (hasse_CYC_000_002) hasse_CYC_002_051
+theorem imp_CYC_000_052 : ImpliesOver Law026 Law000 Law052 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_000_001) hasse_CYC_001_017) hasse_CYC_017_036) hasse_CYC_036_046) hasse_CYC_046_048) hasse_CYC_048_049) hasse_CYC_049_052
+theorem imp_CYC_000_053 : ImpliesOver Law026 Law000 Law053 := impliesOver_trans (hasse_CYC_000_002) hasse_CYC_002_053
+theorem imp_CYC_000_054 : ImpliesOver Law026 Law000 Law054 := hasse_CYC_000_054
+theorem imp_CYC_000_055 : ImpliesOver Law026 Law000 Law055 := impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_055
+theorem imp_CYC_000_056 : ImpliesOver Law026 Law000 Law056 := impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_056
+theorem imp_CYC_000_057 : ImpliesOver Law026 Law000 Law057 := impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_057
+theorem imp_CYC_000_058 : ImpliesOver Law026 Law000 Law058 := impliesOver_trans (hasse_CYC_000_003) hasse_CYC_003_058
+theorem imp_CYC_000_059 : ImpliesOver Law026 Law000 Law059 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_002) hasse_CYC_002_047) hasse_CYC_047_059
+theorem imp_CYC_000_060 : ImpliesOver Law026 Law000 Law060 := hasse_CYC_000_060
+theorem imp_CYC_000_061 : ImpliesOver Law026 Law000 Law061 := impliesOver_trans (hasse_CYC_000_007) hasse_CYC_007_061
+theorem imp_CYC_000_062 : ImpliesOver Law026 Law000 Law062 := impliesOver_trans (hasse_CYC_000_101) hasse_CYC_101_062
+theorem imp_CYC_000_063 : ImpliesOver Law026 Law000 Law063 := impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_063
+theorem imp_CYC_000_064 : ImpliesOver Law026 Law000 Law064 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_002) hasse_CYC_002_045) hasse_CYC_045_064
+theorem imp_CYC_000_065 : ImpliesOver Law026 Law000 Law065 := impliesOver_trans (hasse_CYC_000_003) hasse_CYC_003_065
+theorem imp_CYC_000_066 : ImpliesOver Law026 Law000 Law066 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_003) hasse_CYC_003_065) hasse_CYC_065_066
+theorem imp_CYC_000_067 : ImpliesOver Law026 Law000 Law067 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_000_003) hasse_CYC_003_065) hasse_CYC_065_066) hasse_CYC_066_067
+theorem imp_CYC_000_068 : ImpliesOver Law026 Law000 Law068 := hasse_CYC_000_068
+theorem imp_CYC_000_069 : ImpliesOver Law026 Law000 Law069 := hasse_CYC_000_069
+theorem imp_CYC_000_070 : ImpliesOver Law026 Law000 Law070 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_083) hasse_CYC_083_031) hasse_CYC_031_070
+theorem imp_CYC_000_071 : ImpliesOver Law026 Law000 Law071 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_083) hasse_CYC_083_031) hasse_CYC_031_071
+theorem imp_CYC_000_072 : ImpliesOver Law026 Law000 Law072 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_072
+theorem imp_CYC_000_073 : ImpliesOver Law026 Law000 Law073 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_050) hasse_CYC_050_005) hasse_CYC_005_073
+theorem imp_CYC_000_074 : ImpliesOver Law026 Law000 Law074 := impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_074
+theorem imp_CYC_000_075 : ImpliesOver Law026 Law000 Law075 := impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_075
+theorem imp_CYC_000_076 : ImpliesOver Law026 Law000 Law076 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_076
+theorem imp_CYC_000_077 : ImpliesOver Law026 Law000 Law077 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_001) hasse_CYC_001_006) hasse_CYC_006_077
+theorem imp_CYC_000_078 : ImpliesOver Law026 Law000 Law078 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_000_001) hasse_CYC_001_017) hasse_CYC_017_036) hasse_CYC_036_046) hasse_CYC_046_048) hasse_CYC_048_049) hasse_CYC_049_052) hasse_CYC_052_078
+theorem imp_CYC_000_079 : ImpliesOver Law026 Law000 Law079 := impliesOver_trans (hasse_CYC_000_050) hasse_CYC_050_079
+theorem imp_CYC_000_080 : ImpliesOver Law026 Law000 Law080 := hasse_CYC_000_080
+theorem imp_CYC_000_081 : ImpliesOver Law026 Law000 Law081 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_075) hasse_CYC_075_081
+theorem imp_CYC_000_082 : ImpliesOver Law026 Law000 Law082 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_100) hasse_CYC_100_082
+theorem imp_CYC_000_083 : ImpliesOver Law026 Law000 Law083 := hasse_CYC_000_083
+theorem imp_CYC_000_084 : ImpliesOver Law026 Law000 Law084 := impliesOver_trans (hasse_CYC_000_083) hasse_CYC_083_084
+theorem imp_CYC_000_085 : ImpliesOver Law026 Law000 Law085 := impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_085
+theorem imp_CYC_000_086 : ImpliesOver Law026 Law000 Law086 := impliesOver_trans (hasse_CYC_000_101) hasse_CYC_101_086
+theorem imp_CYC_000_087 : ImpliesOver Law026 Law000 Law087 := impliesOver_trans (hasse_CYC_000_003) hasse_CYC_003_087
+theorem imp_CYC_000_088 : ImpliesOver Law026 Law000 Law088 := impliesOver_trans (hasse_CYC_000_003) hasse_CYC_003_088
+theorem imp_CYC_000_089 : ImpliesOver Law026 Law000 Law089 := impliesOver_trans (hasse_CYC_000_101) hasse_CYC_101_089
+theorem imp_CYC_000_090 : ImpliesOver Law026 Law000 Law090 := impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_090
+theorem imp_CYC_000_091 : ImpliesOver Law026 Law000 Law091 := impliesOver_trans (hasse_CYC_000_080) hasse_CYC_080_091
+theorem imp_CYC_000_092 : ImpliesOver Law026 Law000 Law092 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_080) hasse_CYC_080_091) hasse_CYC_091_092
+theorem imp_CYC_000_093 : ImpliesOver Law026 Law000 Law093 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_000_080) hasse_CYC_080_091) hasse_CYC_091_092) hasse_CYC_092_093
+theorem imp_CYC_000_094 : ImpliesOver Law026 Law000 Law094 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_000_080) hasse_CYC_080_091) hasse_CYC_091_092) hasse_CYC_092_093) hasse_CYC_093_094
+theorem imp_CYC_000_095 : ImpliesOver Law026 Law000 Law095 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_050) hasse_CYC_050_079) hasse_CYC_079_095
+theorem imp_CYC_000_096 : ImpliesOver Law026 Law000 Law096 := impliesOver_trans (hasse_CYC_000_002) hasse_CYC_002_096
+theorem imp_CYC_000_097 : ImpliesOver Law026 Law000 Law097 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_097
+theorem imp_CYC_000_098 : ImpliesOver Law026 Law000 Law098 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_000_003) hasse_CYC_003_065) hasse_CYC_065_066) hasse_CYC_066_067) hasse_CYC_067_098
+theorem imp_CYC_000_099 : ImpliesOver Law026 Law000 Law099 := hasse_CYC_000_099
+theorem imp_CYC_000_100 : ImpliesOver Law026 Law000 Law100 := impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_100
+theorem imp_CYC_000_101 : ImpliesOver Law026 Law000 Law101 := hasse_CYC_000_101
+theorem imp_CYC_000_102 : ImpliesOver Law026 Law000 Law102 := impliesOver_trans (hasse_CYC_000_101) hasse_CYC_101_102
+theorem imp_CYC_000_103 : ImpliesOver Law026 Law000 Law103 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_002) hasse_CYC_002_047) hasse_CYC_047_103
+theorem imp_CYC_000_104 : ImpliesOver Law026 Law000 Law104 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_050) hasse_CYC_050_005) hasse_CYC_005_104
+theorem imp_CYC_000_105 : ImpliesOver Law026 Law000 Law105 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_083) hasse_CYC_083_084) hasse_CYC_084_105
+theorem imp_CYC_000_106 : ImpliesOver Law026 Law000 Law106 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_000_050) hasse_CYC_050_005) hasse_CYC_005_042) hasse_CYC_042_106
+theorem imp_CYC_000_107 : ImpliesOver Law026 Law000 Law107 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_043) hasse_CYC_043_107
+theorem imp_CYC_000_108 : ImpliesOver Law026 Law000 Law108 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_050) hasse_CYC_050_005) hasse_CYC_005_108
+theorem imp_CYC_000_109 : ImpliesOver Law026 Law000 Law109 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_000_080) hasse_CYC_080_091) hasse_CYC_091_092) hasse_CYC_092_093) hasse_CYC_093_094) hasse_CYC_094_109
+theorem imp_CYC_000_110 : ImpliesOver Law026 Law000 Law110 := impliesOver_trans (impliesOver_trans (hasse_CYC_000_099) hasse_CYC_099_075) hasse_CYC_075_110
+theorem imp_CYC_000_111 : ImpliesOver Law026 Law000 Law111 := impliesOver_trans (hasse_CYC_000_016) hasse_CYC_016_111
+theorem imp_CYC_001_000 : ImpliesOver Law026 Law001 Law000 := hasse_CYC_001_000
+theorem imp_CYC_001_001 : ImpliesOver Law026 Law001 Law001 := impliesOver_refl
+theorem imp_CYC_001_002 : ImpliesOver Law026 Law001 Law002 := impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_002
+theorem imp_CYC_001_003 : ImpliesOver Law026 Law001 Law003 := impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_003
+theorem imp_CYC_001_004 : ImpliesOver Law026 Law001 Law004 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_003) hasse_CYC_003_004
+theorem imp_CYC_001_005 : ImpliesOver Law026 Law001 Law005 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_050) hasse_CYC_050_005
+theorem imp_CYC_001_006 : ImpliesOver Law026 Law001 Law006 := hasse_CYC_001_006
+theorem imp_CYC_001_007 : ImpliesOver Law026 Law001 Law007 := impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_007
+theorem imp_CYC_001_008 : ImpliesOver Law026 Law001 Law008 := impliesOver_trans (hasse_CYC_001_006) hasse_CYC_006_008
+theorem imp_CYC_001_009 : ImpliesOver Law026 Law001 Law009 := impliesOver_trans (hasse_CYC_001_006) hasse_CYC_006_009
+theorem imp_CYC_001_010 : ImpliesOver Law026 Law001 Law010 := impliesOver_trans (hasse_CYC_001_006) hasse_CYC_006_010
+theorem imp_CYC_001_011 : ImpliesOver Law026 Law001 Law011 := impliesOver_trans (hasse_CYC_001_006) hasse_CYC_006_011
+theorem imp_CYC_001_012 : ImpliesOver Law026 Law001 Law012 := impliesOver_trans (hasse_CYC_001_006) hasse_CYC_006_012
+theorem imp_CYC_001_013 : ImpliesOver Law026 Law001 Law013 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_006) hasse_CYC_006_018) hasse_CYC_018_013
+theorem imp_CYC_001_014 : ImpliesOver Law026 Law001 Law014 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_006) hasse_CYC_006_019) hasse_CYC_019_014
+theorem imp_CYC_001_015 : ImpliesOver Law026 Law001 Law015 := impliesOver_trans (hasse_CYC_001_006) hasse_CYC_006_015
+theorem imp_CYC_001_016 : ImpliesOver Law026 Law001 Law016 := impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_016
+theorem imp_CYC_001_017 : ImpliesOver Law026 Law001 Law017 := hasse_CYC_001_017
+theorem imp_CYC_001_018 : ImpliesOver Law026 Law001 Law018 := impliesOver_trans (hasse_CYC_001_006) hasse_CYC_006_018
+theorem imp_CYC_001_019 : ImpliesOver Law026 Law001 Law019 := impliesOver_trans (hasse_CYC_001_006) hasse_CYC_006_019
+theorem imp_CYC_001_020 : ImpliesOver Law026 Law001 Law020 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_101) hasse_CYC_101_020
+theorem imp_CYC_001_021 : ImpliesOver Law026 Law001 Law021 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_021
+theorem imp_CYC_001_022 : ImpliesOver Law026 Law001 Law022 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_022
+theorem imp_CYC_001_023 : ImpliesOver Law026 Law001 Law023 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_023
+theorem imp_CYC_001_024 : ImpliesOver Law026 Law001 Law024 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_075) hasse_CYC_075_024
+theorem imp_CYC_001_025 : ImpliesOver Law026 Law001 Law025 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_075) hasse_CYC_075_025
+theorem imp_CYC_001_026 : ImpliesOver Law026 Law001 Law026 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_006) hasse_CYC_006_015) hasse_CYC_015_026
+theorem imp_CYC_001_027 : ImpliesOver Law026 Law001 Law027 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_027
+theorem imp_CYC_001_028 : ImpliesOver Law026 Law001 Law028 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_068) hasse_CYC_068_028
+theorem imp_CYC_001_029 : ImpliesOver Law026 Law001 Law029 := impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_029
+theorem imp_CYC_001_030 : ImpliesOver Law026 Law001 Law030 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_075) hasse_CYC_075_030
+theorem imp_CYC_001_031 : ImpliesOver Law026 Law001 Law031 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_083) hasse_CYC_083_031
+theorem imp_CYC_001_032 : ImpliesOver Law026 Law001 Law032 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_075) hasse_CYC_075_024) hasse_CYC_024_032
+theorem imp_CYC_001_033 : ImpliesOver Law026 Law001 Law033 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_033
+theorem imp_CYC_001_034 : ImpliesOver Law026 Law001 Law034 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_074) hasse_CYC_074_034
+theorem imp_CYC_001_035 : ImpliesOver Law026 Law001 Law035 := impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_035
+theorem imp_CYC_001_036 : ImpliesOver Law026 Law001 Law036 := impliesOver_trans (hasse_CYC_001_017) hasse_CYC_017_036
+theorem imp_CYC_001_037 : ImpliesOver Law026 Law001 Law037 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_002) hasse_CYC_002_037
+theorem imp_CYC_001_038 : ImpliesOver Law026 Law001 Law038 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_035) hasse_CYC_035_038
+theorem imp_CYC_001_039 : ImpliesOver Law026 Law001 Law039 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_039
+theorem imp_CYC_001_040 : ImpliesOver Law026 Law001 Law040 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_035) hasse_CYC_035_040
+theorem imp_CYC_001_041 : ImpliesOver Law026 Law001 Law041 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_101) hasse_CYC_101_041
+theorem imp_CYC_001_042 : ImpliesOver Law026 Law001 Law042 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_050) hasse_CYC_050_005) hasse_CYC_005_042
+theorem imp_CYC_001_043 : ImpliesOver Law026 Law001 Law043 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_043
+theorem imp_CYC_001_044 : ImpliesOver Law026 Law001 Law044 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_050) hasse_CYC_050_005) hasse_CYC_005_044
+theorem imp_CYC_001_045 : ImpliesOver Law026 Law001 Law045 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_002) hasse_CYC_002_045
+theorem imp_CYC_001_046 : ImpliesOver Law026 Law001 Law046 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_017) hasse_CYC_017_036) hasse_CYC_036_046
+theorem imp_CYC_001_047 : ImpliesOver Law026 Law001 Law047 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_002) hasse_CYC_002_047
+theorem imp_CYC_001_048 : ImpliesOver Law026 Law001 Law048 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_017) hasse_CYC_017_036) hasse_CYC_036_046) hasse_CYC_046_048
+theorem imp_CYC_001_049 : ImpliesOver Law026 Law001 Law049 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_017) hasse_CYC_017_036) hasse_CYC_036_046) hasse_CYC_046_048) hasse_CYC_048_049
+theorem imp_CYC_001_050 : ImpliesOver Law026 Law001 Law050 := impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_050
+theorem imp_CYC_001_051 : ImpliesOver Law026 Law001 Law051 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_002) hasse_CYC_002_051
+theorem imp_CYC_001_052 : ImpliesOver Law026 Law001 Law052 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_017) hasse_CYC_017_036) hasse_CYC_036_046) hasse_CYC_046_048) hasse_CYC_048_049) hasse_CYC_049_052
+theorem imp_CYC_001_053 : ImpliesOver Law026 Law001 Law053 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_002) hasse_CYC_002_053
+theorem imp_CYC_001_054 : ImpliesOver Law026 Law001 Law054 := impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_054
+theorem imp_CYC_001_055 : ImpliesOver Law026 Law001 Law055 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_055
+theorem imp_CYC_001_056 : ImpliesOver Law026 Law001 Law056 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_056
+theorem imp_CYC_001_057 : ImpliesOver Law026 Law001 Law057 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_057
+theorem imp_CYC_001_058 : ImpliesOver Law026 Law001 Law058 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_003) hasse_CYC_003_058
+theorem imp_CYC_001_059 : ImpliesOver Law026 Law001 Law059 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_002) hasse_CYC_002_047) hasse_CYC_047_059
+theorem imp_CYC_001_060 : ImpliesOver Law026 Law001 Law060 := impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_060
+theorem imp_CYC_001_061 : ImpliesOver Law026 Law001 Law061 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_007) hasse_CYC_007_061
+theorem imp_CYC_001_062 : ImpliesOver Law026 Law001 Law062 := impliesOver_trans (hasse_CYC_001_006) hasse_CYC_006_062
+theorem imp_CYC_001_063 : ImpliesOver Law026 Law001 Law063 := impliesOver_trans (hasse_CYC_001_006) hasse_CYC_006_063
+theorem imp_CYC_001_064 : ImpliesOver Law026 Law001 Law064 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_002) hasse_CYC_002_045) hasse_CYC_045_064
+theorem imp_CYC_001_065 : ImpliesOver Law026 Law001 Law065 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_003) hasse_CYC_003_065
+theorem imp_CYC_001_066 : ImpliesOver Law026 Law001 Law066 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_003) hasse_CYC_003_065) hasse_CYC_065_066
+theorem imp_CYC_001_067 : ImpliesOver Law026 Law001 Law067 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_003) hasse_CYC_003_065) hasse_CYC_065_066) hasse_CYC_066_067
+theorem imp_CYC_001_068 : ImpliesOver Law026 Law001 Law068 := impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_068
+theorem imp_CYC_001_069 : ImpliesOver Law026 Law001 Law069 := impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_069
+theorem imp_CYC_001_070 : ImpliesOver Law026 Law001 Law070 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_083) hasse_CYC_083_031) hasse_CYC_031_070
+theorem imp_CYC_001_071 : ImpliesOver Law026 Law001 Law071 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_083) hasse_CYC_083_031) hasse_CYC_031_071
+theorem imp_CYC_001_072 : ImpliesOver Law026 Law001 Law072 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_072
+theorem imp_CYC_001_073 : ImpliesOver Law026 Law001 Law073 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_050) hasse_CYC_050_005) hasse_CYC_005_073
+theorem imp_CYC_001_074 : ImpliesOver Law026 Law001 Law074 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_074
+theorem imp_CYC_001_075 : ImpliesOver Law026 Law001 Law075 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_075
+theorem imp_CYC_001_076 : ImpliesOver Law026 Law001 Law076 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_076
+theorem imp_CYC_001_077 : ImpliesOver Law026 Law001 Law077 := impliesOver_trans (hasse_CYC_001_006) hasse_CYC_006_077
+theorem imp_CYC_001_078 : ImpliesOver Law026 Law001 Law078 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_017) hasse_CYC_017_036) hasse_CYC_036_046) hasse_CYC_046_048) hasse_CYC_048_049) hasse_CYC_049_052) hasse_CYC_052_078
+theorem imp_CYC_001_079 : ImpliesOver Law026 Law001 Law079 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_050) hasse_CYC_050_079
+theorem imp_CYC_001_080 : ImpliesOver Law026 Law001 Law080 := impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_080
+theorem imp_CYC_001_081 : ImpliesOver Law026 Law001 Law081 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_075) hasse_CYC_075_081
+theorem imp_CYC_001_082 : ImpliesOver Law026 Law001 Law082 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_100) hasse_CYC_100_082
+theorem imp_CYC_001_083 : ImpliesOver Law026 Law001 Law083 := impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_083
+theorem imp_CYC_001_084 : ImpliesOver Law026 Law001 Law084 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_083) hasse_CYC_083_084
+theorem imp_CYC_001_085 : ImpliesOver Law026 Law001 Law085 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_085
+theorem imp_CYC_001_086 : ImpliesOver Law026 Law001 Law086 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_101) hasse_CYC_101_086
+theorem imp_CYC_001_087 : ImpliesOver Law026 Law001 Law087 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_003) hasse_CYC_003_087
+theorem imp_CYC_001_088 : ImpliesOver Law026 Law001 Law088 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_003) hasse_CYC_003_088
+theorem imp_CYC_001_089 : ImpliesOver Law026 Law001 Law089 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_101) hasse_CYC_101_089
+theorem imp_CYC_001_090 : ImpliesOver Law026 Law001 Law090 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_090
+theorem imp_CYC_001_091 : ImpliesOver Law026 Law001 Law091 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_080) hasse_CYC_080_091
+theorem imp_CYC_001_092 : ImpliesOver Law026 Law001 Law092 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_080) hasse_CYC_080_091) hasse_CYC_091_092
+theorem imp_CYC_001_093 : ImpliesOver Law026 Law001 Law093 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_080) hasse_CYC_080_091) hasse_CYC_091_092) hasse_CYC_092_093
+theorem imp_CYC_001_094 : ImpliesOver Law026 Law001 Law094 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_080) hasse_CYC_080_091) hasse_CYC_091_092) hasse_CYC_092_093) hasse_CYC_093_094
+theorem imp_CYC_001_095 : ImpliesOver Law026 Law001 Law095 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_050) hasse_CYC_050_079) hasse_CYC_079_095
+theorem imp_CYC_001_096 : ImpliesOver Law026 Law001 Law096 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_002) hasse_CYC_002_096
+theorem imp_CYC_001_097 : ImpliesOver Law026 Law001 Law097 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_097
+theorem imp_CYC_001_098 : ImpliesOver Law026 Law001 Law098 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_003) hasse_CYC_003_065) hasse_CYC_065_066) hasse_CYC_066_067) hasse_CYC_067_098
+theorem imp_CYC_001_099 : ImpliesOver Law026 Law001 Law099 := impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099
+theorem imp_CYC_001_100 : ImpliesOver Law026 Law001 Law100 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_100
+theorem imp_CYC_001_101 : ImpliesOver Law026 Law001 Law101 := impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_101
+theorem imp_CYC_001_102 : ImpliesOver Law026 Law001 Law102 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_101) hasse_CYC_101_102
+theorem imp_CYC_001_103 : ImpliesOver Law026 Law001 Law103 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_002) hasse_CYC_002_047) hasse_CYC_047_103
+theorem imp_CYC_001_104 : ImpliesOver Law026 Law001 Law104 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_050) hasse_CYC_050_005) hasse_CYC_005_104
+theorem imp_CYC_001_105 : ImpliesOver Law026 Law001 Law105 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_083) hasse_CYC_083_084) hasse_CYC_084_105
+theorem imp_CYC_001_106 : ImpliesOver Law026 Law001 Law106 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_050) hasse_CYC_050_005) hasse_CYC_005_042) hasse_CYC_042_106
+theorem imp_CYC_001_107 : ImpliesOver Law026 Law001 Law107 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_043) hasse_CYC_043_107
+theorem imp_CYC_001_108 : ImpliesOver Law026 Law001 Law108 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_050) hasse_CYC_050_005) hasse_CYC_005_108
+theorem imp_CYC_001_109 : ImpliesOver Law026 Law001 Law109 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_080) hasse_CYC_080_091) hasse_CYC_091_092) hasse_CYC_092_093) hasse_CYC_093_094) hasse_CYC_094_109
+theorem imp_CYC_001_110 : ImpliesOver Law026 Law001 Law110 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_099) hasse_CYC_099_075) hasse_CYC_075_110
+theorem imp_CYC_001_111 : ImpliesOver Law026 Law001 Law111 := impliesOver_trans (impliesOver_trans (hasse_CYC_001_000) hasse_CYC_000_016) hasse_CYC_016_111
+theorem not_imp_CYC_002_000 : ¬ ImpliesOver Law026 Law002 Law000 :=
+  @not_impliesOver_of_witness Law026 Law002 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L000
+theorem not_imp_CYC_002_001 : ¬ ImpliesOver Law026 Law002 Law001 :=
+  @not_impliesOver_of_witness Law026 Law002 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L001
+theorem imp_CYC_002_002 : ImpliesOver Law026 Law002 Law002 := impliesOver_refl
+theorem not_imp_CYC_002_003 : ¬ ImpliesOver Law026 Law002 Law003 :=
+  @not_impliesOver_of_witness Law026 Law002 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L003
+theorem not_imp_CYC_002_004 : ¬ ImpliesOver Law026 Law002 Law004 :=
+  @not_impliesOver_of_witness Law026 Law002 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L004
+theorem imp_CYC_002_005 : ImpliesOver Law026 Law002 Law005 := impliesOver_trans (hasse_CYC_002_050) hasse_CYC_050_005
+theorem imp_CYC_002_006 : ImpliesOver Law026 Law002 Law006 := impliesOver_trans (hasse_CYC_002_053) hasse_CYC_053_006
+theorem not_imp_CYC_002_007 : ¬ ImpliesOver Law026 Law002 Law007 :=
+  @not_impliesOver_of_witness Law026 Law002 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L007
+theorem imp_CYC_002_008 : ImpliesOver Law026 Law002 Law008 := impliesOver_trans (hasse_CYC_002_016) hasse_CYC_016_008
+theorem imp_CYC_002_009 : ImpliesOver Law026 Law002 Law009 := impliesOver_trans (hasse_CYC_002_047) hasse_CYC_047_009
+theorem imp_CYC_002_010 : ImpliesOver Law026 Law002 Law010 := impliesOver_trans (impliesOver_trans (hasse_CYC_002_053) hasse_CYC_053_006) hasse_CYC_006_010
+theorem imp_CYC_002_011 : ImpliesOver Law026 Law002 Law011 := impliesOver_trans (impliesOver_trans (hasse_CYC_002_053) hasse_CYC_053_006) hasse_CYC_006_011
+theorem imp_CYC_002_012 : ImpliesOver Law026 Law002 Law012 := impliesOver_trans (hasse_CYC_002_037) hasse_CYC_037_012
+theorem imp_CYC_002_013 : ImpliesOver Law026 Law002 Law013 := impliesOver_trans (impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_074) hasse_CYC_074_013
+theorem imp_CYC_002_014 : ImpliesOver Law026 Law002 Law014 := impliesOver_trans (impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_074) hasse_CYC_074_014
+theorem imp_CYC_002_015 : ImpliesOver Law026 Law002 Law015 := impliesOver_trans (hasse_CYC_002_051) hasse_CYC_051_015
+theorem imp_CYC_002_016 : ImpliesOver Law026 Law002 Law016 := hasse_CYC_002_016
+theorem not_imp_CYC_002_017 : ¬ ImpliesOver Law026 Law002 Law017 :=
+  @not_impliesOver_of_witness Law026 Law002 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L017
+theorem imp_CYC_002_018 : ImpliesOver Law026 Law002 Law018 := impliesOver_trans (impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_074) hasse_CYC_074_018
+theorem imp_CYC_002_019 : ImpliesOver Law026 Law002 Law019 := impliesOver_trans (impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_074) hasse_CYC_074_019
+theorem imp_CYC_002_020 : ImpliesOver Law026 Law002 Law020 := impliesOver_trans (impliesOver_trans (hasse_CYC_002_050) hasse_CYC_050_079) hasse_CYC_079_020
+theorem not_imp_CYC_002_021 : ¬ ImpliesOver Law026 Law002 Law021 :=
+  @not_impliesOver_of_witness Law026 Law002 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L021
+theorem imp_CYC_002_022 : ImpliesOver Law026 Law002 Law022 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_064) hasse_CYC_064_030) hasse_CYC_030_022
+theorem imp_CYC_002_023 : ImpliesOver Law026 Law002 Law023 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_064) hasse_CYC_064_030) hasse_CYC_030_023
+theorem imp_CYC_002_024 : ImpliesOver Law026 Law002 Law024 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_002_050) hasse_CYC_050_005) hasse_CYC_005_108) hasse_CYC_108_024
+theorem imp_CYC_002_025 : ImpliesOver Law026 Law002 Law025 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_064) hasse_CYC_064_043) hasse_CYC_043_025
+theorem imp_CYC_002_026 : ImpliesOver Law026 Law002 Law026 := impliesOver_trans (impliesOver_trans (hasse_CYC_002_016) hasse_CYC_016_008) hasse_CYC_008_026
+theorem not_imp_CYC_002_027 : ¬ ImpliesOver Law026 Law002 Law027 :=
+  @not_impliesOver_of_witness Law026 Law002 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L027
+theorem imp_CYC_002_028 : ImpliesOver Law026 Law002 Law028 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_064) hasse_CYC_064_043) hasse_CYC_043_028
+theorem not_imp_CYC_002_029 : ¬ ImpliesOver Law026 Law002 Law029 :=
+  @not_impliesOver_of_witness Law026 Law002 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L029
+theorem imp_CYC_002_030 : ImpliesOver Law026 Law002 Law030 := impliesOver_trans (impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_064) hasse_CYC_064_030
+theorem not_imp_CYC_002_031 : ¬ ImpliesOver Law026 Law002 Law031 :=
+  @not_impliesOver_of_witness Law026 Law002 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L031
+theorem imp_CYC_002_032 : ImpliesOver Law026 Law002 Law032 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_002_050) hasse_CYC_050_005) hasse_CYC_005_108) hasse_CYC_108_024) hasse_CYC_024_032
+theorem not_imp_CYC_002_033 : ¬ ImpliesOver Law026 Law002 Law033 :=
+  @not_impliesOver_of_witness Law026 Law002 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L033
+theorem imp_CYC_002_034 : ImpliesOver Law026 Law002 Law034 := impliesOver_trans (impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_074) hasse_CYC_074_034
+theorem imp_CYC_002_035 : ImpliesOver Law026 Law002 Law035 := hasse_CYC_002_035
+theorem not_imp_CYC_002_036 : ¬ ImpliesOver Law026 Law002 Law036 :=
+  @not_impliesOver_of_witness Law026 Law002 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L036
+theorem imp_CYC_002_037 : ImpliesOver Law026 Law002 Law037 := hasse_CYC_002_037
+theorem imp_CYC_002_038 : ImpliesOver Law026 Law002 Law038 := impliesOver_trans (hasse_CYC_002_035) hasse_CYC_035_038
+theorem imp_CYC_002_039 : ImpliesOver Law026 Law002 Law039 := impliesOver_trans (hasse_CYC_002_051) hasse_CYC_051_039
+theorem imp_CYC_002_040 : ImpliesOver Law026 Law002 Law040 := impliesOver_trans (hasse_CYC_002_047) hasse_CYC_047_040
+theorem imp_CYC_002_041 : ImpliesOver Law026 Law002 Law041 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_002_050) hasse_CYC_050_079) hasse_CYC_079_095) hasse_CYC_095_041
+theorem imp_CYC_002_042 : ImpliesOver Law026 Law002 Law042 := impliesOver_trans (impliesOver_trans (hasse_CYC_002_050) hasse_CYC_050_005) hasse_CYC_005_042
+theorem imp_CYC_002_043 : ImpliesOver Law026 Law002 Law043 := impliesOver_trans (impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_064) hasse_CYC_064_043
+theorem imp_CYC_002_044 : ImpliesOver Law026 Law002 Law044 := impliesOver_trans (impliesOver_trans (hasse_CYC_002_050) hasse_CYC_050_005) hasse_CYC_005_044
+theorem imp_CYC_002_045 : ImpliesOver Law026 Law002 Law045 := hasse_CYC_002_045
+theorem not_imp_CYC_002_046 : ¬ ImpliesOver Law026 Law002 Law046 :=
+  @not_impliesOver_of_witness Law026 Law002 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L046
+theorem imp_CYC_002_047 : ImpliesOver Law026 Law002 Law047 := hasse_CYC_002_047
+theorem not_imp_CYC_002_048 : ¬ ImpliesOver Law026 Law002 Law048 :=
+  @not_impliesOver_of_witness Law026 Law002 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L048
+theorem not_imp_CYC_002_049 : ¬ ImpliesOver Law026 Law002 Law049 :=
+  @not_impliesOver_of_witness Law026 Law002 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L049
+theorem imp_CYC_002_050 : ImpliesOver Law026 Law002 Law050 := hasse_CYC_002_050
+theorem imp_CYC_002_051 : ImpliesOver Law026 Law002 Law051 := hasse_CYC_002_051
+theorem not_imp_CYC_002_052 : ¬ ImpliesOver Law026 Law002 Law052 :=
+  @not_impliesOver_of_witness Law026 Law002 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L052
+theorem imp_CYC_002_053 : ImpliesOver Law026 Law002 Law053 := hasse_CYC_002_053
+theorem not_imp_CYC_002_054 : ¬ ImpliesOver Law026 Law002 Law054 :=
+  @not_impliesOver_of_witness Law026 Law002 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L054
+theorem not_imp_CYC_002_055 : ¬ ImpliesOver Law026 Law002 Law055 :=
+  @not_impliesOver_of_witness Law026 Law002 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L055
+theorem imp_CYC_002_056 : ImpliesOver Law026 Law002 Law056 := impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_056
+theorem imp_CYC_002_057 : ImpliesOver Law026 Law002 Law057 := impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_057
+theorem not_imp_CYC_002_058 : ¬ ImpliesOver Law026 Law002 Law058 :=
+  @not_impliesOver_of_witness Law026 Law002 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L058
+theorem imp_CYC_002_059 : ImpliesOver Law026 Law002 Law059 := impliesOver_trans (hasse_CYC_002_047) hasse_CYC_047_059
+theorem not_imp_CYC_002_060 : ¬ ImpliesOver Law026 Law002 Law060 :=
+  @not_impliesOver_of_witness Law026 Law002 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L060
+theorem not_imp_CYC_002_061 : ¬ ImpliesOver Law026 Law002 Law061 :=
+  @not_impliesOver_of_witness Law026 Law002 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L061
+theorem imp_CYC_002_062 : ImpliesOver Law026 Law002 Law062 := impliesOver_trans (hasse_CYC_002_051) hasse_CYC_051_062
+theorem imp_CYC_002_063 : ImpliesOver Law026 Law002 Law063 := impliesOver_trans (impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_074) hasse_CYC_074_063
+theorem imp_CYC_002_064 : ImpliesOver Law026 Law002 Law064 := impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_064
+theorem not_imp_CYC_002_065 : ¬ ImpliesOver Law026 Law002 Law065 :=
+  @not_impliesOver_of_witness Law026 Law002 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L065
+theorem not_imp_CYC_002_066 : ¬ ImpliesOver Law026 Law002 Law066 :=
+  @not_impliesOver_of_witness Law026 Law002 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L066
+theorem not_imp_CYC_002_067 : ¬ ImpliesOver Law026 Law002 Law067 :=
+  @not_impliesOver_of_witness Law026 Law002 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L067
+theorem not_imp_CYC_002_068 : ¬ ImpliesOver Law026 Law002 Law068 :=
+  @not_impliesOver_of_witness Law026 Law002 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L068
+theorem not_imp_CYC_002_069 : ¬ ImpliesOver Law026 Law002 Law069 :=
+  @not_impliesOver_of_witness Law026 Law002 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L069
+theorem not_imp_CYC_002_070 : ¬ ImpliesOver Law026 Law002 Law070 :=
+  @not_impliesOver_of_witness Law026 Law002 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L070
+theorem not_imp_CYC_002_071 : ¬ ImpliesOver Law026 Law002 Law071 :=
+  @not_impliesOver_of_witness Law026 Law002 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L071
+theorem not_imp_CYC_002_072 : ¬ ImpliesOver Law026 Law002 Law072 :=
+  @not_impliesOver_of_witness Law026 Law002 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L072
+theorem imp_CYC_002_073 : ImpliesOver Law026 Law002 Law073 := impliesOver_trans (impliesOver_trans (hasse_CYC_002_050) hasse_CYC_050_005) hasse_CYC_005_073
+theorem imp_CYC_002_074 : ImpliesOver Law026 Law002 Law074 := impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_074
+theorem not_imp_CYC_002_075 : ¬ ImpliesOver Law026 Law002 Law075 :=
+  @not_impliesOver_of_witness Law026 Law002 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L075
+theorem not_imp_CYC_002_076 : ¬ ImpliesOver Law026 Law002 Law076 :=
+  @not_impliesOver_of_witness Law026 Law002 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L076
+theorem imp_CYC_002_077 : ImpliesOver Law026 Law002 Law077 := impliesOver_trans (impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_074) hasse_CYC_074_077
+theorem not_imp_CYC_002_078 : ¬ ImpliesOver Law026 Law002 Law078 :=
+  @not_impliesOver_of_witness Law026 Law002 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L078
+theorem imp_CYC_002_079 : ImpliesOver Law026 Law002 Law079 := impliesOver_trans (hasse_CYC_002_050) hasse_CYC_050_079
+theorem not_imp_CYC_002_080 : ¬ ImpliesOver Law026 Law002 Law080 :=
+  @not_impliesOver_of_witness Law026 Law002 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L080
+theorem not_imp_CYC_002_081 : ¬ ImpliesOver Law026 Law002 Law081 :=
+  @not_impliesOver_of_witness Law026 Law002 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L081
+theorem not_imp_CYC_002_082 : ¬ ImpliesOver Law026 Law002 Law082 :=
+  @not_impliesOver_of_witness Law026 Law002 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L082
+theorem not_imp_CYC_002_083 : ¬ ImpliesOver Law026 Law002 Law083 :=
+  @not_impliesOver_of_witness Law026 Law002 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L083
+theorem not_imp_CYC_002_084 : ¬ ImpliesOver Law026 Law002 Law084 :=
+  @not_impliesOver_of_witness Law026 Law002 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L084
+theorem not_imp_CYC_002_085 : ¬ ImpliesOver Law026 Law002 Law085 :=
+  @not_impliesOver_of_witness Law026 Law002 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L085
+theorem imp_CYC_002_086 : ImpliesOver Law026 Law002 Law086 := impliesOver_trans (hasse_CYC_002_053) hasse_CYC_053_086
+theorem not_imp_CYC_002_087 : ¬ ImpliesOver Law026 Law002 Law087 :=
+  @not_impliesOver_of_witness Law026 Law002 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L087
+theorem not_imp_CYC_002_088 : ¬ ImpliesOver Law026 Law002 Law088 :=
+  @not_impliesOver_of_witness Law026 Law002 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L088
+theorem imp_CYC_002_089 : ImpliesOver Law026 Law002 Law089 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_002_050) hasse_CYC_050_005) hasse_CYC_005_044) hasse_CYC_044_089
+theorem imp_CYC_002_090 : ImpliesOver Law026 Law002 Law090 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_064) hasse_CYC_064_043) hasse_CYC_043_090
+theorem not_imp_CYC_002_091 : ¬ ImpliesOver Law026 Law002 Law091 :=
+  @not_impliesOver_of_witness Law026 Law002 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L091
+theorem not_imp_CYC_002_092 : ¬ ImpliesOver Law026 Law002 Law092 :=
+  @not_impliesOver_of_witness Law026 Law002 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L092
+theorem not_imp_CYC_002_093 : ¬ ImpliesOver Law026 Law002 Law093 :=
+  @not_impliesOver_of_witness Law026 Law002 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L093
+theorem not_imp_CYC_002_094 : ¬ ImpliesOver Law026 Law002 Law094 :=
+  @not_impliesOver_of_witness Law026 Law002 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L094
+theorem imp_CYC_002_095 : ImpliesOver Law026 Law002 Law095 := impliesOver_trans (impliesOver_trans (hasse_CYC_002_050) hasse_CYC_050_079) hasse_CYC_079_095
+theorem imp_CYC_002_096 : ImpliesOver Law026 Law002 Law096 := hasse_CYC_002_096
+theorem not_imp_CYC_002_097 : ¬ ImpliesOver Law026 Law002 Law097 :=
+  @not_impliesOver_of_witness Law026 Law002 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L097
+theorem not_imp_CYC_002_098 : ¬ ImpliesOver Law026 Law002 Law098 :=
+  @not_impliesOver_of_witness Law026 Law002 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L098
+theorem not_imp_CYC_002_099 : ¬ ImpliesOver Law026 Law002 Law099 :=
+  @not_impliesOver_of_witness Law026 Law002 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L099
+theorem not_imp_CYC_002_100 : ¬ ImpliesOver Law026 Law002 Law100 :=
+  @not_impliesOver_of_witness Law026 Law002 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L100
+theorem not_imp_CYC_002_101 : ¬ ImpliesOver Law026 Law002 Law101 :=
+  @not_impliesOver_of_witness Law026 Law002 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L101
+theorem not_imp_CYC_002_102 : ¬ ImpliesOver Law026 Law002 Law102 :=
+  @not_impliesOver_of_witness Law026 Law002 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L102
+theorem imp_CYC_002_103 : ImpliesOver Law026 Law002 Law103 := impliesOver_trans (hasse_CYC_002_047) hasse_CYC_047_103
+theorem imp_CYC_002_104 : ImpliesOver Law026 Law002 Law104 := impliesOver_trans (impliesOver_trans (hasse_CYC_002_050) hasse_CYC_050_005) hasse_CYC_005_104
+theorem imp_CYC_002_105 : ImpliesOver Law026 Law002 Law105 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_064) hasse_CYC_064_043) hasse_CYC_043_107) hasse_CYC_107_105
+theorem imp_CYC_002_106 : ImpliesOver Law026 Law002 Law106 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_064) hasse_CYC_064_043) hasse_CYC_043_106
+theorem imp_CYC_002_107 : ImpliesOver Law026 Law002 Law107 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_064) hasse_CYC_064_043) hasse_CYC_043_107
+theorem imp_CYC_002_108 : ImpliesOver Law026 Law002 Law108 := impliesOver_trans (impliesOver_trans (hasse_CYC_002_050) hasse_CYC_050_005) hasse_CYC_005_108
+theorem not_imp_CYC_002_109 : ¬ ImpliesOver Law026 Law002 Law109 :=
+  @not_impliesOver_of_witness Law026 Law002 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L109
+theorem not_imp_CYC_002_110 : ¬ ImpliesOver Law026 Law002 Law110 :=
+  @not_impliesOver_of_witness Law026 Law002 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L002 w_CYC_00_not_L110
+theorem imp_CYC_002_111 : ImpliesOver Law026 Law002 Law111 := impliesOver_trans (hasse_CYC_002_045) hasse_CYC_045_111
+theorem not_imp_CYC_003_000 : ¬ ImpliesOver Law026 Law003 Law000 :=
+  @not_impliesOver_of_witness Law026 Law003 Law000 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L000
+theorem not_imp_CYC_003_001 : ¬ ImpliesOver Law026 Law003 Law001 :=
+  @not_impliesOver_of_witness Law026 Law003 Law001 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L001
+theorem not_imp_CYC_003_002 : ¬ ImpliesOver Law026 Law003 Law002 :=
+  @not_impliesOver_of_witness Law026 Law003 Law002 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L002
+theorem imp_CYC_003_003 : ImpliesOver Law026 Law003 Law003 := impliesOver_refl
+theorem imp_CYC_003_004 : ImpliesOver Law026 Law003 Law004 := hasse_CYC_003_004
+theorem imp_CYC_003_005 : ImpliesOver Law026 Law003 Law005 := impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_005
+theorem not_imp_CYC_003_006 : ¬ ImpliesOver Law026 Law003 Law006 :=
+  @not_impliesOver_of_witness Law026 Law003 Law006 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L006
+theorem imp_CYC_003_007 : ImpliesOver Law026 Law003 Law007 := hasse_CYC_003_007
+theorem not_imp_CYC_003_008 : ¬ ImpliesOver Law026 Law003 Law008 :=
+  @not_impliesOver_of_witness Law026 Law003 Law008 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L008
+theorem not_imp_CYC_003_009 : ¬ ImpliesOver Law026 Law003 Law009 :=
+  @not_impliesOver_of_witness Law026 Law003 Law009 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L009
+theorem not_imp_CYC_003_010 : ¬ ImpliesOver Law026 Law003 Law010 :=
+  @not_impliesOver_of_witness Law026 Law003 Law010 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L010
+theorem not_imp_CYC_003_011 : ¬ ImpliesOver Law026 Law003 Law011 :=
+  @not_impliesOver_of_witness Law026 Law003 Law011 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L011
+theorem not_imp_CYC_003_012 : ¬ ImpliesOver Law026 Law003 Law012 :=
+  @not_impliesOver_of_witness Law026 Law003 Law012 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L012
+theorem imp_CYC_003_013 : ImpliesOver Law026 Law003 Law013 := impliesOver_trans (hasse_CYC_003_087) hasse_CYC_087_013
+theorem imp_CYC_003_014 : ImpliesOver Law026 Law003 Law014 := impliesOver_trans (hasse_CYC_003_088) hasse_CYC_088_014
+theorem imp_CYC_003_015 : ImpliesOver Law026 Law003 Law015 := impliesOver_trans (hasse_CYC_003_007) hasse_CYC_007_015
+theorem not_imp_CYC_003_016 : ¬ ImpliesOver Law026 Law003 Law016 :=
+  @not_impliesOver_of_witness Law026 Law003 Law016 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L016
+theorem not_imp_CYC_003_017 : ¬ ImpliesOver Law026 Law003 Law017 :=
+  @not_impliesOver_of_witness Law026 Law003 Law017 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L017
+theorem imp_CYC_003_018 : ImpliesOver Law026 Law003 Law018 := impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_018
+theorem imp_CYC_003_019 : ImpliesOver Law026 Law003 Law019 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_004) hasse_CYC_004_043) hasse_CYC_043_019
+theorem imp_CYC_003_020 : ImpliesOver Law026 Law003 Law020 := impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_020
+theorem imp_CYC_003_021 : ImpliesOver Law026 Law003 Law021 := impliesOver_trans (hasse_CYC_003_004) hasse_CYC_004_021
+theorem imp_CYC_003_022 : ImpliesOver Law026 Law003 Law022 := impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_022
+theorem imp_CYC_003_023 : ImpliesOver Law026 Law003 Law023 := impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_023
+theorem imp_CYC_003_024 : ImpliesOver Law026 Law003 Law024 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_075) hasse_CYC_075_024
+theorem imp_CYC_003_025 : ImpliesOver Law026 Law003 Law025 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_004) hasse_CYC_004_043) hasse_CYC_043_025
+theorem imp_CYC_003_026 : ImpliesOver Law026 Law003 Law026 := impliesOver_trans (hasse_CYC_003_029) hasse_CYC_029_026
+theorem imp_CYC_003_027 : ImpliesOver Law026 Law003 Law027 := impliesOver_trans (hasse_CYC_003_004) hasse_CYC_004_027
+theorem imp_CYC_003_028 : ImpliesOver Law026 Law003 Law028 := impliesOver_trans (hasse_CYC_003_004) hasse_CYC_004_028
+theorem imp_CYC_003_029 : ImpliesOver Law026 Law003 Law029 := hasse_CYC_003_029
+theorem imp_CYC_003_030 : ImpliesOver Law026 Law003 Law030 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_045) hasse_CYC_045_064) hasse_CYC_064_030
+theorem imp_CYC_003_031 : ImpliesOver Law026 Law003 Law031 := impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_031
+theorem imp_CYC_003_032 : ImpliesOver Law026 Law003 Law032 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_075) hasse_CYC_075_024) hasse_CYC_024_032
+theorem imp_CYC_003_033 : ImpliesOver Law026 Law003 Law033 := impliesOver_trans (hasse_CYC_003_004) hasse_CYC_004_033
+theorem imp_CYC_003_034 : ImpliesOver Law026 Law003 Law034 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_045) hasse_CYC_045_074) hasse_CYC_074_034
+theorem not_imp_CYC_003_035 : ¬ ImpliesOver Law026 Law003 Law035 :=
+  @not_impliesOver_of_witness Law026 Law003 Law035 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L035
+theorem not_imp_CYC_003_036 : ¬ ImpliesOver Law026 Law003 Law036 :=
+  @not_impliesOver_of_witness Law026 Law003 Law036 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L036
+theorem not_imp_CYC_003_037 : ¬ ImpliesOver Law026 Law003 Law037 :=
+  @not_impliesOver_of_witness Law026 Law003 Law037 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L037
+theorem not_imp_CYC_003_038 : ¬ ImpliesOver Law026 Law003 Law038 :=
+  @not_impliesOver_of_witness Law026 Law003 Law038 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L038
+theorem imp_CYC_003_039 : ImpliesOver Law026 Law003 Law039 := impliesOver_trans (hasse_CYC_003_099) hasse_CYC_099_039
+theorem imp_CYC_003_040 : ImpliesOver Law026 Law003 Law040 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_099) hasse_CYC_099_039) hasse_CYC_039_040
+theorem imp_CYC_003_041 : ImpliesOver Law026 Law003 Law041 := impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_041
+theorem imp_CYC_003_042 : ImpliesOver Law026 Law003 Law042 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_005) hasse_CYC_005_042
+theorem imp_CYC_003_043 : ImpliesOver Law026 Law003 Law043 := impliesOver_trans (hasse_CYC_003_004) hasse_CYC_004_043
+theorem imp_CYC_003_044 : ImpliesOver Law026 Law003 Law044 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_005) hasse_CYC_005_044
+theorem imp_CYC_003_045 : ImpliesOver Law026 Law003 Law045 := hasse_CYC_003_045
+theorem not_imp_CYC_003_046 : ¬ ImpliesOver Law026 Law003 Law046 :=
+  @not_impliesOver_of_witness Law026 Law003 Law046 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L046
+theorem not_imp_CYC_003_047 : ¬ ImpliesOver Law026 Law003 Law047 :=
+  @not_impliesOver_of_witness Law026 Law003 Law047 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L047
+theorem not_imp_CYC_003_048 : ¬ ImpliesOver Law026 Law003 Law048 :=
+  @not_impliesOver_of_witness Law026 Law003 Law048 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L048
+theorem not_imp_CYC_003_049 : ¬ ImpliesOver Law026 Law003 Law049 :=
+  @not_impliesOver_of_witness Law026 Law003 Law049 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L049
+theorem not_imp_CYC_003_050 : ¬ ImpliesOver Law026 Law003 Law050 :=
+  @not_impliesOver_of_witness Law026 Law003 Law050 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L050
+theorem not_imp_CYC_003_051 : ¬ ImpliesOver Law026 Law003 Law051 :=
+  @not_impliesOver_of_witness Law026 Law003 Law051 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L051
+theorem not_imp_CYC_003_052 : ¬ ImpliesOver Law026 Law003 Law052 :=
+  @not_impliesOver_of_witness Law026 Law003 Law052 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L052
+theorem not_imp_CYC_003_053 : ¬ ImpliesOver Law026 Law003 Law053 :=
+  @not_impliesOver_of_witness Law026 Law003 Law053 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L053
+theorem imp_CYC_003_054 : ImpliesOver Law026 Law003 Law054 := hasse_CYC_003_054
+theorem imp_CYC_003_055 : ImpliesOver Law026 Law003 Law055 := impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_055
+theorem imp_CYC_003_056 : ImpliesOver Law026 Law003 Law056 := impliesOver_trans (hasse_CYC_003_045) hasse_CYC_045_056
+theorem imp_CYC_003_057 : ImpliesOver Law026 Law003 Law057 := impliesOver_trans (hasse_CYC_003_045) hasse_CYC_045_057
+theorem imp_CYC_003_058 : ImpliesOver Law026 Law003 Law058 := hasse_CYC_003_058
+theorem not_imp_CYC_003_059 : ¬ ImpliesOver Law026 Law003 Law059 :=
+  @not_impliesOver_of_witness Law026 Law003 Law059 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L059
+theorem not_imp_CYC_003_060 : ¬ ImpliesOver Law026 Law003 Law060 :=
+  @not_impliesOver_of_witness Law026 Law003 Law060 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L060
+theorem imp_CYC_003_061 : ImpliesOver Law026 Law003 Law061 := impliesOver_trans (hasse_CYC_003_007) hasse_CYC_007_061
+theorem imp_CYC_003_062 : ImpliesOver Law026 Law003 Law062 := impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_062
+theorem imp_CYC_003_063 : ImpliesOver Law026 Law003 Law063 := impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_063
+theorem imp_CYC_003_064 : ImpliesOver Law026 Law003 Law064 := impliesOver_trans (hasse_CYC_003_045) hasse_CYC_045_064
+theorem imp_CYC_003_065 : ImpliesOver Law026 Law003 Law065 := hasse_CYC_003_065
+theorem imp_CYC_003_066 : ImpliesOver Law026 Law003 Law066 := impliesOver_trans (hasse_CYC_003_065) hasse_CYC_065_066
+theorem imp_CYC_003_067 : ImpliesOver Law026 Law003 Law067 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_065) hasse_CYC_065_066) hasse_CYC_066_067
+theorem imp_CYC_003_068 : ImpliesOver Law026 Law003 Law068 := hasse_CYC_003_068
+theorem imp_CYC_003_069 : ImpliesOver Law026 Law003 Law069 := hasse_CYC_003_069
+theorem imp_CYC_003_070 : ImpliesOver Law026 Law003 Law070 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_031) hasse_CYC_031_070
+theorem imp_CYC_003_071 : ImpliesOver Law026 Law003 Law071 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_031) hasse_CYC_031_071
+theorem imp_CYC_003_072 : ImpliesOver Law026 Law003 Law072 := impliesOver_trans (hasse_CYC_003_004) hasse_CYC_004_072
+theorem imp_CYC_003_073 : ImpliesOver Law026 Law003 Law073 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_031) hasse_CYC_031_073
+theorem imp_CYC_003_074 : ImpliesOver Law026 Law003 Law074 := impliesOver_trans (hasse_CYC_003_045) hasse_CYC_045_074
+theorem imp_CYC_003_075 : ImpliesOver Law026 Law003 Law075 := impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_075
+theorem imp_CYC_003_076 : ImpliesOver Law026 Law003 Law076 := impliesOver_trans (hasse_CYC_003_004) hasse_CYC_004_076
+theorem imp_CYC_003_077 : ImpliesOver Law026 Law003 Law077 := impliesOver_trans (hasse_CYC_003_065) hasse_CYC_065_077
+theorem not_imp_CYC_003_078 : ¬ ImpliesOver Law026 Law003 Law078 :=
+  @not_impliesOver_of_witness Law026 Law003 Law078 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L078
+theorem not_imp_CYC_003_079 : ¬ ImpliesOver Law026 Law003 Law079 :=
+  @not_impliesOver_of_witness Law026 Law003 Law079 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L079
+theorem not_imp_CYC_003_080 : ¬ ImpliesOver Law026 Law003 Law080 :=
+  @not_impliesOver_of_witness Law026 Law003 Law080 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L080
+theorem imp_CYC_003_081 : ImpliesOver Law026 Law003 Law081 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_075) hasse_CYC_075_081
+theorem imp_CYC_003_082 : ImpliesOver Law026 Law003 Law082 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_099) hasse_CYC_099_100) hasse_CYC_100_082
+theorem imp_CYC_003_083 : ImpliesOver Law026 Law003 Law083 := impliesOver_trans (hasse_CYC_003_065) hasse_CYC_065_083
+theorem imp_CYC_003_084 : ImpliesOver Law026 Law003 Law084 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_065) hasse_CYC_065_083) hasse_CYC_083_084
+theorem imp_CYC_003_085 : ImpliesOver Law026 Law003 Law085 := impliesOver_trans (hasse_CYC_003_004) hasse_CYC_004_085
+theorem imp_CYC_003_086 : ImpliesOver Law026 Law003 Law086 := impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_086
+theorem imp_CYC_003_087 : ImpliesOver Law026 Law003 Law087 := hasse_CYC_003_087
+theorem imp_CYC_003_088 : ImpliesOver Law026 Law003 Law088 := hasse_CYC_003_088
+theorem imp_CYC_003_089 : ImpliesOver Law026 Law003 Law089 := impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_089
+theorem imp_CYC_003_090 : ImpliesOver Law026 Law003 Law090 := impliesOver_trans (hasse_CYC_003_099) hasse_CYC_099_090
+theorem not_imp_CYC_003_091 : ¬ ImpliesOver Law026 Law003 Law091 :=
+  @not_impliesOver_of_witness Law026 Law003 Law091 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L091
+theorem not_imp_CYC_003_092 : ¬ ImpliesOver Law026 Law003 Law092 :=
+  @not_impliesOver_of_witness Law026 Law003 Law092 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L092
+theorem not_imp_CYC_003_093 : ¬ ImpliesOver Law026 Law003 Law093 :=
+  @not_impliesOver_of_witness Law026 Law003 Law093 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L093
+theorem not_imp_CYC_003_094 : ¬ ImpliesOver Law026 Law003 Law094 :=
+  @not_impliesOver_of_witness Law026 Law003 Law094 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L094
+theorem not_imp_CYC_003_095 : ¬ ImpliesOver Law026 Law003 Law095 :=
+  @not_impliesOver_of_witness Law026 Law003 Law095 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L095
+theorem not_imp_CYC_003_096 : ¬ ImpliesOver Law026 Law003 Law096 :=
+  @not_impliesOver_of_witness Law026 Law003 Law096 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L096
+theorem imp_CYC_003_097 : ImpliesOver Law026 Law003 Law097 := impliesOver_trans (hasse_CYC_003_004) hasse_CYC_004_097
+theorem imp_CYC_003_098 : ImpliesOver Law026 Law003 Law098 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_003_065) hasse_CYC_065_066) hasse_CYC_066_067) hasse_CYC_067_098
+theorem imp_CYC_003_099 : ImpliesOver Law026 Law003 Law099 := hasse_CYC_003_099
+theorem imp_CYC_003_100 : ImpliesOver Law026 Law003 Law100 := impliesOver_trans (hasse_CYC_003_099) hasse_CYC_099_100
+theorem imp_CYC_003_101 : ImpliesOver Law026 Law003 Law101 := hasse_CYC_003_101
+theorem imp_CYC_003_102 : ImpliesOver Law026 Law003 Law102 := impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_102
+theorem imp_CYC_003_103 : ImpliesOver Law026 Law003 Law103 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_004) hasse_CYC_004_028) hasse_CYC_028_103
+theorem imp_CYC_003_104 : ImpliesOver Law026 Law003 Law104 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_004) hasse_CYC_004_033) hasse_CYC_033_104
+theorem imp_CYC_003_105 : ImpliesOver Law026 Law003 Law105 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_003_004) hasse_CYC_004_043) hasse_CYC_043_107) hasse_CYC_107_105
+theorem imp_CYC_003_106 : ImpliesOver Law026 Law003 Law106 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_004) hasse_CYC_004_043) hasse_CYC_043_106
+theorem imp_CYC_003_107 : ImpliesOver Law026 Law003 Law107 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_004) hasse_CYC_004_043) hasse_CYC_043_107
+theorem imp_CYC_003_108 : ImpliesOver Law026 Law003 Law108 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_005) hasse_CYC_005_108
+theorem not_imp_CYC_003_109 : ¬ ImpliesOver Law026 Law003 Law109 :=
+  @not_impliesOver_of_witness Law026 Law003 Law109 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L003 w_CYC_05_not_L109
+theorem imp_CYC_003_110 : ImpliesOver Law026 Law003 Law110 := impliesOver_trans (impliesOver_trans (hasse_CYC_003_101) hasse_CYC_101_075) hasse_CYC_075_110
+theorem imp_CYC_003_111 : ImpliesOver Law026 Law003 Law111 := impliesOver_trans (hasse_CYC_003_045) hasse_CYC_045_111
+theorem not_imp_CYC_004_000 : ¬ ImpliesOver Law026 Law004 Law000 :=
+  @not_impliesOver_of_witness Law026 Law004 Law000 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L000
+theorem not_imp_CYC_004_001 : ¬ ImpliesOver Law026 Law004 Law001 :=
+  @not_impliesOver_of_witness Law026 Law004 Law001 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L001
+theorem not_imp_CYC_004_002 : ¬ ImpliesOver Law026 Law004 Law002 :=
+  @not_impliesOver_of_witness Law026 Law004 Law002 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L002
+theorem not_imp_CYC_004_003 : ¬ ImpliesOver Law026 Law004 Law003 :=
+  @not_impliesOver_of_witness Law026 Law004 Law003 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L003
+theorem imp_CYC_004_004 : ImpliesOver Law026 Law004 Law004 := impliesOver_refl
+theorem not_imp_CYC_004_005 : ¬ ImpliesOver Law026 Law004 Law005 :=
+  @not_impliesOver_of_witness Law026 Law004 Law005 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L005
+theorem not_imp_CYC_004_006 : ¬ ImpliesOver Law026 Law004 Law006 :=
+  @not_impliesOver_of_witness Law026 Law004 Law006 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L006
+theorem not_imp_CYC_004_007 : ¬ ImpliesOver Law026 Law004 Law007 :=
+  @not_impliesOver_of_witness Law026 Law004 Law007 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L007
+theorem not_imp_CYC_004_008 : ¬ ImpliesOver Law026 Law004 Law008 :=
+  @not_impliesOver_of_witness Law026 Law004 Law008 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L008
+theorem not_imp_CYC_004_009 : ¬ ImpliesOver Law026 Law004 Law009 :=
+  @not_impliesOver_of_witness Law026 Law004 Law009 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L009
+theorem not_imp_CYC_004_010 : ¬ ImpliesOver Law026 Law004 Law010 :=
+  @not_impliesOver_of_witness Law026 Law004 Law010 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L010
+theorem not_imp_CYC_004_011 : ¬ ImpliesOver Law026 Law004 Law011 :=
+  @not_impliesOver_of_witness Law026 Law004 Law011 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L011
+theorem not_imp_CYC_004_012 : ¬ ImpliesOver Law026 Law004 Law012 :=
+  @not_impliesOver_of_witness Law026 Law004 Law012 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L012
+theorem not_imp_CYC_004_013 : ¬ ImpliesOver Law026 Law004 Law013 :=
+  @not_impliesOver_of_witness Law026 Law004 Law013 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L013
+theorem imp_CYC_004_014 : ImpliesOver Law026 Law004 Law014 := impliesOver_trans (hasse_CYC_004_021) hasse_CYC_021_014
+theorem not_imp_CYC_004_015 : ¬ ImpliesOver Law026 Law004 Law015 :=
+  @not_impliesOver_of_witness Law026 Law004 Law015 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L015
+theorem not_imp_CYC_004_016 : ¬ ImpliesOver Law026 Law004 Law016 :=
+  @not_impliesOver_of_witness Law026 Law004 Law016 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L016
+theorem not_imp_CYC_004_017 : ¬ ImpliesOver Law026 Law004 Law017 :=
+  @not_impliesOver_of_witness Law026 Law004 Law017 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L017
+theorem not_imp_CYC_004_018 : ¬ ImpliesOver Law026 Law004 Law018 :=
+  @not_impliesOver_of_witness Law026 Law004 Law018 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L018
+theorem imp_CYC_004_019 : ImpliesOver Law026 Law004 Law019 := impliesOver_trans (hasse_CYC_004_043) hasse_CYC_043_019
+theorem not_imp_CYC_004_020 : ¬ ImpliesOver Law026 Law004 Law020 :=
+  @not_impliesOver_of_witness Law026 Law004 Law020 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L020
+theorem imp_CYC_004_021 : ImpliesOver Law026 Law004 Law021 := hasse_CYC_004_021
+theorem not_imp_CYC_004_022 : ¬ ImpliesOver Law026 Law004 Law022 :=
+  @not_impliesOver_of_witness Law026 Law004 Law022 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L022
+theorem not_imp_CYC_004_023 : ¬ ImpliesOver Law026 Law004 Law023 :=
+  @not_impliesOver_of_witness Law026 Law004 Law023 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L023
+theorem not_imp_CYC_004_024 : ¬ ImpliesOver Law026 Law004 Law024 :=
+  @not_impliesOver_of_witness Law026 Law004 Law024 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L024
+theorem imp_CYC_004_025 : ImpliesOver Law026 Law004 Law025 := impliesOver_trans (hasse_CYC_004_043) hasse_CYC_043_025
+theorem imp_CYC_004_026 : ImpliesOver Law026 Law004 Law026 := impliesOver_trans (hasse_CYC_004_072) hasse_CYC_072_026
+theorem imp_CYC_004_027 : ImpliesOver Law026 Law004 Law027 := hasse_CYC_004_027
+theorem imp_CYC_004_028 : ImpliesOver Law026 Law004 Law028 := hasse_CYC_004_028
+theorem imp_CYC_004_029 : ImpliesOver Law026 Law004 Law029 := hasse_CYC_004_029
+theorem not_imp_CYC_004_030 : ¬ ImpliesOver Law026 Law004 Law030 :=
+  @not_impliesOver_of_witness Law026 Law004 Law030 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L030
+theorem not_imp_CYC_004_031 : ¬ ImpliesOver Law026 Law004 Law031 :=
+  @not_impliesOver_of_witness Law026 Law004 Law031 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L031
+theorem not_imp_CYC_004_032 : ¬ ImpliesOver Law026 Law004 Law032 :=
+  @not_impliesOver_of_witness Law026 Law004 Law032 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L032
+theorem imp_CYC_004_033 : ImpliesOver Law026 Law004 Law033 := hasse_CYC_004_033
+theorem not_imp_CYC_004_034 : ¬ ImpliesOver Law026 Law004 Law034 :=
+  @not_impliesOver_of_witness Law026 Law004 Law034 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L034
+theorem not_imp_CYC_004_035 : ¬ ImpliesOver Law026 Law004 Law035 :=
+  @not_impliesOver_of_witness Law026 Law004 Law035 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L035
+theorem not_imp_CYC_004_036 : ¬ ImpliesOver Law026 Law004 Law036 :=
+  @not_impliesOver_of_witness Law026 Law004 Law036 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L036
+theorem not_imp_CYC_004_037 : ¬ ImpliesOver Law026 Law004 Law037 :=
+  @not_impliesOver_of_witness Law026 Law004 Law037 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L037
+theorem not_imp_CYC_004_038 : ¬ ImpliesOver Law026 Law004 Law038 :=
+  @not_impliesOver_of_witness Law026 Law004 Law038 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L038
+theorem imp_CYC_004_039 : ImpliesOver Law026 Law004 Law039 := impliesOver_trans (hasse_CYC_004_043) hasse_CYC_043_039
+theorem imp_CYC_004_040 : ImpliesOver Law026 Law004 Law040 := impliesOver_trans (impliesOver_trans (hasse_CYC_004_043) hasse_CYC_043_039) hasse_CYC_039_040
+theorem not_imp_CYC_004_041 : ¬ ImpliesOver Law026 Law004 Law041 :=
+  @not_impliesOver_of_witness Law026 Law004 Law041 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L041
+theorem not_imp_CYC_004_042 : ¬ ImpliesOver Law026 Law004 Law042 :=
+  @not_impliesOver_of_witness Law026 Law004 Law042 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L042
+theorem imp_CYC_004_043 : ImpliesOver Law026 Law004 Law043 := hasse_CYC_004_043
+theorem not_imp_CYC_004_044 : ¬ ImpliesOver Law026 Law004 Law044 :=
+  @not_impliesOver_of_witness Law026 Law004 Law044 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L044
+theorem not_imp_CYC_004_045 : ¬ ImpliesOver Law026 Law004 Law045 :=
+  @not_impliesOver_of_witness Law026 Law004 Law045 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L045
+theorem not_imp_CYC_004_046 : ¬ ImpliesOver Law026 Law004 Law046 :=
+  @not_impliesOver_of_witness Law026 Law004 Law046 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L046
+theorem not_imp_CYC_004_047 : ¬ ImpliesOver Law026 Law004 Law047 :=
+  @not_impliesOver_of_witness Law026 Law004 Law047 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L047
+theorem not_imp_CYC_004_048 : ¬ ImpliesOver Law026 Law004 Law048 :=
+  @not_impliesOver_of_witness Law026 Law004 Law048 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L048
+theorem not_imp_CYC_004_049 : ¬ ImpliesOver Law026 Law004 Law049 :=
+  @not_impliesOver_of_witness Law026 Law004 Law049 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L049
+theorem not_imp_CYC_004_050 : ¬ ImpliesOver Law026 Law004 Law050 :=
+  @not_impliesOver_of_witness Law026 Law004 Law050 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L050
+theorem not_imp_CYC_004_051 : ¬ ImpliesOver Law026 Law004 Law051 :=
+  @not_impliesOver_of_witness Law026 Law004 Law051 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L051
+theorem not_imp_CYC_004_052 : ¬ ImpliesOver Law026 Law004 Law052 :=
+  @not_impliesOver_of_witness Law026 Law004 Law052 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L052
+theorem not_imp_CYC_004_053 : ¬ ImpliesOver Law026 Law004 Law053 :=
+  @not_impliesOver_of_witness Law026 Law004 Law053 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L053
+theorem not_imp_CYC_004_054 : ¬ ImpliesOver Law026 Law004 Law054 :=
+  @not_impliesOver_of_witness Law026 Law004 Law054 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L054
+theorem not_imp_CYC_004_055 : ¬ ImpliesOver Law026 Law004 Law055 :=
+  @not_impliesOver_of_witness Law026 Law004 Law055 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L055
+theorem not_imp_CYC_004_056 : ¬ ImpliesOver Law026 Law004 Law056 :=
+  @not_impliesOver_of_witness Law026 Law004 Law056 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L056
+theorem not_imp_CYC_004_057 : ¬ ImpliesOver Law026 Law004 Law057 :=
+  @not_impliesOver_of_witness Law026 Law004 Law057 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L057
+theorem not_imp_CYC_004_058 : ¬ ImpliesOver Law026 Law004 Law058 :=
+  @not_impliesOver_of_witness Law026 Law004 Law058 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L058
+theorem not_imp_CYC_004_059 : ¬ ImpliesOver Law026 Law004 Law059 :=
+  @not_impliesOver_of_witness Law026 Law004 Law059 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L059
+theorem not_imp_CYC_004_060 : ¬ ImpliesOver Law026 Law004 Law060 :=
+  @not_impliesOver_of_witness Law026 Law004 Law060 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L060
+theorem imp_CYC_004_061 : ImpliesOver Law026 Law004 Law061 := impliesOver_trans (hasse_CYC_004_097) hasse_CYC_097_061
+theorem not_imp_CYC_004_062 : ¬ ImpliesOver Law026 Law004 Law062 :=
+  @not_impliesOver_of_witness Law026 Law004 Law062 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L062
+theorem imp_CYC_004_063 : ImpliesOver Law026 Law004 Law063 := impliesOver_trans (impliesOver_trans (hasse_CYC_004_043) hasse_CYC_043_025) hasse_CYC_025_063
+theorem not_imp_CYC_004_064 : ¬ ImpliesOver Law026 Law004 Law064 :=
+  @not_impliesOver_of_witness Law026 Law004 Law064 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L064
+theorem not_imp_CYC_004_065 : ¬ ImpliesOver Law026 Law004 Law065 :=
+  @not_impliesOver_of_witness Law026 Law004 Law065 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L065
+theorem not_imp_CYC_004_066 : ¬ ImpliesOver Law026 Law004 Law066 :=
+  @not_impliesOver_of_witness Law026 Law004 Law066 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L066
+theorem not_imp_CYC_004_067 : ¬ ImpliesOver Law026 Law004 Law067 :=
+  @not_impliesOver_of_witness Law026 Law004 Law067 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L067
+theorem not_imp_CYC_004_068 : ¬ ImpliesOver Law026 Law004 Law068 :=
+  @not_impliesOver_of_witness Law026 Law004 Law068 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L068
+theorem imp_CYC_004_069 : ImpliesOver Law026 Law004 Law069 := impliesOver_trans (hasse_CYC_004_097) hasse_CYC_097_069
+theorem not_imp_CYC_004_070 : ¬ ImpliesOver Law026 Law004 Law070 :=
+  @not_impliesOver_of_witness Law026 Law004 Law070 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L070
+theorem not_imp_CYC_004_071 : ¬ ImpliesOver Law026 Law004 Law071 :=
+  @not_impliesOver_of_witness Law026 Law004 Law071 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L071
+theorem imp_CYC_004_072 : ImpliesOver Law026 Law004 Law072 := hasse_CYC_004_072
+theorem imp_CYC_004_073 : ImpliesOver Law026 Law004 Law073 := impliesOver_trans (impliesOver_trans (hasse_CYC_004_043) hasse_CYC_043_107) hasse_CYC_107_073
+theorem not_imp_CYC_004_074 : ¬ ImpliesOver Law026 Law004 Law074 :=
+  @not_impliesOver_of_witness Law026 Law004 Law074 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L074
+theorem not_imp_CYC_004_075 : ¬ ImpliesOver Law026 Law004 Law075 :=
+  @not_impliesOver_of_witness Law026 Law004 Law075 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L075
+theorem imp_CYC_004_076 : ImpliesOver Law026 Law004 Law076 := hasse_CYC_004_076
+theorem not_imp_CYC_004_077 : ¬ ImpliesOver Law026 Law004 Law077 :=
+  @not_impliesOver_of_witness Law026 Law004 Law077 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L077
+theorem not_imp_CYC_004_078 : ¬ ImpliesOver Law026 Law004 Law078 :=
+  @not_impliesOver_of_witness Law026 Law004 Law078 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L078
+theorem not_imp_CYC_004_079 : ¬ ImpliesOver Law026 Law004 Law079 :=
+  @not_impliesOver_of_witness Law026 Law004 Law079 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L079
+theorem not_imp_CYC_004_080 : ¬ ImpliesOver Law026 Law004 Law080 :=
+  @not_impliesOver_of_witness Law026 Law004 Law080 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L080
+theorem not_imp_CYC_004_081 : ¬ ImpliesOver Law026 Law004 Law081 :=
+  @not_impliesOver_of_witness Law026 Law004 Law081 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L081
+theorem not_imp_CYC_004_082 : ¬ ImpliesOver Law026 Law004 Law082 :=
+  @not_impliesOver_of_witness Law026 Law004 Law082 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L082
+theorem not_imp_CYC_004_083 : ¬ ImpliesOver Law026 Law004 Law083 :=
+  @not_impliesOver_of_witness Law026 Law004 Law083 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L083
+theorem not_imp_CYC_004_084 : ¬ ImpliesOver Law026 Law004 Law084 :=
+  @not_impliesOver_of_witness Law026 Law004 Law084 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L084
+theorem imp_CYC_004_085 : ImpliesOver Law026 Law004 Law085 := hasse_CYC_004_085
+theorem not_imp_CYC_004_086 : ¬ ImpliesOver Law026 Law004 Law086 :=
+  @not_impliesOver_of_witness Law026 Law004 Law086 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L086
+theorem not_imp_CYC_004_087 : ¬ ImpliesOver Law026 Law004 Law087 :=
+  @not_impliesOver_of_witness Law026 Law004 Law087 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L087
+theorem not_imp_CYC_004_088 : ¬ ImpliesOver Law026 Law004 Law088 :=
+  @not_impliesOver_of_witness Law026 Law004 Law088 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L088
+theorem not_imp_CYC_004_089 : ¬ ImpliesOver Law026 Law004 Law089 :=
+  @not_impliesOver_of_witness Law026 Law004 Law089 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L089
+theorem imp_CYC_004_090 : ImpliesOver Law026 Law004 Law090 := impliesOver_trans (hasse_CYC_004_043) hasse_CYC_043_090
+theorem not_imp_CYC_004_091 : ¬ ImpliesOver Law026 Law004 Law091 :=
+  @not_impliesOver_of_witness Law026 Law004 Law091 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L091
+theorem not_imp_CYC_004_092 : ¬ ImpliesOver Law026 Law004 Law092 :=
+  @not_impliesOver_of_witness Law026 Law004 Law092 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L092
+theorem not_imp_CYC_004_093 : ¬ ImpliesOver Law026 Law004 Law093 :=
+  @not_impliesOver_of_witness Law026 Law004 Law093 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L093
+theorem not_imp_CYC_004_094 : ¬ ImpliesOver Law026 Law004 Law094 :=
+  @not_impliesOver_of_witness Law026 Law004 Law094 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L094
+theorem not_imp_CYC_004_095 : ¬ ImpliesOver Law026 Law004 Law095 :=
+  @not_impliesOver_of_witness Law026 Law004 Law095 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L095
+theorem not_imp_CYC_004_096 : ¬ ImpliesOver Law026 Law004 Law096 :=
+  @not_impliesOver_of_witness Law026 Law004 Law096 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L096
+theorem imp_CYC_004_097 : ImpliesOver Law026 Law004 Law097 := hasse_CYC_004_097
+theorem not_imp_CYC_004_098 : ¬ ImpliesOver Law026 Law004 Law098 :=
+  @not_impliesOver_of_witness Law026 Law004 Law098 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L098
+theorem not_imp_CYC_004_099 : ¬ ImpliesOver Law026 Law004 Law099 :=
+  @not_impliesOver_of_witness Law026 Law004 Law099 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L099
+theorem not_imp_CYC_004_100 : ¬ ImpliesOver Law026 Law004 Law100 :=
+  @not_impliesOver_of_witness Law026 Law004 Law100 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L100
+theorem not_imp_CYC_004_101 : ¬ ImpliesOver Law026 Law004 Law101 :=
+  @not_impliesOver_of_witness Law026 Law004 Law101 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L101
+theorem not_imp_CYC_004_102 : ¬ ImpliesOver Law026 Law004 Law102 :=
+  @not_impliesOver_of_witness Law026 Law004 Law102 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L102
+theorem imp_CYC_004_103 : ImpliesOver Law026 Law004 Law103 := impliesOver_trans (hasse_CYC_004_028) hasse_CYC_028_103
+theorem imp_CYC_004_104 : ImpliesOver Law026 Law004 Law104 := impliesOver_trans (hasse_CYC_004_033) hasse_CYC_033_104
+theorem imp_CYC_004_105 : ImpliesOver Law026 Law004 Law105 := impliesOver_trans (impliesOver_trans (hasse_CYC_004_043) hasse_CYC_043_107) hasse_CYC_107_105
+theorem imp_CYC_004_106 : ImpliesOver Law026 Law004 Law106 := impliesOver_trans (hasse_CYC_004_043) hasse_CYC_043_106
+theorem imp_CYC_004_107 : ImpliesOver Law026 Law004 Law107 := impliesOver_trans (hasse_CYC_004_043) hasse_CYC_043_107
+theorem not_imp_CYC_004_108 : ¬ ImpliesOver Law026 Law004 Law108 :=
+  @not_impliesOver_of_witness Law026 Law004 Law108 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L108
+theorem not_imp_CYC_004_109 : ¬ ImpliesOver Law026 Law004 Law109 :=
+  @not_impliesOver_of_witness Law026 Law004 Law109 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L004 w_CYC_05_not_L109
+theorem not_imp_CYC_004_110 : ¬ ImpliesOver Law026 Law004 Law110 :=
+  @not_impliesOver_of_witness Law026 Law004 Law110 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L110
+theorem not_imp_CYC_004_111 : ¬ ImpliesOver Law026 Law004 Law111 :=
+  @not_impliesOver_of_witness Law026 Law004 Law111 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L004 w_CYC_03_not_L111
+theorem not_imp_CYC_005_000 : ¬ ImpliesOver Law026 Law005 Law000 :=
+  @not_impliesOver_of_witness Law026 Law005 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L000
+theorem not_imp_CYC_005_001 : ¬ ImpliesOver Law026 Law005 Law001 :=
+  @not_impliesOver_of_witness Law026 Law005 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L001
+theorem not_imp_CYC_005_002 : ¬ ImpliesOver Law026 Law005 Law002 :=
+  @not_impliesOver_of_witness Law026 Law005 Law002 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L002
+theorem not_imp_CYC_005_003 : ¬ ImpliesOver Law026 Law005 Law003 :=
+  @not_impliesOver_of_witness Law026 Law005 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L003
+theorem not_imp_CYC_005_004 : ¬ ImpliesOver Law026 Law005 Law004 :=
+  @not_impliesOver_of_witness Law026 Law005 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L004
+theorem imp_CYC_005_005 : ImpliesOver Law026 Law005 Law005 := impliesOver_refl
+theorem not_imp_CYC_005_006 : ¬ ImpliesOver Law026 Law005 Law006 :=
+  @not_impliesOver_of_witness Law026 Law005 Law006 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L006
+theorem not_imp_CYC_005_007 : ¬ ImpliesOver Law026 Law005 Law007 :=
+  @not_impliesOver_of_witness Law026 Law005 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L007
+theorem not_imp_CYC_005_008 : ¬ ImpliesOver Law026 Law005 Law008 :=
+  @not_impliesOver_of_witness Law026 Law005 Law008 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L008
+theorem not_imp_CYC_005_009 : ¬ ImpliesOver Law026 Law005 Law009 :=
+  @not_impliesOver_of_witness Law026 Law005 Law009 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L005 w_CYC_05_not_L009
+theorem not_imp_CYC_005_010 : ¬ ImpliesOver Law026 Law005 Law010 :=
+  @not_impliesOver_of_witness Law026 Law005 Law010 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L005 w_CYC_05_not_L010
+theorem not_imp_CYC_005_011 : ¬ ImpliesOver Law026 Law005 Law011 :=
+  @not_impliesOver_of_witness Law026 Law005 Law011 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L011
+theorem not_imp_CYC_005_012 : ¬ ImpliesOver Law026 Law005 Law012 :=
+  @not_impliesOver_of_witness Law026 Law005 Law012 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L012
+theorem imp_CYC_005_013 : ImpliesOver Law026 Law005 Law013 := impliesOver_trans (hasse_CYC_005_020) hasse_CYC_020_013
+theorem not_imp_CYC_005_014 : ¬ ImpliesOver Law026 Law005 Law014 :=
+  @not_impliesOver_of_witness Law026 Law005 Law014 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L014
+theorem not_imp_CYC_005_015 : ¬ ImpliesOver Law026 Law005 Law015 :=
+  @not_impliesOver_of_witness Law026 Law005 Law015 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L015
+theorem not_imp_CYC_005_016 : ¬ ImpliesOver Law026 Law005 Law016 :=
+  @not_impliesOver_of_witness Law026 Law005 Law016 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L016
+theorem not_imp_CYC_005_017 : ¬ ImpliesOver Law026 Law005 Law017 :=
+  @not_impliesOver_of_witness Law026 Law005 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L017
+theorem imp_CYC_005_018 : ImpliesOver Law026 Law005 Law018 := impliesOver_trans (hasse_CYC_005_044) hasse_CYC_044_018
+theorem not_imp_CYC_005_019 : ¬ ImpliesOver Law026 Law005 Law019 :=
+  @not_impliesOver_of_witness Law026 Law005 Law019 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L019
+theorem imp_CYC_005_020 : ImpliesOver Law026 Law005 Law020 := hasse_CYC_005_020
+theorem not_imp_CYC_005_021 : ¬ ImpliesOver Law026 Law005 Law021 :=
+  @not_impliesOver_of_witness Law026 Law005 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L021
+theorem not_imp_CYC_005_022 : ¬ ImpliesOver Law026 Law005 Law022 :=
+  @not_impliesOver_of_witness Law026 Law005 Law022 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L022
+theorem not_imp_CYC_005_023 : ¬ ImpliesOver Law026 Law005 Law023 :=
+  @not_impliesOver_of_witness Law026 Law005 Law023 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L023
+theorem imp_CYC_005_024 : ImpliesOver Law026 Law005 Law024 := impliesOver_trans (hasse_CYC_005_108) hasse_CYC_108_024
+theorem not_imp_CYC_005_025 : ¬ ImpliesOver Law026 Law005 Law025 :=
+  @not_impliesOver_of_witness Law026 Law005 Law025 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L025
+theorem imp_CYC_005_026 : ImpliesOver Law026 Law005 Law026 := impliesOver_trans (hasse_CYC_005_108) hasse_CYC_108_026
+theorem not_imp_CYC_005_027 : ¬ ImpliesOver Law026 Law005 Law027 :=
+  @not_impliesOver_of_witness Law026 Law005 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L027
+theorem imp_CYC_005_028 : ImpliesOver Law026 Law005 Law028 := impliesOver_trans (hasse_CYC_005_042) hasse_CYC_042_028
+theorem not_imp_CYC_005_029 : ¬ ImpliesOver Law026 Law005 Law029 :=
+  @not_impliesOver_of_witness Law026 Law005 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L029
+theorem not_imp_CYC_005_030 : ¬ ImpliesOver Law026 Law005 Law030 :=
+  @not_impliesOver_of_witness Law026 Law005 Law030 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L030
+theorem not_imp_CYC_005_031 : ¬ ImpliesOver Law026 Law005 Law031 :=
+  @not_impliesOver_of_witness Law026 Law005 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L031
+theorem imp_CYC_005_032 : ImpliesOver Law026 Law005 Law032 := impliesOver_trans (impliesOver_trans (hasse_CYC_005_108) hasse_CYC_108_024) hasse_CYC_024_032
+theorem not_imp_CYC_005_033 : ¬ ImpliesOver Law026 Law005 Law033 :=
+  @not_impliesOver_of_witness Law026 Law005 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L033
+theorem not_imp_CYC_005_034 : ¬ ImpliesOver Law026 Law005 Law034 :=
+  @not_impliesOver_of_witness Law026 Law005 Law034 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L034
+theorem not_imp_CYC_005_035 : ¬ ImpliesOver Law026 Law005 Law035 :=
+  @not_impliesOver_of_witness Law026 Law005 Law035 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L005 w_CYC_05_not_L035
+theorem not_imp_CYC_005_036 : ¬ ImpliesOver Law026 Law005 Law036 :=
+  @not_impliesOver_of_witness Law026 Law005 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L036
+theorem not_imp_CYC_005_037 : ¬ ImpliesOver Law026 Law005 Law037 :=
+  @not_impliesOver_of_witness Law026 Law005 Law037 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L037
+theorem not_imp_CYC_005_038 : ¬ ImpliesOver Law026 Law005 Law038 :=
+  @not_impliesOver_of_witness Law026 Law005 Law038 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L005 w_CYC_05_not_L038
+theorem not_imp_CYC_005_039 : ¬ ImpliesOver Law026 Law005 Law039 :=
+  @not_impliesOver_of_witness Law026 Law005 Law039 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L039
+theorem not_imp_CYC_005_040 : ¬ ImpliesOver Law026 Law005 Law040 :=
+  @not_impliesOver_of_witness Law026 Law005 Law040 w_CYC_35_T w_CYC_35_M w_CYC_35_L026 w_CYC_35_L005 w_CYC_35_not_L040
+theorem imp_CYC_005_041 : ImpliesOver Law026 Law005 Law041 := impliesOver_trans (hasse_CYC_005_044) hasse_CYC_044_041
+theorem imp_CYC_005_042 : ImpliesOver Law026 Law005 Law042 := hasse_CYC_005_042
+theorem not_imp_CYC_005_043 : ¬ ImpliesOver Law026 Law005 Law043 :=
+  @not_impliesOver_of_witness Law026 Law005 Law043 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L043
+theorem imp_CYC_005_044 : ImpliesOver Law026 Law005 Law044 := hasse_CYC_005_044
+theorem not_imp_CYC_005_045 : ¬ ImpliesOver Law026 Law005 Law045 :=
+  @not_impliesOver_of_witness Law026 Law005 Law045 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L045
+theorem not_imp_CYC_005_046 : ¬ ImpliesOver Law026 Law005 Law046 :=
+  @not_impliesOver_of_witness Law026 Law005 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L046
+theorem not_imp_CYC_005_047 : ¬ ImpliesOver Law026 Law005 Law047 :=
+  @not_impliesOver_of_witness Law026 Law005 Law047 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L005 w_CYC_05_not_L047
+theorem not_imp_CYC_005_048 : ¬ ImpliesOver Law026 Law005 Law048 :=
+  @not_impliesOver_of_witness Law026 Law005 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L048
+theorem not_imp_CYC_005_049 : ¬ ImpliesOver Law026 Law005 Law049 :=
+  @not_impliesOver_of_witness Law026 Law005 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L049
+theorem not_imp_CYC_005_050 : ¬ ImpliesOver Law026 Law005 Law050 :=
+  @not_impliesOver_of_witness Law026 Law005 Law050 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L005 w_CYC_05_not_L050
+theorem not_imp_CYC_005_051 : ¬ ImpliesOver Law026 Law005 Law051 :=
+  @not_impliesOver_of_witness Law026 Law005 Law051 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L051
+theorem not_imp_CYC_005_052 : ¬ ImpliesOver Law026 Law005 Law052 :=
+  @not_impliesOver_of_witness Law026 Law005 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L052
+theorem not_imp_CYC_005_053 : ¬ ImpliesOver Law026 Law005 Law053 :=
+  @not_impliesOver_of_witness Law026 Law005 Law053 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L053
+theorem not_imp_CYC_005_054 : ¬ ImpliesOver Law026 Law005 Law054 :=
+  @not_impliesOver_of_witness Law026 Law005 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L054
+theorem not_imp_CYC_005_055 : ¬ ImpliesOver Law026 Law005 Law055 :=
+  @not_impliesOver_of_witness Law026 Law005 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L055
+theorem not_imp_CYC_005_056 : ¬ ImpliesOver Law026 Law005 Law056 :=
+  @not_impliesOver_of_witness Law026 Law005 Law056 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L056
+theorem not_imp_CYC_005_057 : ¬ ImpliesOver Law026 Law005 Law057 :=
+  @not_impliesOver_of_witness Law026 Law005 Law057 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L057
+theorem not_imp_CYC_005_058 : ¬ ImpliesOver Law026 Law005 Law058 :=
+  @not_impliesOver_of_witness Law026 Law005 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L058
+theorem not_imp_CYC_005_059 : ¬ ImpliesOver Law026 Law005 Law059 :=
+  @not_impliesOver_of_witness Law026 Law005 Law059 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L005 w_CYC_05_not_L059
+theorem not_imp_CYC_005_060 : ¬ ImpliesOver Law026 Law005 Law060 :=
+  @not_impliesOver_of_witness Law026 Law005 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L060
+theorem not_imp_CYC_005_061 : ¬ ImpliesOver Law026 Law005 Law061 :=
+  @not_impliesOver_of_witness Law026 Law005 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L061
+theorem imp_CYC_005_062 : ImpliesOver Law026 Law005 Law062 := impliesOver_trans (impliesOver_trans (hasse_CYC_005_108) hasse_CYC_108_024) hasse_CYC_024_062
+theorem not_imp_CYC_005_063 : ¬ ImpliesOver Law026 Law005 Law063 :=
+  @not_impliesOver_of_witness Law026 Law005 Law063 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L063
+theorem not_imp_CYC_005_064 : ¬ ImpliesOver Law026 Law005 Law064 :=
+  @not_impliesOver_of_witness Law026 Law005 Law064 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L064
+theorem not_imp_CYC_005_065 : ¬ ImpliesOver Law026 Law005 Law065 :=
+  @not_impliesOver_of_witness Law026 Law005 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L065
+theorem not_imp_CYC_005_066 : ¬ ImpliesOver Law026 Law005 Law066 :=
+  @not_impliesOver_of_witness Law026 Law005 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L066
+theorem not_imp_CYC_005_067 : ¬ ImpliesOver Law026 Law005 Law067 :=
+  @not_impliesOver_of_witness Law026 Law005 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L067
+theorem not_imp_CYC_005_068 : ¬ ImpliesOver Law026 Law005 Law068 :=
+  @not_impliesOver_of_witness Law026 Law005 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L068
+theorem not_imp_CYC_005_069 : ¬ ImpliesOver Law026 Law005 Law069 :=
+  @not_impliesOver_of_witness Law026 Law005 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L069
+theorem not_imp_CYC_005_070 : ¬ ImpliesOver Law026 Law005 Law070 :=
+  @not_impliesOver_of_witness Law026 Law005 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L070
+theorem not_imp_CYC_005_071 : ¬ ImpliesOver Law026 Law005 Law071 :=
+  @not_impliesOver_of_witness Law026 Law005 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L071
+theorem not_imp_CYC_005_072 : ¬ ImpliesOver Law026 Law005 Law072 :=
+  @not_impliesOver_of_witness Law026 Law005 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L072
+theorem imp_CYC_005_073 : ImpliesOver Law026 Law005 Law073 := hasse_CYC_005_073
+theorem not_imp_CYC_005_074 : ¬ ImpliesOver Law026 Law005 Law074 :=
+  @not_impliesOver_of_witness Law026 Law005 Law074 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L074
+theorem not_imp_CYC_005_075 : ¬ ImpliesOver Law026 Law005 Law075 :=
+  @not_impliesOver_of_witness Law026 Law005 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L075
+theorem not_imp_CYC_005_076 : ¬ ImpliesOver Law026 Law005 Law076 :=
+  @not_impliesOver_of_witness Law026 Law005 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L076
+theorem imp_CYC_005_077 : ImpliesOver Law026 Law005 Law077 := impliesOver_trans (hasse_CYC_005_042) hasse_CYC_042_077
+theorem not_imp_CYC_005_078 : ¬ ImpliesOver Law026 Law005 Law078 :=
+  @not_impliesOver_of_witness Law026 Law005 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L078
+theorem not_imp_CYC_005_079 : ¬ ImpliesOver Law026 Law005 Law079 :=
+  @not_impliesOver_of_witness Law026 Law005 Law079 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L005 w_CYC_05_not_L079
+theorem not_imp_CYC_005_080 : ¬ ImpliesOver Law026 Law005 Law080 :=
+  @not_impliesOver_of_witness Law026 Law005 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L080
+theorem not_imp_CYC_005_081 : ¬ ImpliesOver Law026 Law005 Law081 :=
+  @not_impliesOver_of_witness Law026 Law005 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L081
+theorem not_imp_CYC_005_082 : ¬ ImpliesOver Law026 Law005 Law082 :=
+  @not_impliesOver_of_witness Law026 Law005 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L082
+theorem not_imp_CYC_005_083 : ¬ ImpliesOver Law026 Law005 Law083 :=
+  @not_impliesOver_of_witness Law026 Law005 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L083
+theorem not_imp_CYC_005_084 : ¬ ImpliesOver Law026 Law005 Law084 :=
+  @not_impliesOver_of_witness Law026 Law005 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L084
+theorem not_imp_CYC_005_085 : ¬ ImpliesOver Law026 Law005 Law085 :=
+  @not_impliesOver_of_witness Law026 Law005 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L085
+theorem imp_CYC_005_086 : ImpliesOver Law026 Law005 Law086 := impliesOver_trans (hasse_CYC_005_042) hasse_CYC_042_086
+theorem not_imp_CYC_005_087 : ¬ ImpliesOver Law026 Law005 Law087 :=
+  @not_impliesOver_of_witness Law026 Law005 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L087
+theorem not_imp_CYC_005_088 : ¬ ImpliesOver Law026 Law005 Law088 :=
+  @not_impliesOver_of_witness Law026 Law005 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L088
+theorem imp_CYC_005_089 : ImpliesOver Law026 Law005 Law089 := impliesOver_trans (hasse_CYC_005_044) hasse_CYC_044_089
+theorem not_imp_CYC_005_090 : ¬ ImpliesOver Law026 Law005 Law090 :=
+  @not_impliesOver_of_witness Law026 Law005 Law090 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L090
+theorem not_imp_CYC_005_091 : ¬ ImpliesOver Law026 Law005 Law091 :=
+  @not_impliesOver_of_witness Law026 Law005 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L091
+theorem not_imp_CYC_005_092 : ¬ ImpliesOver Law026 Law005 Law092 :=
+  @not_impliesOver_of_witness Law026 Law005 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L092
+theorem not_imp_CYC_005_093 : ¬ ImpliesOver Law026 Law005 Law093 :=
+  @not_impliesOver_of_witness Law026 Law005 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L093
+theorem not_imp_CYC_005_094 : ¬ ImpliesOver Law026 Law005 Law094 :=
+  @not_impliesOver_of_witness Law026 Law005 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L094
+theorem not_imp_CYC_005_095 : ¬ ImpliesOver Law026 Law005 Law095 :=
+  @not_impliesOver_of_witness Law026 Law005 Law095 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L005 w_CYC_05_not_L095
+theorem not_imp_CYC_005_096 : ¬ ImpliesOver Law026 Law005 Law096 :=
+  @not_impliesOver_of_witness Law026 Law005 Law096 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L096
+theorem not_imp_CYC_005_097 : ¬ ImpliesOver Law026 Law005 Law097 :=
+  @not_impliesOver_of_witness Law026 Law005 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L097
+theorem not_imp_CYC_005_098 : ¬ ImpliesOver Law026 Law005 Law098 :=
+  @not_impliesOver_of_witness Law026 Law005 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L098
+theorem not_imp_CYC_005_099 : ¬ ImpliesOver Law026 Law005 Law099 :=
+  @not_impliesOver_of_witness Law026 Law005 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L099
+theorem not_imp_CYC_005_100 : ¬ ImpliesOver Law026 Law005 Law100 :=
+  @not_impliesOver_of_witness Law026 Law005 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L100
+theorem not_imp_CYC_005_101 : ¬ ImpliesOver Law026 Law005 Law101 :=
+  @not_impliesOver_of_witness Law026 Law005 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L101
+theorem not_imp_CYC_005_102 : ¬ ImpliesOver Law026 Law005 Law102 :=
+  @not_impliesOver_of_witness Law026 Law005 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L102
+theorem imp_CYC_005_103 : ImpliesOver Law026 Law005 Law103 := impliesOver_trans (impliesOver_trans (hasse_CYC_005_042) hasse_CYC_042_028) hasse_CYC_028_103
+theorem imp_CYC_005_104 : ImpliesOver Law026 Law005 Law104 := hasse_CYC_005_104
+theorem imp_CYC_005_105 : ImpliesOver Law026 Law005 Law105 := impliesOver_trans (impliesOver_trans (hasse_CYC_005_042) hasse_CYC_042_106) hasse_CYC_106_105
+theorem imp_CYC_005_106 : ImpliesOver Law026 Law005 Law106 := impliesOver_trans (hasse_CYC_005_042) hasse_CYC_042_106
+theorem not_imp_CYC_005_107 : ¬ ImpliesOver Law026 Law005 Law107 :=
+  @not_impliesOver_of_witness Law026 Law005 Law107 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L107
+theorem imp_CYC_005_108 : ImpliesOver Law026 Law005 Law108 := hasse_CYC_005_108
+theorem not_imp_CYC_005_109 : ¬ ImpliesOver Law026 Law005 Law109 :=
+  @not_impliesOver_of_witness Law026 Law005 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L109
+theorem not_imp_CYC_005_110 : ¬ ImpliesOver Law026 Law005 Law110 :=
+  @not_impliesOver_of_witness Law026 Law005 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L005 w_CYC_00_not_L110
+theorem not_imp_CYC_005_111 : ¬ ImpliesOver Law026 Law005 Law111 :=
+  @not_impliesOver_of_witness Law026 Law005 Law111 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L005 w_CYC_04_not_L111
+theorem not_imp_CYC_006_000 : ¬ ImpliesOver Law026 Law006 Law000 :=
+  @not_impliesOver_of_witness Law026 Law006 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L000
+theorem not_imp_CYC_006_001 : ¬ ImpliesOver Law026 Law006 Law001 :=
+  @not_impliesOver_of_witness Law026 Law006 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L001
+theorem not_imp_CYC_006_002 : ¬ ImpliesOver Law026 Law006 Law002 :=
+  @not_impliesOver_of_witness Law026 Law006 Law002 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L002
+theorem not_imp_CYC_006_003 : ¬ ImpliesOver Law026 Law006 Law003 :=
+  @not_impliesOver_of_witness Law026 Law006 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L003
+theorem not_imp_CYC_006_004 : ¬ ImpliesOver Law026 Law006 Law004 :=
+  @not_impliesOver_of_witness Law026 Law006 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L004
+theorem not_imp_CYC_006_005 : ¬ ImpliesOver Law026 Law006 Law005 :=
+  @not_impliesOver_of_witness Law026 Law006 Law005 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L005
+theorem imp_CYC_006_006 : ImpliesOver Law026 Law006 Law006 := impliesOver_refl
+theorem not_imp_CYC_006_007 : ¬ ImpliesOver Law026 Law006 Law007 :=
+  @not_impliesOver_of_witness Law026 Law006 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L007
+theorem imp_CYC_006_008 : ImpliesOver Law026 Law006 Law008 := hasse_CYC_006_008
+theorem imp_CYC_006_009 : ImpliesOver Law026 Law006 Law009 := hasse_CYC_006_009
+theorem imp_CYC_006_010 : ImpliesOver Law026 Law006 Law010 := hasse_CYC_006_010
+theorem imp_CYC_006_011 : ImpliesOver Law026 Law006 Law011 := hasse_CYC_006_011
+theorem imp_CYC_006_012 : ImpliesOver Law026 Law006 Law012 := hasse_CYC_006_012
+theorem imp_CYC_006_013 : ImpliesOver Law026 Law006 Law013 := impliesOver_trans (hasse_CYC_006_018) hasse_CYC_018_013
+theorem imp_CYC_006_014 : ImpliesOver Law026 Law006 Law014 := impliesOver_trans (hasse_CYC_006_019) hasse_CYC_019_014
+theorem imp_CYC_006_015 : ImpliesOver Law026 Law006 Law015 := hasse_CYC_006_015
+theorem not_imp_CYC_006_016 : ¬ ImpliesOver Law026 Law006 Law016 :=
+  @not_impliesOver_of_witness Law026 Law006 Law016 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L016
+theorem not_imp_CYC_006_017 : ¬ ImpliesOver Law026 Law006 Law017 :=
+  @not_impliesOver_of_witness Law026 Law006 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L017
+theorem imp_CYC_006_018 : ImpliesOver Law026 Law006 Law018 := hasse_CYC_006_018
+theorem imp_CYC_006_019 : ImpliesOver Law026 Law006 Law019 := hasse_CYC_006_019
+theorem not_imp_CYC_006_020 : ¬ ImpliesOver Law026 Law006 Law020 :=
+  @not_impliesOver_of_witness Law026 Law006 Law020 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L020
+theorem not_imp_CYC_006_021 : ¬ ImpliesOver Law026 Law006 Law021 :=
+  @not_impliesOver_of_witness Law026 Law006 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L021
+theorem not_imp_CYC_006_022 : ¬ ImpliesOver Law026 Law006 Law022 :=
+  @not_impliesOver_of_witness Law026 Law006 Law022 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L022
+theorem not_imp_CYC_006_023 : ¬ ImpliesOver Law026 Law006 Law023 :=
+  @not_impliesOver_of_witness Law026 Law006 Law023 w_CYC_20_T w_CYC_20_M w_CYC_20_L026 w_CYC_20_L006 w_CYC_20_not_L023
+theorem not_imp_CYC_006_024 : ¬ ImpliesOver Law026 Law006 Law024 :=
+  @not_impliesOver_of_witness Law026 Law006 Law024 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L024
+theorem not_imp_CYC_006_025 : ¬ ImpliesOver Law026 Law006 Law025 :=
+  @not_impliesOver_of_witness Law026 Law006 Law025 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L025
+theorem imp_CYC_006_026 : ImpliesOver Law026 Law006 Law026 := impliesOver_trans (hasse_CYC_006_015) hasse_CYC_015_026
+theorem not_imp_CYC_006_027 : ¬ ImpliesOver Law026 Law006 Law027 :=
+  @not_impliesOver_of_witness Law026 Law006 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L027
+theorem not_imp_CYC_006_028 : ¬ ImpliesOver Law026 Law006 Law028 :=
+  @not_impliesOver_of_witness Law026 Law006 Law028 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L028
+theorem not_imp_CYC_006_029 : ¬ ImpliesOver Law026 Law006 Law029 :=
+  @not_impliesOver_of_witness Law026 Law006 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L029
+theorem not_imp_CYC_006_030 : ¬ ImpliesOver Law026 Law006 Law030 :=
+  @not_impliesOver_of_witness Law026 Law006 Law030 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L030
+theorem not_imp_CYC_006_031 : ¬ ImpliesOver Law026 Law006 Law031 :=
+  @not_impliesOver_of_witness Law026 Law006 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L031
+theorem not_imp_CYC_006_032 : ¬ ImpliesOver Law026 Law006 Law032 :=
+  @not_impliesOver_of_witness Law026 Law006 Law032 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L032
+theorem not_imp_CYC_006_033 : ¬ ImpliesOver Law026 Law006 Law033 :=
+  @not_impliesOver_of_witness Law026 Law006 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L033
+theorem not_imp_CYC_006_034 : ¬ ImpliesOver Law026 Law006 Law034 :=
+  @not_impliesOver_of_witness Law026 Law006 Law034 w_CYC_06_T w_CYC_06_M w_CYC_06_L026 w_CYC_06_L006 w_CYC_06_not_L034
+theorem not_imp_CYC_006_035 : ¬ ImpliesOver Law026 Law006 Law035 :=
+  @not_impliesOver_of_witness Law026 Law006 Law035 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L035
+theorem not_imp_CYC_006_036 : ¬ ImpliesOver Law026 Law006 Law036 :=
+  @not_impliesOver_of_witness Law026 Law006 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L036
+theorem not_imp_CYC_006_037 : ¬ ImpliesOver Law026 Law006 Law037 :=
+  @not_impliesOver_of_witness Law026 Law006 Law037 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L037
+theorem not_imp_CYC_006_038 : ¬ ImpliesOver Law026 Law006 Law038 :=
+  @not_impliesOver_of_witness Law026 Law006 Law038 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L038
+theorem not_imp_CYC_006_039 : ¬ ImpliesOver Law026 Law006 Law039 :=
+  @not_impliesOver_of_witness Law026 Law006 Law039 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L039
+theorem not_imp_CYC_006_040 : ¬ ImpliesOver Law026 Law006 Law040 :=
+  @not_impliesOver_of_witness Law026 Law006 Law040 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L040
+theorem not_imp_CYC_006_041 : ¬ ImpliesOver Law026 Law006 Law041 :=
+  @not_impliesOver_of_witness Law026 Law006 Law041 w_CYC_20_T w_CYC_20_M w_CYC_20_L026 w_CYC_20_L006 w_CYC_20_not_L041
+theorem not_imp_CYC_006_042 : ¬ ImpliesOver Law026 Law006 Law042 :=
+  @not_impliesOver_of_witness Law026 Law006 Law042 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L042
+theorem not_imp_CYC_006_043 : ¬ ImpliesOver Law026 Law006 Law043 :=
+  @not_impliesOver_of_witness Law026 Law006 Law043 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L043
+theorem not_imp_CYC_006_044 : ¬ ImpliesOver Law026 Law006 Law044 :=
+  @not_impliesOver_of_witness Law026 Law006 Law044 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L044
+theorem not_imp_CYC_006_045 : ¬ ImpliesOver Law026 Law006 Law045 :=
+  @not_impliesOver_of_witness Law026 Law006 Law045 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L045
+theorem not_imp_CYC_006_046 : ¬ ImpliesOver Law026 Law006 Law046 :=
+  @not_impliesOver_of_witness Law026 Law006 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L046
+theorem not_imp_CYC_006_047 : ¬ ImpliesOver Law026 Law006 Law047 :=
+  @not_impliesOver_of_witness Law026 Law006 Law047 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L047
+theorem not_imp_CYC_006_048 : ¬ ImpliesOver Law026 Law006 Law048 :=
+  @not_impliesOver_of_witness Law026 Law006 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L048
+theorem not_imp_CYC_006_049 : ¬ ImpliesOver Law026 Law006 Law049 :=
+  @not_impliesOver_of_witness Law026 Law006 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L049
+theorem not_imp_CYC_006_050 : ¬ ImpliesOver Law026 Law006 Law050 :=
+  @not_impliesOver_of_witness Law026 Law006 Law050 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L050
+theorem not_imp_CYC_006_051 : ¬ ImpliesOver Law026 Law006 Law051 :=
+  @not_impliesOver_of_witness Law026 Law006 Law051 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L051
+theorem not_imp_CYC_006_052 : ¬ ImpliesOver Law026 Law006 Law052 :=
+  @not_impliesOver_of_witness Law026 Law006 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L052
+theorem not_imp_CYC_006_053 : ¬ ImpliesOver Law026 Law006 Law053 :=
+  @not_impliesOver_of_witness Law026 Law006 Law053 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L053
+theorem not_imp_CYC_006_054 : ¬ ImpliesOver Law026 Law006 Law054 :=
+  @not_impliesOver_of_witness Law026 Law006 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L054
+theorem not_imp_CYC_006_055 : ¬ ImpliesOver Law026 Law006 Law055 :=
+  @not_impliesOver_of_witness Law026 Law006 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L055
+theorem not_imp_CYC_006_056 : ¬ ImpliesOver Law026 Law006 Law056 :=
+  @not_impliesOver_of_witness Law026 Law006 Law056 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L056
+theorem not_imp_CYC_006_057 : ¬ ImpliesOver Law026 Law006 Law057 :=
+  @not_impliesOver_of_witness Law026 Law006 Law057 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L057
+theorem not_imp_CYC_006_058 : ¬ ImpliesOver Law026 Law006 Law058 :=
+  @not_impliesOver_of_witness Law026 Law006 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L058
+theorem not_imp_CYC_006_059 : ¬ ImpliesOver Law026 Law006 Law059 :=
+  @not_impliesOver_of_witness Law026 Law006 Law059 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L059
+theorem not_imp_CYC_006_060 : ¬ ImpliesOver Law026 Law006 Law060 :=
+  @not_impliesOver_of_witness Law026 Law006 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L060
+theorem not_imp_CYC_006_061 : ¬ ImpliesOver Law026 Law006 Law061 :=
+  @not_impliesOver_of_witness Law026 Law006 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L061
+theorem imp_CYC_006_062 : ImpliesOver Law026 Law006 Law062 := hasse_CYC_006_062
+theorem imp_CYC_006_063 : ImpliesOver Law026 Law006 Law063 := hasse_CYC_006_063
+theorem not_imp_CYC_006_064 : ¬ ImpliesOver Law026 Law006 Law064 :=
+  @not_impliesOver_of_witness Law026 Law006 Law064 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L064
+theorem not_imp_CYC_006_065 : ¬ ImpliesOver Law026 Law006 Law065 :=
+  @not_impliesOver_of_witness Law026 Law006 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L065
+theorem not_imp_CYC_006_066 : ¬ ImpliesOver Law026 Law006 Law066 :=
+  @not_impliesOver_of_witness Law026 Law006 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L066
+theorem not_imp_CYC_006_067 : ¬ ImpliesOver Law026 Law006 Law067 :=
+  @not_impliesOver_of_witness Law026 Law006 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L067
+theorem not_imp_CYC_006_068 : ¬ ImpliesOver Law026 Law006 Law068 :=
+  @not_impliesOver_of_witness Law026 Law006 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L068
+theorem not_imp_CYC_006_069 : ¬ ImpliesOver Law026 Law006 Law069 :=
+  @not_impliesOver_of_witness Law026 Law006 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L069
+theorem not_imp_CYC_006_070 : ¬ ImpliesOver Law026 Law006 Law070 :=
+  @not_impliesOver_of_witness Law026 Law006 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L070
+theorem not_imp_CYC_006_071 : ¬ ImpliesOver Law026 Law006 Law071 :=
+  @not_impliesOver_of_witness Law026 Law006 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L071
+theorem not_imp_CYC_006_072 : ¬ ImpliesOver Law026 Law006 Law072 :=
+  @not_impliesOver_of_witness Law026 Law006 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L072
+theorem not_imp_CYC_006_073 : ¬ ImpliesOver Law026 Law006 Law073 :=
+  @not_impliesOver_of_witness Law026 Law006 Law073 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L073
+theorem not_imp_CYC_006_074 : ¬ ImpliesOver Law026 Law006 Law074 :=
+  @not_impliesOver_of_witness Law026 Law006 Law074 w_CYC_06_T w_CYC_06_M w_CYC_06_L026 w_CYC_06_L006 w_CYC_06_not_L074
+theorem not_imp_CYC_006_075 : ¬ ImpliesOver Law026 Law006 Law075 :=
+  @not_impliesOver_of_witness Law026 Law006 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L075
+theorem not_imp_CYC_006_076 : ¬ ImpliesOver Law026 Law006 Law076 :=
+  @not_impliesOver_of_witness Law026 Law006 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L076
+theorem imp_CYC_006_077 : ImpliesOver Law026 Law006 Law077 := hasse_CYC_006_077
+theorem not_imp_CYC_006_078 : ¬ ImpliesOver Law026 Law006 Law078 :=
+  @not_impliesOver_of_witness Law026 Law006 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L078
+theorem not_imp_CYC_006_079 : ¬ ImpliesOver Law026 Law006 Law079 :=
+  @not_impliesOver_of_witness Law026 Law006 Law079 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L079
+theorem not_imp_CYC_006_080 : ¬ ImpliesOver Law026 Law006 Law080 :=
+  @not_impliesOver_of_witness Law026 Law006 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L080
+theorem not_imp_CYC_006_081 : ¬ ImpliesOver Law026 Law006 Law081 :=
+  @not_impliesOver_of_witness Law026 Law006 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L081
+theorem not_imp_CYC_006_082 : ¬ ImpliesOver Law026 Law006 Law082 :=
+  @not_impliesOver_of_witness Law026 Law006 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L082
+theorem not_imp_CYC_006_083 : ¬ ImpliesOver Law026 Law006 Law083 :=
+  @not_impliesOver_of_witness Law026 Law006 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L083
+theorem not_imp_CYC_006_084 : ¬ ImpliesOver Law026 Law006 Law084 :=
+  @not_impliesOver_of_witness Law026 Law006 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L084
+theorem not_imp_CYC_006_085 : ¬ ImpliesOver Law026 Law006 Law085 :=
+  @not_impliesOver_of_witness Law026 Law006 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L085
+theorem not_imp_CYC_006_086 : ¬ ImpliesOver Law026 Law006 Law086 :=
+  @not_impliesOver_of_witness Law026 Law006 Law086 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L086
+theorem not_imp_CYC_006_087 : ¬ ImpliesOver Law026 Law006 Law087 :=
+  @not_impliesOver_of_witness Law026 Law006 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L087
+theorem not_imp_CYC_006_088 : ¬ ImpliesOver Law026 Law006 Law088 :=
+  @not_impliesOver_of_witness Law026 Law006 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L088
+theorem not_imp_CYC_006_089 : ¬ ImpliesOver Law026 Law006 Law089 :=
+  @not_impliesOver_of_witness Law026 Law006 Law089 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L089
+theorem not_imp_CYC_006_090 : ¬ ImpliesOver Law026 Law006 Law090 :=
+  @not_impliesOver_of_witness Law026 Law006 Law090 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L090
+theorem not_imp_CYC_006_091 : ¬ ImpliesOver Law026 Law006 Law091 :=
+  @not_impliesOver_of_witness Law026 Law006 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L091
+theorem not_imp_CYC_006_092 : ¬ ImpliesOver Law026 Law006 Law092 :=
+  @not_impliesOver_of_witness Law026 Law006 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L092
+theorem not_imp_CYC_006_093 : ¬ ImpliesOver Law026 Law006 Law093 :=
+  @not_impliesOver_of_witness Law026 Law006 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L093
+theorem not_imp_CYC_006_094 : ¬ ImpliesOver Law026 Law006 Law094 :=
+  @not_impliesOver_of_witness Law026 Law006 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L094
+theorem not_imp_CYC_006_095 : ¬ ImpliesOver Law026 Law006 Law095 :=
+  @not_impliesOver_of_witness Law026 Law006 Law095 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L095
+theorem not_imp_CYC_006_096 : ¬ ImpliesOver Law026 Law006 Law096 :=
+  @not_impliesOver_of_witness Law026 Law006 Law096 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L096
+theorem not_imp_CYC_006_097 : ¬ ImpliesOver Law026 Law006 Law097 :=
+  @not_impliesOver_of_witness Law026 Law006 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L097
+theorem not_imp_CYC_006_098 : ¬ ImpliesOver Law026 Law006 Law098 :=
+  @not_impliesOver_of_witness Law026 Law006 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L098
+theorem not_imp_CYC_006_099 : ¬ ImpliesOver Law026 Law006 Law099 :=
+  @not_impliesOver_of_witness Law026 Law006 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L099
+theorem not_imp_CYC_006_100 : ¬ ImpliesOver Law026 Law006 Law100 :=
+  @not_impliesOver_of_witness Law026 Law006 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L100
+theorem not_imp_CYC_006_101 : ¬ ImpliesOver Law026 Law006 Law101 :=
+  @not_impliesOver_of_witness Law026 Law006 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L101
+theorem not_imp_CYC_006_102 : ¬ ImpliesOver Law026 Law006 Law102 :=
+  @not_impliesOver_of_witness Law026 Law006 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L102
+theorem not_imp_CYC_006_103 : ¬ ImpliesOver Law026 Law006 Law103 :=
+  @not_impliesOver_of_witness Law026 Law006 Law103 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L103
+theorem not_imp_CYC_006_104 : ¬ ImpliesOver Law026 Law006 Law104 :=
+  @not_impliesOver_of_witness Law026 Law006 Law104 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L104
+theorem not_imp_CYC_006_105 : ¬ ImpliesOver Law026 Law006 Law105 :=
+  @not_impliesOver_of_witness Law026 Law006 Law105 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L105
+theorem not_imp_CYC_006_106 : ¬ ImpliesOver Law026 Law006 Law106 :=
+  @not_impliesOver_of_witness Law026 Law006 Law106 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L106
+theorem not_imp_CYC_006_107 : ¬ ImpliesOver Law026 Law006 Law107 :=
+  @not_impliesOver_of_witness Law026 Law006 Law107 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L107
+theorem not_imp_CYC_006_108 : ¬ ImpliesOver Law026 Law006 Law108 :=
+  @not_impliesOver_of_witness Law026 Law006 Law108 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L108
+theorem not_imp_CYC_006_109 : ¬ ImpliesOver Law026 Law006 Law109 :=
+  @not_impliesOver_of_witness Law026 Law006 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L109
+theorem not_imp_CYC_006_110 : ¬ ImpliesOver Law026 Law006 Law110 :=
+  @not_impliesOver_of_witness Law026 Law006 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L006 w_CYC_00_not_L110
+theorem not_imp_CYC_006_111 : ¬ ImpliesOver Law026 Law006 Law111 :=
+  @not_impliesOver_of_witness Law026 Law006 Law111 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L006 w_CYC_17_not_L111
+theorem not_imp_CYC_007_000 : ¬ ImpliesOver Law026 Law007 Law000 :=
+  @not_impliesOver_of_witness Law026 Law007 Law000 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L000
+theorem not_imp_CYC_007_001 : ¬ ImpliesOver Law026 Law007 Law001 :=
+  @not_impliesOver_of_witness Law026 Law007 Law001 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L001
+theorem not_imp_CYC_007_002 : ¬ ImpliesOver Law026 Law007 Law002 :=
+  @not_impliesOver_of_witness Law026 Law007 Law002 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L002
+theorem not_imp_CYC_007_003 : ¬ ImpliesOver Law026 Law007 Law003 :=
+  @not_impliesOver_of_witness Law026 Law007 Law003 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L003
+theorem not_imp_CYC_007_004 : ¬ ImpliesOver Law026 Law007 Law004 :=
+  @not_impliesOver_of_witness Law026 Law007 Law004 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L004
+theorem not_imp_CYC_007_005 : ¬ ImpliesOver Law026 Law007 Law005 :=
+  @not_impliesOver_of_witness Law026 Law007 Law005 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L005
+theorem not_imp_CYC_007_006 : ¬ ImpliesOver Law026 Law007 Law006 :=
+  @not_impliesOver_of_witness Law026 Law007 Law006 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L006
+theorem imp_CYC_007_007 : ImpliesOver Law026 Law007 Law007 := impliesOver_refl
+theorem not_imp_CYC_007_008 : ¬ ImpliesOver Law026 Law007 Law008 :=
+  @not_impliesOver_of_witness Law026 Law007 Law008 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L008
+theorem not_imp_CYC_007_009 : ¬ ImpliesOver Law026 Law007 Law009 :=
+  @not_impliesOver_of_witness Law026 Law007 Law009 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L009
+theorem not_imp_CYC_007_010 : ¬ ImpliesOver Law026 Law007 Law010 :=
+  @not_impliesOver_of_witness Law026 Law007 Law010 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L010
+theorem not_imp_CYC_007_011 : ¬ ImpliesOver Law026 Law007 Law011 :=
+  @not_impliesOver_of_witness Law026 Law007 Law011 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L011
+theorem not_imp_CYC_007_012 : ¬ ImpliesOver Law026 Law007 Law012 :=
+  @not_impliesOver_of_witness Law026 Law007 Law012 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L012
+theorem not_imp_CYC_007_013 : ¬ ImpliesOver Law026 Law007 Law013 :=
+  @not_impliesOver_of_witness Law026 Law007 Law013 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L013
+theorem not_imp_CYC_007_014 : ¬ ImpliesOver Law026 Law007 Law014 :=
+  @not_impliesOver_of_witness Law026 Law007 Law014 w_CYC_13_T w_CYC_13_M w_CYC_13_L026 w_CYC_13_L007 w_CYC_13_not_L014
+theorem imp_CYC_007_015 : ImpliesOver Law026 Law007 Law015 := hasse_CYC_007_015
+theorem not_imp_CYC_007_016 : ¬ ImpliesOver Law026 Law007 Law016 :=
+  @not_impliesOver_of_witness Law026 Law007 Law016 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L016
+theorem not_imp_CYC_007_017 : ¬ ImpliesOver Law026 Law007 Law017 :=
+  @not_impliesOver_of_witness Law026 Law007 Law017 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L017
+theorem not_imp_CYC_007_018 : ¬ ImpliesOver Law026 Law007 Law018 :=
+  @not_impliesOver_of_witness Law026 Law007 Law018 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L018
+theorem not_imp_CYC_007_019 : ¬ ImpliesOver Law026 Law007 Law019 :=
+  @not_impliesOver_of_witness Law026 Law007 Law019 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L019
+theorem not_imp_CYC_007_020 : ¬ ImpliesOver Law026 Law007 Law020 :=
+  @not_impliesOver_of_witness Law026 Law007 Law020 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L020
+theorem not_imp_CYC_007_021 : ¬ ImpliesOver Law026 Law007 Law021 :=
+  @not_impliesOver_of_witness Law026 Law007 Law021 w_CYC_13_T w_CYC_13_M w_CYC_13_L026 w_CYC_13_L007 w_CYC_13_not_L021
+theorem not_imp_CYC_007_022 : ¬ ImpliesOver Law026 Law007 Law022 :=
+  @not_impliesOver_of_witness Law026 Law007 Law022 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L022
+theorem not_imp_CYC_007_023 : ¬ ImpliesOver Law026 Law007 Law023 :=
+  @not_impliesOver_of_witness Law026 Law007 Law023 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L023
+theorem not_imp_CYC_007_024 : ¬ ImpliesOver Law026 Law007 Law024 :=
+  @not_impliesOver_of_witness Law026 Law007 Law024 w_CYC_10_T w_CYC_10_M w_CYC_10_L026 w_CYC_10_L007 w_CYC_10_not_L024
+theorem not_imp_CYC_007_025 : ¬ ImpliesOver Law026 Law007 Law025 :=
+  @not_impliesOver_of_witness Law026 Law007 Law025 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L025
+theorem imp_CYC_007_026 : ImpliesOver Law026 Law007 Law026 := impliesOver_trans (hasse_CYC_007_015) hasse_CYC_015_026
+theorem not_imp_CYC_007_027 : ¬ ImpliesOver Law026 Law007 Law027 :=
+  @not_impliesOver_of_witness Law026 Law007 Law027 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L027
+theorem not_imp_CYC_007_028 : ¬ ImpliesOver Law026 Law007 Law028 :=
+  @not_impliesOver_of_witness Law026 Law007 Law028 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L028
+theorem not_imp_CYC_007_029 : ¬ ImpliesOver Law026 Law007 Law029 :=
+  @not_impliesOver_of_witness Law026 Law007 Law029 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L029
+theorem not_imp_CYC_007_030 : ¬ ImpliesOver Law026 Law007 Law030 :=
+  @not_impliesOver_of_witness Law026 Law007 Law030 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L030
+theorem not_imp_CYC_007_031 : ¬ ImpliesOver Law026 Law007 Law031 :=
+  @not_impliesOver_of_witness Law026 Law007 Law031 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L031
+theorem not_imp_CYC_007_032 : ¬ ImpliesOver Law026 Law007 Law032 :=
+  @not_impliesOver_of_witness Law026 Law007 Law032 w_CYC_10_T w_CYC_10_M w_CYC_10_L026 w_CYC_10_L007 w_CYC_10_not_L032
+theorem not_imp_CYC_007_033 : ¬ ImpliesOver Law026 Law007 Law033 :=
+  @not_impliesOver_of_witness Law026 Law007 Law033 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L033
+theorem not_imp_CYC_007_034 : ¬ ImpliesOver Law026 Law007 Law034 :=
+  @not_impliesOver_of_witness Law026 Law007 Law034 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L034
+theorem not_imp_CYC_007_035 : ¬ ImpliesOver Law026 Law007 Law035 :=
+  @not_impliesOver_of_witness Law026 Law007 Law035 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L035
+theorem not_imp_CYC_007_036 : ¬ ImpliesOver Law026 Law007 Law036 :=
+  @not_impliesOver_of_witness Law026 Law007 Law036 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L036
+theorem not_imp_CYC_007_037 : ¬ ImpliesOver Law026 Law007 Law037 :=
+  @not_impliesOver_of_witness Law026 Law007 Law037 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L037
+theorem not_imp_CYC_007_038 : ¬ ImpliesOver Law026 Law007 Law038 :=
+  @not_impliesOver_of_witness Law026 Law007 Law038 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L038
+theorem not_imp_CYC_007_039 : ¬ ImpliesOver Law026 Law007 Law039 :=
+  @not_impliesOver_of_witness Law026 Law007 Law039 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L007 w_CYC_02_not_L039
+theorem not_imp_CYC_007_040 : ¬ ImpliesOver Law026 Law007 Law040 :=
+  @not_impliesOver_of_witness Law026 Law007 Law040 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L007 w_CYC_02_not_L040
+theorem not_imp_CYC_007_041 : ¬ ImpliesOver Law026 Law007 Law041 :=
+  @not_impliesOver_of_witness Law026 Law007 Law041 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L041
+theorem not_imp_CYC_007_042 : ¬ ImpliesOver Law026 Law007 Law042 :=
+  @not_impliesOver_of_witness Law026 Law007 Law042 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L042
+theorem not_imp_CYC_007_043 : ¬ ImpliesOver Law026 Law007 Law043 :=
+  @not_impliesOver_of_witness Law026 Law007 Law043 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L043
+theorem not_imp_CYC_007_044 : ¬ ImpliesOver Law026 Law007 Law044 :=
+  @not_impliesOver_of_witness Law026 Law007 Law044 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L044
+theorem not_imp_CYC_007_045 : ¬ ImpliesOver Law026 Law007 Law045 :=
+  @not_impliesOver_of_witness Law026 Law007 Law045 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L045
+theorem not_imp_CYC_007_046 : ¬ ImpliesOver Law026 Law007 Law046 :=
+  @not_impliesOver_of_witness Law026 Law007 Law046 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L046
+theorem not_imp_CYC_007_047 : ¬ ImpliesOver Law026 Law007 Law047 :=
+  @not_impliesOver_of_witness Law026 Law007 Law047 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L047
+theorem not_imp_CYC_007_048 : ¬ ImpliesOver Law026 Law007 Law048 :=
+  @not_impliesOver_of_witness Law026 Law007 Law048 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L048
+theorem not_imp_CYC_007_049 : ¬ ImpliesOver Law026 Law007 Law049 :=
+  @not_impliesOver_of_witness Law026 Law007 Law049 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L049
+theorem not_imp_CYC_007_050 : ¬ ImpliesOver Law026 Law007 Law050 :=
+  @not_impliesOver_of_witness Law026 Law007 Law050 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L050
+theorem not_imp_CYC_007_051 : ¬ ImpliesOver Law026 Law007 Law051 :=
+  @not_impliesOver_of_witness Law026 Law007 Law051 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L051
+theorem not_imp_CYC_007_052 : ¬ ImpliesOver Law026 Law007 Law052 :=
+  @not_impliesOver_of_witness Law026 Law007 Law052 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L052
+theorem not_imp_CYC_007_053 : ¬ ImpliesOver Law026 Law007 Law053 :=
+  @not_impliesOver_of_witness Law026 Law007 Law053 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L053
+theorem not_imp_CYC_007_054 : ¬ ImpliesOver Law026 Law007 Law054 :=
+  @not_impliesOver_of_witness Law026 Law007 Law054 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L054
+theorem not_imp_CYC_007_055 : ¬ ImpliesOver Law026 Law007 Law055 :=
+  @not_impliesOver_of_witness Law026 Law007 Law055 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L055
+theorem not_imp_CYC_007_056 : ¬ ImpliesOver Law026 Law007 Law056 :=
+  @not_impliesOver_of_witness Law026 Law007 Law056 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L007 w_CYC_02_not_L056
+theorem not_imp_CYC_007_057 : ¬ ImpliesOver Law026 Law007 Law057 :=
+  @not_impliesOver_of_witness Law026 Law007 Law057 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L057
+theorem not_imp_CYC_007_058 : ¬ ImpliesOver Law026 Law007 Law058 :=
+  @not_impliesOver_of_witness Law026 Law007 Law058 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L058
+theorem not_imp_CYC_007_059 : ¬ ImpliesOver Law026 Law007 Law059 :=
+  @not_impliesOver_of_witness Law026 Law007 Law059 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L059
+theorem not_imp_CYC_007_060 : ¬ ImpliesOver Law026 Law007 Law060 :=
+  @not_impliesOver_of_witness Law026 Law007 Law060 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L060
+theorem imp_CYC_007_061 : ImpliesOver Law026 Law007 Law061 := hasse_CYC_007_061
+theorem not_imp_CYC_007_062 : ¬ ImpliesOver Law026 Law007 Law062 :=
+  @not_impliesOver_of_witness Law026 Law007 Law062 w_CYC_13_T w_CYC_13_M w_CYC_13_L026 w_CYC_13_L007 w_CYC_13_not_L062
+theorem not_imp_CYC_007_063 : ¬ ImpliesOver Law026 Law007 Law063 :=
+  @not_impliesOver_of_witness Law026 Law007 Law063 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L063
+theorem not_imp_CYC_007_064 : ¬ ImpliesOver Law026 Law007 Law064 :=
+  @not_impliesOver_of_witness Law026 Law007 Law064 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L064
+theorem not_imp_CYC_007_065 : ¬ ImpliesOver Law026 Law007 Law065 :=
+  @not_impliesOver_of_witness Law026 Law007 Law065 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L065
+theorem not_imp_CYC_007_066 : ¬ ImpliesOver Law026 Law007 Law066 :=
+  @not_impliesOver_of_witness Law026 Law007 Law066 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L066
+theorem not_imp_CYC_007_067 : ¬ ImpliesOver Law026 Law007 Law067 :=
+  @not_impliesOver_of_witness Law026 Law007 Law067 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L067
+theorem not_imp_CYC_007_068 : ¬ ImpliesOver Law026 Law007 Law068 :=
+  @not_impliesOver_of_witness Law026 Law007 Law068 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L068
+theorem not_imp_CYC_007_069 : ¬ ImpliesOver Law026 Law007 Law069 :=
+  @not_impliesOver_of_witness Law026 Law007 Law069 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L069
+theorem not_imp_CYC_007_070 : ¬ ImpliesOver Law026 Law007 Law070 :=
+  @not_impliesOver_of_witness Law026 Law007 Law070 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L070
+theorem not_imp_CYC_007_071 : ¬ ImpliesOver Law026 Law007 Law071 :=
+  @not_impliesOver_of_witness Law026 Law007 Law071 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L071
+theorem not_imp_CYC_007_072 : ¬ ImpliesOver Law026 Law007 Law072 :=
+  @not_impliesOver_of_witness Law026 Law007 Law072 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L072
+theorem not_imp_CYC_007_073 : ¬ ImpliesOver Law026 Law007 Law073 :=
+  @not_impliesOver_of_witness Law026 Law007 Law073 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L073
+theorem not_imp_CYC_007_074 : ¬ ImpliesOver Law026 Law007 Law074 :=
+  @not_impliesOver_of_witness Law026 Law007 Law074 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L074
+theorem not_imp_CYC_007_075 : ¬ ImpliesOver Law026 Law007 Law075 :=
+  @not_impliesOver_of_witness Law026 Law007 Law075 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L075
+theorem not_imp_CYC_007_076 : ¬ ImpliesOver Law026 Law007 Law076 :=
+  @not_impliesOver_of_witness Law026 Law007 Law076 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L076
+theorem not_imp_CYC_007_077 : ¬ ImpliesOver Law026 Law007 Law077 :=
+  @not_impliesOver_of_witness Law026 Law007 Law077 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L077
+theorem not_imp_CYC_007_078 : ¬ ImpliesOver Law026 Law007 Law078 :=
+  @not_impliesOver_of_witness Law026 Law007 Law078 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L078
+theorem not_imp_CYC_007_079 : ¬ ImpliesOver Law026 Law007 Law079 :=
+  @not_impliesOver_of_witness Law026 Law007 Law079 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L079
+theorem not_imp_CYC_007_080 : ¬ ImpliesOver Law026 Law007 Law080 :=
+  @not_impliesOver_of_witness Law026 Law007 Law080 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L080
+theorem not_imp_CYC_007_081 : ¬ ImpliesOver Law026 Law007 Law081 :=
+  @not_impliesOver_of_witness Law026 Law007 Law081 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L081
+theorem not_imp_CYC_007_082 : ¬ ImpliesOver Law026 Law007 Law082 :=
+  @not_impliesOver_of_witness Law026 Law007 Law082 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L082
+theorem not_imp_CYC_007_083 : ¬ ImpliesOver Law026 Law007 Law083 :=
+  @not_impliesOver_of_witness Law026 Law007 Law083 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L083
+theorem not_imp_CYC_007_084 : ¬ ImpliesOver Law026 Law007 Law084 :=
+  @not_impliesOver_of_witness Law026 Law007 Law084 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L084
+theorem not_imp_CYC_007_085 : ¬ ImpliesOver Law026 Law007 Law085 :=
+  @not_impliesOver_of_witness Law026 Law007 Law085 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L085
+theorem not_imp_CYC_007_086 : ¬ ImpliesOver Law026 Law007 Law086 :=
+  @not_impliesOver_of_witness Law026 Law007 Law086 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L086
+theorem not_imp_CYC_007_087 : ¬ ImpliesOver Law026 Law007 Law087 :=
+  @not_impliesOver_of_witness Law026 Law007 Law087 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L087
+theorem not_imp_CYC_007_088 : ¬ ImpliesOver Law026 Law007 Law088 :=
+  @not_impliesOver_of_witness Law026 Law007 Law088 w_CYC_10_T w_CYC_10_M w_CYC_10_L026 w_CYC_10_L007 w_CYC_10_not_L088
+theorem not_imp_CYC_007_089 : ¬ ImpliesOver Law026 Law007 Law089 :=
+  @not_impliesOver_of_witness Law026 Law007 Law089 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L089
+theorem not_imp_CYC_007_090 : ¬ ImpliesOver Law026 Law007 Law090 :=
+  @not_impliesOver_of_witness Law026 Law007 Law090 w_CYC_10_T w_CYC_10_M w_CYC_10_L026 w_CYC_10_L007 w_CYC_10_not_L090
+theorem not_imp_CYC_007_091 : ¬ ImpliesOver Law026 Law007 Law091 :=
+  @not_impliesOver_of_witness Law026 Law007 Law091 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L091
+theorem not_imp_CYC_007_092 : ¬ ImpliesOver Law026 Law007 Law092 :=
+  @not_impliesOver_of_witness Law026 Law007 Law092 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L092
+theorem not_imp_CYC_007_093 : ¬ ImpliesOver Law026 Law007 Law093 :=
+  @not_impliesOver_of_witness Law026 Law007 Law093 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L093
+theorem not_imp_CYC_007_094 : ¬ ImpliesOver Law026 Law007 Law094 :=
+  @not_impliesOver_of_witness Law026 Law007 Law094 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L094
+theorem not_imp_CYC_007_095 : ¬ ImpliesOver Law026 Law007 Law095 :=
+  @not_impliesOver_of_witness Law026 Law007 Law095 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L095
+theorem not_imp_CYC_007_096 : ¬ ImpliesOver Law026 Law007 Law096 :=
+  @not_impliesOver_of_witness Law026 Law007 Law096 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L096
+theorem not_imp_CYC_007_097 : ¬ ImpliesOver Law026 Law007 Law097 :=
+  @not_impliesOver_of_witness Law026 Law007 Law097 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L097
+theorem not_imp_CYC_007_098 : ¬ ImpliesOver Law026 Law007 Law098 :=
+  @not_impliesOver_of_witness Law026 Law007 Law098 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L098
+theorem not_imp_CYC_007_099 : ¬ ImpliesOver Law026 Law007 Law099 :=
+  @not_impliesOver_of_witness Law026 Law007 Law099 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L099
+theorem not_imp_CYC_007_100 : ¬ ImpliesOver Law026 Law007 Law100 :=
+  @not_impliesOver_of_witness Law026 Law007 Law100 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L100
+theorem not_imp_CYC_007_101 : ¬ ImpliesOver Law026 Law007 Law101 :=
+  @not_impliesOver_of_witness Law026 Law007 Law101 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L101
+theorem not_imp_CYC_007_102 : ¬ ImpliesOver Law026 Law007 Law102 :=
+  @not_impliesOver_of_witness Law026 Law007 Law102 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L102
+theorem not_imp_CYC_007_103 : ¬ ImpliesOver Law026 Law007 Law103 :=
+  @not_impliesOver_of_witness Law026 Law007 Law103 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L103
+theorem not_imp_CYC_007_104 : ¬ ImpliesOver Law026 Law007 Law104 :=
+  @not_impliesOver_of_witness Law026 Law007 Law104 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L104
+theorem not_imp_CYC_007_105 : ¬ ImpliesOver Law026 Law007 Law105 :=
+  @not_impliesOver_of_witness Law026 Law007 Law105 w_CYC_10_T w_CYC_10_M w_CYC_10_L026 w_CYC_10_L007 w_CYC_10_not_L105
+theorem not_imp_CYC_007_106 : ¬ ImpliesOver Law026 Law007 Law106 :=
+  @not_impliesOver_of_witness Law026 Law007 Law106 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L106
+theorem not_imp_CYC_007_107 : ¬ ImpliesOver Law026 Law007 Law107 :=
+  @not_impliesOver_of_witness Law026 Law007 Law107 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L107
+theorem not_imp_CYC_007_108 : ¬ ImpliesOver Law026 Law007 Law108 :=
+  @not_impliesOver_of_witness Law026 Law007 Law108 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L108
+theorem not_imp_CYC_007_109 : ¬ ImpliesOver Law026 Law007 Law109 :=
+  @not_impliesOver_of_witness Law026 Law007 Law109 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L007 w_CYC_05_not_L109
+theorem not_imp_CYC_007_110 : ¬ ImpliesOver Law026 Law007 Law110 :=
+  @not_impliesOver_of_witness Law026 Law007 Law110 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L007 w_CYC_08_not_L110
+theorem not_imp_CYC_007_111 : ¬ ImpliesOver Law026 Law007 Law111 :=
+  @not_impliesOver_of_witness Law026 Law007 Law111 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L007 w_CYC_02_not_L111
+theorem not_imp_CYC_008_000 : ¬ ImpliesOver Law026 Law008 Law000 :=
+  @not_impliesOver_of_witness Law026 Law008 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L000
+theorem not_imp_CYC_008_001 : ¬ ImpliesOver Law026 Law008 Law001 :=
+  @not_impliesOver_of_witness Law026 Law008 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L001
+theorem not_imp_CYC_008_002 : ¬ ImpliesOver Law026 Law008 Law002 :=
+  @not_impliesOver_of_witness Law026 Law008 Law002 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L002
+theorem not_imp_CYC_008_003 : ¬ ImpliesOver Law026 Law008 Law003 :=
+  @not_impliesOver_of_witness Law026 Law008 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L003
+theorem not_imp_CYC_008_004 : ¬ ImpliesOver Law026 Law008 Law004 :=
+  @not_impliesOver_of_witness Law026 Law008 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L004
+theorem not_imp_CYC_008_005 : ¬ ImpliesOver Law026 Law008 Law005 :=
+  @not_impliesOver_of_witness Law026 Law008 Law005 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L005
+theorem not_imp_CYC_008_006 : ¬ ImpliesOver Law026 Law008 Law006 :=
+  @not_impliesOver_of_witness Law026 Law008 Law006 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L006
+theorem not_imp_CYC_008_007 : ¬ ImpliesOver Law026 Law008 Law007 :=
+  @not_impliesOver_of_witness Law026 Law008 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L007
+theorem imp_CYC_008_008 : ImpliesOver Law026 Law008 Law008 := impliesOver_refl
+theorem not_imp_CYC_008_009 : ¬ ImpliesOver Law026 Law008 Law009 :=
+  @not_impliesOver_of_witness Law026 Law008 Law009 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L009
+theorem not_imp_CYC_008_010 : ¬ ImpliesOver Law026 Law008 Law010 :=
+  @not_impliesOver_of_witness Law026 Law008 Law010 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L010
+theorem not_imp_CYC_008_011 : ¬ ImpliesOver Law026 Law008 Law011 :=
+  @not_impliesOver_of_witness Law026 Law008 Law011 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L011
+theorem not_imp_CYC_008_012 : ¬ ImpliesOver Law026 Law008 Law012 :=
+  @not_impliesOver_of_witness Law026 Law008 Law012 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L012
+theorem not_imp_CYC_008_013 : ¬ ImpliesOver Law026 Law008 Law013 :=
+  @not_impliesOver_of_witness Law026 Law008 Law013 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L013
+theorem not_imp_CYC_008_014 : ¬ ImpliesOver Law026 Law008 Law014 :=
+  @not_impliesOver_of_witness Law026 Law008 Law014 w_CYC_40_T w_CYC_40_M w_CYC_40_L026 w_CYC_40_L008 w_CYC_40_not_L014
+theorem not_imp_CYC_008_015 : ¬ ImpliesOver Law026 Law008 Law015 :=
+  @not_impliesOver_of_witness Law026 Law008 Law015 w_CYC_40_T w_CYC_40_M w_CYC_40_L026 w_CYC_40_L008 w_CYC_40_not_L015
+theorem not_imp_CYC_008_016 : ¬ ImpliesOver Law026 Law008 Law016 :=
+  @not_impliesOver_of_witness Law026 Law008 Law016 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L008 w_CYC_17_not_L016
+theorem not_imp_CYC_008_017 : ¬ ImpliesOver Law026 Law008 Law017 :=
+  @not_impliesOver_of_witness Law026 Law008 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L017
+theorem not_imp_CYC_008_018 : ¬ ImpliesOver Law026 Law008 Law018 :=
+  @not_impliesOver_of_witness Law026 Law008 Law018 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L018
+theorem not_imp_CYC_008_019 : ¬ ImpliesOver Law026 Law008 Law019 :=
+  @not_impliesOver_of_witness Law026 Law008 Law019 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L019
+theorem not_imp_CYC_008_020 : ¬ ImpliesOver Law026 Law008 Law020 :=
+  @not_impliesOver_of_witness Law026 Law008 Law020 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L020
+theorem not_imp_CYC_008_021 : ¬ ImpliesOver Law026 Law008 Law021 :=
+  @not_impliesOver_of_witness Law026 Law008 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L021
+theorem not_imp_CYC_008_022 : ¬ ImpliesOver Law026 Law008 Law022 :=
+  @not_impliesOver_of_witness Law026 Law008 Law022 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L022
+theorem not_imp_CYC_008_023 : ¬ ImpliesOver Law026 Law008 Law023 :=
+  @not_impliesOver_of_witness Law026 Law008 Law023 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L023
+theorem not_imp_CYC_008_024 : ¬ ImpliesOver Law026 Law008 Law024 :=
+  @not_impliesOver_of_witness Law026 Law008 Law024 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L008 w_CYC_17_not_L024
+theorem not_imp_CYC_008_025 : ¬ ImpliesOver Law026 Law008 Law025 :=
+  @not_impliesOver_of_witness Law026 Law008 Law025 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L025
+theorem imp_CYC_008_026 : ImpliesOver Law026 Law008 Law026 := hasse_CYC_008_026
+theorem not_imp_CYC_008_027 : ¬ ImpliesOver Law026 Law008 Law027 :=
+  @not_impliesOver_of_witness Law026 Law008 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L027
+theorem not_imp_CYC_008_028 : ¬ ImpliesOver Law026 Law008 Law028 :=
+  @not_impliesOver_of_witness Law026 Law008 Law028 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L028
+theorem not_imp_CYC_008_029 : ¬ ImpliesOver Law026 Law008 Law029 :=
+  @not_impliesOver_of_witness Law026 Law008 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L029
+theorem not_imp_CYC_008_030 : ¬ ImpliesOver Law026 Law008 Law030 :=
+  @not_impliesOver_of_witness Law026 Law008 Law030 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L030
+theorem not_imp_CYC_008_031 : ¬ ImpliesOver Law026 Law008 Law031 :=
+  @not_impliesOver_of_witness Law026 Law008 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L031
+theorem not_imp_CYC_008_032 : ¬ ImpliesOver Law026 Law008 Law032 :=
+  @not_impliesOver_of_witness Law026 Law008 Law032 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L008 w_CYC_17_not_L032
+theorem not_imp_CYC_008_033 : ¬ ImpliesOver Law026 Law008 Law033 :=
+  @not_impliesOver_of_witness Law026 Law008 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L033
+theorem not_imp_CYC_008_034 : ¬ ImpliesOver Law026 Law008 Law034 :=
+  @not_impliesOver_of_witness Law026 Law008 Law034 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L034
+theorem not_imp_CYC_008_035 : ¬ ImpliesOver Law026 Law008 Law035 :=
+  @not_impliesOver_of_witness Law026 Law008 Law035 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L035
+theorem not_imp_CYC_008_036 : ¬ ImpliesOver Law026 Law008 Law036 :=
+  @not_impliesOver_of_witness Law026 Law008 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L036
+theorem not_imp_CYC_008_037 : ¬ ImpliesOver Law026 Law008 Law037 :=
+  @not_impliesOver_of_witness Law026 Law008 Law037 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L037
+theorem not_imp_CYC_008_038 : ¬ ImpliesOver Law026 Law008 Law038 :=
+  @not_impliesOver_of_witness Law026 Law008 Law038 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L038
+theorem not_imp_CYC_008_039 : ¬ ImpliesOver Law026 Law008 Law039 :=
+  @not_impliesOver_of_witness Law026 Law008 Law039 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L008 w_CYC_17_not_L039
+theorem not_imp_CYC_008_040 : ¬ ImpliesOver Law026 Law008 Law040 :=
+  @not_impliesOver_of_witness Law026 Law008 Law040 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L008 w_CYC_17_not_L040
+theorem not_imp_CYC_008_041 : ¬ ImpliesOver Law026 Law008 Law041 :=
+  @not_impliesOver_of_witness Law026 Law008 Law041 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L041
+theorem not_imp_CYC_008_042 : ¬ ImpliesOver Law026 Law008 Law042 :=
+  @not_impliesOver_of_witness Law026 Law008 Law042 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L042
+theorem not_imp_CYC_008_043 : ¬ ImpliesOver Law026 Law008 Law043 :=
+  @not_impliesOver_of_witness Law026 Law008 Law043 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L043
+theorem not_imp_CYC_008_044 : ¬ ImpliesOver Law026 Law008 Law044 :=
+  @not_impliesOver_of_witness Law026 Law008 Law044 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L044
+theorem not_imp_CYC_008_045 : ¬ ImpliesOver Law026 Law008 Law045 :=
+  @not_impliesOver_of_witness Law026 Law008 Law045 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L045
+theorem not_imp_CYC_008_046 : ¬ ImpliesOver Law026 Law008 Law046 :=
+  @not_impliesOver_of_witness Law026 Law008 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L046
+theorem not_imp_CYC_008_047 : ¬ ImpliesOver Law026 Law008 Law047 :=
+  @not_impliesOver_of_witness Law026 Law008 Law047 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L047
+theorem not_imp_CYC_008_048 : ¬ ImpliesOver Law026 Law008 Law048 :=
+  @not_impliesOver_of_witness Law026 Law008 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L048
+theorem not_imp_CYC_008_049 : ¬ ImpliesOver Law026 Law008 Law049 :=
+  @not_impliesOver_of_witness Law026 Law008 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L049
+theorem not_imp_CYC_008_050 : ¬ ImpliesOver Law026 Law008 Law050 :=
+  @not_impliesOver_of_witness Law026 Law008 Law050 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L050
+theorem not_imp_CYC_008_051 : ¬ ImpliesOver Law026 Law008 Law051 :=
+  @not_impliesOver_of_witness Law026 Law008 Law051 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L008 w_CYC_17_not_L051
+theorem not_imp_CYC_008_052 : ¬ ImpliesOver Law026 Law008 Law052 :=
+  @not_impliesOver_of_witness Law026 Law008 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L052
+theorem not_imp_CYC_008_053 : ¬ ImpliesOver Law026 Law008 Law053 :=
+  @not_impliesOver_of_witness Law026 Law008 Law053 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L053
+theorem not_imp_CYC_008_054 : ¬ ImpliesOver Law026 Law008 Law054 :=
+  @not_impliesOver_of_witness Law026 Law008 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L054
+theorem not_imp_CYC_008_055 : ¬ ImpliesOver Law026 Law008 Law055 :=
+  @not_impliesOver_of_witness Law026 Law008 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L055
+theorem not_imp_CYC_008_056 : ¬ ImpliesOver Law026 Law008 Law056 :=
+  @not_impliesOver_of_witness Law026 Law008 Law056 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L008 w_CYC_17_not_L056
+theorem not_imp_CYC_008_057 : ¬ ImpliesOver Law026 Law008 Law057 :=
+  @not_impliesOver_of_witness Law026 Law008 Law057 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L057
+theorem not_imp_CYC_008_058 : ¬ ImpliesOver Law026 Law008 Law058 :=
+  @not_impliesOver_of_witness Law026 Law008 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L058
+theorem not_imp_CYC_008_059 : ¬ ImpliesOver Law026 Law008 Law059 :=
+  @not_impliesOver_of_witness Law026 Law008 Law059 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L059
+theorem not_imp_CYC_008_060 : ¬ ImpliesOver Law026 Law008 Law060 :=
+  @not_impliesOver_of_witness Law026 Law008 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L060
+theorem not_imp_CYC_008_061 : ¬ ImpliesOver Law026 Law008 Law061 :=
+  @not_impliesOver_of_witness Law026 Law008 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L061
+theorem not_imp_CYC_008_062 : ¬ ImpliesOver Law026 Law008 Law062 :=
+  @not_impliesOver_of_witness Law026 Law008 Law062 w_CYC_40_T w_CYC_40_M w_CYC_40_L026 w_CYC_40_L008 w_CYC_40_not_L062
+theorem not_imp_CYC_008_063 : ¬ ImpliesOver Law026 Law008 Law063 :=
+  @not_impliesOver_of_witness Law026 Law008 Law063 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L063
+theorem not_imp_CYC_008_064 : ¬ ImpliesOver Law026 Law008 Law064 :=
+  @not_impliesOver_of_witness Law026 Law008 Law064 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L064
+theorem not_imp_CYC_008_065 : ¬ ImpliesOver Law026 Law008 Law065 :=
+  @not_impliesOver_of_witness Law026 Law008 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L065
+theorem not_imp_CYC_008_066 : ¬ ImpliesOver Law026 Law008 Law066 :=
+  @not_impliesOver_of_witness Law026 Law008 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L066
+theorem not_imp_CYC_008_067 : ¬ ImpliesOver Law026 Law008 Law067 :=
+  @not_impliesOver_of_witness Law026 Law008 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L067
+theorem not_imp_CYC_008_068 : ¬ ImpliesOver Law026 Law008 Law068 :=
+  @not_impliesOver_of_witness Law026 Law008 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L068
+theorem not_imp_CYC_008_069 : ¬ ImpliesOver Law026 Law008 Law069 :=
+  @not_impliesOver_of_witness Law026 Law008 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L069
+theorem not_imp_CYC_008_070 : ¬ ImpliesOver Law026 Law008 Law070 :=
+  @not_impliesOver_of_witness Law026 Law008 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L070
+theorem not_imp_CYC_008_071 : ¬ ImpliesOver Law026 Law008 Law071 :=
+  @not_impliesOver_of_witness Law026 Law008 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L071
+theorem not_imp_CYC_008_072 : ¬ ImpliesOver Law026 Law008 Law072 :=
+  @not_impliesOver_of_witness Law026 Law008 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L072
+theorem not_imp_CYC_008_073 : ¬ ImpliesOver Law026 Law008 Law073 :=
+  @not_impliesOver_of_witness Law026 Law008 Law073 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L073
+theorem not_imp_CYC_008_074 : ¬ ImpliesOver Law026 Law008 Law074 :=
+  @not_impliesOver_of_witness Law026 Law008 Law074 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L074
+theorem not_imp_CYC_008_075 : ¬ ImpliesOver Law026 Law008 Law075 :=
+  @not_impliesOver_of_witness Law026 Law008 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L075
+theorem not_imp_CYC_008_076 : ¬ ImpliesOver Law026 Law008 Law076 :=
+  @not_impliesOver_of_witness Law026 Law008 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L076
+theorem not_imp_CYC_008_077 : ¬ ImpliesOver Law026 Law008 Law077 :=
+  @not_impliesOver_of_witness Law026 Law008 Law077 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L077
+theorem not_imp_CYC_008_078 : ¬ ImpliesOver Law026 Law008 Law078 :=
+  @not_impliesOver_of_witness Law026 Law008 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L078
+theorem not_imp_CYC_008_079 : ¬ ImpliesOver Law026 Law008 Law079 :=
+  @not_impliesOver_of_witness Law026 Law008 Law079 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L079
+theorem not_imp_CYC_008_080 : ¬ ImpliesOver Law026 Law008 Law080 :=
+  @not_impliesOver_of_witness Law026 Law008 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L080
+theorem not_imp_CYC_008_081 : ¬ ImpliesOver Law026 Law008 Law081 :=
+  @not_impliesOver_of_witness Law026 Law008 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L081
+theorem not_imp_CYC_008_082 : ¬ ImpliesOver Law026 Law008 Law082 :=
+  @not_impliesOver_of_witness Law026 Law008 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L082
+theorem not_imp_CYC_008_083 : ¬ ImpliesOver Law026 Law008 Law083 :=
+  @not_impliesOver_of_witness Law026 Law008 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L083
+theorem not_imp_CYC_008_084 : ¬ ImpliesOver Law026 Law008 Law084 :=
+  @not_impliesOver_of_witness Law026 Law008 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L084
+theorem not_imp_CYC_008_085 : ¬ ImpliesOver Law026 Law008 Law085 :=
+  @not_impliesOver_of_witness Law026 Law008 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L085
+theorem not_imp_CYC_008_086 : ¬ ImpliesOver Law026 Law008 Law086 :=
+  @not_impliesOver_of_witness Law026 Law008 Law086 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L086
+theorem not_imp_CYC_008_087 : ¬ ImpliesOver Law026 Law008 Law087 :=
+  @not_impliesOver_of_witness Law026 Law008 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L087
+theorem not_imp_CYC_008_088 : ¬ ImpliesOver Law026 Law008 Law088 :=
+  @not_impliesOver_of_witness Law026 Law008 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L088
+theorem not_imp_CYC_008_089 : ¬ ImpliesOver Law026 Law008 Law089 :=
+  @not_impliesOver_of_witness Law026 Law008 Law089 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L089
+theorem not_imp_CYC_008_090 : ¬ ImpliesOver Law026 Law008 Law090 :=
+  @not_impliesOver_of_witness Law026 Law008 Law090 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L008 w_CYC_17_not_L090
+theorem not_imp_CYC_008_091 : ¬ ImpliesOver Law026 Law008 Law091 :=
+  @not_impliesOver_of_witness Law026 Law008 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L091
+theorem not_imp_CYC_008_092 : ¬ ImpliesOver Law026 Law008 Law092 :=
+  @not_impliesOver_of_witness Law026 Law008 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L092
+theorem not_imp_CYC_008_093 : ¬ ImpliesOver Law026 Law008 Law093 :=
+  @not_impliesOver_of_witness Law026 Law008 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L093
+theorem not_imp_CYC_008_094 : ¬ ImpliesOver Law026 Law008 Law094 :=
+  @not_impliesOver_of_witness Law026 Law008 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L094
+theorem not_imp_CYC_008_095 : ¬ ImpliesOver Law026 Law008 Law095 :=
+  @not_impliesOver_of_witness Law026 Law008 Law095 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L095
+theorem not_imp_CYC_008_096 : ¬ ImpliesOver Law026 Law008 Law096 :=
+  @not_impliesOver_of_witness Law026 Law008 Law096 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L096
+theorem not_imp_CYC_008_097 : ¬ ImpliesOver Law026 Law008 Law097 :=
+  @not_impliesOver_of_witness Law026 Law008 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L097
+theorem not_imp_CYC_008_098 : ¬ ImpliesOver Law026 Law008 Law098 :=
+  @not_impliesOver_of_witness Law026 Law008 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L098
+theorem not_imp_CYC_008_099 : ¬ ImpliesOver Law026 Law008 Law099 :=
+  @not_impliesOver_of_witness Law026 Law008 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L099
+theorem not_imp_CYC_008_100 : ¬ ImpliesOver Law026 Law008 Law100 :=
+  @not_impliesOver_of_witness Law026 Law008 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L100
+theorem not_imp_CYC_008_101 : ¬ ImpliesOver Law026 Law008 Law101 :=
+  @not_impliesOver_of_witness Law026 Law008 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L101
+theorem not_imp_CYC_008_102 : ¬ ImpliesOver Law026 Law008 Law102 :=
+  @not_impliesOver_of_witness Law026 Law008 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L102
+theorem not_imp_CYC_008_103 : ¬ ImpliesOver Law026 Law008 Law103 :=
+  @not_impliesOver_of_witness Law026 Law008 Law103 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L103
+theorem not_imp_CYC_008_104 : ¬ ImpliesOver Law026 Law008 Law104 :=
+  @not_impliesOver_of_witness Law026 Law008 Law104 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L104
+theorem not_imp_CYC_008_105 : ¬ ImpliesOver Law026 Law008 Law105 :=
+  @not_impliesOver_of_witness Law026 Law008 Law105 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L008 w_CYC_17_not_L105
+theorem not_imp_CYC_008_106 : ¬ ImpliesOver Law026 Law008 Law106 :=
+  @not_impliesOver_of_witness Law026 Law008 Law106 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L106
+theorem not_imp_CYC_008_107 : ¬ ImpliesOver Law026 Law008 Law107 :=
+  @not_impliesOver_of_witness Law026 Law008 Law107 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L107
+theorem not_imp_CYC_008_108 : ¬ ImpliesOver Law026 Law008 Law108 :=
+  @not_impliesOver_of_witness Law026 Law008 Law108 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L008 w_CYC_08_not_L108
+theorem not_imp_CYC_008_109 : ¬ ImpliesOver Law026 Law008 Law109 :=
+  @not_impliesOver_of_witness Law026 Law008 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L109
+theorem not_imp_CYC_008_110 : ¬ ImpliesOver Law026 Law008 Law110 :=
+  @not_impliesOver_of_witness Law026 Law008 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L008 w_CYC_00_not_L110
+theorem not_imp_CYC_008_111 : ¬ ImpliesOver Law026 Law008 Law111 :=
+  @not_impliesOver_of_witness Law026 Law008 Law111 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L008 w_CYC_17_not_L111
+theorem not_imp_CYC_009_000 : ¬ ImpliesOver Law026 Law009 Law000 :=
+  @not_impliesOver_of_witness Law026 Law009 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L000
+theorem not_imp_CYC_009_001 : ¬ ImpliesOver Law026 Law009 Law001 :=
+  @not_impliesOver_of_witness Law026 Law009 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L001
+theorem not_imp_CYC_009_002 : ¬ ImpliesOver Law026 Law009 Law002 :=
+  @not_impliesOver_of_witness Law026 Law009 Law002 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L002
+theorem not_imp_CYC_009_003 : ¬ ImpliesOver Law026 Law009 Law003 :=
+  @not_impliesOver_of_witness Law026 Law009 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L003
+theorem not_imp_CYC_009_004 : ¬ ImpliesOver Law026 Law009 Law004 :=
+  @not_impliesOver_of_witness Law026 Law009 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L004
+theorem not_imp_CYC_009_005 : ¬ ImpliesOver Law026 Law009 Law005 :=
+  @not_impliesOver_of_witness Law026 Law009 Law005 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L005
+theorem not_imp_CYC_009_006 : ¬ ImpliesOver Law026 Law009 Law006 :=
+  @not_impliesOver_of_witness Law026 Law009 Law006 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L006
+theorem not_imp_CYC_009_007 : ¬ ImpliesOver Law026 Law009 Law007 :=
+  @not_impliesOver_of_witness Law026 Law009 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L007
+theorem not_imp_CYC_009_008 : ¬ ImpliesOver Law026 Law009 Law008 :=
+  @not_impliesOver_of_witness Law026 Law009 Law008 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L008
+theorem imp_CYC_009_009 : ImpliesOver Law026 Law009 Law009 := impliesOver_refl
+theorem not_imp_CYC_009_010 : ¬ ImpliesOver Law026 Law009 Law010 :=
+  @not_impliesOver_of_witness Law026 Law009 Law010 w_CYC_23_T w_CYC_23_M w_CYC_23_L026 w_CYC_23_L009 w_CYC_23_not_L010
+theorem not_imp_CYC_009_011 : ¬ ImpliesOver Law026 Law009 Law011 :=
+  @not_impliesOver_of_witness Law026 Law009 Law011 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L011
+theorem not_imp_CYC_009_012 : ¬ ImpliesOver Law026 Law009 Law012 :=
+  @not_impliesOver_of_witness Law026 Law009 Law012 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L012
+theorem not_imp_CYC_009_013 : ¬ ImpliesOver Law026 Law009 Law013 :=
+  @not_impliesOver_of_witness Law026 Law009 Law013 w_CYC_23_T w_CYC_23_M w_CYC_23_L026 w_CYC_23_L009 w_CYC_23_not_L013
+theorem not_imp_CYC_009_014 : ¬ ImpliesOver Law026 Law009 Law014 :=
+  @not_impliesOver_of_witness Law026 Law009 Law014 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L014
+theorem not_imp_CYC_009_015 : ¬ ImpliesOver Law026 Law009 Law015 :=
+  @not_impliesOver_of_witness Law026 Law009 Law015 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L015
+theorem not_imp_CYC_009_016 : ¬ ImpliesOver Law026 Law009 Law016 :=
+  @not_impliesOver_of_witness Law026 Law009 Law016 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L016
+theorem not_imp_CYC_009_017 : ¬ ImpliesOver Law026 Law009 Law017 :=
+  @not_impliesOver_of_witness Law026 Law009 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L017
+theorem not_imp_CYC_009_018 : ¬ ImpliesOver Law026 Law009 Law018 :=
+  @not_impliesOver_of_witness Law026 Law009 Law018 w_CYC_23_T w_CYC_23_M w_CYC_23_L026 w_CYC_23_L009 w_CYC_23_not_L018
+theorem not_imp_CYC_009_019 : ¬ ImpliesOver Law026 Law009 Law019 :=
+  @not_impliesOver_of_witness Law026 Law009 Law019 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L019
+theorem not_imp_CYC_009_020 : ¬ ImpliesOver Law026 Law009 Law020 :=
+  @not_impliesOver_of_witness Law026 Law009 Law020 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L020
+theorem not_imp_CYC_009_021 : ¬ ImpliesOver Law026 Law009 Law021 :=
+  @not_impliesOver_of_witness Law026 Law009 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L021
+theorem not_imp_CYC_009_022 : ¬ ImpliesOver Law026 Law009 Law022 :=
+  @not_impliesOver_of_witness Law026 Law009 Law022 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L022
+theorem not_imp_CYC_009_023 : ¬ ImpliesOver Law026 Law009 Law023 :=
+  @not_impliesOver_of_witness Law026 Law009 Law023 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L023
+theorem not_imp_CYC_009_024 : ¬ ImpliesOver Law026 Law009 Law024 :=
+  @not_impliesOver_of_witness Law026 Law009 Law024 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L024
+theorem not_imp_CYC_009_025 : ¬ ImpliesOver Law026 Law009 Law025 :=
+  @not_impliesOver_of_witness Law026 Law009 Law025 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L025
+theorem imp_CYC_009_026 : ImpliesOver Law026 Law009 Law026 := hasse_CYC_009_026
+theorem not_imp_CYC_009_027 : ¬ ImpliesOver Law026 Law009 Law027 :=
+  @not_impliesOver_of_witness Law026 Law009 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L027
+theorem not_imp_CYC_009_028 : ¬ ImpliesOver Law026 Law009 Law028 :=
+  @not_impliesOver_of_witness Law026 Law009 Law028 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L028
+theorem not_imp_CYC_009_029 : ¬ ImpliesOver Law026 Law009 Law029 :=
+  @not_impliesOver_of_witness Law026 Law009 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L029
+theorem not_imp_CYC_009_030 : ¬ ImpliesOver Law026 Law009 Law030 :=
+  @not_impliesOver_of_witness Law026 Law009 Law030 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L030
+theorem not_imp_CYC_009_031 : ¬ ImpliesOver Law026 Law009 Law031 :=
+  @not_impliesOver_of_witness Law026 Law009 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L031
+theorem not_imp_CYC_009_032 : ¬ ImpliesOver Law026 Law009 Law032 :=
+  @not_impliesOver_of_witness Law026 Law009 Law032 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L032
+theorem not_imp_CYC_009_033 : ¬ ImpliesOver Law026 Law009 Law033 :=
+  @not_impliesOver_of_witness Law026 Law009 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L033
+theorem not_imp_CYC_009_034 : ¬ ImpliesOver Law026 Law009 Law034 :=
+  @not_impliesOver_of_witness Law026 Law009 Law034 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L034
+theorem not_imp_CYC_009_035 : ¬ ImpliesOver Law026 Law009 Law035 :=
+  @not_impliesOver_of_witness Law026 Law009 Law035 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L035
+theorem not_imp_CYC_009_036 : ¬ ImpliesOver Law026 Law009 Law036 :=
+  @not_impliesOver_of_witness Law026 Law009 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L036
+theorem not_imp_CYC_009_037 : ¬ ImpliesOver Law026 Law009 Law037 :=
+  @not_impliesOver_of_witness Law026 Law009 Law037 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L037
+theorem not_imp_CYC_009_038 : ¬ ImpliesOver Law026 Law009 Law038 :=
+  @not_impliesOver_of_witness Law026 Law009 Law038 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L038
+theorem not_imp_CYC_009_039 : ¬ ImpliesOver Law026 Law009 Law039 :=
+  @not_impliesOver_of_witness Law026 Law009 Law039 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L039
+theorem not_imp_CYC_009_040 : ¬ ImpliesOver Law026 Law009 Law040 :=
+  @not_impliesOver_of_witness Law026 Law009 Law040 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L040
+theorem not_imp_CYC_009_041 : ¬ ImpliesOver Law026 Law009 Law041 :=
+  @not_impliesOver_of_witness Law026 Law009 Law041 w_CYC_20_T w_CYC_20_M w_CYC_20_L026 w_CYC_20_L009 w_CYC_20_not_L041
+theorem not_imp_CYC_009_042 : ¬ ImpliesOver Law026 Law009 Law042 :=
+  @not_impliesOver_of_witness Law026 Law009 Law042 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L042
+theorem not_imp_CYC_009_043 : ¬ ImpliesOver Law026 Law009 Law043 :=
+  @not_impliesOver_of_witness Law026 Law009 Law043 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L043
+theorem not_imp_CYC_009_044 : ¬ ImpliesOver Law026 Law009 Law044 :=
+  @not_impliesOver_of_witness Law026 Law009 Law044 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L044
+theorem not_imp_CYC_009_045 : ¬ ImpliesOver Law026 Law009 Law045 :=
+  @not_impliesOver_of_witness Law026 Law009 Law045 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L045
+theorem not_imp_CYC_009_046 : ¬ ImpliesOver Law026 Law009 Law046 :=
+  @not_impliesOver_of_witness Law026 Law009 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L046
+theorem not_imp_CYC_009_047 : ¬ ImpliesOver Law026 Law009 Law047 :=
+  @not_impliesOver_of_witness Law026 Law009 Law047 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L047
+theorem not_imp_CYC_009_048 : ¬ ImpliesOver Law026 Law009 Law048 :=
+  @not_impliesOver_of_witness Law026 Law009 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L048
+theorem not_imp_CYC_009_049 : ¬ ImpliesOver Law026 Law009 Law049 :=
+  @not_impliesOver_of_witness Law026 Law009 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L049
+theorem not_imp_CYC_009_050 : ¬ ImpliesOver Law026 Law009 Law050 :=
+  @not_impliesOver_of_witness Law026 Law009 Law050 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L050
+theorem not_imp_CYC_009_051 : ¬ ImpliesOver Law026 Law009 Law051 :=
+  @not_impliesOver_of_witness Law026 Law009 Law051 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L051
+theorem not_imp_CYC_009_052 : ¬ ImpliesOver Law026 Law009 Law052 :=
+  @not_impliesOver_of_witness Law026 Law009 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L052
+theorem not_imp_CYC_009_053 : ¬ ImpliesOver Law026 Law009 Law053 :=
+  @not_impliesOver_of_witness Law026 Law009 Law053 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L053
+theorem not_imp_CYC_009_054 : ¬ ImpliesOver Law026 Law009 Law054 :=
+  @not_impliesOver_of_witness Law026 Law009 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L054
+theorem not_imp_CYC_009_055 : ¬ ImpliesOver Law026 Law009 Law055 :=
+  @not_impliesOver_of_witness Law026 Law009 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L055
+theorem not_imp_CYC_009_056 : ¬ ImpliesOver Law026 Law009 Law056 :=
+  @not_impliesOver_of_witness Law026 Law009 Law056 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L056
+theorem not_imp_CYC_009_057 : ¬ ImpliesOver Law026 Law009 Law057 :=
+  @not_impliesOver_of_witness Law026 Law009 Law057 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L057
+theorem not_imp_CYC_009_058 : ¬ ImpliesOver Law026 Law009 Law058 :=
+  @not_impliesOver_of_witness Law026 Law009 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L058
+theorem not_imp_CYC_009_059 : ¬ ImpliesOver Law026 Law009 Law059 :=
+  @not_impliesOver_of_witness Law026 Law009 Law059 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L059
+theorem not_imp_CYC_009_060 : ¬ ImpliesOver Law026 Law009 Law060 :=
+  @not_impliesOver_of_witness Law026 Law009 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L060
+theorem not_imp_CYC_009_061 : ¬ ImpliesOver Law026 Law009 Law061 :=
+  @not_impliesOver_of_witness Law026 Law009 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L061
+theorem not_imp_CYC_009_062 : ¬ ImpliesOver Law026 Law009 Law062 :=
+  @not_impliesOver_of_witness Law026 Law009 Law062 w_CYC_23_T w_CYC_23_M w_CYC_23_L026 w_CYC_23_L009 w_CYC_23_not_L062
+theorem not_imp_CYC_009_063 : ¬ ImpliesOver Law026 Law009 Law063 :=
+  @not_impliesOver_of_witness Law026 Law009 Law063 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L063
+theorem not_imp_CYC_009_064 : ¬ ImpliesOver Law026 Law009 Law064 :=
+  @not_impliesOver_of_witness Law026 Law009 Law064 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L064
+theorem not_imp_CYC_009_065 : ¬ ImpliesOver Law026 Law009 Law065 :=
+  @not_impliesOver_of_witness Law026 Law009 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L065
+theorem not_imp_CYC_009_066 : ¬ ImpliesOver Law026 Law009 Law066 :=
+  @not_impliesOver_of_witness Law026 Law009 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L066
+theorem not_imp_CYC_009_067 : ¬ ImpliesOver Law026 Law009 Law067 :=
+  @not_impliesOver_of_witness Law026 Law009 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L067
+theorem not_imp_CYC_009_068 : ¬ ImpliesOver Law026 Law009 Law068 :=
+  @not_impliesOver_of_witness Law026 Law009 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L068
+theorem not_imp_CYC_009_069 : ¬ ImpliesOver Law026 Law009 Law069 :=
+  @not_impliesOver_of_witness Law026 Law009 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L069
+theorem not_imp_CYC_009_070 : ¬ ImpliesOver Law026 Law009 Law070 :=
+  @not_impliesOver_of_witness Law026 Law009 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L070
+theorem not_imp_CYC_009_071 : ¬ ImpliesOver Law026 Law009 Law071 :=
+  @not_impliesOver_of_witness Law026 Law009 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L071
+theorem not_imp_CYC_009_072 : ¬ ImpliesOver Law026 Law009 Law072 :=
+  @not_impliesOver_of_witness Law026 Law009 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L072
+theorem not_imp_CYC_009_073 : ¬ ImpliesOver Law026 Law009 Law073 :=
+  @not_impliesOver_of_witness Law026 Law009 Law073 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L073
+theorem not_imp_CYC_009_074 : ¬ ImpliesOver Law026 Law009 Law074 :=
+  @not_impliesOver_of_witness Law026 Law009 Law074 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L074
+theorem not_imp_CYC_009_075 : ¬ ImpliesOver Law026 Law009 Law075 :=
+  @not_impliesOver_of_witness Law026 Law009 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L075
+theorem not_imp_CYC_009_076 : ¬ ImpliesOver Law026 Law009 Law076 :=
+  @not_impliesOver_of_witness Law026 Law009 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L076
+theorem not_imp_CYC_009_077 : ¬ ImpliesOver Law026 Law009 Law077 :=
+  @not_impliesOver_of_witness Law026 Law009 Law077 w_CYC_23_T w_CYC_23_M w_CYC_23_L026 w_CYC_23_L009 w_CYC_23_not_L077
+theorem not_imp_CYC_009_078 : ¬ ImpliesOver Law026 Law009 Law078 :=
+  @not_impliesOver_of_witness Law026 Law009 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L078
+theorem not_imp_CYC_009_079 : ¬ ImpliesOver Law026 Law009 Law079 :=
+  @not_impliesOver_of_witness Law026 Law009 Law079 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L079
+theorem not_imp_CYC_009_080 : ¬ ImpliesOver Law026 Law009 Law080 :=
+  @not_impliesOver_of_witness Law026 Law009 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L080
+theorem not_imp_CYC_009_081 : ¬ ImpliesOver Law026 Law009 Law081 :=
+  @not_impliesOver_of_witness Law026 Law009 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L081
+theorem not_imp_CYC_009_082 : ¬ ImpliesOver Law026 Law009 Law082 :=
+  @not_impliesOver_of_witness Law026 Law009 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L082
+theorem not_imp_CYC_009_083 : ¬ ImpliesOver Law026 Law009 Law083 :=
+  @not_impliesOver_of_witness Law026 Law009 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L083
+theorem not_imp_CYC_009_084 : ¬ ImpliesOver Law026 Law009 Law084 :=
+  @not_impliesOver_of_witness Law026 Law009 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L084
+theorem not_imp_CYC_009_085 : ¬ ImpliesOver Law026 Law009 Law085 :=
+  @not_impliesOver_of_witness Law026 Law009 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L085
+theorem not_imp_CYC_009_086 : ¬ ImpliesOver Law026 Law009 Law086 :=
+  @not_impliesOver_of_witness Law026 Law009 Law086 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L086
+theorem not_imp_CYC_009_087 : ¬ ImpliesOver Law026 Law009 Law087 :=
+  @not_impliesOver_of_witness Law026 Law009 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L087
+theorem not_imp_CYC_009_088 : ¬ ImpliesOver Law026 Law009 Law088 :=
+  @not_impliesOver_of_witness Law026 Law009 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L088
+theorem not_imp_CYC_009_089 : ¬ ImpliesOver Law026 Law009 Law089 :=
+  @not_impliesOver_of_witness Law026 Law009 Law089 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L089
+theorem not_imp_CYC_009_090 : ¬ ImpliesOver Law026 Law009 Law090 :=
+  @not_impliesOver_of_witness Law026 Law009 Law090 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L090
+theorem not_imp_CYC_009_091 : ¬ ImpliesOver Law026 Law009 Law091 :=
+  @not_impliesOver_of_witness Law026 Law009 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L091
+theorem not_imp_CYC_009_092 : ¬ ImpliesOver Law026 Law009 Law092 :=
+  @not_impliesOver_of_witness Law026 Law009 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L092
+theorem not_imp_CYC_009_093 : ¬ ImpliesOver Law026 Law009 Law093 :=
+  @not_impliesOver_of_witness Law026 Law009 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L093
+theorem not_imp_CYC_009_094 : ¬ ImpliesOver Law026 Law009 Law094 :=
+  @not_impliesOver_of_witness Law026 Law009 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L094
+theorem not_imp_CYC_009_095 : ¬ ImpliesOver Law026 Law009 Law095 :=
+  @not_impliesOver_of_witness Law026 Law009 Law095 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L095
+theorem not_imp_CYC_009_096 : ¬ ImpliesOver Law026 Law009 Law096 :=
+  @not_impliesOver_of_witness Law026 Law009 Law096 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L096
+theorem not_imp_CYC_009_097 : ¬ ImpliesOver Law026 Law009 Law097 :=
+  @not_impliesOver_of_witness Law026 Law009 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L097
+theorem not_imp_CYC_009_098 : ¬ ImpliesOver Law026 Law009 Law098 :=
+  @not_impliesOver_of_witness Law026 Law009 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L098
+theorem not_imp_CYC_009_099 : ¬ ImpliesOver Law026 Law009 Law099 :=
+  @not_impliesOver_of_witness Law026 Law009 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L099
+theorem not_imp_CYC_009_100 : ¬ ImpliesOver Law026 Law009 Law100 :=
+  @not_impliesOver_of_witness Law026 Law009 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L100
+theorem not_imp_CYC_009_101 : ¬ ImpliesOver Law026 Law009 Law101 :=
+  @not_impliesOver_of_witness Law026 Law009 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L101
+theorem not_imp_CYC_009_102 : ¬ ImpliesOver Law026 Law009 Law102 :=
+  @not_impliesOver_of_witness Law026 Law009 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L102
+theorem not_imp_CYC_009_103 : ¬ ImpliesOver Law026 Law009 Law103 :=
+  @not_impliesOver_of_witness Law026 Law009 Law103 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L103
+theorem not_imp_CYC_009_104 : ¬ ImpliesOver Law026 Law009 Law104 :=
+  @not_impliesOver_of_witness Law026 Law009 Law104 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L104
+theorem not_imp_CYC_009_105 : ¬ ImpliesOver Law026 Law009 Law105 :=
+  @not_impliesOver_of_witness Law026 Law009 Law105 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L105
+theorem not_imp_CYC_009_106 : ¬ ImpliesOver Law026 Law009 Law106 :=
+  @not_impliesOver_of_witness Law026 Law009 Law106 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L106
+theorem not_imp_CYC_009_107 : ¬ ImpliesOver Law026 Law009 Law107 :=
+  @not_impliesOver_of_witness Law026 Law009 Law107 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L107
+theorem not_imp_CYC_009_108 : ¬ ImpliesOver Law026 Law009 Law108 :=
+  @not_impliesOver_of_witness Law026 Law009 Law108 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L009 w_CYC_17_not_L108
+theorem not_imp_CYC_009_109 : ¬ ImpliesOver Law026 Law009 Law109 :=
+  @not_impliesOver_of_witness Law026 Law009 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L109
+theorem not_imp_CYC_009_110 : ¬ ImpliesOver Law026 Law009 Law110 :=
+  @not_impliesOver_of_witness Law026 Law009 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L009 w_CYC_00_not_L110
+theorem not_imp_CYC_009_111 : ¬ ImpliesOver Law026 Law009 Law111 :=
+  @not_impliesOver_of_witness Law026 Law009 Law111 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L009 w_CYC_04_not_L111
+theorem not_imp_CYC_010_000 : ¬ ImpliesOver Law026 Law010 Law000 :=
+  @not_impliesOver_of_witness Law026 Law010 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L000
+theorem not_imp_CYC_010_001 : ¬ ImpliesOver Law026 Law010 Law001 :=
+  @not_impliesOver_of_witness Law026 Law010 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L001
+theorem not_imp_CYC_010_002 : ¬ ImpliesOver Law026 Law010 Law002 :=
+  @not_impliesOver_of_witness Law026 Law010 Law002 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L002
+theorem not_imp_CYC_010_003 : ¬ ImpliesOver Law026 Law010 Law003 :=
+  @not_impliesOver_of_witness Law026 Law010 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L003
+theorem not_imp_CYC_010_004 : ¬ ImpliesOver Law026 Law010 Law004 :=
+  @not_impliesOver_of_witness Law026 Law010 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L004
+theorem not_imp_CYC_010_005 : ¬ ImpliesOver Law026 Law010 Law005 :=
+  @not_impliesOver_of_witness Law026 Law010 Law005 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L005
+theorem not_imp_CYC_010_006 : ¬ ImpliesOver Law026 Law010 Law006 :=
+  @not_impliesOver_of_witness Law026 Law010 Law006 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L006
+theorem not_imp_CYC_010_007 : ¬ ImpliesOver Law026 Law010 Law007 :=
+  @not_impliesOver_of_witness Law026 Law010 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L007
+theorem not_imp_CYC_010_008 : ¬ ImpliesOver Law026 Law010 Law008 :=
+  @not_impliesOver_of_witness Law026 Law010 Law008 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L008
+theorem not_imp_CYC_010_009 : ¬ ImpliesOver Law026 Law010 Law009 :=
+  @not_impliesOver_of_witness Law026 Law010 Law009 w_CYC_09_T w_CYC_09_M w_CYC_09_L026 w_CYC_09_L010 w_CYC_09_not_L009
+theorem imp_CYC_010_010 : ImpliesOver Law026 Law010 Law010 := impliesOver_refl
+theorem not_imp_CYC_010_011 : ¬ ImpliesOver Law026 Law010 Law011 :=
+  @not_impliesOver_of_witness Law026 Law010 Law011 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L011
+theorem not_imp_CYC_010_012 : ¬ ImpliesOver Law026 Law010 Law012 :=
+  @not_impliesOver_of_witness Law026 Law010 Law012 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L012
+theorem not_imp_CYC_010_013 : ¬ ImpliesOver Law026 Law010 Law013 :=
+  @not_impliesOver_of_witness Law026 Law010 Law013 w_CYC_09_T w_CYC_09_M w_CYC_09_L026 w_CYC_09_L010 w_CYC_09_not_L013
+theorem not_imp_CYC_010_014 : ¬ ImpliesOver Law026 Law010 Law014 :=
+  @not_impliesOver_of_witness Law026 Law010 Law014 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L014
+theorem not_imp_CYC_010_015 : ¬ ImpliesOver Law026 Law010 Law015 :=
+  @not_impliesOver_of_witness Law026 Law010 Law015 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L015
+theorem not_imp_CYC_010_016 : ¬ ImpliesOver Law026 Law010 Law016 :=
+  @not_impliesOver_of_witness Law026 Law010 Law016 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L016
+theorem not_imp_CYC_010_017 : ¬ ImpliesOver Law026 Law010 Law017 :=
+  @not_impliesOver_of_witness Law026 Law010 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L017
+theorem not_imp_CYC_010_018 : ¬ ImpliesOver Law026 Law010 Law018 :=
+  @not_impliesOver_of_witness Law026 Law010 Law018 w_CYC_09_T w_CYC_09_M w_CYC_09_L026 w_CYC_09_L010 w_CYC_09_not_L018
+theorem not_imp_CYC_010_019 : ¬ ImpliesOver Law026 Law010 Law019 :=
+  @not_impliesOver_of_witness Law026 Law010 Law019 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L019
+theorem not_imp_CYC_010_020 : ¬ ImpliesOver Law026 Law010 Law020 :=
+  @not_impliesOver_of_witness Law026 Law010 Law020 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L020
+theorem not_imp_CYC_010_021 : ¬ ImpliesOver Law026 Law010 Law021 :=
+  @not_impliesOver_of_witness Law026 Law010 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L021
+theorem not_imp_CYC_010_022 : ¬ ImpliesOver Law026 Law010 Law022 :=
+  @not_impliesOver_of_witness Law026 Law010 Law022 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L022
+theorem not_imp_CYC_010_023 : ¬ ImpliesOver Law026 Law010 Law023 :=
+  @not_impliesOver_of_witness Law026 Law010 Law023 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L023
+theorem not_imp_CYC_010_024 : ¬ ImpliesOver Law026 Law010 Law024 :=
+  @not_impliesOver_of_witness Law026 Law010 Law024 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L024
+theorem not_imp_CYC_010_025 : ¬ ImpliesOver Law026 Law010 Law025 :=
+  @not_impliesOver_of_witness Law026 Law010 Law025 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L025
+theorem imp_CYC_010_026 : ImpliesOver Law026 Law010 Law026 := hasse_CYC_010_026
+theorem not_imp_CYC_010_027 : ¬ ImpliesOver Law026 Law010 Law027 :=
+  @not_impliesOver_of_witness Law026 Law010 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L027
+theorem not_imp_CYC_010_028 : ¬ ImpliesOver Law026 Law010 Law028 :=
+  @not_impliesOver_of_witness Law026 Law010 Law028 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L028
+theorem not_imp_CYC_010_029 : ¬ ImpliesOver Law026 Law010 Law029 :=
+  @not_impliesOver_of_witness Law026 Law010 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L029
+theorem not_imp_CYC_010_030 : ¬ ImpliesOver Law026 Law010 Law030 :=
+  @not_impliesOver_of_witness Law026 Law010 Law030 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L030
+theorem not_imp_CYC_010_031 : ¬ ImpliesOver Law026 Law010 Law031 :=
+  @not_impliesOver_of_witness Law026 Law010 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L031
+theorem not_imp_CYC_010_032 : ¬ ImpliesOver Law026 Law010 Law032 :=
+  @not_impliesOver_of_witness Law026 Law010 Law032 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L032
+theorem not_imp_CYC_010_033 : ¬ ImpliesOver Law026 Law010 Law033 :=
+  @not_impliesOver_of_witness Law026 Law010 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L033
+theorem not_imp_CYC_010_034 : ¬ ImpliesOver Law026 Law010 Law034 :=
+  @not_impliesOver_of_witness Law026 Law010 Law034 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L034
+theorem not_imp_CYC_010_035 : ¬ ImpliesOver Law026 Law010 Law035 :=
+  @not_impliesOver_of_witness Law026 Law010 Law035 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L035
+theorem not_imp_CYC_010_036 : ¬ ImpliesOver Law026 Law010 Law036 :=
+  @not_impliesOver_of_witness Law026 Law010 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L036
+theorem not_imp_CYC_010_037 : ¬ ImpliesOver Law026 Law010 Law037 :=
+  @not_impliesOver_of_witness Law026 Law010 Law037 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L037
+theorem not_imp_CYC_010_038 : ¬ ImpliesOver Law026 Law010 Law038 :=
+  @not_impliesOver_of_witness Law026 Law010 Law038 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L038
+theorem not_imp_CYC_010_039 : ¬ ImpliesOver Law026 Law010 Law039 :=
+  @not_impliesOver_of_witness Law026 Law010 Law039 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L039
+theorem not_imp_CYC_010_040 : ¬ ImpliesOver Law026 Law010 Law040 :=
+  @not_impliesOver_of_witness Law026 Law010 Law040 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L040
+theorem not_imp_CYC_010_041 : ¬ ImpliesOver Law026 Law010 Law041 :=
+  @not_impliesOver_of_witness Law026 Law010 Law041 w_CYC_09_T w_CYC_09_M w_CYC_09_L026 w_CYC_09_L010 w_CYC_09_not_L041
+theorem not_imp_CYC_010_042 : ¬ ImpliesOver Law026 Law010 Law042 :=
+  @not_impliesOver_of_witness Law026 Law010 Law042 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L042
+theorem not_imp_CYC_010_043 : ¬ ImpliesOver Law026 Law010 Law043 :=
+  @not_impliesOver_of_witness Law026 Law010 Law043 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L043
+theorem not_imp_CYC_010_044 : ¬ ImpliesOver Law026 Law010 Law044 :=
+  @not_impliesOver_of_witness Law026 Law010 Law044 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L044
+theorem not_imp_CYC_010_045 : ¬ ImpliesOver Law026 Law010 Law045 :=
+  @not_impliesOver_of_witness Law026 Law010 Law045 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L045
+theorem not_imp_CYC_010_046 : ¬ ImpliesOver Law026 Law010 Law046 :=
+  @not_impliesOver_of_witness Law026 Law010 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L046
+theorem not_imp_CYC_010_047 : ¬ ImpliesOver Law026 Law010 Law047 :=
+  @not_impliesOver_of_witness Law026 Law010 Law047 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L047
+theorem not_imp_CYC_010_048 : ¬ ImpliesOver Law026 Law010 Law048 :=
+  @not_impliesOver_of_witness Law026 Law010 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L048
+theorem not_imp_CYC_010_049 : ¬ ImpliesOver Law026 Law010 Law049 :=
+  @not_impliesOver_of_witness Law026 Law010 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L049
+theorem not_imp_CYC_010_050 : ¬ ImpliesOver Law026 Law010 Law050 :=
+  @not_impliesOver_of_witness Law026 Law010 Law050 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L050
+theorem not_imp_CYC_010_051 : ¬ ImpliesOver Law026 Law010 Law051 :=
+  @not_impliesOver_of_witness Law026 Law010 Law051 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L051
+theorem not_imp_CYC_010_052 : ¬ ImpliesOver Law026 Law010 Law052 :=
+  @not_impliesOver_of_witness Law026 Law010 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L052
+theorem not_imp_CYC_010_053 : ¬ ImpliesOver Law026 Law010 Law053 :=
+  @not_impliesOver_of_witness Law026 Law010 Law053 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L053
+theorem not_imp_CYC_010_054 : ¬ ImpliesOver Law026 Law010 Law054 :=
+  @not_impliesOver_of_witness Law026 Law010 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L054
+theorem not_imp_CYC_010_055 : ¬ ImpliesOver Law026 Law010 Law055 :=
+  @not_impliesOver_of_witness Law026 Law010 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L055
+theorem not_imp_CYC_010_056 : ¬ ImpliesOver Law026 Law010 Law056 :=
+  @not_impliesOver_of_witness Law026 Law010 Law056 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L056
+theorem not_imp_CYC_010_057 : ¬ ImpliesOver Law026 Law010 Law057 :=
+  @not_impliesOver_of_witness Law026 Law010 Law057 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L057
+theorem not_imp_CYC_010_058 : ¬ ImpliesOver Law026 Law010 Law058 :=
+  @not_impliesOver_of_witness Law026 Law010 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L058
+theorem not_imp_CYC_010_059 : ¬ ImpliesOver Law026 Law010 Law059 :=
+  @not_impliesOver_of_witness Law026 Law010 Law059 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L059
+theorem not_imp_CYC_010_060 : ¬ ImpliesOver Law026 Law010 Law060 :=
+  @not_impliesOver_of_witness Law026 Law010 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L060
+theorem not_imp_CYC_010_061 : ¬ ImpliesOver Law026 Law010 Law061 :=
+  @not_impliesOver_of_witness Law026 Law010 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L061
+theorem not_imp_CYC_010_062 : ¬ ImpliesOver Law026 Law010 Law062 :=
+  @not_impliesOver_of_witness Law026 Law010 Law062 w_CYC_09_T w_CYC_09_M w_CYC_09_L026 w_CYC_09_L010 w_CYC_09_not_L062
+theorem not_imp_CYC_010_063 : ¬ ImpliesOver Law026 Law010 Law063 :=
+  @not_impliesOver_of_witness Law026 Law010 Law063 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L063
+theorem not_imp_CYC_010_064 : ¬ ImpliesOver Law026 Law010 Law064 :=
+  @not_impliesOver_of_witness Law026 Law010 Law064 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L064
+theorem not_imp_CYC_010_065 : ¬ ImpliesOver Law026 Law010 Law065 :=
+  @not_impliesOver_of_witness Law026 Law010 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L065
+theorem not_imp_CYC_010_066 : ¬ ImpliesOver Law026 Law010 Law066 :=
+  @not_impliesOver_of_witness Law026 Law010 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L066
+theorem not_imp_CYC_010_067 : ¬ ImpliesOver Law026 Law010 Law067 :=
+  @not_impliesOver_of_witness Law026 Law010 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L067
+theorem not_imp_CYC_010_068 : ¬ ImpliesOver Law026 Law010 Law068 :=
+  @not_impliesOver_of_witness Law026 Law010 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L068
+theorem not_imp_CYC_010_069 : ¬ ImpliesOver Law026 Law010 Law069 :=
+  @not_impliesOver_of_witness Law026 Law010 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L069
+theorem not_imp_CYC_010_070 : ¬ ImpliesOver Law026 Law010 Law070 :=
+  @not_impliesOver_of_witness Law026 Law010 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L070
+theorem not_imp_CYC_010_071 : ¬ ImpliesOver Law026 Law010 Law071 :=
+  @not_impliesOver_of_witness Law026 Law010 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L071
+theorem not_imp_CYC_010_072 : ¬ ImpliesOver Law026 Law010 Law072 :=
+  @not_impliesOver_of_witness Law026 Law010 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L072
+theorem not_imp_CYC_010_073 : ¬ ImpliesOver Law026 Law010 Law073 :=
+  @not_impliesOver_of_witness Law026 Law010 Law073 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L073
+theorem not_imp_CYC_010_074 : ¬ ImpliesOver Law026 Law010 Law074 :=
+  @not_impliesOver_of_witness Law026 Law010 Law074 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L074
+theorem not_imp_CYC_010_075 : ¬ ImpliesOver Law026 Law010 Law075 :=
+  @not_impliesOver_of_witness Law026 Law010 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L075
+theorem not_imp_CYC_010_076 : ¬ ImpliesOver Law026 Law010 Law076 :=
+  @not_impliesOver_of_witness Law026 Law010 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L076
+theorem not_imp_CYC_010_077 : ¬ ImpliesOver Law026 Law010 Law077 :=
+  @not_impliesOver_of_witness Law026 Law010 Law077 w_CYC_09_T w_CYC_09_M w_CYC_09_L026 w_CYC_09_L010 w_CYC_09_not_L077
+theorem not_imp_CYC_010_078 : ¬ ImpliesOver Law026 Law010 Law078 :=
+  @not_impliesOver_of_witness Law026 Law010 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L078
+theorem not_imp_CYC_010_079 : ¬ ImpliesOver Law026 Law010 Law079 :=
+  @not_impliesOver_of_witness Law026 Law010 Law079 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L079
+theorem not_imp_CYC_010_080 : ¬ ImpliesOver Law026 Law010 Law080 :=
+  @not_impliesOver_of_witness Law026 Law010 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L080
+theorem not_imp_CYC_010_081 : ¬ ImpliesOver Law026 Law010 Law081 :=
+  @not_impliesOver_of_witness Law026 Law010 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L081
+theorem not_imp_CYC_010_082 : ¬ ImpliesOver Law026 Law010 Law082 :=
+  @not_impliesOver_of_witness Law026 Law010 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L082
+theorem not_imp_CYC_010_083 : ¬ ImpliesOver Law026 Law010 Law083 :=
+  @not_impliesOver_of_witness Law026 Law010 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L083
+theorem not_imp_CYC_010_084 : ¬ ImpliesOver Law026 Law010 Law084 :=
+  @not_impliesOver_of_witness Law026 Law010 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L084
+theorem not_imp_CYC_010_085 : ¬ ImpliesOver Law026 Law010 Law085 :=
+  @not_impliesOver_of_witness Law026 Law010 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L085
+theorem not_imp_CYC_010_086 : ¬ ImpliesOver Law026 Law010 Law086 :=
+  @not_impliesOver_of_witness Law026 Law010 Law086 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L086
+theorem not_imp_CYC_010_087 : ¬ ImpliesOver Law026 Law010 Law087 :=
+  @not_impliesOver_of_witness Law026 Law010 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L087
+theorem not_imp_CYC_010_088 : ¬ ImpliesOver Law026 Law010 Law088 :=
+  @not_impliesOver_of_witness Law026 Law010 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L088
+theorem not_imp_CYC_010_089 : ¬ ImpliesOver Law026 Law010 Law089 :=
+  @not_impliesOver_of_witness Law026 Law010 Law089 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L089
+theorem not_imp_CYC_010_090 : ¬ ImpliesOver Law026 Law010 Law090 :=
+  @not_impliesOver_of_witness Law026 Law010 Law090 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L090
+theorem not_imp_CYC_010_091 : ¬ ImpliesOver Law026 Law010 Law091 :=
+  @not_impliesOver_of_witness Law026 Law010 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L091
+theorem not_imp_CYC_010_092 : ¬ ImpliesOver Law026 Law010 Law092 :=
+  @not_impliesOver_of_witness Law026 Law010 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L092
+theorem not_imp_CYC_010_093 : ¬ ImpliesOver Law026 Law010 Law093 :=
+  @not_impliesOver_of_witness Law026 Law010 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L093
+theorem not_imp_CYC_010_094 : ¬ ImpliesOver Law026 Law010 Law094 :=
+  @not_impliesOver_of_witness Law026 Law010 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L094
+theorem not_imp_CYC_010_095 : ¬ ImpliesOver Law026 Law010 Law095 :=
+  @not_impliesOver_of_witness Law026 Law010 Law095 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L095
+theorem not_imp_CYC_010_096 : ¬ ImpliesOver Law026 Law010 Law096 :=
+  @not_impliesOver_of_witness Law026 Law010 Law096 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L096
+theorem not_imp_CYC_010_097 : ¬ ImpliesOver Law026 Law010 Law097 :=
+  @not_impliesOver_of_witness Law026 Law010 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L097
+theorem not_imp_CYC_010_098 : ¬ ImpliesOver Law026 Law010 Law098 :=
+  @not_impliesOver_of_witness Law026 Law010 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L098
+theorem not_imp_CYC_010_099 : ¬ ImpliesOver Law026 Law010 Law099 :=
+  @not_impliesOver_of_witness Law026 Law010 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L099
+theorem not_imp_CYC_010_100 : ¬ ImpliesOver Law026 Law010 Law100 :=
+  @not_impliesOver_of_witness Law026 Law010 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L100
+theorem not_imp_CYC_010_101 : ¬ ImpliesOver Law026 Law010 Law101 :=
+  @not_impliesOver_of_witness Law026 Law010 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L101
+theorem not_imp_CYC_010_102 : ¬ ImpliesOver Law026 Law010 Law102 :=
+  @not_impliesOver_of_witness Law026 Law010 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L102
+theorem not_imp_CYC_010_103 : ¬ ImpliesOver Law026 Law010 Law103 :=
+  @not_impliesOver_of_witness Law026 Law010 Law103 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L103
+theorem not_imp_CYC_010_104 : ¬ ImpliesOver Law026 Law010 Law104 :=
+  @not_impliesOver_of_witness Law026 Law010 Law104 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L104
+theorem not_imp_CYC_010_105 : ¬ ImpliesOver Law026 Law010 Law105 :=
+  @not_impliesOver_of_witness Law026 Law010 Law105 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L105
+theorem not_imp_CYC_010_106 : ¬ ImpliesOver Law026 Law010 Law106 :=
+  @not_impliesOver_of_witness Law026 Law010 Law106 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L106
+theorem not_imp_CYC_010_107 : ¬ ImpliesOver Law026 Law010 Law107 :=
+  @not_impliesOver_of_witness Law026 Law010 Law107 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L107
+theorem not_imp_CYC_010_108 : ¬ ImpliesOver Law026 Law010 Law108 :=
+  @not_impliesOver_of_witness Law026 Law010 Law108 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L010 w_CYC_17_not_L108
+theorem not_imp_CYC_010_109 : ¬ ImpliesOver Law026 Law010 Law109 :=
+  @not_impliesOver_of_witness Law026 Law010 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L109
+theorem not_imp_CYC_010_110 : ¬ ImpliesOver Law026 Law010 Law110 :=
+  @not_impliesOver_of_witness Law026 Law010 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L010 w_CYC_00_not_L110
+theorem not_imp_CYC_010_111 : ¬ ImpliesOver Law026 Law010 Law111 :=
+  @not_impliesOver_of_witness Law026 Law010 Law111 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L010 w_CYC_04_not_L111
+theorem not_imp_CYC_011_000 : ¬ ImpliesOver Law026 Law011 Law000 :=
+  @not_impliesOver_of_witness Law026 Law011 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L000
+theorem not_imp_CYC_011_001 : ¬ ImpliesOver Law026 Law011 Law001 :=
+  @not_impliesOver_of_witness Law026 Law011 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L001
+theorem not_imp_CYC_011_002 : ¬ ImpliesOver Law026 Law011 Law002 :=
+  @not_impliesOver_of_witness Law026 Law011 Law002 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L002
+theorem not_imp_CYC_011_003 : ¬ ImpliesOver Law026 Law011 Law003 :=
+  @not_impliesOver_of_witness Law026 Law011 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L003
+theorem not_imp_CYC_011_004 : ¬ ImpliesOver Law026 Law011 Law004 :=
+  @not_impliesOver_of_witness Law026 Law011 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L004
+theorem not_imp_CYC_011_005 : ¬ ImpliesOver Law026 Law011 Law005 :=
+  @not_impliesOver_of_witness Law026 Law011 Law005 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L005
+theorem not_imp_CYC_011_006 : ¬ ImpliesOver Law026 Law011 Law006 :=
+  @not_impliesOver_of_witness Law026 Law011 Law006 w_CYC_22_T w_CYC_22_M w_CYC_22_L026 w_CYC_22_L011 w_CYC_22_not_L006
+theorem not_imp_CYC_011_007 : ¬ ImpliesOver Law026 Law011 Law007 :=
+  @not_impliesOver_of_witness Law026 Law011 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L007
+theorem not_imp_CYC_011_008 : ¬ ImpliesOver Law026 Law011 Law008 :=
+  @not_impliesOver_of_witness Law026 Law011 Law008 w_CYC_22_T w_CYC_22_M w_CYC_22_L026 w_CYC_22_L011 w_CYC_22_not_L008
+theorem not_imp_CYC_011_009 : ¬ ImpliesOver Law026 Law011 Law009 :=
+  @not_impliesOver_of_witness Law026 Law011 Law009 w_CYC_22_T w_CYC_22_M w_CYC_22_L026 w_CYC_22_L011 w_CYC_22_not_L009
+theorem not_imp_CYC_011_010 : ¬ ImpliesOver Law026 Law011 Law010 :=
+  @not_impliesOver_of_witness Law026 Law011 Law010 w_CYC_22_T w_CYC_22_M w_CYC_22_L026 w_CYC_22_L011 w_CYC_22_not_L010
+theorem imp_CYC_011_011 : ImpliesOver Law026 Law011 Law011 := impliesOver_refl
+theorem not_imp_CYC_011_012 : ¬ ImpliesOver Law026 Law011 Law012 :=
+  @not_impliesOver_of_witness Law026 Law011 Law012 w_CYC_22_T w_CYC_22_M w_CYC_22_L026 w_CYC_22_L011 w_CYC_22_not_L012
+theorem not_imp_CYC_011_013 : ¬ ImpliesOver Law026 Law011 Law013 :=
+  @not_impliesOver_of_witness Law026 Law011 Law013 w_CYC_22_T w_CYC_22_M w_CYC_22_L026 w_CYC_22_L011 w_CYC_22_not_L013
+theorem not_imp_CYC_011_016 : ¬ ImpliesOver Law026 Law011 Law016 :=
+  @not_impliesOver_of_witness Law026 Law011 Law016 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L016
+theorem not_imp_CYC_011_017 : ¬ ImpliesOver Law026 Law011 Law017 :=
+  @not_impliesOver_of_witness Law026 Law011 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L017
+theorem not_imp_CYC_011_018 : ¬ ImpliesOver Law026 Law011 Law018 :=
+  @not_impliesOver_of_witness Law026 Law011 Law018 w_CYC_22_T w_CYC_22_M w_CYC_22_L026 w_CYC_22_L011 w_CYC_22_not_L018
+theorem not_imp_CYC_011_019 : ¬ ImpliesOver Law026 Law011 Law019 :=
+  @not_impliesOver_of_witness Law026 Law011 Law019 w_CYC_22_T w_CYC_22_M w_CYC_22_L026 w_CYC_22_L011 w_CYC_22_not_L019
+theorem not_imp_CYC_011_020 : ¬ ImpliesOver Law026 Law011 Law020 :=
+  @not_impliesOver_of_witness Law026 Law011 Law020 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L020
+theorem not_imp_CYC_011_021 : ¬ ImpliesOver Law026 Law011 Law021 :=
+  @not_impliesOver_of_witness Law026 Law011 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L021
+theorem not_imp_CYC_011_022 : ¬ ImpliesOver Law026 Law011 Law022 :=
+  @not_impliesOver_of_witness Law026 Law011 Law022 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L022
+theorem not_imp_CYC_011_023 : ¬ ImpliesOver Law026 Law011 Law023 :=
+  @not_impliesOver_of_witness Law026 Law011 Law023 w_CYC_20_T w_CYC_20_M w_CYC_20_L026 w_CYC_20_L011 w_CYC_20_not_L023
+theorem not_imp_CYC_011_024 : ¬ ImpliesOver Law026 Law011 Law024 :=
+  @not_impliesOver_of_witness Law026 Law011 Law024 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L024
+theorem not_imp_CYC_011_025 : ¬ ImpliesOver Law026 Law011 Law025 :=
+  @not_impliesOver_of_witness Law026 Law011 Law025 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L025
+theorem imp_CYC_011_026 : ImpliesOver Law026 Law011 Law026 := hasse_CYC_011_026
+theorem not_imp_CYC_011_027 : ¬ ImpliesOver Law026 Law011 Law027 :=
+  @not_impliesOver_of_witness Law026 Law011 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L027
+theorem not_imp_CYC_011_028 : ¬ ImpliesOver Law026 Law011 Law028 :=
+  @not_impliesOver_of_witness Law026 Law011 Law028 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L028
+theorem not_imp_CYC_011_029 : ¬ ImpliesOver Law026 Law011 Law029 :=
+  @not_impliesOver_of_witness Law026 Law011 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L029
+theorem not_imp_CYC_011_030 : ¬ ImpliesOver Law026 Law011 Law030 :=
+  @not_impliesOver_of_witness Law026 Law011 Law030 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L030
+theorem not_imp_CYC_011_031 : ¬ ImpliesOver Law026 Law011 Law031 :=
+  @not_impliesOver_of_witness Law026 Law011 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L031
+theorem not_imp_CYC_011_032 : ¬ ImpliesOver Law026 Law011 Law032 :=
+  @not_impliesOver_of_witness Law026 Law011 Law032 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L032
+theorem not_imp_CYC_011_033 : ¬ ImpliesOver Law026 Law011 Law033 :=
+  @not_impliesOver_of_witness Law026 Law011 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L033
+theorem not_imp_CYC_011_034 : ¬ ImpliesOver Law026 Law011 Law034 :=
+  @not_impliesOver_of_witness Law026 Law011 Law034 w_CYC_22_T w_CYC_22_M w_CYC_22_L026 w_CYC_22_L011 w_CYC_22_not_L034
+theorem not_imp_CYC_011_035 : ¬ ImpliesOver Law026 Law011 Law035 :=
+  @not_impliesOver_of_witness Law026 Law011 Law035 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L035
+theorem not_imp_CYC_011_036 : ¬ ImpliesOver Law026 Law011 Law036 :=
+  @not_impliesOver_of_witness Law026 Law011 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L036
+theorem not_imp_CYC_011_037 : ¬ ImpliesOver Law026 Law011 Law037 :=
+  @not_impliesOver_of_witness Law026 Law011 Law037 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L037
+theorem not_imp_CYC_011_038 : ¬ ImpliesOver Law026 Law011 Law038 :=
+  @not_impliesOver_of_witness Law026 Law011 Law038 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L038
+theorem not_imp_CYC_011_039 : ¬ ImpliesOver Law026 Law011 Law039 :=
+  @not_impliesOver_of_witness Law026 Law011 Law039 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L039
+theorem not_imp_CYC_011_040 : ¬ ImpliesOver Law026 Law011 Law040 :=
+  @not_impliesOver_of_witness Law026 Law011 Law040 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L040
+theorem not_imp_CYC_011_041 : ¬ ImpliesOver Law026 Law011 Law041 :=
+  @not_impliesOver_of_witness Law026 Law011 Law041 w_CYC_20_T w_CYC_20_M w_CYC_20_L026 w_CYC_20_L011 w_CYC_20_not_L041
+theorem not_imp_CYC_011_042 : ¬ ImpliesOver Law026 Law011 Law042 :=
+  @not_impliesOver_of_witness Law026 Law011 Law042 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L042
+theorem not_imp_CYC_011_043 : ¬ ImpliesOver Law026 Law011 Law043 :=
+  @not_impliesOver_of_witness Law026 Law011 Law043 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L043
+theorem not_imp_CYC_011_044 : ¬ ImpliesOver Law026 Law011 Law044 :=
+  @not_impliesOver_of_witness Law026 Law011 Law044 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L044
+theorem not_imp_CYC_011_045 : ¬ ImpliesOver Law026 Law011 Law045 :=
+  @not_impliesOver_of_witness Law026 Law011 Law045 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L045
+theorem not_imp_CYC_011_046 : ¬ ImpliesOver Law026 Law011 Law046 :=
+  @not_impliesOver_of_witness Law026 Law011 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L046
+theorem not_imp_CYC_011_047 : ¬ ImpliesOver Law026 Law011 Law047 :=
+  @not_impliesOver_of_witness Law026 Law011 Law047 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L047
+theorem not_imp_CYC_011_048 : ¬ ImpliesOver Law026 Law011 Law048 :=
+  @not_impliesOver_of_witness Law026 Law011 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L048
+theorem not_imp_CYC_011_049 : ¬ ImpliesOver Law026 Law011 Law049 :=
+  @not_impliesOver_of_witness Law026 Law011 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L049
+theorem not_imp_CYC_011_050 : ¬ ImpliesOver Law026 Law011 Law050 :=
+  @not_impliesOver_of_witness Law026 Law011 Law050 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L050
+theorem not_imp_CYC_011_051 : ¬ ImpliesOver Law026 Law011 Law051 :=
+  @not_impliesOver_of_witness Law026 Law011 Law051 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L051
+theorem not_imp_CYC_011_052 : ¬ ImpliesOver Law026 Law011 Law052 :=
+  @not_impliesOver_of_witness Law026 Law011 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L052
+theorem not_imp_CYC_011_053 : ¬ ImpliesOver Law026 Law011 Law053 :=
+  @not_impliesOver_of_witness Law026 Law011 Law053 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L053
+theorem not_imp_CYC_011_054 : ¬ ImpliesOver Law026 Law011 Law054 :=
+  @not_impliesOver_of_witness Law026 Law011 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L054
+theorem not_imp_CYC_011_055 : ¬ ImpliesOver Law026 Law011 Law055 :=
+  @not_impliesOver_of_witness Law026 Law011 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L055
+theorem not_imp_CYC_011_056 : ¬ ImpliesOver Law026 Law011 Law056 :=
+  @not_impliesOver_of_witness Law026 Law011 Law056 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L056
+theorem not_imp_CYC_011_057 : ¬ ImpliesOver Law026 Law011 Law057 :=
+  @not_impliesOver_of_witness Law026 Law011 Law057 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L057
+theorem not_imp_CYC_011_058 : ¬ ImpliesOver Law026 Law011 Law058 :=
+  @not_impliesOver_of_witness Law026 Law011 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L058
+theorem not_imp_CYC_011_059 : ¬ ImpliesOver Law026 Law011 Law059 :=
+  @not_impliesOver_of_witness Law026 Law011 Law059 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L059
+theorem not_imp_CYC_011_060 : ¬ ImpliesOver Law026 Law011 Law060 :=
+  @not_impliesOver_of_witness Law026 Law011 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L060
+theorem not_imp_CYC_011_061 : ¬ ImpliesOver Law026 Law011 Law061 :=
+  @not_impliesOver_of_witness Law026 Law011 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L061
+theorem not_imp_CYC_011_062 : ¬ ImpliesOver Law026 Law011 Law062 :=
+  @not_impliesOver_of_witness Law026 Law011 Law062 w_CYC_22_T w_CYC_22_M w_CYC_22_L026 w_CYC_22_L011 w_CYC_22_not_L062
+theorem not_imp_CYC_011_063 : ¬ ImpliesOver Law026 Law011 Law063 :=
+  @not_impliesOver_of_witness Law026 Law011 Law063 w_CYC_22_T w_CYC_22_M w_CYC_22_L026 w_CYC_22_L011 w_CYC_22_not_L063
+theorem not_imp_CYC_011_064 : ¬ ImpliesOver Law026 Law011 Law064 :=
+  @not_impliesOver_of_witness Law026 Law011 Law064 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L064
+theorem not_imp_CYC_011_065 : ¬ ImpliesOver Law026 Law011 Law065 :=
+  @not_impliesOver_of_witness Law026 Law011 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L065
+theorem not_imp_CYC_011_066 : ¬ ImpliesOver Law026 Law011 Law066 :=
+  @not_impliesOver_of_witness Law026 Law011 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L066
+theorem not_imp_CYC_011_067 : ¬ ImpliesOver Law026 Law011 Law067 :=
+  @not_impliesOver_of_witness Law026 Law011 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L067
+theorem not_imp_CYC_011_068 : ¬ ImpliesOver Law026 Law011 Law068 :=
+  @not_impliesOver_of_witness Law026 Law011 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L068
+theorem not_imp_CYC_011_069 : ¬ ImpliesOver Law026 Law011 Law069 :=
+  @not_impliesOver_of_witness Law026 Law011 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L069
+theorem not_imp_CYC_011_070 : ¬ ImpliesOver Law026 Law011 Law070 :=
+  @not_impliesOver_of_witness Law026 Law011 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L070
+theorem not_imp_CYC_011_071 : ¬ ImpliesOver Law026 Law011 Law071 :=
+  @not_impliesOver_of_witness Law026 Law011 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L071
+theorem not_imp_CYC_011_072 : ¬ ImpliesOver Law026 Law011 Law072 :=
+  @not_impliesOver_of_witness Law026 Law011 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L072
+theorem not_imp_CYC_011_073 : ¬ ImpliesOver Law026 Law011 Law073 :=
+  @not_impliesOver_of_witness Law026 Law011 Law073 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L073
+theorem not_imp_CYC_011_074 : ¬ ImpliesOver Law026 Law011 Law074 :=
+  @not_impliesOver_of_witness Law026 Law011 Law074 w_CYC_22_T w_CYC_22_M w_CYC_22_L026 w_CYC_22_L011 w_CYC_22_not_L074
+theorem not_imp_CYC_011_075 : ¬ ImpliesOver Law026 Law011 Law075 :=
+  @not_impliesOver_of_witness Law026 Law011 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L075
+theorem not_imp_CYC_011_076 : ¬ ImpliesOver Law026 Law011 Law076 :=
+  @not_impliesOver_of_witness Law026 Law011 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L076
+theorem not_imp_CYC_011_077 : ¬ ImpliesOver Law026 Law011 Law077 :=
+  @not_impliesOver_of_witness Law026 Law011 Law077 w_CYC_22_T w_CYC_22_M w_CYC_22_L026 w_CYC_22_L011 w_CYC_22_not_L077
+theorem not_imp_CYC_011_078 : ¬ ImpliesOver Law026 Law011 Law078 :=
+  @not_impliesOver_of_witness Law026 Law011 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L078
+theorem not_imp_CYC_011_079 : ¬ ImpliesOver Law026 Law011 Law079 :=
+  @not_impliesOver_of_witness Law026 Law011 Law079 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L079
+theorem not_imp_CYC_011_080 : ¬ ImpliesOver Law026 Law011 Law080 :=
+  @not_impliesOver_of_witness Law026 Law011 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L080
+theorem not_imp_CYC_011_081 : ¬ ImpliesOver Law026 Law011 Law081 :=
+  @not_impliesOver_of_witness Law026 Law011 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L081
+theorem not_imp_CYC_011_082 : ¬ ImpliesOver Law026 Law011 Law082 :=
+  @not_impliesOver_of_witness Law026 Law011 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L082
+theorem not_imp_CYC_011_083 : ¬ ImpliesOver Law026 Law011 Law083 :=
+  @not_impliesOver_of_witness Law026 Law011 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L083
+theorem not_imp_CYC_011_084 : ¬ ImpliesOver Law026 Law011 Law084 :=
+  @not_impliesOver_of_witness Law026 Law011 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L084
+theorem not_imp_CYC_011_085 : ¬ ImpliesOver Law026 Law011 Law085 :=
+  @not_impliesOver_of_witness Law026 Law011 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L085
+theorem not_imp_CYC_011_086 : ¬ ImpliesOver Law026 Law011 Law086 :=
+  @not_impliesOver_of_witness Law026 Law011 Law086 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L086
+theorem not_imp_CYC_011_087 : ¬ ImpliesOver Law026 Law011 Law087 :=
+  @not_impliesOver_of_witness Law026 Law011 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L087
+theorem not_imp_CYC_011_088 : ¬ ImpliesOver Law026 Law011 Law088 :=
+  @not_impliesOver_of_witness Law026 Law011 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L088
+theorem not_imp_CYC_011_089 : ¬ ImpliesOver Law026 Law011 Law089 :=
+  @not_impliesOver_of_witness Law026 Law011 Law089 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L089
+theorem not_imp_CYC_011_090 : ¬ ImpliesOver Law026 Law011 Law090 :=
+  @not_impliesOver_of_witness Law026 Law011 Law090 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L090
+theorem not_imp_CYC_011_091 : ¬ ImpliesOver Law026 Law011 Law091 :=
+  @not_impliesOver_of_witness Law026 Law011 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L091
+theorem not_imp_CYC_011_092 : ¬ ImpliesOver Law026 Law011 Law092 :=
+  @not_impliesOver_of_witness Law026 Law011 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L092
+theorem not_imp_CYC_011_093 : ¬ ImpliesOver Law026 Law011 Law093 :=
+  @not_impliesOver_of_witness Law026 Law011 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L093
+theorem not_imp_CYC_011_094 : ¬ ImpliesOver Law026 Law011 Law094 :=
+  @not_impliesOver_of_witness Law026 Law011 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L094
+theorem not_imp_CYC_011_095 : ¬ ImpliesOver Law026 Law011 Law095 :=
+  @not_impliesOver_of_witness Law026 Law011 Law095 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L095
+theorem not_imp_CYC_011_096 : ¬ ImpliesOver Law026 Law011 Law096 :=
+  @not_impliesOver_of_witness Law026 Law011 Law096 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L096
+theorem not_imp_CYC_011_097 : ¬ ImpliesOver Law026 Law011 Law097 :=
+  @not_impliesOver_of_witness Law026 Law011 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L097
+theorem not_imp_CYC_011_098 : ¬ ImpliesOver Law026 Law011 Law098 :=
+  @not_impliesOver_of_witness Law026 Law011 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L098
+theorem not_imp_CYC_011_099 : ¬ ImpliesOver Law026 Law011 Law099 :=
+  @not_impliesOver_of_witness Law026 Law011 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L099
+theorem not_imp_CYC_011_100 : ¬ ImpliesOver Law026 Law011 Law100 :=
+  @not_impliesOver_of_witness Law026 Law011 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L100
+theorem not_imp_CYC_011_101 : ¬ ImpliesOver Law026 Law011 Law101 :=
+  @not_impliesOver_of_witness Law026 Law011 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L101
+theorem not_imp_CYC_011_102 : ¬ ImpliesOver Law026 Law011 Law102 :=
+  @not_impliesOver_of_witness Law026 Law011 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L102
+theorem not_imp_CYC_011_103 : ¬ ImpliesOver Law026 Law011 Law103 :=
+  @not_impliesOver_of_witness Law026 Law011 Law103 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L103
+theorem not_imp_CYC_011_104 : ¬ ImpliesOver Law026 Law011 Law104 :=
+  @not_impliesOver_of_witness Law026 Law011 Law104 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L104
+theorem not_imp_CYC_011_105 : ¬ ImpliesOver Law026 Law011 Law105 :=
+  @not_impliesOver_of_witness Law026 Law011 Law105 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L105
+theorem not_imp_CYC_011_106 : ¬ ImpliesOver Law026 Law011 Law106 :=
+  @not_impliesOver_of_witness Law026 Law011 Law106 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L106
+theorem not_imp_CYC_011_107 : ¬ ImpliesOver Law026 Law011 Law107 :=
+  @not_impliesOver_of_witness Law026 Law011 Law107 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L107
+theorem not_imp_CYC_011_108 : ¬ ImpliesOver Law026 Law011 Law108 :=
+  @not_impliesOver_of_witness Law026 Law011 Law108 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L108
+theorem not_imp_CYC_011_109 : ¬ ImpliesOver Law026 Law011 Law109 :=
+  @not_impliesOver_of_witness Law026 Law011 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L109
+theorem not_imp_CYC_011_110 : ¬ ImpliesOver Law026 Law011 Law110 :=
+  @not_impliesOver_of_witness Law026 Law011 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L011 w_CYC_00_not_L110
+theorem not_imp_CYC_011_111 : ¬ ImpliesOver Law026 Law011 Law111 :=
+  @not_impliesOver_of_witness Law026 Law011 Law111 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L011 w_CYC_17_not_L111
+theorem not_imp_CYC_012_000 : ¬ ImpliesOver Law026 Law012 Law000 :=
+  @not_impliesOver_of_witness Law026 Law012 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L000
+theorem not_imp_CYC_012_001 : ¬ ImpliesOver Law026 Law012 Law001 :=
+  @not_impliesOver_of_witness Law026 Law012 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L001
+theorem not_imp_CYC_012_002 : ¬ ImpliesOver Law026 Law012 Law002 :=
+  @not_impliesOver_of_witness Law026 Law012 Law002 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L002
+theorem not_imp_CYC_012_003 : ¬ ImpliesOver Law026 Law012 Law003 :=
+  @not_impliesOver_of_witness Law026 Law012 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L003
+theorem not_imp_CYC_012_004 : ¬ ImpliesOver Law026 Law012 Law004 :=
+  @not_impliesOver_of_witness Law026 Law012 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L004
+theorem not_imp_CYC_012_005 : ¬ ImpliesOver Law026 Law012 Law005 :=
+  @not_impliesOver_of_witness Law026 Law012 Law005 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L005
+theorem not_imp_CYC_012_006 : ¬ ImpliesOver Law026 Law012 Law006 :=
+  @not_impliesOver_of_witness Law026 Law012 Law006 w_CYC_35_T w_CYC_35_M w_CYC_35_L026 w_CYC_35_L012 w_CYC_35_not_L006
+theorem not_imp_CYC_012_007 : ¬ ImpliesOver Law026 Law012 Law007 :=
+  @not_impliesOver_of_witness Law026 Law012 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L007
+theorem not_imp_CYC_012_008 : ¬ ImpliesOver Law026 Law012 Law008 :=
+  @not_impliesOver_of_witness Law026 Law012 Law008 w_CYC_35_T w_CYC_35_M w_CYC_35_L026 w_CYC_35_L012 w_CYC_35_not_L008
+theorem not_imp_CYC_012_009 : ¬ ImpliesOver Law026 Law012 Law009 :=
+  @not_impliesOver_of_witness Law026 Law012 Law009 w_CYC_35_T w_CYC_35_M w_CYC_35_L026 w_CYC_35_L012 w_CYC_35_not_L009
+theorem not_imp_CYC_012_010 : ¬ ImpliesOver Law026 Law012 Law010 :=
+  @not_impliesOver_of_witness Law026 Law012 Law010 w_CYC_35_T w_CYC_35_M w_CYC_35_L026 w_CYC_35_L012 w_CYC_35_not_L010
+theorem not_imp_CYC_012_011 : ¬ ImpliesOver Law026 Law012 Law011 :=
+  @not_impliesOver_of_witness Law026 Law012 Law011 w_CYC_35_T w_CYC_35_M w_CYC_35_L026 w_CYC_35_L012 w_CYC_35_not_L011
+theorem imp_CYC_012_012 : ImpliesOver Law026 Law012 Law012 := impliesOver_refl
+theorem not_imp_CYC_012_013 : ¬ ImpliesOver Law026 Law012 Law013 :=
+  @not_impliesOver_of_witness Law026 Law012 Law013 w_CYC_37_T w_CYC_37_M w_CYC_37_L026 w_CYC_37_L012 w_CYC_37_not_L013
+theorem not_imp_CYC_012_014 : ¬ ImpliesOver Law026 Law012 Law014 :=
+  @not_impliesOver_of_witness Law026 Law012 Law014 w_CYC_35_T w_CYC_35_M w_CYC_35_L026 w_CYC_35_L012 w_CYC_35_not_L014
+theorem not_imp_CYC_012_015 : ¬ ImpliesOver Law026 Law012 Law015 :=
+  @not_impliesOver_of_witness Law026 Law012 Law015 w_CYC_35_T w_CYC_35_M w_CYC_35_L026 w_CYC_35_L012 w_CYC_35_not_L015
+theorem not_imp_CYC_012_016 : ¬ ImpliesOver Law026 Law012 Law016 :=
+  @not_impliesOver_of_witness Law026 Law012 Law016 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L016
+theorem not_imp_CYC_012_017 : ¬ ImpliesOver Law026 Law012 Law017 :=
+  @not_impliesOver_of_witness Law026 Law012 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L017
+theorem not_imp_CYC_012_018 : ¬ ImpliesOver Law026 Law012 Law018 :=
+  @not_impliesOver_of_witness Law026 Law012 Law018 w_CYC_37_T w_CYC_37_M w_CYC_37_L026 w_CYC_37_L012 w_CYC_37_not_L018
+theorem not_imp_CYC_012_019 : ¬ ImpliesOver Law026 Law012 Law019 :=
+  @not_impliesOver_of_witness Law026 Law012 Law019 w_CYC_35_T w_CYC_35_M w_CYC_35_L026 w_CYC_35_L012 w_CYC_35_not_L019
+theorem not_imp_CYC_012_020 : ¬ ImpliesOver Law026 Law012 Law020 :=
+  @not_impliesOver_of_witness Law026 Law012 Law020 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L020
+theorem not_imp_CYC_012_021 : ¬ ImpliesOver Law026 Law012 Law021 :=
+  @not_impliesOver_of_witness Law026 Law012 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L021
+theorem not_imp_CYC_012_022 : ¬ ImpliesOver Law026 Law012 Law022 :=
+  @not_impliesOver_of_witness Law026 Law012 Law022 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L022
+theorem not_imp_CYC_012_023 : ¬ ImpliesOver Law026 Law012 Law023 :=
+  @not_impliesOver_of_witness Law026 Law012 Law023 w_CYC_35_T w_CYC_35_M w_CYC_35_L026 w_CYC_35_L012 w_CYC_35_not_L023
+theorem not_imp_CYC_012_024 : ¬ ImpliesOver Law026 Law012 Law024 :=
+  @not_impliesOver_of_witness Law026 Law012 Law024 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L024
+theorem not_imp_CYC_012_025 : ¬ ImpliesOver Law026 Law012 Law025 :=
+  @not_impliesOver_of_witness Law026 Law012 Law025 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L025
+theorem imp_CYC_012_026 : ImpliesOver Law026 Law012 Law026 := hasse_CYC_012_026
+theorem not_imp_CYC_012_027 : ¬ ImpliesOver Law026 Law012 Law027 :=
+  @not_impliesOver_of_witness Law026 Law012 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L027
+theorem not_imp_CYC_012_028 : ¬ ImpliesOver Law026 Law012 Law028 :=
+  @not_impliesOver_of_witness Law026 Law012 Law028 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L028
+theorem not_imp_CYC_012_029 : ¬ ImpliesOver Law026 Law012 Law029 :=
+  @not_impliesOver_of_witness Law026 Law012 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L029
+theorem not_imp_CYC_012_030 : ¬ ImpliesOver Law026 Law012 Law030 :=
+  @not_impliesOver_of_witness Law026 Law012 Law030 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L030
+theorem not_imp_CYC_012_031 : ¬ ImpliesOver Law026 Law012 Law031 :=
+  @not_impliesOver_of_witness Law026 Law012 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L031
+theorem not_imp_CYC_012_032 : ¬ ImpliesOver Law026 Law012 Law032 :=
+  @not_impliesOver_of_witness Law026 Law012 Law032 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L032
+theorem not_imp_CYC_012_033 : ¬ ImpliesOver Law026 Law012 Law033 :=
+  @not_impliesOver_of_witness Law026 Law012 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L033
+theorem not_imp_CYC_012_034 : ¬ ImpliesOver Law026 Law012 Law034 :=
+  @not_impliesOver_of_witness Law026 Law012 Law034 w_CYC_35_T w_CYC_35_M w_CYC_35_L026 w_CYC_35_L012 w_CYC_35_not_L034
+theorem not_imp_CYC_012_035 : ¬ ImpliesOver Law026 Law012 Law035 :=
+  @not_impliesOver_of_witness Law026 Law012 Law035 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L035
+theorem not_imp_CYC_012_036 : ¬ ImpliesOver Law026 Law012 Law036 :=
+  @not_impliesOver_of_witness Law026 Law012 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L036
+theorem not_imp_CYC_012_037 : ¬ ImpliesOver Law026 Law012 Law037 :=
+  @not_impliesOver_of_witness Law026 Law012 Law037 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L037
+theorem not_imp_CYC_012_038 : ¬ ImpliesOver Law026 Law012 Law038 :=
+  @not_impliesOver_of_witness Law026 Law012 Law038 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L038
+theorem not_imp_CYC_012_039 : ¬ ImpliesOver Law026 Law012 Law039 :=
+  @not_impliesOver_of_witness Law026 Law012 Law039 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L039
+theorem not_imp_CYC_012_040 : ¬ ImpliesOver Law026 Law012 Law040 :=
+  @not_impliesOver_of_witness Law026 Law012 Law040 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L040
+theorem not_imp_CYC_012_041 : ¬ ImpliesOver Law026 Law012 Law041 :=
+  @not_impliesOver_of_witness Law026 Law012 Law041 w_CYC_20_T w_CYC_20_M w_CYC_20_L026 w_CYC_20_L012 w_CYC_20_not_L041
+theorem not_imp_CYC_012_042 : ¬ ImpliesOver Law026 Law012 Law042 :=
+  @not_impliesOver_of_witness Law026 Law012 Law042 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L042
+theorem not_imp_CYC_012_043 : ¬ ImpliesOver Law026 Law012 Law043 :=
+  @not_impliesOver_of_witness Law026 Law012 Law043 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L043
+theorem not_imp_CYC_012_044 : ¬ ImpliesOver Law026 Law012 Law044 :=
+  @not_impliesOver_of_witness Law026 Law012 Law044 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L044
+theorem not_imp_CYC_012_045 : ¬ ImpliesOver Law026 Law012 Law045 :=
+  @not_impliesOver_of_witness Law026 Law012 Law045 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L045
+theorem not_imp_CYC_012_046 : ¬ ImpliesOver Law026 Law012 Law046 :=
+  @not_impliesOver_of_witness Law026 Law012 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L046
+theorem not_imp_CYC_012_047 : ¬ ImpliesOver Law026 Law012 Law047 :=
+  @not_impliesOver_of_witness Law026 Law012 Law047 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L047
+theorem not_imp_CYC_012_048 : ¬ ImpliesOver Law026 Law012 Law048 :=
+  @not_impliesOver_of_witness Law026 Law012 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L048
+theorem not_imp_CYC_012_049 : ¬ ImpliesOver Law026 Law012 Law049 :=
+  @not_impliesOver_of_witness Law026 Law012 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L049
+theorem not_imp_CYC_012_050 : ¬ ImpliesOver Law026 Law012 Law050 :=
+  @not_impliesOver_of_witness Law026 Law012 Law050 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L050
+theorem not_imp_CYC_012_051 : ¬ ImpliesOver Law026 Law012 Law051 :=
+  @not_impliesOver_of_witness Law026 Law012 Law051 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L051
+theorem not_imp_CYC_012_052 : ¬ ImpliesOver Law026 Law012 Law052 :=
+  @not_impliesOver_of_witness Law026 Law012 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L052
+theorem not_imp_CYC_012_053 : ¬ ImpliesOver Law026 Law012 Law053 :=
+  @not_impliesOver_of_witness Law026 Law012 Law053 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L053
+theorem not_imp_CYC_012_054 : ¬ ImpliesOver Law026 Law012 Law054 :=
+  @not_impliesOver_of_witness Law026 Law012 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L054
+theorem not_imp_CYC_012_055 : ¬ ImpliesOver Law026 Law012 Law055 :=
+  @not_impliesOver_of_witness Law026 Law012 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L055
+theorem not_imp_CYC_012_056 : ¬ ImpliesOver Law026 Law012 Law056 :=
+  @not_impliesOver_of_witness Law026 Law012 Law056 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L056
+theorem not_imp_CYC_012_057 : ¬ ImpliesOver Law026 Law012 Law057 :=
+  @not_impliesOver_of_witness Law026 Law012 Law057 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L057
+theorem not_imp_CYC_012_058 : ¬ ImpliesOver Law026 Law012 Law058 :=
+  @not_impliesOver_of_witness Law026 Law012 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L058
+theorem not_imp_CYC_012_059 : ¬ ImpliesOver Law026 Law012 Law059 :=
+  @not_impliesOver_of_witness Law026 Law012 Law059 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L059
+theorem not_imp_CYC_012_060 : ¬ ImpliesOver Law026 Law012 Law060 :=
+  @not_impliesOver_of_witness Law026 Law012 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L060
+theorem not_imp_CYC_012_061 : ¬ ImpliesOver Law026 Law012 Law061 :=
+  @not_impliesOver_of_witness Law026 Law012 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L061
+theorem not_imp_CYC_012_062 : ¬ ImpliesOver Law026 Law012 Law062 :=
+  @not_impliesOver_of_witness Law026 Law012 Law062 w_CYC_37_T w_CYC_37_M w_CYC_37_L026 w_CYC_37_L012 w_CYC_37_not_L062
+theorem not_imp_CYC_012_063 : ¬ ImpliesOver Law026 Law012 Law063 :=
+  @not_impliesOver_of_witness Law026 Law012 Law063 w_CYC_35_T w_CYC_35_M w_CYC_35_L026 w_CYC_35_L012 w_CYC_35_not_L063
+theorem not_imp_CYC_012_064 : ¬ ImpliesOver Law026 Law012 Law064 :=
+  @not_impliesOver_of_witness Law026 Law012 Law064 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L064
+theorem not_imp_CYC_012_065 : ¬ ImpliesOver Law026 Law012 Law065 :=
+  @not_impliesOver_of_witness Law026 Law012 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L065
+theorem not_imp_CYC_012_066 : ¬ ImpliesOver Law026 Law012 Law066 :=
+  @not_impliesOver_of_witness Law026 Law012 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L066
+theorem not_imp_CYC_012_067 : ¬ ImpliesOver Law026 Law012 Law067 :=
+  @not_impliesOver_of_witness Law026 Law012 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L067
+theorem not_imp_CYC_012_068 : ¬ ImpliesOver Law026 Law012 Law068 :=
+  @not_impliesOver_of_witness Law026 Law012 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L068
+theorem not_imp_CYC_012_069 : ¬ ImpliesOver Law026 Law012 Law069 :=
+  @not_impliesOver_of_witness Law026 Law012 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L069
+theorem not_imp_CYC_012_070 : ¬ ImpliesOver Law026 Law012 Law070 :=
+  @not_impliesOver_of_witness Law026 Law012 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L070
+theorem not_imp_CYC_012_071 : ¬ ImpliesOver Law026 Law012 Law071 :=
+  @not_impliesOver_of_witness Law026 Law012 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L071
+theorem not_imp_CYC_012_072 : ¬ ImpliesOver Law026 Law012 Law072 :=
+  @not_impliesOver_of_witness Law026 Law012 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L072
+theorem not_imp_CYC_012_073 : ¬ ImpliesOver Law026 Law012 Law073 :=
+  @not_impliesOver_of_witness Law026 Law012 Law073 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L073
+theorem not_imp_CYC_012_074 : ¬ ImpliesOver Law026 Law012 Law074 :=
+  @not_impliesOver_of_witness Law026 Law012 Law074 w_CYC_35_T w_CYC_35_M w_CYC_35_L026 w_CYC_35_L012 w_CYC_35_not_L074
+theorem not_imp_CYC_012_075 : ¬ ImpliesOver Law026 Law012 Law075 :=
+  @not_impliesOver_of_witness Law026 Law012 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L075
+theorem not_imp_CYC_012_076 : ¬ ImpliesOver Law026 Law012 Law076 :=
+  @not_impliesOver_of_witness Law026 Law012 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L076
+theorem not_imp_CYC_012_077 : ¬ ImpliesOver Law026 Law012 Law077 :=
+  @not_impliesOver_of_witness Law026 Law012 Law077 w_CYC_37_T w_CYC_37_M w_CYC_37_L026 w_CYC_37_L012 w_CYC_37_not_L077
+theorem not_imp_CYC_012_078 : ¬ ImpliesOver Law026 Law012 Law078 :=
+  @not_impliesOver_of_witness Law026 Law012 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L078
+theorem not_imp_CYC_012_079 : ¬ ImpliesOver Law026 Law012 Law079 :=
+  @not_impliesOver_of_witness Law026 Law012 Law079 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L079
+theorem not_imp_CYC_012_080 : ¬ ImpliesOver Law026 Law012 Law080 :=
+  @not_impliesOver_of_witness Law026 Law012 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L080
+theorem not_imp_CYC_012_081 : ¬ ImpliesOver Law026 Law012 Law081 :=
+  @not_impliesOver_of_witness Law026 Law012 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L081
+theorem not_imp_CYC_012_082 : ¬ ImpliesOver Law026 Law012 Law082 :=
+  @not_impliesOver_of_witness Law026 Law012 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L082
+theorem not_imp_CYC_012_083 : ¬ ImpliesOver Law026 Law012 Law083 :=
+  @not_impliesOver_of_witness Law026 Law012 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L083
+theorem not_imp_CYC_012_084 : ¬ ImpliesOver Law026 Law012 Law084 :=
+  @not_impliesOver_of_witness Law026 Law012 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L084
+theorem not_imp_CYC_012_085 : ¬ ImpliesOver Law026 Law012 Law085 :=
+  @not_impliesOver_of_witness Law026 Law012 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L085
+theorem not_imp_CYC_012_086 : ¬ ImpliesOver Law026 Law012 Law086 :=
+  @not_impliesOver_of_witness Law026 Law012 Law086 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L086
+theorem not_imp_CYC_012_087 : ¬ ImpliesOver Law026 Law012 Law087 :=
+  @not_impliesOver_of_witness Law026 Law012 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L087
+theorem not_imp_CYC_012_088 : ¬ ImpliesOver Law026 Law012 Law088 :=
+  @not_impliesOver_of_witness Law026 Law012 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L088
+theorem not_imp_CYC_012_089 : ¬ ImpliesOver Law026 Law012 Law089 :=
+  @not_impliesOver_of_witness Law026 Law012 Law089 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L089
+theorem not_imp_CYC_012_090 : ¬ ImpliesOver Law026 Law012 Law090 :=
+  @not_impliesOver_of_witness Law026 Law012 Law090 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L090
+theorem not_imp_CYC_012_091 : ¬ ImpliesOver Law026 Law012 Law091 :=
+  @not_impliesOver_of_witness Law026 Law012 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L091
+theorem not_imp_CYC_012_092 : ¬ ImpliesOver Law026 Law012 Law092 :=
+  @not_impliesOver_of_witness Law026 Law012 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L092
+theorem not_imp_CYC_012_093 : ¬ ImpliesOver Law026 Law012 Law093 :=
+  @not_impliesOver_of_witness Law026 Law012 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L093
+theorem not_imp_CYC_012_094 : ¬ ImpliesOver Law026 Law012 Law094 :=
+  @not_impliesOver_of_witness Law026 Law012 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L094
+theorem not_imp_CYC_012_095 : ¬ ImpliesOver Law026 Law012 Law095 :=
+  @not_impliesOver_of_witness Law026 Law012 Law095 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L095
+theorem not_imp_CYC_012_096 : ¬ ImpliesOver Law026 Law012 Law096 :=
+  @not_impliesOver_of_witness Law026 Law012 Law096 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L096
+theorem not_imp_CYC_012_097 : ¬ ImpliesOver Law026 Law012 Law097 :=
+  @not_impliesOver_of_witness Law026 Law012 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L097
+theorem not_imp_CYC_012_098 : ¬ ImpliesOver Law026 Law012 Law098 :=
+  @not_impliesOver_of_witness Law026 Law012 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L098
+theorem not_imp_CYC_012_099 : ¬ ImpliesOver Law026 Law012 Law099 :=
+  @not_impliesOver_of_witness Law026 Law012 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L099
+theorem not_imp_CYC_012_100 : ¬ ImpliesOver Law026 Law012 Law100 :=
+  @not_impliesOver_of_witness Law026 Law012 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L100
+theorem not_imp_CYC_012_101 : ¬ ImpliesOver Law026 Law012 Law101 :=
+  @not_impliesOver_of_witness Law026 Law012 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L101
+theorem not_imp_CYC_012_102 : ¬ ImpliesOver Law026 Law012 Law102 :=
+  @not_impliesOver_of_witness Law026 Law012 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L102
+theorem not_imp_CYC_012_103 : ¬ ImpliesOver Law026 Law012 Law103 :=
+  @not_impliesOver_of_witness Law026 Law012 Law103 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L103
+theorem not_imp_CYC_012_104 : ¬ ImpliesOver Law026 Law012 Law104 :=
+  @not_impliesOver_of_witness Law026 Law012 Law104 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L104
+theorem not_imp_CYC_012_105 : ¬ ImpliesOver Law026 Law012 Law105 :=
+  @not_impliesOver_of_witness Law026 Law012 Law105 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L105
+theorem not_imp_CYC_012_106 : ¬ ImpliesOver Law026 Law012 Law106 :=
+  @not_impliesOver_of_witness Law026 Law012 Law106 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L106
+theorem not_imp_CYC_012_107 : ¬ ImpliesOver Law026 Law012 Law107 :=
+  @not_impliesOver_of_witness Law026 Law012 Law107 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L107
+theorem not_imp_CYC_012_108 : ¬ ImpliesOver Law026 Law012 Law108 :=
+  @not_impliesOver_of_witness Law026 Law012 Law108 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L108
+theorem not_imp_CYC_012_109 : ¬ ImpliesOver Law026 Law012 Law109 :=
+  @not_impliesOver_of_witness Law026 Law012 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L109
+theorem not_imp_CYC_012_110 : ¬ ImpliesOver Law026 Law012 Law110 :=
+  @not_impliesOver_of_witness Law026 Law012 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L012 w_CYC_00_not_L110
+theorem not_imp_CYC_012_111 : ¬ ImpliesOver Law026 Law012 Law111 :=
+  @not_impliesOver_of_witness Law026 Law012 Law111 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L012 w_CYC_17_not_L111
+theorem not_imp_CYC_013_000 : ¬ ImpliesOver Law026 Law013 Law000 :=
+  @not_impliesOver_of_witness Law026 Law013 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L000
+theorem not_imp_CYC_013_001 : ¬ ImpliesOver Law026 Law013 Law001 :=
+  @not_impliesOver_of_witness Law026 Law013 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L001
+theorem not_imp_CYC_013_002 : ¬ ImpliesOver Law026 Law013 Law002 :=
+  @not_impliesOver_of_witness Law026 Law013 Law002 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L002
+theorem not_imp_CYC_013_003 : ¬ ImpliesOver Law026 Law013 Law003 :=
+  @not_impliesOver_of_witness Law026 Law013 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L003
+theorem not_imp_CYC_013_004 : ¬ ImpliesOver Law026 Law013 Law004 :=
+  @not_impliesOver_of_witness Law026 Law013 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L004
+theorem not_imp_CYC_013_005 : ¬ ImpliesOver Law026 Law013 Law005 :=
+  @not_impliesOver_of_witness Law026 Law013 Law005 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L013 w_CYC_01_not_L005
+theorem not_imp_CYC_013_006 : ¬ ImpliesOver Law026 Law013 Law006 :=
+  @not_impliesOver_of_witness Law026 Law013 Law006 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L006
+theorem not_imp_CYC_013_007 : ¬ ImpliesOver Law026 Law013 Law007 :=
+  @not_impliesOver_of_witness Law026 Law013 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L007
+theorem not_imp_CYC_013_008 : ¬ ImpliesOver Law026 Law013 Law008 :=
+  @not_impliesOver_of_witness Law026 Law013 Law008 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L008
+theorem not_imp_CYC_013_009 : ¬ ImpliesOver Law026 Law013 Law009 :=
+  @not_impliesOver_of_witness Law026 Law013 Law009 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L013 w_CYC_05_not_L009
+theorem not_imp_CYC_013_010 : ¬ ImpliesOver Law026 Law013 Law010 :=
+  @not_impliesOver_of_witness Law026 Law013 Law010 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L013 w_CYC_05_not_L010
+theorem not_imp_CYC_013_011 : ¬ ImpliesOver Law026 Law013 Law011 :=
+  @not_impliesOver_of_witness Law026 Law013 Law011 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L011
+theorem not_imp_CYC_013_012 : ¬ ImpliesOver Law026 Law013 Law012 :=
+  @not_impliesOver_of_witness Law026 Law013 Law012 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L012
+theorem imp_CYC_013_013 : ImpliesOver Law026 Law013 Law013 := impliesOver_refl
+theorem not_imp_CYC_013_014 : ¬ ImpliesOver Law026 Law013 Law014 :=
+  @not_impliesOver_of_witness Law026 Law013 Law014 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L014
+theorem not_imp_CYC_013_015 : ¬ ImpliesOver Law026 Law013 Law015 :=
+  @not_impliesOver_of_witness Law026 Law013 Law015 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L015
+theorem not_imp_CYC_013_016 : ¬ ImpliesOver Law026 Law013 Law016 :=
+  @not_impliesOver_of_witness Law026 Law013 Law016 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L016
+theorem not_imp_CYC_013_017 : ¬ ImpliesOver Law026 Law013 Law017 :=
+  @not_impliesOver_of_witness Law026 Law013 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L017
+theorem not_imp_CYC_013_018 : ¬ ImpliesOver Law026 Law013 Law018 :=
+  @not_impliesOver_of_witness Law026 Law013 Law018 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L013 w_CYC_02_not_L018
+theorem not_imp_CYC_013_019 : ¬ ImpliesOver Law026 Law013 Law019 :=
+  @not_impliesOver_of_witness Law026 Law013 Law019 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L019
+theorem not_imp_CYC_013_020 : ¬ ImpliesOver Law026 Law013 Law020 :=
+  @not_impliesOver_of_witness Law026 Law013 Law020 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L013 w_CYC_01_not_L020
+theorem not_imp_CYC_013_021 : ¬ ImpliesOver Law026 Law013 Law021 :=
+  @not_impliesOver_of_witness Law026 Law013 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L021
+theorem not_imp_CYC_013_022 : ¬ ImpliesOver Law026 Law013 Law022 :=
+  @not_impliesOver_of_witness Law026 Law013 Law022 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L022
+theorem not_imp_CYC_013_023 : ¬ ImpliesOver Law026 Law013 Law023 :=
+  @not_impliesOver_of_witness Law026 Law013 Law023 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L023
+theorem not_imp_CYC_013_024 : ¬ ImpliesOver Law026 Law013 Law024 :=
+  @not_impliesOver_of_witness Law026 Law013 Law024 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L013 w_CYC_17_not_L024
+theorem not_imp_CYC_013_025 : ¬ ImpliesOver Law026 Law013 Law025 :=
+  @not_impliesOver_of_witness Law026 Law013 Law025 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L025
+theorem imp_CYC_013_026 : ImpliesOver Law026 Law013 Law026 := hasse_CYC_013_026
+theorem not_imp_CYC_013_027 : ¬ ImpliesOver Law026 Law013 Law027 :=
+  @not_impliesOver_of_witness Law026 Law013 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L027
+theorem not_imp_CYC_013_028 : ¬ ImpliesOver Law026 Law013 Law028 :=
+  @not_impliesOver_of_witness Law026 Law013 Law028 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L013 w_CYC_17_not_L028
+theorem not_imp_CYC_013_029 : ¬ ImpliesOver Law026 Law013 Law029 :=
+  @not_impliesOver_of_witness Law026 Law013 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L029
+theorem not_imp_CYC_013_030 : ¬ ImpliesOver Law026 Law013 Law030 :=
+  @not_impliesOver_of_witness Law026 Law013 Law030 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L030
+theorem not_imp_CYC_013_031 : ¬ ImpliesOver Law026 Law013 Law031 :=
+  @not_impliesOver_of_witness Law026 Law013 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L031
+theorem not_imp_CYC_013_032 : ¬ ImpliesOver Law026 Law013 Law032 :=
+  @not_impliesOver_of_witness Law026 Law013 Law032 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L013 w_CYC_17_not_L032
+theorem not_imp_CYC_013_033 : ¬ ImpliesOver Law026 Law013 Law033 :=
+  @not_impliesOver_of_witness Law026 Law013 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L033
+theorem not_imp_CYC_013_034 : ¬ ImpliesOver Law026 Law013 Law034 :=
+  @not_impliesOver_of_witness Law026 Law013 Law034 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L034
+theorem not_imp_CYC_013_035 : ¬ ImpliesOver Law026 Law013 Law035 :=
+  @not_impliesOver_of_witness Law026 Law013 Law035 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L013 w_CYC_05_not_L035
+theorem not_imp_CYC_013_036 : ¬ ImpliesOver Law026 Law013 Law036 :=
+  @not_impliesOver_of_witness Law026 Law013 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L036
+theorem not_imp_CYC_013_037 : ¬ ImpliesOver Law026 Law013 Law037 :=
+  @not_impliesOver_of_witness Law026 Law013 Law037 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L037
+theorem not_imp_CYC_013_038 : ¬ ImpliesOver Law026 Law013 Law038 :=
+  @not_impliesOver_of_witness Law026 Law013 Law038 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L013 w_CYC_05_not_L038
+theorem not_imp_CYC_013_039 : ¬ ImpliesOver Law026 Law013 Law039 :=
+  @not_impliesOver_of_witness Law026 Law013 Law039 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L039
+theorem not_imp_CYC_013_040 : ¬ ImpliesOver Law026 Law013 Law040 :=
+  @not_impliesOver_of_witness Law026 Law013 Law040 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L013 w_CYC_02_not_L040
+theorem not_imp_CYC_013_041 : ¬ ImpliesOver Law026 Law013 Law041 :=
+  @not_impliesOver_of_witness Law026 Law013 Law041 w_CYC_43_T w_CYC_43_M w_CYC_43_L026 w_CYC_43_L013 w_CYC_43_not_L041
+theorem not_imp_CYC_013_042 : ¬ ImpliesOver Law026 Law013 Law042 :=
+  @not_impliesOver_of_witness Law026 Law013 Law042 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L013 w_CYC_01_not_L042
+theorem not_imp_CYC_013_043 : ¬ ImpliesOver Law026 Law013 Law043 :=
+  @not_impliesOver_of_witness Law026 Law013 Law043 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L043
+theorem not_imp_CYC_013_044 : ¬ ImpliesOver Law026 Law013 Law044 :=
+  @not_impliesOver_of_witness Law026 Law013 Law044 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L013 w_CYC_01_not_L044
+theorem not_imp_CYC_013_045 : ¬ ImpliesOver Law026 Law013 Law045 :=
+  @not_impliesOver_of_witness Law026 Law013 Law045 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L045
+theorem not_imp_CYC_013_046 : ¬ ImpliesOver Law026 Law013 Law046 :=
+  @not_impliesOver_of_witness Law026 Law013 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L046
+theorem not_imp_CYC_013_047 : ¬ ImpliesOver Law026 Law013 Law047 :=
+  @not_impliesOver_of_witness Law026 Law013 Law047 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L013 w_CYC_05_not_L047
+theorem not_imp_CYC_013_048 : ¬ ImpliesOver Law026 Law013 Law048 :=
+  @not_impliesOver_of_witness Law026 Law013 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L048
+theorem not_imp_CYC_013_049 : ¬ ImpliesOver Law026 Law013 Law049 :=
+  @not_impliesOver_of_witness Law026 Law013 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L049
+theorem not_imp_CYC_013_050 : ¬ ImpliesOver Law026 Law013 Law050 :=
+  @not_impliesOver_of_witness Law026 Law013 Law050 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L013 w_CYC_05_not_L050
+theorem not_imp_CYC_013_051 : ¬ ImpliesOver Law026 Law013 Law051 :=
+  @not_impliesOver_of_witness Law026 Law013 Law051 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L051
+theorem not_imp_CYC_013_052 : ¬ ImpliesOver Law026 Law013 Law052 :=
+  @not_impliesOver_of_witness Law026 Law013 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L052
+theorem not_imp_CYC_013_053 : ¬ ImpliesOver Law026 Law013 Law053 :=
+  @not_impliesOver_of_witness Law026 Law013 Law053 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L053
+theorem not_imp_CYC_013_054 : ¬ ImpliesOver Law026 Law013 Law054 :=
+  @not_impliesOver_of_witness Law026 Law013 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L054
+theorem not_imp_CYC_013_055 : ¬ ImpliesOver Law026 Law013 Law055 :=
+  @not_impliesOver_of_witness Law026 Law013 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L055
+theorem not_imp_CYC_013_056 : ¬ ImpliesOver Law026 Law013 Law056 :=
+  @not_impliesOver_of_witness Law026 Law013 Law056 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L056
+theorem not_imp_CYC_013_057 : ¬ ImpliesOver Law026 Law013 Law057 :=
+  @not_impliesOver_of_witness Law026 Law013 Law057 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L057
+theorem not_imp_CYC_013_058 : ¬ ImpliesOver Law026 Law013 Law058 :=
+  @not_impliesOver_of_witness Law026 Law013 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L058
+theorem not_imp_CYC_013_059 : ¬ ImpliesOver Law026 Law013 Law059 :=
+  @not_impliesOver_of_witness Law026 Law013 Law059 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L013 w_CYC_05_not_L059
+theorem not_imp_CYC_013_060 : ¬ ImpliesOver Law026 Law013 Law060 :=
+  @not_impliesOver_of_witness Law026 Law013 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L060
+theorem not_imp_CYC_013_061 : ¬ ImpliesOver Law026 Law013 Law061 :=
+  @not_impliesOver_of_witness Law026 Law013 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L061
+theorem not_imp_CYC_013_062 : ¬ ImpliesOver Law026 Law013 Law062 :=
+  @not_impliesOver_of_witness Law026 Law013 Law062 w_CYC_25_T w_CYC_25_M w_CYC_25_L026 w_CYC_25_L013 w_CYC_25_not_L062
+theorem not_imp_CYC_013_063 : ¬ ImpliesOver Law026 Law013 Law063 :=
+  @not_impliesOver_of_witness Law026 Law013 Law063 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L063
+theorem not_imp_CYC_013_064 : ¬ ImpliesOver Law026 Law013 Law064 :=
+  @not_impliesOver_of_witness Law026 Law013 Law064 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L064
+theorem not_imp_CYC_013_065 : ¬ ImpliesOver Law026 Law013 Law065 :=
+  @not_impliesOver_of_witness Law026 Law013 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L065
+theorem not_imp_CYC_013_066 : ¬ ImpliesOver Law026 Law013 Law066 :=
+  @not_impliesOver_of_witness Law026 Law013 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L066
+theorem not_imp_CYC_013_067 : ¬ ImpliesOver Law026 Law013 Law067 :=
+  @not_impliesOver_of_witness Law026 Law013 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L067
+theorem not_imp_CYC_013_068 : ¬ ImpliesOver Law026 Law013 Law068 :=
+  @not_impliesOver_of_witness Law026 Law013 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L068
+theorem not_imp_CYC_013_069 : ¬ ImpliesOver Law026 Law013 Law069 :=
+  @not_impliesOver_of_witness Law026 Law013 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L069
+theorem not_imp_CYC_013_070 : ¬ ImpliesOver Law026 Law013 Law070 :=
+  @not_impliesOver_of_witness Law026 Law013 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L070
+theorem not_imp_CYC_013_071 : ¬ ImpliesOver Law026 Law013 Law071 :=
+  @not_impliesOver_of_witness Law026 Law013 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L071
+theorem not_imp_CYC_013_072 : ¬ ImpliesOver Law026 Law013 Law072 :=
+  @not_impliesOver_of_witness Law026 Law013 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L072
+theorem not_imp_CYC_013_073 : ¬ ImpliesOver Law026 Law013 Law073 :=
+  @not_impliesOver_of_witness Law026 Law013 Law073 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L013 w_CYC_02_not_L073
+theorem not_imp_CYC_013_074 : ¬ ImpliesOver Law026 Law013 Law074 :=
+  @not_impliesOver_of_witness Law026 Law013 Law074 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L074
+theorem not_imp_CYC_013_075 : ¬ ImpliesOver Law026 Law013 Law075 :=
+  @not_impliesOver_of_witness Law026 Law013 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L075
+theorem not_imp_CYC_013_076 : ¬ ImpliesOver Law026 Law013 Law076 :=
+  @not_impliesOver_of_witness Law026 Law013 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L076
+theorem not_imp_CYC_013_077 : ¬ ImpliesOver Law026 Law013 Law077 :=
+  @not_impliesOver_of_witness Law026 Law013 Law077 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L013 w_CYC_02_not_L077
+theorem not_imp_CYC_013_078 : ¬ ImpliesOver Law026 Law013 Law078 :=
+  @not_impliesOver_of_witness Law026 Law013 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L078
+theorem not_imp_CYC_013_079 : ¬ ImpliesOver Law026 Law013 Law079 :=
+  @not_impliesOver_of_witness Law026 Law013 Law079 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L013 w_CYC_05_not_L079
+theorem not_imp_CYC_013_080 : ¬ ImpliesOver Law026 Law013 Law080 :=
+  @not_impliesOver_of_witness Law026 Law013 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L080
+theorem not_imp_CYC_013_081 : ¬ ImpliesOver Law026 Law013 Law081 :=
+  @not_impliesOver_of_witness Law026 Law013 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L081
+theorem not_imp_CYC_013_082 : ¬ ImpliesOver Law026 Law013 Law082 :=
+  @not_impliesOver_of_witness Law026 Law013 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L082
+theorem not_imp_CYC_013_083 : ¬ ImpliesOver Law026 Law013 Law083 :=
+  @not_impliesOver_of_witness Law026 Law013 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L083
+theorem not_imp_CYC_013_084 : ¬ ImpliesOver Law026 Law013 Law084 :=
+  @not_impliesOver_of_witness Law026 Law013 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L084
+theorem not_imp_CYC_013_085 : ¬ ImpliesOver Law026 Law013 Law085 :=
+  @not_impliesOver_of_witness Law026 Law013 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L085
+theorem not_imp_CYC_013_086 : ¬ ImpliesOver Law026 Law013 Law086 :=
+  @not_impliesOver_of_witness Law026 Law013 Law086 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L013 w_CYC_01_not_L086
+theorem not_imp_CYC_013_087 : ¬ ImpliesOver Law026 Law013 Law087 :=
+  @not_impliesOver_of_witness Law026 Law013 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L087
+theorem not_imp_CYC_013_088 : ¬ ImpliesOver Law026 Law013 Law088 :=
+  @not_impliesOver_of_witness Law026 Law013 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L088
+theorem not_imp_CYC_013_089 : ¬ ImpliesOver Law026 Law013 Law089 :=
+  @not_impliesOver_of_witness Law026 Law013 Law089 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L013 w_CYC_01_not_L089
+theorem not_imp_CYC_013_090 : ¬ ImpliesOver Law026 Law013 Law090 :=
+  @not_impliesOver_of_witness Law026 Law013 Law090 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L090
+theorem not_imp_CYC_013_091 : ¬ ImpliesOver Law026 Law013 Law091 :=
+  @not_impliesOver_of_witness Law026 Law013 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L091
+theorem not_imp_CYC_013_092 : ¬ ImpliesOver Law026 Law013 Law092 :=
+  @not_impliesOver_of_witness Law026 Law013 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L092
+theorem not_imp_CYC_013_093 : ¬ ImpliesOver Law026 Law013 Law093 :=
+  @not_impliesOver_of_witness Law026 Law013 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L093
+theorem not_imp_CYC_013_094 : ¬ ImpliesOver Law026 Law013 Law094 :=
+  @not_impliesOver_of_witness Law026 Law013 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L094
+theorem not_imp_CYC_013_095 : ¬ ImpliesOver Law026 Law013 Law095 :=
+  @not_impliesOver_of_witness Law026 Law013 Law095 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L013 w_CYC_05_not_L095
+theorem not_imp_CYC_013_096 : ¬ ImpliesOver Law026 Law013 Law096 :=
+  @not_impliesOver_of_witness Law026 Law013 Law096 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L096
+theorem not_imp_CYC_013_097 : ¬ ImpliesOver Law026 Law013 Law097 :=
+  @not_impliesOver_of_witness Law026 Law013 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L097
+theorem not_imp_CYC_013_098 : ¬ ImpliesOver Law026 Law013 Law098 :=
+  @not_impliesOver_of_witness Law026 Law013 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L098
+theorem not_imp_CYC_013_099 : ¬ ImpliesOver Law026 Law013 Law099 :=
+  @not_impliesOver_of_witness Law026 Law013 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L099
+theorem not_imp_CYC_013_100 : ¬ ImpliesOver Law026 Law013 Law100 :=
+  @not_impliesOver_of_witness Law026 Law013 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L100
+theorem not_imp_CYC_013_101 : ¬ ImpliesOver Law026 Law013 Law101 :=
+  @not_impliesOver_of_witness Law026 Law013 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L101
+theorem not_imp_CYC_013_102 : ¬ ImpliesOver Law026 Law013 Law102 :=
+  @not_impliesOver_of_witness Law026 Law013 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L102
+theorem not_imp_CYC_013_103 : ¬ ImpliesOver Law026 Law013 Law103 :=
+  @not_impliesOver_of_witness Law026 Law013 Law103 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L013 w_CYC_17_not_L103
+theorem not_imp_CYC_013_104 : ¬ ImpliesOver Law026 Law013 Law104 :=
+  @not_impliesOver_of_witness Law026 Law013 Law104 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L013 w_CYC_17_not_L104
+theorem not_imp_CYC_013_105 : ¬ ImpliesOver Law026 Law013 Law105 :=
+  @not_impliesOver_of_witness Law026 Law013 Law105 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L013 w_CYC_17_not_L105
+theorem not_imp_CYC_013_106 : ¬ ImpliesOver Law026 Law013 Law106 :=
+  @not_impliesOver_of_witness Law026 Law013 Law106 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L013 w_CYC_01_not_L106
+theorem not_imp_CYC_013_107 : ¬ ImpliesOver Law026 Law013 Law107 :=
+  @not_impliesOver_of_witness Law026 Law013 Law107 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L107
+theorem not_imp_CYC_013_108 : ¬ ImpliesOver Law026 Law013 Law108 :=
+  @not_impliesOver_of_witness Law026 Law013 Law108 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L013 w_CYC_01_not_L108
+theorem not_imp_CYC_013_109 : ¬ ImpliesOver Law026 Law013 Law109 :=
+  @not_impliesOver_of_witness Law026 Law013 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L109
+theorem not_imp_CYC_013_110 : ¬ ImpliesOver Law026 Law013 Law110 :=
+  @not_impliesOver_of_witness Law026 Law013 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L013 w_CYC_00_not_L110
+theorem not_imp_CYC_013_111 : ¬ ImpliesOver Law026 Law013 Law111 :=
+  @not_impliesOver_of_witness Law026 Law013 Law111 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L013 w_CYC_04_not_L111
+theorem not_imp_CYC_014_000 : ¬ ImpliesOver Law026 Law014 Law000 :=
+  @not_impliesOver_of_witness Law026 Law014 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L000
+theorem not_imp_CYC_014_001 : ¬ ImpliesOver Law026 Law014 Law001 :=
+  @not_impliesOver_of_witness Law026 Law014 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L001
+theorem not_imp_CYC_014_002 : ¬ ImpliesOver Law026 Law014 Law002 :=
+  @not_impliesOver_of_witness Law026 Law014 Law002 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L014 w_CYC_05_not_L002
+theorem not_imp_CYC_014_003 : ¬ ImpliesOver Law026 Law014 Law003 :=
+  @not_impliesOver_of_witness Law026 Law014 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L003
+theorem not_imp_CYC_014_004 : ¬ ImpliesOver Law026 Law014 Law004 :=
+  @not_impliesOver_of_witness Law026 Law014 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L004
+theorem not_imp_CYC_014_005 : ¬ ImpliesOver Law026 Law014 Law005 :=
+  @not_impliesOver_of_witness Law026 Law014 Law005 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L005
+theorem not_imp_CYC_014_006 : ¬ ImpliesOver Law026 Law014 Law006 :=
+  @not_impliesOver_of_witness Law026 Law014 Law006 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L014 w_CYC_05_not_L006
+theorem not_imp_CYC_014_007 : ¬ ImpliesOver Law026 Law014 Law007 :=
+  @not_impliesOver_of_witness Law026 Law014 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L007
+theorem not_imp_CYC_014_008 : ¬ ImpliesOver Law026 Law014 Law008 :=
+  @not_impliesOver_of_witness Law026 Law014 Law008 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L014 w_CYC_05_not_L008
+theorem not_imp_CYC_014_009 : ¬ ImpliesOver Law026 Law014 Law009 :=
+  @not_impliesOver_of_witness Law026 Law014 Law009 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L014 w_CYC_05_not_L009
+theorem not_imp_CYC_014_010 : ¬ ImpliesOver Law026 Law014 Law010 :=
+  @not_impliesOver_of_witness Law026 Law014 Law010 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L014 w_CYC_05_not_L010
+theorem not_imp_CYC_014_011 : ¬ ImpliesOver Law026 Law014 Law011 :=
+  @not_impliesOver_of_witness Law026 Law014 Law011 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L014 w_CYC_05_not_L011
+theorem not_imp_CYC_014_012 : ¬ ImpliesOver Law026 Law014 Law012 :=
+  @not_impliesOver_of_witness Law026 Law014 Law012 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L014 w_CYC_05_not_L012
+theorem not_imp_CYC_014_013 : ¬ ImpliesOver Law026 Law014 Law013 :=
+  @not_impliesOver_of_witness Law026 Law014 Law013 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L013
+theorem imp_CYC_014_014 : ImpliesOver Law026 Law014 Law014 := impliesOver_refl
+theorem not_imp_CYC_014_015 : ¬ ImpliesOver Law026 Law014 Law015 :=
+  @not_impliesOver_of_witness Law026 Law014 Law015 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L014 w_CYC_03_not_L015
+theorem not_imp_CYC_014_016 : ¬ ImpliesOver Law026 Law014 Law016 :=
+  @not_impliesOver_of_witness Law026 Law014 Law016 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L014 w_CYC_05_not_L016
+theorem not_imp_CYC_014_017 : ¬ ImpliesOver Law026 Law014 Law017 :=
+  @not_impliesOver_of_witness Law026 Law014 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L017
+theorem not_imp_CYC_014_018 : ¬ ImpliesOver Law026 Law014 Law018 :=
+  @not_impliesOver_of_witness Law026 Law014 Law018 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L018
+theorem not_imp_CYC_014_019 : ¬ ImpliesOver Law026 Law014 Law019 :=
+  @not_impliesOver_of_witness Law026 Law014 Law019 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L019
+theorem not_imp_CYC_014_020 : ¬ ImpliesOver Law026 Law014 Law020 :=
+  @not_impliesOver_of_witness Law026 Law014 Law020 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L020
+theorem not_imp_CYC_014_021 : ¬ ImpliesOver Law026 Law014 Law021 :=
+  @not_impliesOver_of_witness Law026 Law014 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L021
+theorem not_imp_CYC_014_022 : ¬ ImpliesOver Law026 Law014 Law022 :=
+  @not_impliesOver_of_witness Law026 Law014 Law022 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L022
+theorem not_imp_CYC_014_023 : ¬ ImpliesOver Law026 Law014 Law023 :=
+  @not_impliesOver_of_witness Law026 Law014 Law023 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L023
+theorem not_imp_CYC_014_024 : ¬ ImpliesOver Law026 Law014 Law024 :=
+  @not_impliesOver_of_witness Law026 Law014 Law024 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L014 w_CYC_03_not_L024
+theorem not_imp_CYC_014_025 : ¬ ImpliesOver Law026 Law014 Law025 :=
+  @not_impliesOver_of_witness Law026 Law014 Law025 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L025
+theorem imp_CYC_014_026 : ImpliesOver Law026 Law014 Law026 := hasse_CYC_014_026
+theorem not_imp_CYC_014_027 : ¬ ImpliesOver Law026 Law014 Law027 :=
+  @not_impliesOver_of_witness Law026 Law014 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L027
+theorem not_imp_CYC_014_028 : ¬ ImpliesOver Law026 Law014 Law028 :=
+  @not_impliesOver_of_witness Law026 Law014 Law028 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L028
+theorem not_imp_CYC_014_029 : ¬ ImpliesOver Law026 Law014 Law029 :=
+  @not_impliesOver_of_witness Law026 Law014 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L029
+theorem not_imp_CYC_014_030 : ¬ ImpliesOver Law026 Law014 Law030 :=
+  @not_impliesOver_of_witness Law026 Law014 Law030 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L030
+theorem not_imp_CYC_014_031 : ¬ ImpliesOver Law026 Law014 Law031 :=
+  @not_impliesOver_of_witness Law026 Law014 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L031
+theorem not_imp_CYC_014_032 : ¬ ImpliesOver Law026 Law014 Law032 :=
+  @not_impliesOver_of_witness Law026 Law014 Law032 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L014 w_CYC_03_not_L032
+theorem not_imp_CYC_014_033 : ¬ ImpliesOver Law026 Law014 Law033 :=
+  @not_impliesOver_of_witness Law026 Law014 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L033
+theorem not_imp_CYC_014_034 : ¬ ImpliesOver Law026 Law014 Law034 :=
+  @not_impliesOver_of_witness Law026 Law014 Law034 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L034
+theorem not_imp_CYC_014_035 : ¬ ImpliesOver Law026 Law014 Law035 :=
+  @not_impliesOver_of_witness Law026 Law014 Law035 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L014 w_CYC_05_not_L035
+theorem not_imp_CYC_014_036 : ¬ ImpliesOver Law026 Law014 Law036 :=
+  @not_impliesOver_of_witness Law026 Law014 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L036
+theorem not_imp_CYC_014_037 : ¬ ImpliesOver Law026 Law014 Law037 :=
+  @not_impliesOver_of_witness Law026 Law014 Law037 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L014 w_CYC_05_not_L037
+theorem not_imp_CYC_014_038 : ¬ ImpliesOver Law026 Law014 Law038 :=
+  @not_impliesOver_of_witness Law026 Law014 Law038 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L014 w_CYC_05_not_L038
+theorem not_imp_CYC_014_039 : ¬ ImpliesOver Law026 Law014 Law039 :=
+  @not_impliesOver_of_witness Law026 Law014 Law039 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L014 w_CYC_02_not_L039
+theorem not_imp_CYC_014_040 : ¬ ImpliesOver Law026 Law014 Law040 :=
+  @not_impliesOver_of_witness Law026 Law014 Law040 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L014 w_CYC_02_not_L040
+theorem not_imp_CYC_014_041 : ¬ ImpliesOver Law026 Law014 Law041 :=
+  @not_impliesOver_of_witness Law026 Law014 Law041 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L041
+theorem not_imp_CYC_014_042 : ¬ ImpliesOver Law026 Law014 Law042 :=
+  @not_impliesOver_of_witness Law026 Law014 Law042 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L042
+theorem not_imp_CYC_014_043 : ¬ ImpliesOver Law026 Law014 Law043 :=
+  @not_impliesOver_of_witness Law026 Law014 Law043 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L043
+theorem not_imp_CYC_014_044 : ¬ ImpliesOver Law026 Law014 Law044 :=
+  @not_impliesOver_of_witness Law026 Law014 Law044 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L044
+theorem not_imp_CYC_014_045 : ¬ ImpliesOver Law026 Law014 Law045 :=
+  @not_impliesOver_of_witness Law026 Law014 Law045 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L045
+theorem not_imp_CYC_014_046 : ¬ ImpliesOver Law026 Law014 Law046 :=
+  @not_impliesOver_of_witness Law026 Law014 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L046
+theorem not_imp_CYC_014_047 : ¬ ImpliesOver Law026 Law014 Law047 :=
+  @not_impliesOver_of_witness Law026 Law014 Law047 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L014 w_CYC_05_not_L047
+theorem not_imp_CYC_014_048 : ¬ ImpliesOver Law026 Law014 Law048 :=
+  @not_impliesOver_of_witness Law026 Law014 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L048
+theorem not_imp_CYC_014_049 : ¬ ImpliesOver Law026 Law014 Law049 :=
+  @not_impliesOver_of_witness Law026 Law014 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L049
+theorem not_imp_CYC_014_050 : ¬ ImpliesOver Law026 Law014 Law050 :=
+  @not_impliesOver_of_witness Law026 Law014 Law050 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L014 w_CYC_05_not_L050
+theorem not_imp_CYC_014_051 : ¬ ImpliesOver Law026 Law014 Law051 :=
+  @not_impliesOver_of_witness Law026 Law014 Law051 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L014 w_CYC_05_not_L051
+theorem not_imp_CYC_014_052 : ¬ ImpliesOver Law026 Law014 Law052 :=
+  @not_impliesOver_of_witness Law026 Law014 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L052
+theorem not_imp_CYC_014_053 : ¬ ImpliesOver Law026 Law014 Law053 :=
+  @not_impliesOver_of_witness Law026 Law014 Law053 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L014 w_CYC_05_not_L053
+theorem not_imp_CYC_014_054 : ¬ ImpliesOver Law026 Law014 Law054 :=
+  @not_impliesOver_of_witness Law026 Law014 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L054
+theorem not_imp_CYC_014_055 : ¬ ImpliesOver Law026 Law014 Law055 :=
+  @not_impliesOver_of_witness Law026 Law014 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L055
+theorem not_imp_CYC_014_056 : ¬ ImpliesOver Law026 Law014 Law056 :=
+  @not_impliesOver_of_witness Law026 Law014 Law056 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L014 w_CYC_02_not_L056
+theorem not_imp_CYC_014_057 : ¬ ImpliesOver Law026 Law014 Law057 :=
+  @not_impliesOver_of_witness Law026 Law014 Law057 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L057
+theorem not_imp_CYC_014_058 : ¬ ImpliesOver Law026 Law014 Law058 :=
+  @not_impliesOver_of_witness Law026 Law014 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L058
+theorem not_imp_CYC_014_059 : ¬ ImpliesOver Law026 Law014 Law059 :=
+  @not_impliesOver_of_witness Law026 Law014 Law059 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L014 w_CYC_05_not_L059
+theorem not_imp_CYC_014_060 : ¬ ImpliesOver Law026 Law014 Law060 :=
+  @not_impliesOver_of_witness Law026 Law014 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L060
+theorem not_imp_CYC_014_061 : ¬ ImpliesOver Law026 Law014 Law061 :=
+  @not_impliesOver_of_witness Law026 Law014 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L061
+theorem not_imp_CYC_014_062 : ¬ ImpliesOver Law026 Law014 Law062 :=
+  @not_impliesOver_of_witness Law026 Law014 Law062 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L014 w_CYC_03_not_L062
+theorem not_imp_CYC_014_063 : ¬ ImpliesOver Law026 Law014 Law063 :=
+  @not_impliesOver_of_witness Law026 Law014 Law063 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L063
+theorem not_imp_CYC_014_064 : ¬ ImpliesOver Law026 Law014 Law064 :=
+  @not_impliesOver_of_witness Law026 Law014 Law064 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L064
+theorem not_imp_CYC_014_065 : ¬ ImpliesOver Law026 Law014 Law065 :=
+  @not_impliesOver_of_witness Law026 Law014 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L065
+theorem not_imp_CYC_014_066 : ¬ ImpliesOver Law026 Law014 Law066 :=
+  @not_impliesOver_of_witness Law026 Law014 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L066
+theorem not_imp_CYC_014_067 : ¬ ImpliesOver Law026 Law014 Law067 :=
+  @not_impliesOver_of_witness Law026 Law014 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L067
+theorem not_imp_CYC_014_068 : ¬ ImpliesOver Law026 Law014 Law068 :=
+  @not_impliesOver_of_witness Law026 Law014 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L068
+theorem not_imp_CYC_014_069 : ¬ ImpliesOver Law026 Law014 Law069 :=
+  @not_impliesOver_of_witness Law026 Law014 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L069
+theorem not_imp_CYC_014_070 : ¬ ImpliesOver Law026 Law014 Law070 :=
+  @not_impliesOver_of_witness Law026 Law014 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L070
+theorem not_imp_CYC_014_071 : ¬ ImpliesOver Law026 Law014 Law071 :=
+  @not_impliesOver_of_witness Law026 Law014 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L071
+theorem not_imp_CYC_014_072 : ¬ ImpliesOver Law026 Law014 Law072 :=
+  @not_impliesOver_of_witness Law026 Law014 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L072
+theorem not_imp_CYC_014_073 : ¬ ImpliesOver Law026 Law014 Law073 :=
+  @not_impliesOver_of_witness Law026 Law014 Law073 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L073
+theorem not_imp_CYC_014_074 : ¬ ImpliesOver Law026 Law014 Law074 :=
+  @not_impliesOver_of_witness Law026 Law014 Law074 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L074
+theorem not_imp_CYC_014_075 : ¬ ImpliesOver Law026 Law014 Law075 :=
+  @not_impliesOver_of_witness Law026 Law014 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L075
+theorem not_imp_CYC_014_076 : ¬ ImpliesOver Law026 Law014 Law076 :=
+  @not_impliesOver_of_witness Law026 Law014 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L076
+theorem not_imp_CYC_014_077 : ¬ ImpliesOver Law026 Law014 Law077 :=
+  @not_impliesOver_of_witness Law026 Law014 Law077 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L077
+theorem not_imp_CYC_014_078 : ¬ ImpliesOver Law026 Law014 Law078 :=
+  @not_impliesOver_of_witness Law026 Law014 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L078
+theorem not_imp_CYC_014_079 : ¬ ImpliesOver Law026 Law014 Law079 :=
+  @not_impliesOver_of_witness Law026 Law014 Law079 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L014 w_CYC_05_not_L079
+theorem not_imp_CYC_014_080 : ¬ ImpliesOver Law026 Law014 Law080 :=
+  @not_impliesOver_of_witness Law026 Law014 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L080
+theorem not_imp_CYC_014_081 : ¬ ImpliesOver Law026 Law014 Law081 :=
+  @not_impliesOver_of_witness Law026 Law014 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L081
+theorem not_imp_CYC_014_082 : ¬ ImpliesOver Law026 Law014 Law082 :=
+  @not_impliesOver_of_witness Law026 Law014 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L082
+theorem not_imp_CYC_014_083 : ¬ ImpliesOver Law026 Law014 Law083 :=
+  @not_impliesOver_of_witness Law026 Law014 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L083
+theorem not_imp_CYC_014_084 : ¬ ImpliesOver Law026 Law014 Law084 :=
+  @not_impliesOver_of_witness Law026 Law014 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L084
+theorem not_imp_CYC_014_085 : ¬ ImpliesOver Law026 Law014 Law085 :=
+  @not_impliesOver_of_witness Law026 Law014 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L085
+theorem not_imp_CYC_014_086 : ¬ ImpliesOver Law026 Law014 Law086 :=
+  @not_impliesOver_of_witness Law026 Law014 Law086 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L086
+theorem not_imp_CYC_014_087 : ¬ ImpliesOver Law026 Law014 Law087 :=
+  @not_impliesOver_of_witness Law026 Law014 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L087
+theorem not_imp_CYC_014_088 : ¬ ImpliesOver Law026 Law014 Law088 :=
+  @not_impliesOver_of_witness Law026 Law014 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L088
+theorem not_imp_CYC_014_089 : ¬ ImpliesOver Law026 Law014 Law089 :=
+  @not_impliesOver_of_witness Law026 Law014 Law089 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L089
+theorem not_imp_CYC_014_090 : ¬ ImpliesOver Law026 Law014 Law090 :=
+  @not_impliesOver_of_witness Law026 Law014 Law090 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L014 w_CYC_01_not_L090
+theorem not_imp_CYC_014_091 : ¬ ImpliesOver Law026 Law014 Law091 :=
+  @not_impliesOver_of_witness Law026 Law014 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L091
+theorem not_imp_CYC_014_092 : ¬ ImpliesOver Law026 Law014 Law092 :=
+  @not_impliesOver_of_witness Law026 Law014 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L092
+theorem not_imp_CYC_014_093 : ¬ ImpliesOver Law026 Law014 Law093 :=
+  @not_impliesOver_of_witness Law026 Law014 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L093
+theorem not_imp_CYC_014_094 : ¬ ImpliesOver Law026 Law014 Law094 :=
+  @not_impliesOver_of_witness Law026 Law014 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L094
+theorem not_imp_CYC_014_095 : ¬ ImpliesOver Law026 Law014 Law095 :=
+  @not_impliesOver_of_witness Law026 Law014 Law095 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L014 w_CYC_05_not_L095
+theorem not_imp_CYC_014_096 : ¬ ImpliesOver Law026 Law014 Law096 :=
+  @not_impliesOver_of_witness Law026 Law014 Law096 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L014 w_CYC_05_not_L096
+theorem not_imp_CYC_014_097 : ¬ ImpliesOver Law026 Law014 Law097 :=
+  @not_impliesOver_of_witness Law026 Law014 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L097
+theorem not_imp_CYC_014_098 : ¬ ImpliesOver Law026 Law014 Law098 :=
+  @not_impliesOver_of_witness Law026 Law014 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L098
+theorem not_imp_CYC_014_099 : ¬ ImpliesOver Law026 Law014 Law099 :=
+  @not_impliesOver_of_witness Law026 Law014 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L099
+theorem not_imp_CYC_014_100 : ¬ ImpliesOver Law026 Law014 Law100 :=
+  @not_impliesOver_of_witness Law026 Law014 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L100
+theorem not_imp_CYC_014_101 : ¬ ImpliesOver Law026 Law014 Law101 :=
+  @not_impliesOver_of_witness Law026 Law014 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L101
+theorem not_imp_CYC_014_102 : ¬ ImpliesOver Law026 Law014 Law102 :=
+  @not_impliesOver_of_witness Law026 Law014 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L102
+theorem not_imp_CYC_014_103 : ¬ ImpliesOver Law026 Law014 Law103 :=
+  @not_impliesOver_of_witness Law026 Law014 Law103 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L103
+theorem not_imp_CYC_014_104 : ¬ ImpliesOver Law026 Law014 Law104 :=
+  @not_impliesOver_of_witness Law026 Law014 Law104 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L104
+theorem not_imp_CYC_014_105 : ¬ ImpliesOver Law026 Law014 Law105 :=
+  @not_impliesOver_of_witness Law026 Law014 Law105 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L014 w_CYC_17_not_L105
+theorem not_imp_CYC_014_106 : ¬ ImpliesOver Law026 Law014 Law106 :=
+  @not_impliesOver_of_witness Law026 Law014 Law106 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L106
+theorem not_imp_CYC_014_107 : ¬ ImpliesOver Law026 Law014 Law107 :=
+  @not_impliesOver_of_witness Law026 Law014 Law107 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L107
+theorem not_imp_CYC_014_108 : ¬ ImpliesOver Law026 Law014 Law108 :=
+  @not_impliesOver_of_witness Law026 Law014 Law108 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L014 w_CYC_08_not_L108
+theorem not_imp_CYC_014_109 : ¬ ImpliesOver Law026 Law014 Law109 :=
+  @not_impliesOver_of_witness Law026 Law014 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L109
+theorem not_imp_CYC_014_110 : ¬ ImpliesOver Law026 Law014 Law110 :=
+  @not_impliesOver_of_witness Law026 Law014 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L014 w_CYC_00_not_L110
+theorem not_imp_CYC_014_111 : ¬ ImpliesOver Law026 Law014 Law111 :=
+  @not_impliesOver_of_witness Law026 Law014 Law111 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L014 w_CYC_02_not_L111
+theorem not_imp_CYC_015_000 : ¬ ImpliesOver Law026 Law015 Law000 :=
+  @not_impliesOver_of_witness Law026 Law015 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L000
+theorem not_imp_CYC_015_001 : ¬ ImpliesOver Law026 Law015 Law001 :=
+  @not_impliesOver_of_witness Law026 Law015 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L001
+theorem not_imp_CYC_015_002 : ¬ ImpliesOver Law026 Law015 Law002 :=
+  @not_impliesOver_of_witness Law026 Law015 Law002 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L015 w_CYC_05_not_L002
+theorem not_imp_CYC_015_003 : ¬ ImpliesOver Law026 Law015 Law003 :=
+  @not_impliesOver_of_witness Law026 Law015 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L003
+theorem not_imp_CYC_015_004 : ¬ ImpliesOver Law026 Law015 Law004 :=
+  @not_impliesOver_of_witness Law026 Law015 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L004
+theorem not_imp_CYC_015_005 : ¬ ImpliesOver Law026 Law015 Law005 :=
+  @not_impliesOver_of_witness Law026 Law015 Law005 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L005
+theorem not_imp_CYC_015_006 : ¬ ImpliesOver Law026 Law015 Law006 :=
+  @not_impliesOver_of_witness Law026 Law015 Law006 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L015 w_CYC_05_not_L006
+theorem not_imp_CYC_015_007 : ¬ ImpliesOver Law026 Law015 Law007 :=
+  @not_impliesOver_of_witness Law026 Law015 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L007
+theorem not_imp_CYC_015_008 : ¬ ImpliesOver Law026 Law015 Law008 :=
+  @not_impliesOver_of_witness Law026 Law015 Law008 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L015 w_CYC_05_not_L008
+theorem not_imp_CYC_015_009 : ¬ ImpliesOver Law026 Law015 Law009 :=
+  @not_impliesOver_of_witness Law026 Law015 Law009 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L015 w_CYC_05_not_L009
+theorem not_imp_CYC_015_010 : ¬ ImpliesOver Law026 Law015 Law010 :=
+  @not_impliesOver_of_witness Law026 Law015 Law010 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L015 w_CYC_05_not_L010
+theorem not_imp_CYC_015_011 : ¬ ImpliesOver Law026 Law015 Law011 :=
+  @not_impliesOver_of_witness Law026 Law015 Law011 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L015 w_CYC_05_not_L011
+theorem not_imp_CYC_015_012 : ¬ ImpliesOver Law026 Law015 Law012 :=
+  @not_impliesOver_of_witness Law026 Law015 Law012 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L015 w_CYC_05_not_L012
+theorem not_imp_CYC_015_013 : ¬ ImpliesOver Law026 Law015 Law013 :=
+  @not_impliesOver_of_witness Law026 Law015 Law013 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L013
+theorem not_imp_CYC_015_014 : ¬ ImpliesOver Law026 Law015 Law014 :=
+  @not_impliesOver_of_witness Law026 Law015 Law014 w_CYC_07_T w_CYC_07_M w_CYC_07_L026 w_CYC_07_L015 w_CYC_07_not_L014
+theorem imp_CYC_015_015 : ImpliesOver Law026 Law015 Law015 := impliesOver_refl
+theorem not_imp_CYC_015_016 : ¬ ImpliesOver Law026 Law015 Law016 :=
+  @not_impliesOver_of_witness Law026 Law015 Law016 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L015 w_CYC_05_not_L016
+theorem not_imp_CYC_015_017 : ¬ ImpliesOver Law026 Law015 Law017 :=
+  @not_impliesOver_of_witness Law026 Law015 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L017
+theorem not_imp_CYC_015_018 : ¬ ImpliesOver Law026 Law015 Law018 :=
+  @not_impliesOver_of_witness Law026 Law015 Law018 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L018
+theorem not_imp_CYC_015_019 : ¬ ImpliesOver Law026 Law015 Law019 :=
+  @not_impliesOver_of_witness Law026 Law015 Law019 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L019
+theorem not_imp_CYC_015_020 : ¬ ImpliesOver Law026 Law015 Law020 :=
+  @not_impliesOver_of_witness Law026 Law015 Law020 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L020
+theorem not_imp_CYC_015_021 : ¬ ImpliesOver Law026 Law015 Law021 :=
+  @not_impliesOver_of_witness Law026 Law015 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L021
+theorem not_imp_CYC_015_022 : ¬ ImpliesOver Law026 Law015 Law022 :=
+  @not_impliesOver_of_witness Law026 Law015 Law022 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L022
+theorem not_imp_CYC_015_023 : ¬ ImpliesOver Law026 Law015 Law023 :=
+  @not_impliesOver_of_witness Law026 Law015 Law023 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L023
+theorem not_imp_CYC_015_024 : ¬ ImpliesOver Law026 Law015 Law024 :=
+  @not_impliesOver_of_witness Law026 Law015 Law024 w_CYC_07_T w_CYC_07_M w_CYC_07_L026 w_CYC_07_L015 w_CYC_07_not_L024
+theorem not_imp_CYC_015_025 : ¬ ImpliesOver Law026 Law015 Law025 :=
+  @not_impliesOver_of_witness Law026 Law015 Law025 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L025
+theorem imp_CYC_015_026 : ImpliesOver Law026 Law015 Law026 := hasse_CYC_015_026
+theorem not_imp_CYC_015_027 : ¬ ImpliesOver Law026 Law015 Law027 :=
+  @not_impliesOver_of_witness Law026 Law015 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L027
+theorem not_imp_CYC_015_028 : ¬ ImpliesOver Law026 Law015 Law028 :=
+  @not_impliesOver_of_witness Law026 Law015 Law028 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L028
+theorem not_imp_CYC_015_029 : ¬ ImpliesOver Law026 Law015 Law029 :=
+  @not_impliesOver_of_witness Law026 Law015 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L029
+theorem not_imp_CYC_015_030 : ¬ ImpliesOver Law026 Law015 Law030 :=
+  @not_impliesOver_of_witness Law026 Law015 Law030 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L030
+theorem not_imp_CYC_015_031 : ¬ ImpliesOver Law026 Law015 Law031 :=
+  @not_impliesOver_of_witness Law026 Law015 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L031
+theorem not_imp_CYC_015_032 : ¬ ImpliesOver Law026 Law015 Law032 :=
+  @not_impliesOver_of_witness Law026 Law015 Law032 w_CYC_07_T w_CYC_07_M w_CYC_07_L026 w_CYC_07_L015 w_CYC_07_not_L032
+theorem not_imp_CYC_015_033 : ¬ ImpliesOver Law026 Law015 Law033 :=
+  @not_impliesOver_of_witness Law026 Law015 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L033
+theorem not_imp_CYC_015_034 : ¬ ImpliesOver Law026 Law015 Law034 :=
+  @not_impliesOver_of_witness Law026 Law015 Law034 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L034
+theorem not_imp_CYC_015_035 : ¬ ImpliesOver Law026 Law015 Law035 :=
+  @not_impliesOver_of_witness Law026 Law015 Law035 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L015 w_CYC_05_not_L035
+theorem not_imp_CYC_015_036 : ¬ ImpliesOver Law026 Law015 Law036 :=
+  @not_impliesOver_of_witness Law026 Law015 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L036
+theorem not_imp_CYC_015_037 : ¬ ImpliesOver Law026 Law015 Law037 :=
+  @not_impliesOver_of_witness Law026 Law015 Law037 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L015 w_CYC_05_not_L037
+theorem not_imp_CYC_015_038 : ¬ ImpliesOver Law026 Law015 Law038 :=
+  @not_impliesOver_of_witness Law026 Law015 Law038 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L015 w_CYC_05_not_L038
+theorem not_imp_CYC_015_039 : ¬ ImpliesOver Law026 Law015 Law039 :=
+  @not_impliesOver_of_witness Law026 Law015 Law039 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L015 w_CYC_02_not_L039
+theorem not_imp_CYC_015_040 : ¬ ImpliesOver Law026 Law015 Law040 :=
+  @not_impliesOver_of_witness Law026 Law015 Law040 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L015 w_CYC_02_not_L040
+theorem not_imp_CYC_015_041 : ¬ ImpliesOver Law026 Law015 Law041 :=
+  @not_impliesOver_of_witness Law026 Law015 Law041 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L041
+theorem not_imp_CYC_015_042 : ¬ ImpliesOver Law026 Law015 Law042 :=
+  @not_impliesOver_of_witness Law026 Law015 Law042 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L042
+theorem not_imp_CYC_015_043 : ¬ ImpliesOver Law026 Law015 Law043 :=
+  @not_impliesOver_of_witness Law026 Law015 Law043 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L043
+theorem not_imp_CYC_015_044 : ¬ ImpliesOver Law026 Law015 Law044 :=
+  @not_impliesOver_of_witness Law026 Law015 Law044 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L044
+theorem not_imp_CYC_015_045 : ¬ ImpliesOver Law026 Law015 Law045 :=
+  @not_impliesOver_of_witness Law026 Law015 Law045 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L045
+theorem not_imp_CYC_015_046 : ¬ ImpliesOver Law026 Law015 Law046 :=
+  @not_impliesOver_of_witness Law026 Law015 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L046
+theorem not_imp_CYC_015_047 : ¬ ImpliesOver Law026 Law015 Law047 :=
+  @not_impliesOver_of_witness Law026 Law015 Law047 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L015 w_CYC_05_not_L047
+theorem not_imp_CYC_015_048 : ¬ ImpliesOver Law026 Law015 Law048 :=
+  @not_impliesOver_of_witness Law026 Law015 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L048
+theorem not_imp_CYC_015_049 : ¬ ImpliesOver Law026 Law015 Law049 :=
+  @not_impliesOver_of_witness Law026 Law015 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L049
+theorem not_imp_CYC_015_050 : ¬ ImpliesOver Law026 Law015 Law050 :=
+  @not_impliesOver_of_witness Law026 Law015 Law050 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L015 w_CYC_05_not_L050
+theorem not_imp_CYC_015_051 : ¬ ImpliesOver Law026 Law015 Law051 :=
+  @not_impliesOver_of_witness Law026 Law015 Law051 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L015 w_CYC_05_not_L051
+theorem not_imp_CYC_015_052 : ¬ ImpliesOver Law026 Law015 Law052 :=
+  @not_impliesOver_of_witness Law026 Law015 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L052
+theorem not_imp_CYC_015_053 : ¬ ImpliesOver Law026 Law015 Law053 :=
+  @not_impliesOver_of_witness Law026 Law015 Law053 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L015 w_CYC_05_not_L053
+theorem not_imp_CYC_015_054 : ¬ ImpliesOver Law026 Law015 Law054 :=
+  @not_impliesOver_of_witness Law026 Law015 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L054
+theorem not_imp_CYC_015_055 : ¬ ImpliesOver Law026 Law015 Law055 :=
+  @not_impliesOver_of_witness Law026 Law015 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L055
+theorem not_imp_CYC_015_056 : ¬ ImpliesOver Law026 Law015 Law056 :=
+  @not_impliesOver_of_witness Law026 Law015 Law056 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L015 w_CYC_02_not_L056
+theorem not_imp_CYC_015_057 : ¬ ImpliesOver Law026 Law015 Law057 :=
+  @not_impliesOver_of_witness Law026 Law015 Law057 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L057
+theorem not_imp_CYC_015_058 : ¬ ImpliesOver Law026 Law015 Law058 :=
+  @not_impliesOver_of_witness Law026 Law015 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L058
+theorem not_imp_CYC_015_059 : ¬ ImpliesOver Law026 Law015 Law059 :=
+  @not_impliesOver_of_witness Law026 Law015 Law059 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L015 w_CYC_05_not_L059
+theorem not_imp_CYC_015_060 : ¬ ImpliesOver Law026 Law015 Law060 :=
+  @not_impliesOver_of_witness Law026 Law015 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L060
+theorem not_imp_CYC_015_061 : ¬ ImpliesOver Law026 Law015 Law061 :=
+  @not_impliesOver_of_witness Law026 Law015 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L061
+theorem not_imp_CYC_015_062 : ¬ ImpliesOver Law026 Law015 Law062 :=
+  @not_impliesOver_of_witness Law026 Law015 Law062 w_CYC_07_T w_CYC_07_M w_CYC_07_L026 w_CYC_07_L015 w_CYC_07_not_L062
+theorem not_imp_CYC_015_063 : ¬ ImpliesOver Law026 Law015 Law063 :=
+  @not_impliesOver_of_witness Law026 Law015 Law063 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L063
+theorem not_imp_CYC_015_064 : ¬ ImpliesOver Law026 Law015 Law064 :=
+  @not_impliesOver_of_witness Law026 Law015 Law064 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L064
+theorem not_imp_CYC_015_065 : ¬ ImpliesOver Law026 Law015 Law065 :=
+  @not_impliesOver_of_witness Law026 Law015 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L065
+theorem not_imp_CYC_015_066 : ¬ ImpliesOver Law026 Law015 Law066 :=
+  @not_impliesOver_of_witness Law026 Law015 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L066
+theorem not_imp_CYC_015_067 : ¬ ImpliesOver Law026 Law015 Law067 :=
+  @not_impliesOver_of_witness Law026 Law015 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L067
+theorem not_imp_CYC_015_068 : ¬ ImpliesOver Law026 Law015 Law068 :=
+  @not_impliesOver_of_witness Law026 Law015 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L068
+theorem not_imp_CYC_015_069 : ¬ ImpliesOver Law026 Law015 Law069 :=
+  @not_impliesOver_of_witness Law026 Law015 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L069
+theorem not_imp_CYC_015_070 : ¬ ImpliesOver Law026 Law015 Law070 :=
+  @not_impliesOver_of_witness Law026 Law015 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L070
+theorem not_imp_CYC_015_071 : ¬ ImpliesOver Law026 Law015 Law071 :=
+  @not_impliesOver_of_witness Law026 Law015 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L071
+theorem not_imp_CYC_015_072 : ¬ ImpliesOver Law026 Law015 Law072 :=
+  @not_impliesOver_of_witness Law026 Law015 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L072
+theorem not_imp_CYC_015_073 : ¬ ImpliesOver Law026 Law015 Law073 :=
+  @not_impliesOver_of_witness Law026 Law015 Law073 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L073
+theorem not_imp_CYC_015_074 : ¬ ImpliesOver Law026 Law015 Law074 :=
+  @not_impliesOver_of_witness Law026 Law015 Law074 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L074
+theorem not_imp_CYC_015_075 : ¬ ImpliesOver Law026 Law015 Law075 :=
+  @not_impliesOver_of_witness Law026 Law015 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L075
+theorem not_imp_CYC_015_076 : ¬ ImpliesOver Law026 Law015 Law076 :=
+  @not_impliesOver_of_witness Law026 Law015 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L076
+theorem not_imp_CYC_015_077 : ¬ ImpliesOver Law026 Law015 Law077 :=
+  @not_impliesOver_of_witness Law026 Law015 Law077 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L077
+theorem not_imp_CYC_015_078 : ¬ ImpliesOver Law026 Law015 Law078 :=
+  @not_impliesOver_of_witness Law026 Law015 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L078
+theorem not_imp_CYC_015_079 : ¬ ImpliesOver Law026 Law015 Law079 :=
+  @not_impliesOver_of_witness Law026 Law015 Law079 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L015 w_CYC_05_not_L079
+theorem not_imp_CYC_015_080 : ¬ ImpliesOver Law026 Law015 Law080 :=
+  @not_impliesOver_of_witness Law026 Law015 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L080
+theorem not_imp_CYC_015_081 : ¬ ImpliesOver Law026 Law015 Law081 :=
+  @not_impliesOver_of_witness Law026 Law015 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L081
+theorem not_imp_CYC_015_082 : ¬ ImpliesOver Law026 Law015 Law082 :=
+  @not_impliesOver_of_witness Law026 Law015 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L082
+theorem not_imp_CYC_015_083 : ¬ ImpliesOver Law026 Law015 Law083 :=
+  @not_impliesOver_of_witness Law026 Law015 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L083
+theorem not_imp_CYC_015_084 : ¬ ImpliesOver Law026 Law015 Law084 :=
+  @not_impliesOver_of_witness Law026 Law015 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L084
+theorem not_imp_CYC_015_085 : ¬ ImpliesOver Law026 Law015 Law085 :=
+  @not_impliesOver_of_witness Law026 Law015 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L085
+theorem not_imp_CYC_015_086 : ¬ ImpliesOver Law026 Law015 Law086 :=
+  @not_impliesOver_of_witness Law026 Law015 Law086 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L086
+theorem not_imp_CYC_015_087 : ¬ ImpliesOver Law026 Law015 Law087 :=
+  @not_impliesOver_of_witness Law026 Law015 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L087
+theorem not_imp_CYC_015_088 : ¬ ImpliesOver Law026 Law015 Law088 :=
+  @not_impliesOver_of_witness Law026 Law015 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L088
+theorem not_imp_CYC_015_089 : ¬ ImpliesOver Law026 Law015 Law089 :=
+  @not_impliesOver_of_witness Law026 Law015 Law089 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L089
+theorem not_imp_CYC_015_090 : ¬ ImpliesOver Law026 Law015 Law090 :=
+  @not_impliesOver_of_witness Law026 Law015 Law090 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L015 w_CYC_01_not_L090
+theorem not_imp_CYC_015_091 : ¬ ImpliesOver Law026 Law015 Law091 :=
+  @not_impliesOver_of_witness Law026 Law015 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L091
+theorem not_imp_CYC_015_092 : ¬ ImpliesOver Law026 Law015 Law092 :=
+  @not_impliesOver_of_witness Law026 Law015 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L092
+theorem not_imp_CYC_015_093 : ¬ ImpliesOver Law026 Law015 Law093 :=
+  @not_impliesOver_of_witness Law026 Law015 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L093
+theorem not_imp_CYC_015_094 : ¬ ImpliesOver Law026 Law015 Law094 :=
+  @not_impliesOver_of_witness Law026 Law015 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L094
+theorem not_imp_CYC_015_095 : ¬ ImpliesOver Law026 Law015 Law095 :=
+  @not_impliesOver_of_witness Law026 Law015 Law095 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L015 w_CYC_05_not_L095
+theorem not_imp_CYC_015_096 : ¬ ImpliesOver Law026 Law015 Law096 :=
+  @not_impliesOver_of_witness Law026 Law015 Law096 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L015 w_CYC_05_not_L096
+theorem not_imp_CYC_015_097 : ¬ ImpliesOver Law026 Law015 Law097 :=
+  @not_impliesOver_of_witness Law026 Law015 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L097
+theorem not_imp_CYC_015_098 : ¬ ImpliesOver Law026 Law015 Law098 :=
+  @not_impliesOver_of_witness Law026 Law015 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L098
+theorem not_imp_CYC_015_099 : ¬ ImpliesOver Law026 Law015 Law099 :=
+  @not_impliesOver_of_witness Law026 Law015 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L099
+theorem not_imp_CYC_015_100 : ¬ ImpliesOver Law026 Law015 Law100 :=
+  @not_impliesOver_of_witness Law026 Law015 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L100
+theorem not_imp_CYC_015_101 : ¬ ImpliesOver Law026 Law015 Law101 :=
+  @not_impliesOver_of_witness Law026 Law015 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L101
+theorem not_imp_CYC_015_102 : ¬ ImpliesOver Law026 Law015 Law102 :=
+  @not_impliesOver_of_witness Law026 Law015 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L102
+theorem not_imp_CYC_015_103 : ¬ ImpliesOver Law026 Law015 Law103 :=
+  @not_impliesOver_of_witness Law026 Law015 Law103 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L103
+theorem not_imp_CYC_015_104 : ¬ ImpliesOver Law026 Law015 Law104 :=
+  @not_impliesOver_of_witness Law026 Law015 Law104 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L104
+theorem not_imp_CYC_015_105 : ¬ ImpliesOver Law026 Law015 Law105 :=
+  @not_impliesOver_of_witness Law026 Law015 Law105 w_CYC_07_T w_CYC_07_M w_CYC_07_L026 w_CYC_07_L015 w_CYC_07_not_L105
+theorem not_imp_CYC_015_106 : ¬ ImpliesOver Law026 Law015 Law106 :=
+  @not_impliesOver_of_witness Law026 Law015 Law106 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L106
+theorem not_imp_CYC_015_107 : ¬ ImpliesOver Law026 Law015 Law107 :=
+  @not_impliesOver_of_witness Law026 Law015 Law107 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L107
+theorem not_imp_CYC_015_108 : ¬ ImpliesOver Law026 Law015 Law108 :=
+  @not_impliesOver_of_witness Law026 Law015 Law108 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L015 w_CYC_08_not_L108
+theorem not_imp_CYC_015_109 : ¬ ImpliesOver Law026 Law015 Law109 :=
+  @not_impliesOver_of_witness Law026 Law015 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L109
+theorem not_imp_CYC_015_110 : ¬ ImpliesOver Law026 Law015 Law110 :=
+  @not_impliesOver_of_witness Law026 Law015 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L015 w_CYC_00_not_L110
+theorem not_imp_CYC_015_111 : ¬ ImpliesOver Law026 Law015 Law111 :=
+  @not_impliesOver_of_witness Law026 Law015 Law111 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L015 w_CYC_02_not_L111
+theorem not_imp_CYC_016_000 : ¬ ImpliesOver Law026 Law016 Law000 :=
+  @not_impliesOver_of_witness Law026 Law016 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L000
+theorem not_imp_CYC_016_001 : ¬ ImpliesOver Law026 Law016 Law001 :=
+  @not_impliesOver_of_witness Law026 Law016 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L001
+theorem not_imp_CYC_016_002 : ¬ ImpliesOver Law026 Law016 Law002 :=
+  @not_impliesOver_of_witness Law026 Law016 Law002 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L002
+theorem not_imp_CYC_016_003 : ¬ ImpliesOver Law026 Law016 Law003 :=
+  @not_impliesOver_of_witness Law026 Law016 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L003
+theorem not_imp_CYC_016_004 : ¬ ImpliesOver Law026 Law016 Law004 :=
+  @not_impliesOver_of_witness Law026 Law016 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L004
+theorem not_imp_CYC_016_005 : ¬ ImpliesOver Law026 Law016 Law005 :=
+  @not_impliesOver_of_witness Law026 Law016 Law005 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L005
+theorem not_imp_CYC_016_006 : ¬ ImpliesOver Law026 Law016 Law006 :=
+  @not_impliesOver_of_witness Law026 Law016 Law006 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L006
+theorem not_imp_CYC_016_007 : ¬ ImpliesOver Law026 Law016 Law007 :=
+  @not_impliesOver_of_witness Law026 Law016 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L007
+theorem imp_CYC_016_008 : ImpliesOver Law026 Law016 Law008 := hasse_CYC_016_008
+theorem not_imp_CYC_016_009 : ¬ ImpliesOver Law026 Law016 Law009 :=
+  @not_impliesOver_of_witness Law026 Law016 Law009 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L009
+theorem not_imp_CYC_016_010 : ¬ ImpliesOver Law026 Law016 Law010 :=
+  @not_impliesOver_of_witness Law026 Law016 Law010 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L010
+theorem not_imp_CYC_016_011 : ¬ ImpliesOver Law026 Law016 Law011 :=
+  @not_impliesOver_of_witness Law026 Law016 Law011 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L011
+theorem not_imp_CYC_016_012 : ¬ ImpliesOver Law026 Law016 Law012 :=
+  @not_impliesOver_of_witness Law026 Law016 Law012 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L012
+theorem not_imp_CYC_016_013 : ¬ ImpliesOver Law026 Law016 Law013 :=
+  @not_impliesOver_of_witness Law026 Law016 Law013 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L013
+theorem not_imp_CYC_016_014 : ¬ ImpliesOver Law026 Law016 Law014 :=
+  @not_impliesOver_of_witness Law026 Law016 Law014 w_CYC_21_T w_CYC_21_M w_CYC_21_L026 w_CYC_21_L016 w_CYC_21_not_L014
+theorem imp_CYC_016_015 : ImpliesOver Law026 Law016 Law015 := impliesOver_trans (hasse_CYC_016_111) hasse_CYC_111_015
+theorem imp_CYC_016_016 : ImpliesOver Law026 Law016 Law016 := impliesOver_refl
+theorem not_imp_CYC_016_017 : ¬ ImpliesOver Law026 Law016 Law017 :=
+  @not_impliesOver_of_witness Law026 Law016 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L017
+theorem not_imp_CYC_016_018 : ¬ ImpliesOver Law026 Law016 Law018 :=
+  @not_impliesOver_of_witness Law026 Law016 Law018 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L018
+theorem not_imp_CYC_016_019 : ¬ ImpliesOver Law026 Law016 Law019 :=
+  @not_impliesOver_of_witness Law026 Law016 Law019 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L019
+theorem not_imp_CYC_016_020 : ¬ ImpliesOver Law026 Law016 Law020 :=
+  @not_impliesOver_of_witness Law026 Law016 Law020 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L020
+theorem not_imp_CYC_016_021 : ¬ ImpliesOver Law026 Law016 Law021 :=
+  @not_impliesOver_of_witness Law026 Law016 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L021
+theorem not_imp_CYC_016_022 : ¬ ImpliesOver Law026 Law016 Law022 :=
+  @not_impliesOver_of_witness Law026 Law016 Law022 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L022
+theorem not_imp_CYC_016_023 : ¬ ImpliesOver Law026 Law016 Law023 :=
+  @not_impliesOver_of_witness Law026 Law016 Law023 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L023
+theorem not_imp_CYC_016_024 : ¬ ImpliesOver Law026 Law016 Law024 :=
+  @not_impliesOver_of_witness Law026 Law016 Law024 w_CYC_21_T w_CYC_21_M w_CYC_21_L026 w_CYC_21_L016 w_CYC_21_not_L024
+theorem not_imp_CYC_016_025 : ¬ ImpliesOver Law026 Law016 Law025 :=
+  @not_impliesOver_of_witness Law026 Law016 Law025 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L025
+theorem imp_CYC_016_026 : ImpliesOver Law026 Law016 Law026 := impliesOver_trans (hasse_CYC_016_008) hasse_CYC_008_026
+theorem not_imp_CYC_016_027 : ¬ ImpliesOver Law026 Law016 Law027 :=
+  @not_impliesOver_of_witness Law026 Law016 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L027
+theorem not_imp_CYC_016_028 : ¬ ImpliesOver Law026 Law016 Law028 :=
+  @not_impliesOver_of_witness Law026 Law016 Law028 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L028
+theorem not_imp_CYC_016_029 : ¬ ImpliesOver Law026 Law016 Law029 :=
+  @not_impliesOver_of_witness Law026 Law016 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L029
+theorem not_imp_CYC_016_030 : ¬ ImpliesOver Law026 Law016 Law030 :=
+  @not_impliesOver_of_witness Law026 Law016 Law030 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L030
+theorem not_imp_CYC_016_031 : ¬ ImpliesOver Law026 Law016 Law031 :=
+  @not_impliesOver_of_witness Law026 Law016 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L031
+theorem not_imp_CYC_016_032 : ¬ ImpliesOver Law026 Law016 Law032 :=
+  @not_impliesOver_of_witness Law026 Law016 Law032 w_CYC_21_T w_CYC_21_M w_CYC_21_L026 w_CYC_21_L016 w_CYC_21_not_L032
+theorem not_imp_CYC_016_033 : ¬ ImpliesOver Law026 Law016 Law033 :=
+  @not_impliesOver_of_witness Law026 Law016 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L033
+theorem not_imp_CYC_016_034 : ¬ ImpliesOver Law026 Law016 Law034 :=
+  @not_impliesOver_of_witness Law026 Law016 Law034 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L034
+theorem not_imp_CYC_016_035 : ¬ ImpliesOver Law026 Law016 Law035 :=
+  @not_impliesOver_of_witness Law026 Law016 Law035 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L035
+theorem not_imp_CYC_016_036 : ¬ ImpliesOver Law026 Law016 Law036 :=
+  @not_impliesOver_of_witness Law026 Law016 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L036
+theorem not_imp_CYC_016_037 : ¬ ImpliesOver Law026 Law016 Law037 :=
+  @not_impliesOver_of_witness Law026 Law016 Law037 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L037
+theorem not_imp_CYC_016_038 : ¬ ImpliesOver Law026 Law016 Law038 :=
+  @not_impliesOver_of_witness Law026 Law016 Law038 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L038
+theorem not_imp_CYC_016_039 : ¬ ImpliesOver Law026 Law016 Law039 :=
+  @not_impliesOver_of_witness Law026 Law016 Law039 w_CYC_21_T w_CYC_21_M w_CYC_21_L026 w_CYC_21_L016 w_CYC_21_not_L039
+theorem not_imp_CYC_016_040 : ¬ ImpliesOver Law026 Law016 Law040 :=
+  @not_impliesOver_of_witness Law026 Law016 Law040 w_CYC_21_T w_CYC_21_M w_CYC_21_L026 w_CYC_21_L016 w_CYC_21_not_L040
+theorem not_imp_CYC_016_041 : ¬ ImpliesOver Law026 Law016 Law041 :=
+  @not_impliesOver_of_witness Law026 Law016 Law041 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L041
+theorem not_imp_CYC_016_042 : ¬ ImpliesOver Law026 Law016 Law042 :=
+  @not_impliesOver_of_witness Law026 Law016 Law042 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L042
+theorem not_imp_CYC_016_043 : ¬ ImpliesOver Law026 Law016 Law043 :=
+  @not_impliesOver_of_witness Law026 Law016 Law043 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L043
+theorem not_imp_CYC_016_044 : ¬ ImpliesOver Law026 Law016 Law044 :=
+  @not_impliesOver_of_witness Law026 Law016 Law044 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L044
+theorem not_imp_CYC_016_045 : ¬ ImpliesOver Law026 Law016 Law045 :=
+  @not_impliesOver_of_witness Law026 Law016 Law045 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L045
+theorem not_imp_CYC_016_046 : ¬ ImpliesOver Law026 Law016 Law046 :=
+  @not_impliesOver_of_witness Law026 Law016 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L046
+theorem not_imp_CYC_016_047 : ¬ ImpliesOver Law026 Law016 Law047 :=
+  @not_impliesOver_of_witness Law026 Law016 Law047 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L047
+theorem not_imp_CYC_016_048 : ¬ ImpliesOver Law026 Law016 Law048 :=
+  @not_impliesOver_of_witness Law026 Law016 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L048
+theorem not_imp_CYC_016_049 : ¬ ImpliesOver Law026 Law016 Law049 :=
+  @not_impliesOver_of_witness Law026 Law016 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L049
+theorem not_imp_CYC_016_050 : ¬ ImpliesOver Law026 Law016 Law050 :=
+  @not_impliesOver_of_witness Law026 Law016 Law050 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L050
+theorem not_imp_CYC_016_051 : ¬ ImpliesOver Law026 Law016 Law051 :=
+  @not_impliesOver_of_witness Law026 Law016 Law051 w_CYC_21_T w_CYC_21_M w_CYC_21_L026 w_CYC_21_L016 w_CYC_21_not_L051
+theorem not_imp_CYC_016_052 : ¬ ImpliesOver Law026 Law016 Law052 :=
+  @not_impliesOver_of_witness Law026 Law016 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L052
+theorem not_imp_CYC_016_053 : ¬ ImpliesOver Law026 Law016 Law053 :=
+  @not_impliesOver_of_witness Law026 Law016 Law053 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L053
+theorem not_imp_CYC_016_054 : ¬ ImpliesOver Law026 Law016 Law054 :=
+  @not_impliesOver_of_witness Law026 Law016 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L054
+theorem not_imp_CYC_016_055 : ¬ ImpliesOver Law026 Law016 Law055 :=
+  @not_impliesOver_of_witness Law026 Law016 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L055
+theorem not_imp_CYC_016_056 : ¬ ImpliesOver Law026 Law016 Law056 :=
+  @not_impliesOver_of_witness Law026 Law016 Law056 w_CYC_21_T w_CYC_21_M w_CYC_21_L026 w_CYC_21_L016 w_CYC_21_not_L056
+theorem not_imp_CYC_016_057 : ¬ ImpliesOver Law026 Law016 Law057 :=
+  @not_impliesOver_of_witness Law026 Law016 Law057 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L057
+theorem not_imp_CYC_016_058 : ¬ ImpliesOver Law026 Law016 Law058 :=
+  @not_impliesOver_of_witness Law026 Law016 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L058
+theorem not_imp_CYC_016_059 : ¬ ImpliesOver Law026 Law016 Law059 :=
+  @not_impliesOver_of_witness Law026 Law016 Law059 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L059
+theorem not_imp_CYC_016_060 : ¬ ImpliesOver Law026 Law016 Law060 :=
+  @not_impliesOver_of_witness Law026 Law016 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L060
+theorem not_imp_CYC_016_061 : ¬ ImpliesOver Law026 Law016 Law061 :=
+  @not_impliesOver_of_witness Law026 Law016 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L061
+theorem not_imp_CYC_016_062 : ¬ ImpliesOver Law026 Law016 Law062 :=
+  @not_impliesOver_of_witness Law026 Law016 Law062 w_CYC_21_T w_CYC_21_M w_CYC_21_L026 w_CYC_21_L016 w_CYC_21_not_L062
+theorem not_imp_CYC_016_063 : ¬ ImpliesOver Law026 Law016 Law063 :=
+  @not_impliesOver_of_witness Law026 Law016 Law063 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L063
+theorem not_imp_CYC_016_064 : ¬ ImpliesOver Law026 Law016 Law064 :=
+  @not_impliesOver_of_witness Law026 Law016 Law064 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L064
+theorem not_imp_CYC_016_065 : ¬ ImpliesOver Law026 Law016 Law065 :=
+  @not_impliesOver_of_witness Law026 Law016 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L065
+theorem not_imp_CYC_016_066 : ¬ ImpliesOver Law026 Law016 Law066 :=
+  @not_impliesOver_of_witness Law026 Law016 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L066
+theorem not_imp_CYC_016_067 : ¬ ImpliesOver Law026 Law016 Law067 :=
+  @not_impliesOver_of_witness Law026 Law016 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L067
+theorem not_imp_CYC_016_068 : ¬ ImpliesOver Law026 Law016 Law068 :=
+  @not_impliesOver_of_witness Law026 Law016 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L068
+theorem not_imp_CYC_016_069 : ¬ ImpliesOver Law026 Law016 Law069 :=
+  @not_impliesOver_of_witness Law026 Law016 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L069
+theorem not_imp_CYC_016_070 : ¬ ImpliesOver Law026 Law016 Law070 :=
+  @not_impliesOver_of_witness Law026 Law016 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L070
+theorem not_imp_CYC_016_071 : ¬ ImpliesOver Law026 Law016 Law071 :=
+  @not_impliesOver_of_witness Law026 Law016 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L071
+theorem not_imp_CYC_016_072 : ¬ ImpliesOver Law026 Law016 Law072 :=
+  @not_impliesOver_of_witness Law026 Law016 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L072
+theorem not_imp_CYC_016_073 : ¬ ImpliesOver Law026 Law016 Law073 :=
+  @not_impliesOver_of_witness Law026 Law016 Law073 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L073
+theorem not_imp_CYC_016_074 : ¬ ImpliesOver Law026 Law016 Law074 :=
+  @not_impliesOver_of_witness Law026 Law016 Law074 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L074
+theorem not_imp_CYC_016_075 : ¬ ImpliesOver Law026 Law016 Law075 :=
+  @not_impliesOver_of_witness Law026 Law016 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L075
+theorem not_imp_CYC_016_076 : ¬ ImpliesOver Law026 Law016 Law076 :=
+  @not_impliesOver_of_witness Law026 Law016 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L076
+theorem not_imp_CYC_016_077 : ¬ ImpliesOver Law026 Law016 Law077 :=
+  @not_impliesOver_of_witness Law026 Law016 Law077 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L077
+theorem not_imp_CYC_016_078 : ¬ ImpliesOver Law026 Law016 Law078 :=
+  @not_impliesOver_of_witness Law026 Law016 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L078
+theorem not_imp_CYC_016_079 : ¬ ImpliesOver Law026 Law016 Law079 :=
+  @not_impliesOver_of_witness Law026 Law016 Law079 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L079
+theorem not_imp_CYC_016_080 : ¬ ImpliesOver Law026 Law016 Law080 :=
+  @not_impliesOver_of_witness Law026 Law016 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L080
+theorem not_imp_CYC_016_081 : ¬ ImpliesOver Law026 Law016 Law081 :=
+  @not_impliesOver_of_witness Law026 Law016 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L081
+theorem not_imp_CYC_016_082 : ¬ ImpliesOver Law026 Law016 Law082 :=
+  @not_impliesOver_of_witness Law026 Law016 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L082
+theorem not_imp_CYC_016_083 : ¬ ImpliesOver Law026 Law016 Law083 :=
+  @not_impliesOver_of_witness Law026 Law016 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L083
+theorem not_imp_CYC_016_084 : ¬ ImpliesOver Law026 Law016 Law084 :=
+  @not_impliesOver_of_witness Law026 Law016 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L084
+theorem not_imp_CYC_016_085 : ¬ ImpliesOver Law026 Law016 Law085 :=
+  @not_impliesOver_of_witness Law026 Law016 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L085
+theorem not_imp_CYC_016_086 : ¬ ImpliesOver Law026 Law016 Law086 :=
+  @not_impliesOver_of_witness Law026 Law016 Law086 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L086
+theorem not_imp_CYC_016_087 : ¬ ImpliesOver Law026 Law016 Law087 :=
+  @not_impliesOver_of_witness Law026 Law016 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L087
+theorem not_imp_CYC_016_088 : ¬ ImpliesOver Law026 Law016 Law088 :=
+  @not_impliesOver_of_witness Law026 Law016 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L088
+theorem not_imp_CYC_016_089 : ¬ ImpliesOver Law026 Law016 Law089 :=
+  @not_impliesOver_of_witness Law026 Law016 Law089 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L089
+theorem not_imp_CYC_016_090 : ¬ ImpliesOver Law026 Law016 Law090 :=
+  @not_impliesOver_of_witness Law026 Law016 Law090 w_CYC_21_T w_CYC_21_M w_CYC_21_L026 w_CYC_21_L016 w_CYC_21_not_L090
+theorem not_imp_CYC_016_091 : ¬ ImpliesOver Law026 Law016 Law091 :=
+  @not_impliesOver_of_witness Law026 Law016 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L091
+theorem not_imp_CYC_016_092 : ¬ ImpliesOver Law026 Law016 Law092 :=
+  @not_impliesOver_of_witness Law026 Law016 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L092
+theorem not_imp_CYC_016_093 : ¬ ImpliesOver Law026 Law016 Law093 :=
+  @not_impliesOver_of_witness Law026 Law016 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L093
+theorem not_imp_CYC_016_094 : ¬ ImpliesOver Law026 Law016 Law094 :=
+  @not_impliesOver_of_witness Law026 Law016 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L094
+theorem not_imp_CYC_016_095 : ¬ ImpliesOver Law026 Law016 Law095 :=
+  @not_impliesOver_of_witness Law026 Law016 Law095 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L095
+theorem not_imp_CYC_016_096 : ¬ ImpliesOver Law026 Law016 Law096 :=
+  @not_impliesOver_of_witness Law026 Law016 Law096 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L096
+theorem not_imp_CYC_016_097 : ¬ ImpliesOver Law026 Law016 Law097 :=
+  @not_impliesOver_of_witness Law026 Law016 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L097
+theorem not_imp_CYC_016_098 : ¬ ImpliesOver Law026 Law016 Law098 :=
+  @not_impliesOver_of_witness Law026 Law016 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L098
+theorem not_imp_CYC_016_099 : ¬ ImpliesOver Law026 Law016 Law099 :=
+  @not_impliesOver_of_witness Law026 Law016 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L099
+theorem not_imp_CYC_016_100 : ¬ ImpliesOver Law026 Law016 Law100 :=
+  @not_impliesOver_of_witness Law026 Law016 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L100
+theorem not_imp_CYC_016_101 : ¬ ImpliesOver Law026 Law016 Law101 :=
+  @not_impliesOver_of_witness Law026 Law016 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L101
+theorem not_imp_CYC_016_102 : ¬ ImpliesOver Law026 Law016 Law102 :=
+  @not_impliesOver_of_witness Law026 Law016 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L102
+theorem not_imp_CYC_016_103 : ¬ ImpliesOver Law026 Law016 Law103 :=
+  @not_impliesOver_of_witness Law026 Law016 Law103 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L103
+theorem not_imp_CYC_016_104 : ¬ ImpliesOver Law026 Law016 Law104 :=
+  @not_impliesOver_of_witness Law026 Law016 Law104 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L104
+theorem not_imp_CYC_016_105 : ¬ ImpliesOver Law026 Law016 Law105 :=
+  @not_impliesOver_of_witness Law026 Law016 Law105 w_CYC_21_T w_CYC_21_M w_CYC_21_L026 w_CYC_21_L016 w_CYC_21_not_L105
+theorem not_imp_CYC_016_106 : ¬ ImpliesOver Law026 Law016 Law106 :=
+  @not_impliesOver_of_witness Law026 Law016 Law106 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L106
+theorem not_imp_CYC_016_107 : ¬ ImpliesOver Law026 Law016 Law107 :=
+  @not_impliesOver_of_witness Law026 Law016 Law107 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L107
+theorem not_imp_CYC_016_108 : ¬ ImpliesOver Law026 Law016 Law108 :=
+  @not_impliesOver_of_witness Law026 Law016 Law108 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L016 w_CYC_08_not_L108
+theorem not_imp_CYC_016_109 : ¬ ImpliesOver Law026 Law016 Law109 :=
+  @not_impliesOver_of_witness Law026 Law016 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L109
+theorem not_imp_CYC_016_110 : ¬ ImpliesOver Law026 Law016 Law110 :=
+  @not_impliesOver_of_witness Law026 Law016 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L016 w_CYC_00_not_L110
+theorem imp_CYC_016_111 : ImpliesOver Law026 Law016 Law111 := hasse_CYC_016_111
+theorem imp_CYC_017_000 : ImpliesOver Law026 Law017 Law000 := hasse_CYC_017_000
+theorem imp_CYC_017_001 : ImpliesOver Law026 Law017 Law001 := impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_001
+theorem imp_CYC_017_002 : ImpliesOver Law026 Law017 Law002 := impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_002
+theorem imp_CYC_017_003 : ImpliesOver Law026 Law017 Law003 := impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_003
+theorem imp_CYC_017_004 : ImpliesOver Law026 Law017 Law004 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_003) hasse_CYC_003_004
+theorem imp_CYC_017_005 : ImpliesOver Law026 Law017 Law005 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_050) hasse_CYC_050_005
+theorem imp_CYC_017_006 : ImpliesOver Law026 Law017 Law006 := hasse_CYC_017_006
+theorem imp_CYC_017_007 : ImpliesOver Law026 Law017 Law007 := impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_007
+theorem imp_CYC_017_008 : ImpliesOver Law026 Law017 Law008 := impliesOver_trans (hasse_CYC_017_006) hasse_CYC_006_008
+theorem imp_CYC_017_009 : ImpliesOver Law026 Law017 Law009 := impliesOver_trans (hasse_CYC_017_006) hasse_CYC_006_009
+theorem imp_CYC_017_010 : ImpliesOver Law026 Law017 Law010 := impliesOver_trans (hasse_CYC_017_006) hasse_CYC_006_010
+theorem imp_CYC_017_011 : ImpliesOver Law026 Law017 Law011 := impliesOver_trans (hasse_CYC_017_006) hasse_CYC_006_011
+theorem imp_CYC_017_012 : ImpliesOver Law026 Law017 Law012 := impliesOver_trans (hasse_CYC_017_006) hasse_CYC_006_012
+theorem imp_CYC_017_013 : ImpliesOver Law026 Law017 Law013 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_006) hasse_CYC_006_018) hasse_CYC_018_013
+theorem imp_CYC_017_014 : ImpliesOver Law026 Law017 Law014 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_006) hasse_CYC_006_019) hasse_CYC_019_014
+theorem imp_CYC_017_015 : ImpliesOver Law026 Law017 Law015 := impliesOver_trans (hasse_CYC_017_006) hasse_CYC_006_015
+theorem imp_CYC_017_016 : ImpliesOver Law026 Law017 Law016 := impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_016
+theorem imp_CYC_017_017 : ImpliesOver Law026 Law017 Law017 := impliesOver_refl
+theorem imp_CYC_017_018 : ImpliesOver Law026 Law017 Law018 := impliesOver_trans (hasse_CYC_017_006) hasse_CYC_006_018
+theorem imp_CYC_017_019 : ImpliesOver Law026 Law017 Law019 := impliesOver_trans (hasse_CYC_017_006) hasse_CYC_006_019
+theorem imp_CYC_017_020 : ImpliesOver Law026 Law017 Law020 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_101) hasse_CYC_101_020
+theorem imp_CYC_017_021 : ImpliesOver Law026 Law017 Law021 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_021
+theorem imp_CYC_017_022 : ImpliesOver Law026 Law017 Law022 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_022
+theorem imp_CYC_017_023 : ImpliesOver Law026 Law017 Law023 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_023
+theorem imp_CYC_017_024 : ImpliesOver Law026 Law017 Law024 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_075) hasse_CYC_075_024
+theorem imp_CYC_017_025 : ImpliesOver Law026 Law017 Law025 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_075) hasse_CYC_075_025
+theorem imp_CYC_017_026 : ImpliesOver Law026 Law017 Law026 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_006) hasse_CYC_006_015) hasse_CYC_015_026
+theorem imp_CYC_017_027 : ImpliesOver Law026 Law017 Law027 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_027
+theorem imp_CYC_017_028 : ImpliesOver Law026 Law017 Law028 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_068) hasse_CYC_068_028
+theorem imp_CYC_017_029 : ImpliesOver Law026 Law017 Law029 := impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_029
+theorem imp_CYC_017_030 : ImpliesOver Law026 Law017 Law030 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_075) hasse_CYC_075_030
+theorem imp_CYC_017_031 : ImpliesOver Law026 Law017 Law031 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_083) hasse_CYC_083_031
+theorem imp_CYC_017_032 : ImpliesOver Law026 Law017 Law032 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_075) hasse_CYC_075_024) hasse_CYC_024_032
+theorem imp_CYC_017_033 : ImpliesOver Law026 Law017 Law033 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_033
+theorem imp_CYC_017_034 : ImpliesOver Law026 Law017 Law034 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_074) hasse_CYC_074_034
+theorem imp_CYC_017_035 : ImpliesOver Law026 Law017 Law035 := impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_035
+theorem imp_CYC_017_036 : ImpliesOver Law026 Law017 Law036 := hasse_CYC_017_036
+theorem imp_CYC_017_037 : ImpliesOver Law026 Law017 Law037 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_002) hasse_CYC_002_037
+theorem imp_CYC_017_038 : ImpliesOver Law026 Law017 Law038 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_035) hasse_CYC_035_038
+theorem imp_CYC_017_039 : ImpliesOver Law026 Law017 Law039 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_039
+theorem imp_CYC_017_040 : ImpliesOver Law026 Law017 Law040 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_035) hasse_CYC_035_040
+theorem imp_CYC_017_041 : ImpliesOver Law026 Law017 Law041 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_101) hasse_CYC_101_041
+theorem imp_CYC_017_042 : ImpliesOver Law026 Law017 Law042 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_050) hasse_CYC_050_005) hasse_CYC_005_042
+theorem imp_CYC_017_043 : ImpliesOver Law026 Law017 Law043 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_043
+theorem imp_CYC_017_044 : ImpliesOver Law026 Law017 Law044 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_050) hasse_CYC_050_005) hasse_CYC_005_044
+theorem imp_CYC_017_045 : ImpliesOver Law026 Law017 Law045 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_002) hasse_CYC_002_045
+theorem imp_CYC_017_046 : ImpliesOver Law026 Law017 Law046 := impliesOver_trans (hasse_CYC_017_036) hasse_CYC_036_046
+theorem imp_CYC_017_047 : ImpliesOver Law026 Law017 Law047 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_002) hasse_CYC_002_047
+theorem imp_CYC_017_048 : ImpliesOver Law026 Law017 Law048 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_036) hasse_CYC_036_046) hasse_CYC_046_048
+theorem imp_CYC_017_049 : ImpliesOver Law026 Law017 Law049 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_036) hasse_CYC_036_046) hasse_CYC_046_048) hasse_CYC_048_049
+theorem imp_CYC_017_050 : ImpliesOver Law026 Law017 Law050 := impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_050
+theorem imp_CYC_017_051 : ImpliesOver Law026 Law017 Law051 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_002) hasse_CYC_002_051
+theorem imp_CYC_017_052 : ImpliesOver Law026 Law017 Law052 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_036) hasse_CYC_036_046) hasse_CYC_046_048) hasse_CYC_048_049) hasse_CYC_049_052
+theorem imp_CYC_017_053 : ImpliesOver Law026 Law017 Law053 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_002) hasse_CYC_002_053
+theorem imp_CYC_017_054 : ImpliesOver Law026 Law017 Law054 := impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_054
+theorem imp_CYC_017_055 : ImpliesOver Law026 Law017 Law055 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_055
+theorem imp_CYC_017_056 : ImpliesOver Law026 Law017 Law056 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_056
+theorem imp_CYC_017_057 : ImpliesOver Law026 Law017 Law057 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_057
+theorem imp_CYC_017_058 : ImpliesOver Law026 Law017 Law058 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_003) hasse_CYC_003_058
+theorem imp_CYC_017_059 : ImpliesOver Law026 Law017 Law059 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_002) hasse_CYC_002_047) hasse_CYC_047_059
+theorem imp_CYC_017_060 : ImpliesOver Law026 Law017 Law060 := impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_060
+theorem imp_CYC_017_061 : ImpliesOver Law026 Law017 Law061 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_007) hasse_CYC_007_061
+theorem imp_CYC_017_062 : ImpliesOver Law026 Law017 Law062 := impliesOver_trans (hasse_CYC_017_006) hasse_CYC_006_062
+theorem imp_CYC_017_063 : ImpliesOver Law026 Law017 Law063 := impliesOver_trans (hasse_CYC_017_006) hasse_CYC_006_063
+theorem imp_CYC_017_064 : ImpliesOver Law026 Law017 Law064 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_002) hasse_CYC_002_045) hasse_CYC_045_064
+theorem imp_CYC_017_065 : ImpliesOver Law026 Law017 Law065 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_003) hasse_CYC_003_065
+theorem imp_CYC_017_066 : ImpliesOver Law026 Law017 Law066 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_003) hasse_CYC_003_065) hasse_CYC_065_066
+theorem imp_CYC_017_067 : ImpliesOver Law026 Law017 Law067 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_003) hasse_CYC_003_065) hasse_CYC_065_066) hasse_CYC_066_067
+theorem imp_CYC_017_068 : ImpliesOver Law026 Law017 Law068 := impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_068
+theorem imp_CYC_017_069 : ImpliesOver Law026 Law017 Law069 := impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_069
+theorem imp_CYC_017_070 : ImpliesOver Law026 Law017 Law070 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_083) hasse_CYC_083_031) hasse_CYC_031_070
+theorem imp_CYC_017_071 : ImpliesOver Law026 Law017 Law071 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_083) hasse_CYC_083_031) hasse_CYC_031_071
+theorem imp_CYC_017_072 : ImpliesOver Law026 Law017 Law072 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_072
+theorem imp_CYC_017_073 : ImpliesOver Law026 Law017 Law073 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_050) hasse_CYC_050_005) hasse_CYC_005_073
+theorem imp_CYC_017_074 : ImpliesOver Law026 Law017 Law074 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_074
+theorem imp_CYC_017_075 : ImpliesOver Law026 Law017 Law075 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_075
+theorem imp_CYC_017_076 : ImpliesOver Law026 Law017 Law076 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_076
+theorem imp_CYC_017_077 : ImpliesOver Law026 Law017 Law077 := impliesOver_trans (hasse_CYC_017_006) hasse_CYC_006_077
+theorem imp_CYC_017_078 : ImpliesOver Law026 Law017 Law078 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_036) hasse_CYC_036_046) hasse_CYC_046_048) hasse_CYC_048_049) hasse_CYC_049_052) hasse_CYC_052_078
+theorem imp_CYC_017_079 : ImpliesOver Law026 Law017 Law079 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_050) hasse_CYC_050_079
+theorem imp_CYC_017_080 : ImpliesOver Law026 Law017 Law080 := impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_080
+theorem imp_CYC_017_081 : ImpliesOver Law026 Law017 Law081 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_075) hasse_CYC_075_081
+theorem imp_CYC_017_082 : ImpliesOver Law026 Law017 Law082 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_100) hasse_CYC_100_082
+theorem imp_CYC_017_083 : ImpliesOver Law026 Law017 Law083 := impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_083
+theorem imp_CYC_017_084 : ImpliesOver Law026 Law017 Law084 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_083) hasse_CYC_083_084
+theorem imp_CYC_017_085 : ImpliesOver Law026 Law017 Law085 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_085
+theorem imp_CYC_017_086 : ImpliesOver Law026 Law017 Law086 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_101) hasse_CYC_101_086
+theorem imp_CYC_017_087 : ImpliesOver Law026 Law017 Law087 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_003) hasse_CYC_003_087
+theorem imp_CYC_017_088 : ImpliesOver Law026 Law017 Law088 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_003) hasse_CYC_003_088
+theorem imp_CYC_017_089 : ImpliesOver Law026 Law017 Law089 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_101) hasse_CYC_101_089
+theorem imp_CYC_017_090 : ImpliesOver Law026 Law017 Law090 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_090
+theorem imp_CYC_017_091 : ImpliesOver Law026 Law017 Law091 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_080) hasse_CYC_080_091
+theorem imp_CYC_017_092 : ImpliesOver Law026 Law017 Law092 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_080) hasse_CYC_080_091) hasse_CYC_091_092
+theorem imp_CYC_017_093 : ImpliesOver Law026 Law017 Law093 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_080) hasse_CYC_080_091) hasse_CYC_091_092) hasse_CYC_092_093
+theorem imp_CYC_017_094 : ImpliesOver Law026 Law017 Law094 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_080) hasse_CYC_080_091) hasse_CYC_091_092) hasse_CYC_092_093) hasse_CYC_093_094
+theorem imp_CYC_017_095 : ImpliesOver Law026 Law017 Law095 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_050) hasse_CYC_050_079) hasse_CYC_079_095
+theorem imp_CYC_017_096 : ImpliesOver Law026 Law017 Law096 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_002) hasse_CYC_002_096
+theorem imp_CYC_017_097 : ImpliesOver Law026 Law017 Law097 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_097
+theorem imp_CYC_017_098 : ImpliesOver Law026 Law017 Law098 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_003) hasse_CYC_003_065) hasse_CYC_065_066) hasse_CYC_066_067) hasse_CYC_067_098
+theorem imp_CYC_017_099 : ImpliesOver Law026 Law017 Law099 := impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099
+theorem imp_CYC_017_100 : ImpliesOver Law026 Law017 Law100 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_100
+theorem imp_CYC_017_101 : ImpliesOver Law026 Law017 Law101 := impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_101
+theorem imp_CYC_017_102 : ImpliesOver Law026 Law017 Law102 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_101) hasse_CYC_101_102
+theorem imp_CYC_017_103 : ImpliesOver Law026 Law017 Law103 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_002) hasse_CYC_002_047) hasse_CYC_047_103
+theorem imp_CYC_017_104 : ImpliesOver Law026 Law017 Law104 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_050) hasse_CYC_050_005) hasse_CYC_005_104
+theorem imp_CYC_017_105 : ImpliesOver Law026 Law017 Law105 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_083) hasse_CYC_083_084) hasse_CYC_084_105
+theorem imp_CYC_017_106 : ImpliesOver Law026 Law017 Law106 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_050) hasse_CYC_050_005) hasse_CYC_005_042) hasse_CYC_042_106
+theorem imp_CYC_017_107 : ImpliesOver Law026 Law017 Law107 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_003) hasse_CYC_003_004) hasse_CYC_004_043) hasse_CYC_043_107
+theorem imp_CYC_017_108 : ImpliesOver Law026 Law017 Law108 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_050) hasse_CYC_050_005) hasse_CYC_005_108
+theorem imp_CYC_017_109 : ImpliesOver Law026 Law017 Law109 := impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_080) hasse_CYC_080_091) hasse_CYC_091_092) hasse_CYC_092_093) hasse_CYC_093_094) hasse_CYC_094_109
+theorem imp_CYC_017_110 : ImpliesOver Law026 Law017 Law110 := impliesOver_trans (impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_099) hasse_CYC_099_075) hasse_CYC_075_110
+theorem imp_CYC_017_111 : ImpliesOver Law026 Law017 Law111 := impliesOver_trans (impliesOver_trans (hasse_CYC_017_000) hasse_CYC_000_016) hasse_CYC_016_111
+theorem not_imp_CYC_018_000 : ¬ ImpliesOver Law026 Law018 Law000 :=
+  @not_impliesOver_of_witness Law026 Law018 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L000
+theorem not_imp_CYC_018_001 : ¬ ImpliesOver Law026 Law018 Law001 :=
+  @not_impliesOver_of_witness Law026 Law018 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L001
+theorem not_imp_CYC_018_002 : ¬ ImpliesOver Law026 Law018 Law002 :=
+  @not_impliesOver_of_witness Law026 Law018 Law002 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L002
+theorem not_imp_CYC_018_003 : ¬ ImpliesOver Law026 Law018 Law003 :=
+  @not_impliesOver_of_witness Law026 Law018 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L003
+theorem not_imp_CYC_018_004 : ¬ ImpliesOver Law026 Law018 Law004 :=
+  @not_impliesOver_of_witness Law026 Law018 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L004
+theorem not_imp_CYC_018_005 : ¬ ImpliesOver Law026 Law018 Law005 :=
+  @not_impliesOver_of_witness Law026 Law018 Law005 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L018 w_CYC_01_not_L005
+theorem not_imp_CYC_018_006 : ¬ ImpliesOver Law026 Law018 Law006 :=
+  @not_impliesOver_of_witness Law026 Law018 Law006 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L006
+theorem not_imp_CYC_018_007 : ¬ ImpliesOver Law026 Law018 Law007 :=
+  @not_impliesOver_of_witness Law026 Law018 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L007
+theorem not_imp_CYC_018_008 : ¬ ImpliesOver Law026 Law018 Law008 :=
+  @not_impliesOver_of_witness Law026 Law018 Law008 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L008
+theorem not_imp_CYC_018_009 : ¬ ImpliesOver Law026 Law018 Law009 :=
+  @not_impliesOver_of_witness Law026 Law018 Law009 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L018 w_CYC_05_not_L009
+theorem not_imp_CYC_018_010 : ¬ ImpliesOver Law026 Law018 Law010 :=
+  @not_impliesOver_of_witness Law026 Law018 Law010 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L018 w_CYC_05_not_L010
+theorem not_imp_CYC_018_011 : ¬ ImpliesOver Law026 Law018 Law011 :=
+  @not_impliesOver_of_witness Law026 Law018 Law011 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L011
+theorem not_imp_CYC_018_012 : ¬ ImpliesOver Law026 Law018 Law012 :=
+  @not_impliesOver_of_witness Law026 Law018 Law012 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L012
+theorem imp_CYC_018_013 : ImpliesOver Law026 Law018 Law013 := hasse_CYC_018_013
+theorem not_imp_CYC_018_014 : ¬ ImpliesOver Law026 Law018 Law014 :=
+  @not_impliesOver_of_witness Law026 Law018 Law014 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L014
+theorem not_imp_CYC_018_015 : ¬ ImpliesOver Law026 Law018 Law015 :=
+  @not_impliesOver_of_witness Law026 Law018 Law015 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L015
+theorem not_imp_CYC_018_016 : ¬ ImpliesOver Law026 Law018 Law016 :=
+  @not_impliesOver_of_witness Law026 Law018 Law016 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L016
+theorem not_imp_CYC_018_017 : ¬ ImpliesOver Law026 Law018 Law017 :=
+  @not_impliesOver_of_witness Law026 Law018 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L017
+theorem imp_CYC_018_018 : ImpliesOver Law026 Law018 Law018 := impliesOver_refl
+theorem not_imp_CYC_018_019 : ¬ ImpliesOver Law026 Law018 Law019 :=
+  @not_impliesOver_of_witness Law026 Law018 Law019 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L019
+theorem not_imp_CYC_018_020 : ¬ ImpliesOver Law026 Law018 Law020 :=
+  @not_impliesOver_of_witness Law026 Law018 Law020 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L018 w_CYC_01_not_L020
+theorem not_imp_CYC_018_021 : ¬ ImpliesOver Law026 Law018 Law021 :=
+  @not_impliesOver_of_witness Law026 Law018 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L021
+theorem not_imp_CYC_018_022 : ¬ ImpliesOver Law026 Law018 Law022 :=
+  @not_impliesOver_of_witness Law026 Law018 Law022 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L022
+theorem not_imp_CYC_018_023 : ¬ ImpliesOver Law026 Law018 Law023 :=
+  @not_impliesOver_of_witness Law026 Law018 Law023 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L023
+theorem not_imp_CYC_018_024 : ¬ ImpliesOver Law026 Law018 Law024 :=
+  @not_impliesOver_of_witness Law026 Law018 Law024 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L018 w_CYC_17_not_L024
+theorem not_imp_CYC_018_025 : ¬ ImpliesOver Law026 Law018 Law025 :=
+  @not_impliesOver_of_witness Law026 Law018 Law025 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L025
+theorem imp_CYC_018_026 : ImpliesOver Law026 Law018 Law026 := impliesOver_trans (hasse_CYC_018_013) hasse_CYC_013_026
+theorem not_imp_CYC_018_027 : ¬ ImpliesOver Law026 Law018 Law027 :=
+  @not_impliesOver_of_witness Law026 Law018 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L027
+theorem not_imp_CYC_018_028 : ¬ ImpliesOver Law026 Law018 Law028 :=
+  @not_impliesOver_of_witness Law026 Law018 Law028 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L018 w_CYC_17_not_L028
+theorem not_imp_CYC_018_029 : ¬ ImpliesOver Law026 Law018 Law029 :=
+  @not_impliesOver_of_witness Law026 Law018 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L029
+theorem not_imp_CYC_018_030 : ¬ ImpliesOver Law026 Law018 Law030 :=
+  @not_impliesOver_of_witness Law026 Law018 Law030 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L030
+theorem not_imp_CYC_018_031 : ¬ ImpliesOver Law026 Law018 Law031 :=
+  @not_impliesOver_of_witness Law026 Law018 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L031
+theorem not_imp_CYC_018_032 : ¬ ImpliesOver Law026 Law018 Law032 :=
+  @not_impliesOver_of_witness Law026 Law018 Law032 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L018 w_CYC_17_not_L032
+theorem not_imp_CYC_018_033 : ¬ ImpliesOver Law026 Law018 Law033 :=
+  @not_impliesOver_of_witness Law026 Law018 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L033
+theorem not_imp_CYC_018_034 : ¬ ImpliesOver Law026 Law018 Law034 :=
+  @not_impliesOver_of_witness Law026 Law018 Law034 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L034
+theorem not_imp_CYC_018_035 : ¬ ImpliesOver Law026 Law018 Law035 :=
+  @not_impliesOver_of_witness Law026 Law018 Law035 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L018 w_CYC_05_not_L035
+theorem not_imp_CYC_018_036 : ¬ ImpliesOver Law026 Law018 Law036 :=
+  @not_impliesOver_of_witness Law026 Law018 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L036
+theorem not_imp_CYC_018_037 : ¬ ImpliesOver Law026 Law018 Law037 :=
+  @not_impliesOver_of_witness Law026 Law018 Law037 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L037
+theorem not_imp_CYC_018_038 : ¬ ImpliesOver Law026 Law018 Law038 :=
+  @not_impliesOver_of_witness Law026 Law018 Law038 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L018 w_CYC_05_not_L038
+theorem not_imp_CYC_018_039 : ¬ ImpliesOver Law026 Law018 Law039 :=
+  @not_impliesOver_of_witness Law026 Law018 Law039 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L039
+theorem not_imp_CYC_018_040 : ¬ ImpliesOver Law026 Law018 Law040 :=
+  @not_impliesOver_of_witness Law026 Law018 Law040 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L018 w_CYC_17_not_L040
+theorem not_imp_CYC_018_041 : ¬ ImpliesOver Law026 Law018 Law041 :=
+  @not_impliesOver_of_witness Law026 Law018 Law041 w_CYC_43_T w_CYC_43_M w_CYC_43_L026 w_CYC_43_L018 w_CYC_43_not_L041
+theorem not_imp_CYC_018_042 : ¬ ImpliesOver Law026 Law018 Law042 :=
+  @not_impliesOver_of_witness Law026 Law018 Law042 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L018 w_CYC_01_not_L042
+theorem not_imp_CYC_018_043 : ¬ ImpliesOver Law026 Law018 Law043 :=
+  @not_impliesOver_of_witness Law026 Law018 Law043 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L043
+theorem not_imp_CYC_018_044 : ¬ ImpliesOver Law026 Law018 Law044 :=
+  @not_impliesOver_of_witness Law026 Law018 Law044 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L018 w_CYC_01_not_L044
+theorem not_imp_CYC_018_045 : ¬ ImpliesOver Law026 Law018 Law045 :=
+  @not_impliesOver_of_witness Law026 Law018 Law045 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L045
+theorem not_imp_CYC_018_046 : ¬ ImpliesOver Law026 Law018 Law046 :=
+  @not_impliesOver_of_witness Law026 Law018 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L046
+theorem not_imp_CYC_018_047 : ¬ ImpliesOver Law026 Law018 Law047 :=
+  @not_impliesOver_of_witness Law026 Law018 Law047 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L018 w_CYC_05_not_L047
+theorem not_imp_CYC_018_048 : ¬ ImpliesOver Law026 Law018 Law048 :=
+  @not_impliesOver_of_witness Law026 Law018 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L048
+theorem not_imp_CYC_018_049 : ¬ ImpliesOver Law026 Law018 Law049 :=
+  @not_impliesOver_of_witness Law026 Law018 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L049
+theorem not_imp_CYC_018_050 : ¬ ImpliesOver Law026 Law018 Law050 :=
+  @not_impliesOver_of_witness Law026 Law018 Law050 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L018 w_CYC_05_not_L050
+theorem not_imp_CYC_018_051 : ¬ ImpliesOver Law026 Law018 Law051 :=
+  @not_impliesOver_of_witness Law026 Law018 Law051 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L051
+theorem not_imp_CYC_018_052 : ¬ ImpliesOver Law026 Law018 Law052 :=
+  @not_impliesOver_of_witness Law026 Law018 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L052
+theorem not_imp_CYC_018_053 : ¬ ImpliesOver Law026 Law018 Law053 :=
+  @not_impliesOver_of_witness Law026 Law018 Law053 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L053
+theorem not_imp_CYC_018_054 : ¬ ImpliesOver Law026 Law018 Law054 :=
+  @not_impliesOver_of_witness Law026 Law018 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L054
+theorem not_imp_CYC_018_055 : ¬ ImpliesOver Law026 Law018 Law055 :=
+  @not_impliesOver_of_witness Law026 Law018 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L055
+theorem not_imp_CYC_018_056 : ¬ ImpliesOver Law026 Law018 Law056 :=
+  @not_impliesOver_of_witness Law026 Law018 Law056 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L056
+theorem not_imp_CYC_018_057 : ¬ ImpliesOver Law026 Law018 Law057 :=
+  @not_impliesOver_of_witness Law026 Law018 Law057 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L057
+theorem not_imp_CYC_018_058 : ¬ ImpliesOver Law026 Law018 Law058 :=
+  @not_impliesOver_of_witness Law026 Law018 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L058
+theorem not_imp_CYC_018_059 : ¬ ImpliesOver Law026 Law018 Law059 :=
+  @not_impliesOver_of_witness Law026 Law018 Law059 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L018 w_CYC_05_not_L059
+theorem not_imp_CYC_018_060 : ¬ ImpliesOver Law026 Law018 Law060 :=
+  @not_impliesOver_of_witness Law026 Law018 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L060
+theorem not_imp_CYC_018_061 : ¬ ImpliesOver Law026 Law018 Law061 :=
+  @not_impliesOver_of_witness Law026 Law018 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L061
+theorem not_imp_CYC_018_062 : ¬ ImpliesOver Law026 Law018 Law062 :=
+  @not_impliesOver_of_witness Law026 Law018 Law062 w_CYC_43_T w_CYC_43_M w_CYC_43_L026 w_CYC_43_L018 w_CYC_43_not_L062
+theorem not_imp_CYC_018_063 : ¬ ImpliesOver Law026 Law018 Law063 :=
+  @not_impliesOver_of_witness Law026 Law018 Law063 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L063
+theorem not_imp_CYC_018_064 : ¬ ImpliesOver Law026 Law018 Law064 :=
+  @not_impliesOver_of_witness Law026 Law018 Law064 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L064
+theorem not_imp_CYC_018_065 : ¬ ImpliesOver Law026 Law018 Law065 :=
+  @not_impliesOver_of_witness Law026 Law018 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L065
+theorem not_imp_CYC_018_066 : ¬ ImpliesOver Law026 Law018 Law066 :=
+  @not_impliesOver_of_witness Law026 Law018 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L066
+theorem not_imp_CYC_018_067 : ¬ ImpliesOver Law026 Law018 Law067 :=
+  @not_impliesOver_of_witness Law026 Law018 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L067
+theorem not_imp_CYC_018_068 : ¬ ImpliesOver Law026 Law018 Law068 :=
+  @not_impliesOver_of_witness Law026 Law018 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L068
+theorem not_imp_CYC_018_069 : ¬ ImpliesOver Law026 Law018 Law069 :=
+  @not_impliesOver_of_witness Law026 Law018 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L069
+theorem not_imp_CYC_018_070 : ¬ ImpliesOver Law026 Law018 Law070 :=
+  @not_impliesOver_of_witness Law026 Law018 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L070
+theorem not_imp_CYC_018_071 : ¬ ImpliesOver Law026 Law018 Law071 :=
+  @not_impliesOver_of_witness Law026 Law018 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L071
+theorem not_imp_CYC_018_072 : ¬ ImpliesOver Law026 Law018 Law072 :=
+  @not_impliesOver_of_witness Law026 Law018 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L072
+theorem not_imp_CYC_018_073 : ¬ ImpliesOver Law026 Law018 Law073 :=
+  @not_impliesOver_of_witness Law026 Law018 Law073 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L018 w_CYC_17_not_L073
+theorem not_imp_CYC_018_074 : ¬ ImpliesOver Law026 Law018 Law074 :=
+  @not_impliesOver_of_witness Law026 Law018 Law074 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L074
+theorem not_imp_CYC_018_075 : ¬ ImpliesOver Law026 Law018 Law075 :=
+  @not_impliesOver_of_witness Law026 Law018 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L075
+theorem not_imp_CYC_018_076 : ¬ ImpliesOver Law026 Law018 Law076 :=
+  @not_impliesOver_of_witness Law026 Law018 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L076
+theorem not_imp_CYC_018_077 : ¬ ImpliesOver Law026 Law018 Law077 :=
+  @not_impliesOver_of_witness Law026 Law018 Law077 w_CYC_43_T w_CYC_43_M w_CYC_43_L026 w_CYC_43_L018 w_CYC_43_not_L077
+theorem not_imp_CYC_018_078 : ¬ ImpliesOver Law026 Law018 Law078 :=
+  @not_impliesOver_of_witness Law026 Law018 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L078
+theorem not_imp_CYC_018_079 : ¬ ImpliesOver Law026 Law018 Law079 :=
+  @not_impliesOver_of_witness Law026 Law018 Law079 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L018 w_CYC_05_not_L079
+theorem not_imp_CYC_018_080 : ¬ ImpliesOver Law026 Law018 Law080 :=
+  @not_impliesOver_of_witness Law026 Law018 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L080
+theorem not_imp_CYC_018_081 : ¬ ImpliesOver Law026 Law018 Law081 :=
+  @not_impliesOver_of_witness Law026 Law018 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L081
+theorem not_imp_CYC_018_082 : ¬ ImpliesOver Law026 Law018 Law082 :=
+  @not_impliesOver_of_witness Law026 Law018 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L082
+theorem not_imp_CYC_018_083 : ¬ ImpliesOver Law026 Law018 Law083 :=
+  @not_impliesOver_of_witness Law026 Law018 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L083
+theorem not_imp_CYC_018_084 : ¬ ImpliesOver Law026 Law018 Law084 :=
+  @not_impliesOver_of_witness Law026 Law018 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L084
+theorem not_imp_CYC_018_085 : ¬ ImpliesOver Law026 Law018 Law085 :=
+  @not_impliesOver_of_witness Law026 Law018 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L085
+theorem not_imp_CYC_018_086 : ¬ ImpliesOver Law026 Law018 Law086 :=
+  @not_impliesOver_of_witness Law026 Law018 Law086 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L018 w_CYC_01_not_L086
+theorem not_imp_CYC_018_087 : ¬ ImpliesOver Law026 Law018 Law087 :=
+  @not_impliesOver_of_witness Law026 Law018 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L087
+theorem not_imp_CYC_018_088 : ¬ ImpliesOver Law026 Law018 Law088 :=
+  @not_impliesOver_of_witness Law026 Law018 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L088
+theorem not_imp_CYC_018_089 : ¬ ImpliesOver Law026 Law018 Law089 :=
+  @not_impliesOver_of_witness Law026 Law018 Law089 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L018 w_CYC_01_not_L089
+theorem not_imp_CYC_018_090 : ¬ ImpliesOver Law026 Law018 Law090 :=
+  @not_impliesOver_of_witness Law026 Law018 Law090 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L090
+theorem not_imp_CYC_018_091 : ¬ ImpliesOver Law026 Law018 Law091 :=
+  @not_impliesOver_of_witness Law026 Law018 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L091
+theorem not_imp_CYC_018_092 : ¬ ImpliesOver Law026 Law018 Law092 :=
+  @not_impliesOver_of_witness Law026 Law018 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L092
+theorem not_imp_CYC_018_093 : ¬ ImpliesOver Law026 Law018 Law093 :=
+  @not_impliesOver_of_witness Law026 Law018 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L093
+theorem not_imp_CYC_018_094 : ¬ ImpliesOver Law026 Law018 Law094 :=
+  @not_impliesOver_of_witness Law026 Law018 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L094
+theorem not_imp_CYC_018_095 : ¬ ImpliesOver Law026 Law018 Law095 :=
+  @not_impliesOver_of_witness Law026 Law018 Law095 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L018 w_CYC_05_not_L095
+theorem not_imp_CYC_018_096 : ¬ ImpliesOver Law026 Law018 Law096 :=
+  @not_impliesOver_of_witness Law026 Law018 Law096 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L096
+theorem not_imp_CYC_018_097 : ¬ ImpliesOver Law026 Law018 Law097 :=
+  @not_impliesOver_of_witness Law026 Law018 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L097
+theorem not_imp_CYC_018_098 : ¬ ImpliesOver Law026 Law018 Law098 :=
+  @not_impliesOver_of_witness Law026 Law018 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L098
+theorem not_imp_CYC_018_099 : ¬ ImpliesOver Law026 Law018 Law099 :=
+  @not_impliesOver_of_witness Law026 Law018 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L099
+theorem not_imp_CYC_018_100 : ¬ ImpliesOver Law026 Law018 Law100 :=
+  @not_impliesOver_of_witness Law026 Law018 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L100
+theorem not_imp_CYC_018_101 : ¬ ImpliesOver Law026 Law018 Law101 :=
+  @not_impliesOver_of_witness Law026 Law018 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L101
+theorem not_imp_CYC_018_102 : ¬ ImpliesOver Law026 Law018 Law102 :=
+  @not_impliesOver_of_witness Law026 Law018 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L102
+theorem not_imp_CYC_018_103 : ¬ ImpliesOver Law026 Law018 Law103 :=
+  @not_impliesOver_of_witness Law026 Law018 Law103 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L018 w_CYC_17_not_L103
+theorem not_imp_CYC_018_104 : ¬ ImpliesOver Law026 Law018 Law104 :=
+  @not_impliesOver_of_witness Law026 Law018 Law104 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L018 w_CYC_17_not_L104
+theorem not_imp_CYC_018_105 : ¬ ImpliesOver Law026 Law018 Law105 :=
+  @not_impliesOver_of_witness Law026 Law018 Law105 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L018 w_CYC_17_not_L105
+theorem not_imp_CYC_018_106 : ¬ ImpliesOver Law026 Law018 Law106 :=
+  @not_impliesOver_of_witness Law026 Law018 Law106 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L018 w_CYC_01_not_L106
+theorem not_imp_CYC_018_107 : ¬ ImpliesOver Law026 Law018 Law107 :=
+  @not_impliesOver_of_witness Law026 Law018 Law107 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L107
+theorem not_imp_CYC_018_108 : ¬ ImpliesOver Law026 Law018 Law108 :=
+  @not_impliesOver_of_witness Law026 Law018 Law108 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L018 w_CYC_01_not_L108
+theorem not_imp_CYC_018_109 : ¬ ImpliesOver Law026 Law018 Law109 :=
+  @not_impliesOver_of_witness Law026 Law018 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L109
+theorem not_imp_CYC_018_110 : ¬ ImpliesOver Law026 Law018 Law110 :=
+  @not_impliesOver_of_witness Law026 Law018 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L018 w_CYC_00_not_L110
+theorem not_imp_CYC_018_111 : ¬ ImpliesOver Law026 Law018 Law111 :=
+  @not_impliesOver_of_witness Law026 Law018 Law111 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L018 w_CYC_04_not_L111
+theorem not_imp_CYC_019_000 : ¬ ImpliesOver Law026 Law019 Law000 :=
+  @not_impliesOver_of_witness Law026 Law019 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L000
+theorem not_imp_CYC_019_001 : ¬ ImpliesOver Law026 Law019 Law001 :=
+  @not_impliesOver_of_witness Law026 Law019 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L001
+theorem not_imp_CYC_019_002 : ¬ ImpliesOver Law026 Law019 Law002 :=
+  @not_impliesOver_of_witness Law026 Law019 Law002 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L019 w_CYC_05_not_L002
+theorem not_imp_CYC_019_003 : ¬ ImpliesOver Law026 Law019 Law003 :=
+  @not_impliesOver_of_witness Law026 Law019 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L003
+theorem not_imp_CYC_019_004 : ¬ ImpliesOver Law026 Law019 Law004 :=
+  @not_impliesOver_of_witness Law026 Law019 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L004
+theorem not_imp_CYC_019_005 : ¬ ImpliesOver Law026 Law019 Law005 :=
+  @not_impliesOver_of_witness Law026 Law019 Law005 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L019 w_CYC_01_not_L005
+theorem not_imp_CYC_019_006 : ¬ ImpliesOver Law026 Law019 Law006 :=
+  @not_impliesOver_of_witness Law026 Law019 Law006 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L019 w_CYC_05_not_L006
+theorem not_imp_CYC_019_007 : ¬ ImpliesOver Law026 Law019 Law007 :=
+  @not_impliesOver_of_witness Law026 Law019 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L007
+theorem not_imp_CYC_019_008 : ¬ ImpliesOver Law026 Law019 Law008 :=
+  @not_impliesOver_of_witness Law026 Law019 Law008 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L019 w_CYC_05_not_L008
+theorem not_imp_CYC_019_009 : ¬ ImpliesOver Law026 Law019 Law009 :=
+  @not_impliesOver_of_witness Law026 Law019 Law009 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L019 w_CYC_05_not_L009
+theorem not_imp_CYC_019_010 : ¬ ImpliesOver Law026 Law019 Law010 :=
+  @not_impliesOver_of_witness Law026 Law019 Law010 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L019 w_CYC_05_not_L010
+theorem not_imp_CYC_019_011 : ¬ ImpliesOver Law026 Law019 Law011 :=
+  @not_impliesOver_of_witness Law026 Law019 Law011 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L019 w_CYC_05_not_L011
+theorem not_imp_CYC_019_012 : ¬ ImpliesOver Law026 Law019 Law012 :=
+  @not_impliesOver_of_witness Law026 Law019 Law012 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L019 w_CYC_05_not_L012
+theorem not_imp_CYC_019_013 : ¬ ImpliesOver Law026 Law019 Law013 :=
+  @not_impliesOver_of_witness Law026 Law019 Law013 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L019 w_CYC_03_not_L013
+theorem imp_CYC_019_014 : ImpliesOver Law026 Law019 Law014 := hasse_CYC_019_014
+theorem not_imp_CYC_019_015 : ¬ ImpliesOver Law026 Law019 Law015 :=
+  @not_impliesOver_of_witness Law026 Law019 Law015 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L019 w_CYC_03_not_L015
+theorem not_imp_CYC_019_016 : ¬ ImpliesOver Law026 Law019 Law016 :=
+  @not_impliesOver_of_witness Law026 Law019 Law016 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L019 w_CYC_05_not_L016
+theorem not_imp_CYC_019_017 : ¬ ImpliesOver Law026 Law019 Law017 :=
+  @not_impliesOver_of_witness Law026 Law019 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L017
+theorem not_imp_CYC_019_018 : ¬ ImpliesOver Law026 Law019 Law018 :=
+  @not_impliesOver_of_witness Law026 Law019 Law018 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L019 w_CYC_03_not_L018
+theorem imp_CYC_019_019 : ImpliesOver Law026 Law019 Law019 := impliesOver_refl
+theorem not_imp_CYC_019_020 : ¬ ImpliesOver Law026 Law019 Law020 :=
+  @not_impliesOver_of_witness Law026 Law019 Law020 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L019 w_CYC_01_not_L020
+theorem not_imp_CYC_019_021 : ¬ ImpliesOver Law026 Law019 Law021 :=
+  @not_impliesOver_of_witness Law026 Law019 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L021
+theorem not_imp_CYC_019_022 : ¬ ImpliesOver Law026 Law019 Law022 :=
+  @not_impliesOver_of_witness Law026 Law019 Law022 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L019 w_CYC_03_not_L022
+theorem not_imp_CYC_019_023 : ¬ ImpliesOver Law026 Law019 Law023 :=
+  @not_impliesOver_of_witness Law026 Law019 Law023 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L019 w_CYC_03_not_L023
+theorem not_imp_CYC_019_024 : ¬ ImpliesOver Law026 Law019 Law024 :=
+  @not_impliesOver_of_witness Law026 Law019 Law024 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L019 w_CYC_03_not_L024
+theorem not_imp_CYC_019_025 : ¬ ImpliesOver Law026 Law019 Law025 :=
+  @not_impliesOver_of_witness Law026 Law019 Law025 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L019 w_CYC_17_not_L025
+theorem imp_CYC_019_026 : ImpliesOver Law026 Law019 Law026 := impliesOver_trans (hasse_CYC_019_014) hasse_CYC_014_026
+theorem not_imp_CYC_019_027 : ¬ ImpliesOver Law026 Law019 Law027 :=
+  @not_impliesOver_of_witness Law026 Law019 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L027
+theorem not_imp_CYC_019_028 : ¬ ImpliesOver Law026 Law019 Law028 :=
+  @not_impliesOver_of_witness Law026 Law019 Law028 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L019 w_CYC_17_not_L028
+theorem not_imp_CYC_019_029 : ¬ ImpliesOver Law026 Law019 Law029 :=
+  @not_impliesOver_of_witness Law026 Law019 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L029
+theorem not_imp_CYC_019_030 : ¬ ImpliesOver Law026 Law019 Law030 :=
+  @not_impliesOver_of_witness Law026 Law019 Law030 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L019 w_CYC_03_not_L030
+theorem not_imp_CYC_019_031 : ¬ ImpliesOver Law026 Law019 Law031 :=
+  @not_impliesOver_of_witness Law026 Law019 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L031
+theorem not_imp_CYC_019_032 : ¬ ImpliesOver Law026 Law019 Law032 :=
+  @not_impliesOver_of_witness Law026 Law019 Law032 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L019 w_CYC_03_not_L032
+theorem not_imp_CYC_019_033 : ¬ ImpliesOver Law026 Law019 Law033 :=
+  @not_impliesOver_of_witness Law026 Law019 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L033
+theorem not_imp_CYC_019_034 : ¬ ImpliesOver Law026 Law019 Law034 :=
+  @not_impliesOver_of_witness Law026 Law019 Law034 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L019 w_CYC_03_not_L034
+theorem not_imp_CYC_019_035 : ¬ ImpliesOver Law026 Law019 Law035 :=
+  @not_impliesOver_of_witness Law026 Law019 Law035 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L019 w_CYC_05_not_L035
+theorem not_imp_CYC_019_036 : ¬ ImpliesOver Law026 Law019 Law036 :=
+  @not_impliesOver_of_witness Law026 Law019 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L036
+theorem not_imp_CYC_019_037 : ¬ ImpliesOver Law026 Law019 Law037 :=
+  @not_impliesOver_of_witness Law026 Law019 Law037 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L019 w_CYC_05_not_L037
+theorem not_imp_CYC_019_038 : ¬ ImpliesOver Law026 Law019 Law038 :=
+  @not_impliesOver_of_witness Law026 Law019 Law038 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L019 w_CYC_05_not_L038
+theorem not_imp_CYC_019_039 : ¬ ImpliesOver Law026 Law019 Law039 :=
+  @not_impliesOver_of_witness Law026 Law019 Law039 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L019 w_CYC_17_not_L039
+theorem not_imp_CYC_019_040 : ¬ ImpliesOver Law026 Law019 Law040 :=
+  @not_impliesOver_of_witness Law026 Law019 Law040 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L019 w_CYC_17_not_L040
+theorem not_imp_CYC_019_041 : ¬ ImpliesOver Law026 Law019 Law041 :=
+  @not_impliesOver_of_witness Law026 Law019 Law041 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L019 w_CYC_03_not_L041
+theorem not_imp_CYC_019_042 : ¬ ImpliesOver Law026 Law019 Law042 :=
+  @not_impliesOver_of_witness Law026 Law019 Law042 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L019 w_CYC_01_not_L042
+theorem not_imp_CYC_019_043 : ¬ ImpliesOver Law026 Law019 Law043 :=
+  @not_impliesOver_of_witness Law026 Law019 Law043 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L019 w_CYC_01_not_L043
+theorem not_imp_CYC_019_044 : ¬ ImpliesOver Law026 Law019 Law044 :=
+  @not_impliesOver_of_witness Law026 Law019 Law044 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L019 w_CYC_01_not_L044
+theorem not_imp_CYC_019_045 : ¬ ImpliesOver Law026 Law019 Law045 :=
+  @not_impliesOver_of_witness Law026 Law019 Law045 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L019 w_CYC_01_not_L045
+theorem not_imp_CYC_019_046 : ¬ ImpliesOver Law026 Law019 Law046 :=
+  @not_impliesOver_of_witness Law026 Law019 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L046
+theorem not_imp_CYC_019_047 : ¬ ImpliesOver Law026 Law019 Law047 :=
+  @not_impliesOver_of_witness Law026 Law019 Law047 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L019 w_CYC_05_not_L047
+theorem not_imp_CYC_019_048 : ¬ ImpliesOver Law026 Law019 Law048 :=
+  @not_impliesOver_of_witness Law026 Law019 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L048
+theorem not_imp_CYC_019_049 : ¬ ImpliesOver Law026 Law019 Law049 :=
+  @not_impliesOver_of_witness Law026 Law019 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L049
+theorem not_imp_CYC_019_050 : ¬ ImpliesOver Law026 Law019 Law050 :=
+  @not_impliesOver_of_witness Law026 Law019 Law050 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L019 w_CYC_05_not_L050
+theorem not_imp_CYC_019_051 : ¬ ImpliesOver Law026 Law019 Law051 :=
+  @not_impliesOver_of_witness Law026 Law019 Law051 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L019 w_CYC_05_not_L051
+theorem not_imp_CYC_019_052 : ¬ ImpliesOver Law026 Law019 Law052 :=
+  @not_impliesOver_of_witness Law026 Law019 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L052
+theorem not_imp_CYC_019_053 : ¬ ImpliesOver Law026 Law019 Law053 :=
+  @not_impliesOver_of_witness Law026 Law019 Law053 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L019 w_CYC_05_not_L053
+theorem not_imp_CYC_019_054 : ¬ ImpliesOver Law026 Law019 Law054 :=
+  @not_impliesOver_of_witness Law026 Law019 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L054
+theorem not_imp_CYC_019_055 : ¬ ImpliesOver Law026 Law019 Law055 :=
+  @not_impliesOver_of_witness Law026 Law019 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L055
+theorem not_imp_CYC_019_056 : ¬ ImpliesOver Law026 Law019 Law056 :=
+  @not_impliesOver_of_witness Law026 Law019 Law056 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L019 w_CYC_03_not_L056
+theorem not_imp_CYC_019_057 : ¬ ImpliesOver Law026 Law019 Law057 :=
+  @not_impliesOver_of_witness Law026 Law019 Law057 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L019 w_CYC_01_not_L057
+theorem not_imp_CYC_019_058 : ¬ ImpliesOver Law026 Law019 Law058 :=
+  @not_impliesOver_of_witness Law026 Law019 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L058
+theorem not_imp_CYC_019_059 : ¬ ImpliesOver Law026 Law019 Law059 :=
+  @not_impliesOver_of_witness Law026 Law019 Law059 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L019 w_CYC_05_not_L059
+theorem not_imp_CYC_019_060 : ¬ ImpliesOver Law026 Law019 Law060 :=
+  @not_impliesOver_of_witness Law026 Law019 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L060
+theorem not_imp_CYC_019_061 : ¬ ImpliesOver Law026 Law019 Law061 :=
+  @not_impliesOver_of_witness Law026 Law019 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L061
+theorem not_imp_CYC_019_062 : ¬ ImpliesOver Law026 Law019 Law062 :=
+  @not_impliesOver_of_witness Law026 Law019 Law062 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L019 w_CYC_03_not_L062
+theorem not_imp_CYC_019_063 : ¬ ImpliesOver Law026 Law019 Law063 :=
+  @not_impliesOver_of_witness Law026 Law019 Law063 w_CYC_43_T w_CYC_43_M w_CYC_43_L026 w_CYC_43_L019 w_CYC_43_not_L063
+theorem not_imp_CYC_019_064 : ¬ ImpliesOver Law026 Law019 Law064 :=
+  @not_impliesOver_of_witness Law026 Law019 Law064 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L019 w_CYC_01_not_L064
+theorem not_imp_CYC_019_065 : ¬ ImpliesOver Law026 Law019 Law065 :=
+  @not_impliesOver_of_witness Law026 Law019 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L065
+theorem not_imp_CYC_019_066 : ¬ ImpliesOver Law026 Law019 Law066 :=
+  @not_impliesOver_of_witness Law026 Law019 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L066
+theorem not_imp_CYC_019_067 : ¬ ImpliesOver Law026 Law019 Law067 :=
+  @not_impliesOver_of_witness Law026 Law019 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L067
+theorem not_imp_CYC_019_068 : ¬ ImpliesOver Law026 Law019 Law068 :=
+  @not_impliesOver_of_witness Law026 Law019 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L068
+theorem not_imp_CYC_019_069 : ¬ ImpliesOver Law026 Law019 Law069 :=
+  @not_impliesOver_of_witness Law026 Law019 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L069
+theorem not_imp_CYC_019_070 : ¬ ImpliesOver Law026 Law019 Law070 :=
+  @not_impliesOver_of_witness Law026 Law019 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L070
+theorem not_imp_CYC_019_071 : ¬ ImpliesOver Law026 Law019 Law071 :=
+  @not_impliesOver_of_witness Law026 Law019 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L071
+theorem not_imp_CYC_019_072 : ¬ ImpliesOver Law026 Law019 Law072 :=
+  @not_impliesOver_of_witness Law026 Law019 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L072
+theorem not_imp_CYC_019_073 : ¬ ImpliesOver Law026 Law019 Law073 :=
+  @not_impliesOver_of_witness Law026 Law019 Law073 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L019 w_CYC_17_not_L073
+theorem not_imp_CYC_019_074 : ¬ ImpliesOver Law026 Law019 Law074 :=
+  @not_impliesOver_of_witness Law026 Law019 Law074 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L019 w_CYC_03_not_L074
+theorem not_imp_CYC_019_075 : ¬ ImpliesOver Law026 Law019 Law075 :=
+  @not_impliesOver_of_witness Law026 Law019 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L075
+theorem not_imp_CYC_019_076 : ¬ ImpliesOver Law026 Law019 Law076 :=
+  @not_impliesOver_of_witness Law026 Law019 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L076
+theorem not_imp_CYC_019_077 : ¬ ImpliesOver Law026 Law019 Law077 :=
+  @not_impliesOver_of_witness Law026 Law019 Law077 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L019 w_CYC_03_not_L077
+theorem not_imp_CYC_019_078 : ¬ ImpliesOver Law026 Law019 Law078 :=
+  @not_impliesOver_of_witness Law026 Law019 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L078
+theorem not_imp_CYC_019_079 : ¬ ImpliesOver Law026 Law019 Law079 :=
+  @not_impliesOver_of_witness Law026 Law019 Law079 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L019 w_CYC_05_not_L079
+theorem not_imp_CYC_019_080 : ¬ ImpliesOver Law026 Law019 Law080 :=
+  @not_impliesOver_of_witness Law026 Law019 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L080
+theorem not_imp_CYC_019_081 : ¬ ImpliesOver Law026 Law019 Law081 :=
+  @not_impliesOver_of_witness Law026 Law019 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L081
+theorem not_imp_CYC_019_082 : ¬ ImpliesOver Law026 Law019 Law082 :=
+  @not_impliesOver_of_witness Law026 Law019 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L082
+theorem not_imp_CYC_019_083 : ¬ ImpliesOver Law026 Law019 Law083 :=
+  @not_impliesOver_of_witness Law026 Law019 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L083
+theorem not_imp_CYC_019_084 : ¬ ImpliesOver Law026 Law019 Law084 :=
+  @not_impliesOver_of_witness Law026 Law019 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L084
+theorem not_imp_CYC_019_085 : ¬ ImpliesOver Law026 Law019 Law085 :=
+  @not_impliesOver_of_witness Law026 Law019 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L085
+theorem not_imp_CYC_019_086 : ¬ ImpliesOver Law026 Law019 Law086 :=
+  @not_impliesOver_of_witness Law026 Law019 Law086 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L019 w_CYC_01_not_L086
+theorem not_imp_CYC_019_087 : ¬ ImpliesOver Law026 Law019 Law087 :=
+  @not_impliesOver_of_witness Law026 Law019 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L087
+theorem not_imp_CYC_019_088 : ¬ ImpliesOver Law026 Law019 Law088 :=
+  @not_impliesOver_of_witness Law026 Law019 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L088
+theorem not_imp_CYC_019_089 : ¬ ImpliesOver Law026 Law019 Law089 :=
+  @not_impliesOver_of_witness Law026 Law019 Law089 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L019 w_CYC_01_not_L089
+theorem not_imp_CYC_019_090 : ¬ ImpliesOver Law026 Law019 Law090 :=
+  @not_impliesOver_of_witness Law026 Law019 Law090 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L019 w_CYC_01_not_L090
+theorem not_imp_CYC_019_091 : ¬ ImpliesOver Law026 Law019 Law091 :=
+  @not_impliesOver_of_witness Law026 Law019 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L091
+theorem not_imp_CYC_019_092 : ¬ ImpliesOver Law026 Law019 Law092 :=
+  @not_impliesOver_of_witness Law026 Law019 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L092
+theorem not_imp_CYC_019_093 : ¬ ImpliesOver Law026 Law019 Law093 :=
+  @not_impliesOver_of_witness Law026 Law019 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L093
+theorem not_imp_CYC_019_094 : ¬ ImpliesOver Law026 Law019 Law094 :=
+  @not_impliesOver_of_witness Law026 Law019 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L094
+theorem not_imp_CYC_019_095 : ¬ ImpliesOver Law026 Law019 Law095 :=
+  @not_impliesOver_of_witness Law026 Law019 Law095 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L019 w_CYC_05_not_L095
+theorem not_imp_CYC_019_096 : ¬ ImpliesOver Law026 Law019 Law096 :=
+  @not_impliesOver_of_witness Law026 Law019 Law096 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L019 w_CYC_05_not_L096
+theorem not_imp_CYC_019_097 : ¬ ImpliesOver Law026 Law019 Law097 :=
+  @not_impliesOver_of_witness Law026 Law019 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L097
+theorem not_imp_CYC_019_098 : ¬ ImpliesOver Law026 Law019 Law098 :=
+  @not_impliesOver_of_witness Law026 Law019 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L098
+theorem not_imp_CYC_019_099 : ¬ ImpliesOver Law026 Law019 Law099 :=
+  @not_impliesOver_of_witness Law026 Law019 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L099
+theorem not_imp_CYC_019_100 : ¬ ImpliesOver Law026 Law019 Law100 :=
+  @not_impliesOver_of_witness Law026 Law019 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L100
+theorem not_imp_CYC_019_101 : ¬ ImpliesOver Law026 Law019 Law101 :=
+  @not_impliesOver_of_witness Law026 Law019 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L101
+theorem not_imp_CYC_019_102 : ¬ ImpliesOver Law026 Law019 Law102 :=
+  @not_impliesOver_of_witness Law026 Law019 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L102
+theorem not_imp_CYC_019_103 : ¬ ImpliesOver Law026 Law019 Law103 :=
+  @not_impliesOver_of_witness Law026 Law019 Law103 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L019 w_CYC_17_not_L103
+theorem not_imp_CYC_019_104 : ¬ ImpliesOver Law026 Law019 Law104 :=
+  @not_impliesOver_of_witness Law026 Law019 Law104 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L019 w_CYC_17_not_L104
+theorem not_imp_CYC_019_105 : ¬ ImpliesOver Law026 Law019 Law105 :=
+  @not_impliesOver_of_witness Law026 Law019 Law105 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L019 w_CYC_17_not_L105
+theorem not_imp_CYC_019_106 : ¬ ImpliesOver Law026 Law019 Law106 :=
+  @not_impliesOver_of_witness Law026 Law019 Law106 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L019 w_CYC_01_not_L106
+theorem not_imp_CYC_019_107 : ¬ ImpliesOver Law026 Law019 Law107 :=
+  @not_impliesOver_of_witness Law026 Law019 Law107 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L019 w_CYC_01_not_L107
+theorem not_imp_CYC_019_108 : ¬ ImpliesOver Law026 Law019 Law108 :=
+  @not_impliesOver_of_witness Law026 Law019 Law108 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L019 w_CYC_01_not_L108
+theorem not_imp_CYC_019_109 : ¬ ImpliesOver Law026 Law019 Law109 :=
+  @not_impliesOver_of_witness Law026 Law019 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L109
+theorem not_imp_CYC_019_110 : ¬ ImpliesOver Law026 Law019 Law110 :=
+  @not_impliesOver_of_witness Law026 Law019 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L019 w_CYC_00_not_L110
+theorem not_imp_CYC_019_111 : ¬ ImpliesOver Law026 Law019 Law111 :=
+  @not_impliesOver_of_witness Law026 Law019 Law111 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L019 w_CYC_03_not_L111
+theorem not_imp_CYC_020_000 : ¬ ImpliesOver Law026 Law020 Law000 :=
+  @not_impliesOver_of_witness Law026 Law020 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L000
+theorem not_imp_CYC_020_001 : ¬ ImpliesOver Law026 Law020 Law001 :=
+  @not_impliesOver_of_witness Law026 Law020 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L001
+theorem not_imp_CYC_020_002 : ¬ ImpliesOver Law026 Law020 Law002 :=
+  @not_impliesOver_of_witness Law026 Law020 Law002 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L002
+theorem not_imp_CYC_020_003 : ¬ ImpliesOver Law026 Law020 Law003 :=
+  @not_impliesOver_of_witness Law026 Law020 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L003
+theorem not_imp_CYC_020_004 : ¬ ImpliesOver Law026 Law020 Law004 :=
+  @not_impliesOver_of_witness Law026 Law020 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L004
+theorem not_imp_CYC_020_005 : ¬ ImpliesOver Law026 Law020 Law005 :=
+  @not_impliesOver_of_witness Law026 Law020 Law005 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L020 w_CYC_02_not_L005
+theorem not_imp_CYC_020_006 : ¬ ImpliesOver Law026 Law020 Law006 :=
+  @not_impliesOver_of_witness Law026 Law020 Law006 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L006
+theorem not_imp_CYC_020_007 : ¬ ImpliesOver Law026 Law020 Law007 :=
+  @not_impliesOver_of_witness Law026 Law020 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L007
+theorem not_imp_CYC_020_008 : ¬ ImpliesOver Law026 Law020 Law008 :=
+  @not_impliesOver_of_witness Law026 Law020 Law008 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L008
+theorem not_imp_CYC_020_009 : ¬ ImpliesOver Law026 Law020 Law009 :=
+  @not_impliesOver_of_witness Law026 Law020 Law009 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L020 w_CYC_05_not_L009
+theorem not_imp_CYC_020_010 : ¬ ImpliesOver Law026 Law020 Law010 :=
+  @not_impliesOver_of_witness Law026 Law020 Law010 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L020 w_CYC_05_not_L010
+theorem not_imp_CYC_020_011 : ¬ ImpliesOver Law026 Law020 Law011 :=
+  @not_impliesOver_of_witness Law026 Law020 Law011 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L011
+theorem not_imp_CYC_020_012 : ¬ ImpliesOver Law026 Law020 Law012 :=
+  @not_impliesOver_of_witness Law026 Law020 Law012 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L012
+theorem imp_CYC_020_013 : ImpliesOver Law026 Law020 Law013 := hasse_CYC_020_013
+theorem not_imp_CYC_020_014 : ¬ ImpliesOver Law026 Law020 Law014 :=
+  @not_impliesOver_of_witness Law026 Law020 Law014 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L014
+theorem not_imp_CYC_020_015 : ¬ ImpliesOver Law026 Law020 Law015 :=
+  @not_impliesOver_of_witness Law026 Law020 Law015 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L015
+theorem not_imp_CYC_020_016 : ¬ ImpliesOver Law026 Law020 Law016 :=
+  @not_impliesOver_of_witness Law026 Law020 Law016 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L016
+theorem not_imp_CYC_020_017 : ¬ ImpliesOver Law026 Law020 Law017 :=
+  @not_impliesOver_of_witness Law026 Law020 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L017
+theorem not_imp_CYC_020_018 : ¬ ImpliesOver Law026 Law020 Law018 :=
+  @not_impliesOver_of_witness Law026 Law020 Law018 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L020 w_CYC_02_not_L018
+theorem not_imp_CYC_020_019 : ¬ ImpliesOver Law026 Law020 Law019 :=
+  @not_impliesOver_of_witness Law026 Law020 Law019 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L019
+theorem imp_CYC_020_020 : ImpliesOver Law026 Law020 Law020 := impliesOver_refl
+theorem not_imp_CYC_020_021 : ¬ ImpliesOver Law026 Law020 Law021 :=
+  @not_impliesOver_of_witness Law026 Law020 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L021
+theorem not_imp_CYC_020_022 : ¬ ImpliesOver Law026 Law020 Law022 :=
+  @not_impliesOver_of_witness Law026 Law020 Law022 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L022
+theorem not_imp_CYC_020_023 : ¬ ImpliesOver Law026 Law020 Law023 :=
+  @not_impliesOver_of_witness Law026 Law020 Law023 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L023
+theorem not_imp_CYC_020_024 : ¬ ImpliesOver Law026 Law020 Law024 :=
+  @not_impliesOver_of_witness Law026 Law020 Law024 w_CYC_10_T w_CYC_10_M w_CYC_10_L026 w_CYC_10_L020 w_CYC_10_not_L024
+theorem not_imp_CYC_020_025 : ¬ ImpliesOver Law026 Law020 Law025 :=
+  @not_impliesOver_of_witness Law026 Law020 Law025 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L025
+theorem imp_CYC_020_026 : ImpliesOver Law026 Law020 Law026 := impliesOver_trans (hasse_CYC_020_013) hasse_CYC_013_026
+theorem not_imp_CYC_020_027 : ¬ ImpliesOver Law026 Law020 Law027 :=
+  @not_impliesOver_of_witness Law026 Law020 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L027
+theorem not_imp_CYC_020_028 : ¬ ImpliesOver Law026 Law020 Law028 :=
+  @not_impliesOver_of_witness Law026 Law020 Law028 w_CYC_18_T w_CYC_18_M w_CYC_18_L026 w_CYC_18_L020 w_CYC_18_not_L028
+theorem not_imp_CYC_020_029 : ¬ ImpliesOver Law026 Law020 Law029 :=
+  @not_impliesOver_of_witness Law026 Law020 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L029
+theorem not_imp_CYC_020_030 : ¬ ImpliesOver Law026 Law020 Law030 :=
+  @not_impliesOver_of_witness Law026 Law020 Law030 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L030
+theorem not_imp_CYC_020_031 : ¬ ImpliesOver Law026 Law020 Law031 :=
+  @not_impliesOver_of_witness Law026 Law020 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L031
+theorem not_imp_CYC_020_032 : ¬ ImpliesOver Law026 Law020 Law032 :=
+  @not_impliesOver_of_witness Law026 Law020 Law032 w_CYC_10_T w_CYC_10_M w_CYC_10_L026 w_CYC_10_L020 w_CYC_10_not_L032
+theorem not_imp_CYC_020_033 : ¬ ImpliesOver Law026 Law020 Law033 :=
+  @not_impliesOver_of_witness Law026 Law020 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L033
+theorem not_imp_CYC_020_034 : ¬ ImpliesOver Law026 Law020 Law034 :=
+  @not_impliesOver_of_witness Law026 Law020 Law034 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L034
+theorem not_imp_CYC_020_035 : ¬ ImpliesOver Law026 Law020 Law035 :=
+  @not_impliesOver_of_witness Law026 Law020 Law035 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L020 w_CYC_05_not_L035
+theorem not_imp_CYC_020_036 : ¬ ImpliesOver Law026 Law020 Law036 :=
+  @not_impliesOver_of_witness Law026 Law020 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L036
+theorem not_imp_CYC_020_037 : ¬ ImpliesOver Law026 Law020 Law037 :=
+  @not_impliesOver_of_witness Law026 Law020 Law037 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L037
+theorem not_imp_CYC_020_038 : ¬ ImpliesOver Law026 Law020 Law038 :=
+  @not_impliesOver_of_witness Law026 Law020 Law038 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L020 w_CYC_05_not_L038
+theorem not_imp_CYC_020_039 : ¬ ImpliesOver Law026 Law020 Law039 :=
+  @not_impliesOver_of_witness Law026 Law020 Law039 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L039
+theorem not_imp_CYC_020_040 : ¬ ImpliesOver Law026 Law020 Law040 :=
+  @not_impliesOver_of_witness Law026 Law020 Law040 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L020 w_CYC_02_not_L040
+theorem not_imp_CYC_020_041 : ¬ ImpliesOver Law026 Law020 Law041 :=
+  @not_impliesOver_of_witness Law026 Law020 Law041 w_CYC_10_T w_CYC_10_M w_CYC_10_L026 w_CYC_10_L020 w_CYC_10_not_L041
+theorem not_imp_CYC_020_042 : ¬ ImpliesOver Law026 Law020 Law042 :=
+  @not_impliesOver_of_witness Law026 Law020 Law042 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L020 w_CYC_02_not_L042
+theorem not_imp_CYC_020_043 : ¬ ImpliesOver Law026 Law020 Law043 :=
+  @not_impliesOver_of_witness Law026 Law020 Law043 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L043
+theorem not_imp_CYC_020_044 : ¬ ImpliesOver Law026 Law020 Law044 :=
+  @not_impliesOver_of_witness Law026 Law020 Law044 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L020 w_CYC_02_not_L044
+theorem not_imp_CYC_020_045 : ¬ ImpliesOver Law026 Law020 Law045 :=
+  @not_impliesOver_of_witness Law026 Law020 Law045 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L045
+theorem not_imp_CYC_020_046 : ¬ ImpliesOver Law026 Law020 Law046 :=
+  @not_impliesOver_of_witness Law026 Law020 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L046
+theorem not_imp_CYC_020_047 : ¬ ImpliesOver Law026 Law020 Law047 :=
+  @not_impliesOver_of_witness Law026 Law020 Law047 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L020 w_CYC_05_not_L047
+theorem not_imp_CYC_020_048 : ¬ ImpliesOver Law026 Law020 Law048 :=
+  @not_impliesOver_of_witness Law026 Law020 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L048
+theorem not_imp_CYC_020_049 : ¬ ImpliesOver Law026 Law020 Law049 :=
+  @not_impliesOver_of_witness Law026 Law020 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L049
+theorem not_imp_CYC_020_050 : ¬ ImpliesOver Law026 Law020 Law050 :=
+  @not_impliesOver_of_witness Law026 Law020 Law050 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L020 w_CYC_05_not_L050
+theorem not_imp_CYC_020_051 : ¬ ImpliesOver Law026 Law020 Law051 :=
+  @not_impliesOver_of_witness Law026 Law020 Law051 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L051
+theorem not_imp_CYC_020_052 : ¬ ImpliesOver Law026 Law020 Law052 :=
+  @not_impliesOver_of_witness Law026 Law020 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L052
+theorem not_imp_CYC_020_053 : ¬ ImpliesOver Law026 Law020 Law053 :=
+  @not_impliesOver_of_witness Law026 Law020 Law053 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L053
+theorem not_imp_CYC_020_054 : ¬ ImpliesOver Law026 Law020 Law054 :=
+  @not_impliesOver_of_witness Law026 Law020 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L054
+theorem not_imp_CYC_020_055 : ¬ ImpliesOver Law026 Law020 Law055 :=
+  @not_impliesOver_of_witness Law026 Law020 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L055
+theorem not_imp_CYC_020_056 : ¬ ImpliesOver Law026 Law020 Law056 :=
+  @not_impliesOver_of_witness Law026 Law020 Law056 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L056
+theorem not_imp_CYC_020_057 : ¬ ImpliesOver Law026 Law020 Law057 :=
+  @not_impliesOver_of_witness Law026 Law020 Law057 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L057
+theorem not_imp_CYC_020_058 : ¬ ImpliesOver Law026 Law020 Law058 :=
+  @not_impliesOver_of_witness Law026 Law020 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L058
+theorem not_imp_CYC_020_059 : ¬ ImpliesOver Law026 Law020 Law059 :=
+  @not_impliesOver_of_witness Law026 Law020 Law059 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L020 w_CYC_05_not_L059
+theorem not_imp_CYC_020_060 : ¬ ImpliesOver Law026 Law020 Law060 :=
+  @not_impliesOver_of_witness Law026 Law020 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L060
+theorem not_imp_CYC_020_061 : ¬ ImpliesOver Law026 Law020 Law061 :=
+  @not_impliesOver_of_witness Law026 Law020 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L061
+theorem not_imp_CYC_020_062 : ¬ ImpliesOver Law026 Law020 Law062 :=
+  @not_impliesOver_of_witness Law026 Law020 Law062 w_CYC_13_T w_CYC_13_M w_CYC_13_L026 w_CYC_13_L020 w_CYC_13_not_L062
+theorem not_imp_CYC_020_063 : ¬ ImpliesOver Law026 Law020 Law063 :=
+  @not_impliesOver_of_witness Law026 Law020 Law063 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L063
+theorem not_imp_CYC_020_064 : ¬ ImpliesOver Law026 Law020 Law064 :=
+  @not_impliesOver_of_witness Law026 Law020 Law064 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L064
+theorem not_imp_CYC_020_065 : ¬ ImpliesOver Law026 Law020 Law065 :=
+  @not_impliesOver_of_witness Law026 Law020 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L065
+theorem not_imp_CYC_020_066 : ¬ ImpliesOver Law026 Law020 Law066 :=
+  @not_impliesOver_of_witness Law026 Law020 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L066
+theorem not_imp_CYC_020_067 : ¬ ImpliesOver Law026 Law020 Law067 :=
+  @not_impliesOver_of_witness Law026 Law020 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L067
+theorem not_imp_CYC_020_068 : ¬ ImpliesOver Law026 Law020 Law068 :=
+  @not_impliesOver_of_witness Law026 Law020 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L068
+theorem not_imp_CYC_020_069 : ¬ ImpliesOver Law026 Law020 Law069 :=
+  @not_impliesOver_of_witness Law026 Law020 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L069
+theorem not_imp_CYC_020_070 : ¬ ImpliesOver Law026 Law020 Law070 :=
+  @not_impliesOver_of_witness Law026 Law020 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L070
+theorem not_imp_CYC_020_071 : ¬ ImpliesOver Law026 Law020 Law071 :=
+  @not_impliesOver_of_witness Law026 Law020 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L071
+theorem not_imp_CYC_020_072 : ¬ ImpliesOver Law026 Law020 Law072 :=
+  @not_impliesOver_of_witness Law026 Law020 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L072
+theorem not_imp_CYC_020_073 : ¬ ImpliesOver Law026 Law020 Law073 :=
+  @not_impliesOver_of_witness Law026 Law020 Law073 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L020 w_CYC_02_not_L073
+theorem not_imp_CYC_020_074 : ¬ ImpliesOver Law026 Law020 Law074 :=
+  @not_impliesOver_of_witness Law026 Law020 Law074 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L074
+theorem not_imp_CYC_020_075 : ¬ ImpliesOver Law026 Law020 Law075 :=
+  @not_impliesOver_of_witness Law026 Law020 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L075
+theorem not_imp_CYC_020_076 : ¬ ImpliesOver Law026 Law020 Law076 :=
+  @not_impliesOver_of_witness Law026 Law020 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L076
+theorem not_imp_CYC_020_077 : ¬ ImpliesOver Law026 Law020 Law077 :=
+  @not_impliesOver_of_witness Law026 Law020 Law077 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L020 w_CYC_02_not_L077
+theorem not_imp_CYC_020_078 : ¬ ImpliesOver Law026 Law020 Law078 :=
+  @not_impliesOver_of_witness Law026 Law020 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L078
+theorem not_imp_CYC_020_079 : ¬ ImpliesOver Law026 Law020 Law079 :=
+  @not_impliesOver_of_witness Law026 Law020 Law079 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L020 w_CYC_05_not_L079
+theorem not_imp_CYC_020_080 : ¬ ImpliesOver Law026 Law020 Law080 :=
+  @not_impliesOver_of_witness Law026 Law020 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L080
+theorem not_imp_CYC_020_081 : ¬ ImpliesOver Law026 Law020 Law081 :=
+  @not_impliesOver_of_witness Law026 Law020 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L081
+theorem not_imp_CYC_020_082 : ¬ ImpliesOver Law026 Law020 Law082 :=
+  @not_impliesOver_of_witness Law026 Law020 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L082
+theorem not_imp_CYC_020_083 : ¬ ImpliesOver Law026 Law020 Law083 :=
+  @not_impliesOver_of_witness Law026 Law020 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L083
+theorem not_imp_CYC_020_084 : ¬ ImpliesOver Law026 Law020 Law084 :=
+  @not_impliesOver_of_witness Law026 Law020 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L084
+theorem not_imp_CYC_020_085 : ¬ ImpliesOver Law026 Law020 Law085 :=
+  @not_impliesOver_of_witness Law026 Law020 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L085
+theorem not_imp_CYC_020_086 : ¬ ImpliesOver Law026 Law020 Law086 :=
+  @not_impliesOver_of_witness Law026 Law020 Law086 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L020 w_CYC_02_not_L086
+theorem not_imp_CYC_020_087 : ¬ ImpliesOver Law026 Law020 Law087 :=
+  @not_impliesOver_of_witness Law026 Law020 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L087
+theorem not_imp_CYC_020_088 : ¬ ImpliesOver Law026 Law020 Law088 :=
+  @not_impliesOver_of_witness Law026 Law020 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L088
+theorem not_imp_CYC_020_089 : ¬ ImpliesOver Law026 Law020 Law089 :=
+  @not_impliesOver_of_witness Law026 Law020 Law089 w_CYC_10_T w_CYC_10_M w_CYC_10_L026 w_CYC_10_L020 w_CYC_10_not_L089
+theorem not_imp_CYC_020_090 : ¬ ImpliesOver Law026 Law020 Law090 :=
+  @not_impliesOver_of_witness Law026 Law020 Law090 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L090
+theorem not_imp_CYC_020_091 : ¬ ImpliesOver Law026 Law020 Law091 :=
+  @not_impliesOver_of_witness Law026 Law020 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L091
+theorem not_imp_CYC_020_092 : ¬ ImpliesOver Law026 Law020 Law092 :=
+  @not_impliesOver_of_witness Law026 Law020 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L092
+theorem not_imp_CYC_020_093 : ¬ ImpliesOver Law026 Law020 Law093 :=
+  @not_impliesOver_of_witness Law026 Law020 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L093
+theorem not_imp_CYC_020_094 : ¬ ImpliesOver Law026 Law020 Law094 :=
+  @not_impliesOver_of_witness Law026 Law020 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L094
+theorem not_imp_CYC_020_095 : ¬ ImpliesOver Law026 Law020 Law095 :=
+  @not_impliesOver_of_witness Law026 Law020 Law095 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L020 w_CYC_05_not_L095
+theorem not_imp_CYC_020_096 : ¬ ImpliesOver Law026 Law020 Law096 :=
+  @not_impliesOver_of_witness Law026 Law020 Law096 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L096
+theorem not_imp_CYC_020_097 : ¬ ImpliesOver Law026 Law020 Law097 :=
+  @not_impliesOver_of_witness Law026 Law020 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L097
+theorem not_imp_CYC_020_098 : ¬ ImpliesOver Law026 Law020 Law098 :=
+  @not_impliesOver_of_witness Law026 Law020 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L098
+theorem not_imp_CYC_020_099 : ¬ ImpliesOver Law026 Law020 Law099 :=
+  @not_impliesOver_of_witness Law026 Law020 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L099
+theorem not_imp_CYC_020_100 : ¬ ImpliesOver Law026 Law020 Law100 :=
+  @not_impliesOver_of_witness Law026 Law020 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L100
+theorem not_imp_CYC_020_101 : ¬ ImpliesOver Law026 Law020 Law101 :=
+  @not_impliesOver_of_witness Law026 Law020 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L101
+theorem not_imp_CYC_020_102 : ¬ ImpliesOver Law026 Law020 Law102 :=
+  @not_impliesOver_of_witness Law026 Law020 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L102
+theorem not_imp_CYC_020_103 : ¬ ImpliesOver Law026 Law020 Law103 :=
+  @not_impliesOver_of_witness Law026 Law020 Law103 w_CYC_18_T w_CYC_18_M w_CYC_18_L026 w_CYC_18_L020 w_CYC_18_not_L103
+theorem not_imp_CYC_020_104 : ¬ ImpliesOver Law026 Law020 Law104 :=
+  @not_impliesOver_of_witness Law026 Law020 Law104 w_CYC_10_T w_CYC_10_M w_CYC_10_L026 w_CYC_10_L020 w_CYC_10_not_L104
+theorem not_imp_CYC_020_105 : ¬ ImpliesOver Law026 Law020 Law105 :=
+  @not_impliesOver_of_witness Law026 Law020 Law105 w_CYC_10_T w_CYC_10_M w_CYC_10_L026 w_CYC_10_L020 w_CYC_10_not_L105
+theorem not_imp_CYC_020_106 : ¬ ImpliesOver Law026 Law020 Law106 :=
+  @not_impliesOver_of_witness Law026 Law020 Law106 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L020 w_CYC_02_not_L106
+theorem not_imp_CYC_020_107 : ¬ ImpliesOver Law026 Law020 Law107 :=
+  @not_impliesOver_of_witness Law026 Law020 Law107 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L107
+theorem not_imp_CYC_020_108 : ¬ ImpliesOver Law026 Law020 Law108 :=
+  @not_impliesOver_of_witness Law026 Law020 Law108 w_CYC_10_T w_CYC_10_M w_CYC_10_L026 w_CYC_10_L020 w_CYC_10_not_L108
+theorem not_imp_CYC_020_109 : ¬ ImpliesOver Law026 Law020 Law109 :=
+  @not_impliesOver_of_witness Law026 Law020 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L109
+theorem not_imp_CYC_020_110 : ¬ ImpliesOver Law026 Law020 Law110 :=
+  @not_impliesOver_of_witness Law026 Law020 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L020 w_CYC_00_not_L110
+theorem not_imp_CYC_020_111 : ¬ ImpliesOver Law026 Law020 Law111 :=
+  @not_impliesOver_of_witness Law026 Law020 Law111 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L020 w_CYC_04_not_L111
+theorem not_imp_CYC_021_000 : ¬ ImpliesOver Law026 Law021 Law000 :=
+  @not_impliesOver_of_witness Law026 Law021 Law000 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L000
+theorem not_imp_CYC_021_001 : ¬ ImpliesOver Law026 Law021 Law001 :=
+  @not_impliesOver_of_witness Law026 Law021 Law001 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L001
+theorem not_imp_CYC_021_002 : ¬ ImpliesOver Law026 Law021 Law002 :=
+  @not_impliesOver_of_witness Law026 Law021 Law002 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L002
+theorem not_imp_CYC_021_003 : ¬ ImpliesOver Law026 Law021 Law003 :=
+  @not_impliesOver_of_witness Law026 Law021 Law003 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L003
+theorem not_imp_CYC_021_004 : ¬ ImpliesOver Law026 Law021 Law004 :=
+  @not_impliesOver_of_witness Law026 Law021 Law004 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L004
+theorem not_imp_CYC_021_005 : ¬ ImpliesOver Law026 Law021 Law005 :=
+  @not_impliesOver_of_witness Law026 Law021 Law005 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L005
+theorem not_imp_CYC_021_006 : ¬ ImpliesOver Law026 Law021 Law006 :=
+  @not_impliesOver_of_witness Law026 Law021 Law006 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L006
+theorem not_imp_CYC_021_007 : ¬ ImpliesOver Law026 Law021 Law007 :=
+  @not_impliesOver_of_witness Law026 Law021 Law007 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L021 w_CYC_03_not_L007
+theorem not_imp_CYC_021_008 : ¬ ImpliesOver Law026 Law021 Law008 :=
+  @not_impliesOver_of_witness Law026 Law021 Law008 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L008
+theorem not_imp_CYC_021_009 : ¬ ImpliesOver Law026 Law021 Law009 :=
+  @not_impliesOver_of_witness Law026 Law021 Law009 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L009
+theorem not_imp_CYC_021_010 : ¬ ImpliesOver Law026 Law021 Law010 :=
+  @not_impliesOver_of_witness Law026 Law021 Law010 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L010
+theorem not_imp_CYC_021_011 : ¬ ImpliesOver Law026 Law021 Law011 :=
+  @not_impliesOver_of_witness Law026 Law021 Law011 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L011
+theorem not_imp_CYC_021_012 : ¬ ImpliesOver Law026 Law021 Law012 :=
+  @not_impliesOver_of_witness Law026 Law021 Law012 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L012
+theorem not_imp_CYC_021_013 : ¬ ImpliesOver Law026 Law021 Law013 :=
+  @not_impliesOver_of_witness Law026 Law021 Law013 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L013
+theorem imp_CYC_021_014 : ImpliesOver Law026 Law021 Law014 := hasse_CYC_021_014
+theorem not_imp_CYC_021_015 : ¬ ImpliesOver Law026 Law021 Law015 :=
+  @not_impliesOver_of_witness Law026 Law021 Law015 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L021 w_CYC_03_not_L015
+theorem not_imp_CYC_021_016 : ¬ ImpliesOver Law026 Law021 Law016 :=
+  @not_impliesOver_of_witness Law026 Law021 Law016 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L016
+theorem not_imp_CYC_021_017 : ¬ ImpliesOver Law026 Law021 Law017 :=
+  @not_impliesOver_of_witness Law026 Law021 Law017 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L017
+theorem not_imp_CYC_021_018 : ¬ ImpliesOver Law026 Law021 Law018 :=
+  @not_impliesOver_of_witness Law026 Law021 Law018 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L018
+theorem not_imp_CYC_021_019 : ¬ ImpliesOver Law026 Law021 Law019 :=
+  @not_impliesOver_of_witness Law026 Law021 Law019 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L019
+theorem not_imp_CYC_021_020 : ¬ ImpliesOver Law026 Law021 Law020 :=
+  @not_impliesOver_of_witness Law026 Law021 Law020 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L020
+theorem imp_CYC_021_021 : ImpliesOver Law026 Law021 Law021 := impliesOver_refl
+theorem not_imp_CYC_021_022 : ¬ ImpliesOver Law026 Law021 Law022 :=
+  @not_impliesOver_of_witness Law026 Law021 Law022 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L022
+theorem not_imp_CYC_021_023 : ¬ ImpliesOver Law026 Law021 Law023 :=
+  @not_impliesOver_of_witness Law026 Law021 Law023 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L023
+theorem not_imp_CYC_021_024 : ¬ ImpliesOver Law026 Law021 Law024 :=
+  @not_impliesOver_of_witness Law026 Law021 Law024 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L021 w_CYC_03_not_L024
+theorem not_imp_CYC_021_025 : ¬ ImpliesOver Law026 Law021 Law025 :=
+  @not_impliesOver_of_witness Law026 Law021 Law025 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L025
+theorem imp_CYC_021_026 : ImpliesOver Law026 Law021 Law026 := impliesOver_trans (hasse_CYC_021_014) hasse_CYC_014_026
+theorem not_imp_CYC_021_027 : ¬ ImpliesOver Law026 Law021 Law027 :=
+  @not_impliesOver_of_witness Law026 Law021 Law027 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L027
+theorem not_imp_CYC_021_028 : ¬ ImpliesOver Law026 Law021 Law028 :=
+  @not_impliesOver_of_witness Law026 Law021 Law028 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L028
+theorem not_imp_CYC_021_029 : ¬ ImpliesOver Law026 Law021 Law029 :=
+  @not_impliesOver_of_witness Law026 Law021 Law029 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L029
+theorem not_imp_CYC_021_030 : ¬ ImpliesOver Law026 Law021 Law030 :=
+  @not_impliesOver_of_witness Law026 Law021 Law030 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L030
+theorem not_imp_CYC_021_031 : ¬ ImpliesOver Law026 Law021 Law031 :=
+  @not_impliesOver_of_witness Law026 Law021 Law031 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L031
+theorem not_imp_CYC_021_032 : ¬ ImpliesOver Law026 Law021 Law032 :=
+  @not_impliesOver_of_witness Law026 Law021 Law032 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L021 w_CYC_03_not_L032
+theorem not_imp_CYC_021_033 : ¬ ImpliesOver Law026 Law021 Law033 :=
+  @not_impliesOver_of_witness Law026 Law021 Law033 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L033
+theorem not_imp_CYC_021_034 : ¬ ImpliesOver Law026 Law021 Law034 :=
+  @not_impliesOver_of_witness Law026 Law021 Law034 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L034
+theorem not_imp_CYC_021_035 : ¬ ImpliesOver Law026 Law021 Law035 :=
+  @not_impliesOver_of_witness Law026 Law021 Law035 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L035
+theorem not_imp_CYC_021_036 : ¬ ImpliesOver Law026 Law021 Law036 :=
+  @not_impliesOver_of_witness Law026 Law021 Law036 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L036
+theorem not_imp_CYC_021_037 : ¬ ImpliesOver Law026 Law021 Law037 :=
+  @not_impliesOver_of_witness Law026 Law021 Law037 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L037
+theorem not_imp_CYC_021_038 : ¬ ImpliesOver Law026 Law021 Law038 :=
+  @not_impliesOver_of_witness Law026 Law021 Law038 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L038
+theorem not_imp_CYC_021_039 : ¬ ImpliesOver Law026 Law021 Law039 :=
+  @not_impliesOver_of_witness Law026 Law021 Law039 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L021 w_CYC_02_not_L039
+theorem not_imp_CYC_021_040 : ¬ ImpliesOver Law026 Law021 Law040 :=
+  @not_impliesOver_of_witness Law026 Law021 Law040 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L021 w_CYC_02_not_L040
+theorem not_imp_CYC_021_041 : ¬ ImpliesOver Law026 Law021 Law041 :=
+  @not_impliesOver_of_witness Law026 Law021 Law041 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L041
+theorem not_imp_CYC_021_042 : ¬ ImpliesOver Law026 Law021 Law042 :=
+  @not_impliesOver_of_witness Law026 Law021 Law042 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L042
+theorem not_imp_CYC_021_043 : ¬ ImpliesOver Law026 Law021 Law043 :=
+  @not_impliesOver_of_witness Law026 Law021 Law043 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L043
+theorem not_imp_CYC_021_044 : ¬ ImpliesOver Law026 Law021 Law044 :=
+  @not_impliesOver_of_witness Law026 Law021 Law044 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L044
+theorem not_imp_CYC_021_045 : ¬ ImpliesOver Law026 Law021 Law045 :=
+  @not_impliesOver_of_witness Law026 Law021 Law045 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L045
+theorem not_imp_CYC_021_046 : ¬ ImpliesOver Law026 Law021 Law046 :=
+  @not_impliesOver_of_witness Law026 Law021 Law046 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L046
+theorem not_imp_CYC_021_047 : ¬ ImpliesOver Law026 Law021 Law047 :=
+  @not_impliesOver_of_witness Law026 Law021 Law047 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L047
+theorem not_imp_CYC_021_048 : ¬ ImpliesOver Law026 Law021 Law048 :=
+  @not_impliesOver_of_witness Law026 Law021 Law048 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L048
+theorem not_imp_CYC_021_049 : ¬ ImpliesOver Law026 Law021 Law049 :=
+  @not_impliesOver_of_witness Law026 Law021 Law049 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L049
+theorem not_imp_CYC_021_050 : ¬ ImpliesOver Law026 Law021 Law050 :=
+  @not_impliesOver_of_witness Law026 Law021 Law050 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L050
+theorem not_imp_CYC_021_051 : ¬ ImpliesOver Law026 Law021 Law051 :=
+  @not_impliesOver_of_witness Law026 Law021 Law051 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L051
+theorem not_imp_CYC_021_052 : ¬ ImpliesOver Law026 Law021 Law052 :=
+  @not_impliesOver_of_witness Law026 Law021 Law052 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L052
+theorem not_imp_CYC_021_053 : ¬ ImpliesOver Law026 Law021 Law053 :=
+  @not_impliesOver_of_witness Law026 Law021 Law053 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L053
+theorem not_imp_CYC_021_054 : ¬ ImpliesOver Law026 Law021 Law054 :=
+  @not_impliesOver_of_witness Law026 Law021 Law054 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L054
+theorem not_imp_CYC_021_055 : ¬ ImpliesOver Law026 Law021 Law055 :=
+  @not_impliesOver_of_witness Law026 Law021 Law055 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L055
+theorem not_imp_CYC_021_056 : ¬ ImpliesOver Law026 Law021 Law056 :=
+  @not_impliesOver_of_witness Law026 Law021 Law056 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L021 w_CYC_02_not_L056
+theorem not_imp_CYC_021_057 : ¬ ImpliesOver Law026 Law021 Law057 :=
+  @not_impliesOver_of_witness Law026 Law021 Law057 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L057
+theorem not_imp_CYC_021_058 : ¬ ImpliesOver Law026 Law021 Law058 :=
+  @not_impliesOver_of_witness Law026 Law021 Law058 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L058
+theorem not_imp_CYC_021_059 : ¬ ImpliesOver Law026 Law021 Law059 :=
+  @not_impliesOver_of_witness Law026 Law021 Law059 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L059
+theorem not_imp_CYC_021_060 : ¬ ImpliesOver Law026 Law021 Law060 :=
+  @not_impliesOver_of_witness Law026 Law021 Law060 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L060
+theorem not_imp_CYC_021_061 : ¬ ImpliesOver Law026 Law021 Law061 :=
+  @not_impliesOver_of_witness Law026 Law021 Law061 w_CYC_24_T w_CYC_24_M w_CYC_24_L026 w_CYC_24_L021 w_CYC_24_not_L061
+theorem not_imp_CYC_021_062 : ¬ ImpliesOver Law026 Law021 Law062 :=
+  @not_impliesOver_of_witness Law026 Law021 Law062 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L021 w_CYC_03_not_L062
+theorem not_imp_CYC_021_063 : ¬ ImpliesOver Law026 Law021 Law063 :=
+  @not_impliesOver_of_witness Law026 Law021 Law063 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L063
+theorem not_imp_CYC_021_064 : ¬ ImpliesOver Law026 Law021 Law064 :=
+  @not_impliesOver_of_witness Law026 Law021 Law064 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L064
+theorem not_imp_CYC_021_065 : ¬ ImpliesOver Law026 Law021 Law065 :=
+  @not_impliesOver_of_witness Law026 Law021 Law065 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L065
+theorem not_imp_CYC_021_066 : ¬ ImpliesOver Law026 Law021 Law066 :=
+  @not_impliesOver_of_witness Law026 Law021 Law066 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L066
+theorem not_imp_CYC_021_067 : ¬ ImpliesOver Law026 Law021 Law067 :=
+  @not_impliesOver_of_witness Law026 Law021 Law067 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L067
+theorem not_imp_CYC_021_068 : ¬ ImpliesOver Law026 Law021 Law068 :=
+  @not_impliesOver_of_witness Law026 Law021 Law068 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L068
+theorem not_imp_CYC_021_069 : ¬ ImpliesOver Law026 Law021 Law069 :=
+  @not_impliesOver_of_witness Law026 Law021 Law069 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L069
+theorem not_imp_CYC_021_070 : ¬ ImpliesOver Law026 Law021 Law070 :=
+  @not_impliesOver_of_witness Law026 Law021 Law070 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L070
+theorem not_imp_CYC_021_071 : ¬ ImpliesOver Law026 Law021 Law071 :=
+  @not_impliesOver_of_witness Law026 Law021 Law071 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L071
+theorem not_imp_CYC_021_072 : ¬ ImpliesOver Law026 Law021 Law072 :=
+  @not_impliesOver_of_witness Law026 Law021 Law072 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L072
+theorem not_imp_CYC_021_073 : ¬ ImpliesOver Law026 Law021 Law073 :=
+  @not_impliesOver_of_witness Law026 Law021 Law073 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L073
+theorem not_imp_CYC_021_074 : ¬ ImpliesOver Law026 Law021 Law074 :=
+  @not_impliesOver_of_witness Law026 Law021 Law074 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L074
+theorem not_imp_CYC_021_075 : ¬ ImpliesOver Law026 Law021 Law075 :=
+  @not_impliesOver_of_witness Law026 Law021 Law075 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L075
+theorem not_imp_CYC_021_076 : ¬ ImpliesOver Law026 Law021 Law076 :=
+  @not_impliesOver_of_witness Law026 Law021 Law076 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L076
+theorem not_imp_CYC_021_077 : ¬ ImpliesOver Law026 Law021 Law077 :=
+  @not_impliesOver_of_witness Law026 Law021 Law077 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L077
+theorem not_imp_CYC_021_078 : ¬ ImpliesOver Law026 Law021 Law078 :=
+  @not_impliesOver_of_witness Law026 Law021 Law078 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L078
+theorem not_imp_CYC_021_079 : ¬ ImpliesOver Law026 Law021 Law079 :=
+  @not_impliesOver_of_witness Law026 Law021 Law079 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L079
+theorem not_imp_CYC_021_080 : ¬ ImpliesOver Law026 Law021 Law080 :=
+  @not_impliesOver_of_witness Law026 Law021 Law080 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L080
+theorem not_imp_CYC_021_081 : ¬ ImpliesOver Law026 Law021 Law081 :=
+  @not_impliesOver_of_witness Law026 Law021 Law081 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L081
+theorem not_imp_CYC_021_082 : ¬ ImpliesOver Law026 Law021 Law082 :=
+  @not_impliesOver_of_witness Law026 Law021 Law082 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L082
+theorem not_imp_CYC_021_083 : ¬ ImpliesOver Law026 Law021 Law083 :=
+  @not_impliesOver_of_witness Law026 Law021 Law083 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L083
+theorem not_imp_CYC_021_084 : ¬ ImpliesOver Law026 Law021 Law084 :=
+  @not_impliesOver_of_witness Law026 Law021 Law084 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L084
+theorem not_imp_CYC_021_085 : ¬ ImpliesOver Law026 Law021 Law085 :=
+  @not_impliesOver_of_witness Law026 Law021 Law085 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L085
+theorem not_imp_CYC_021_086 : ¬ ImpliesOver Law026 Law021 Law086 :=
+  @not_impliesOver_of_witness Law026 Law021 Law086 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L086
+theorem not_imp_CYC_021_087 : ¬ ImpliesOver Law026 Law021 Law087 :=
+  @not_impliesOver_of_witness Law026 Law021 Law087 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L087
+theorem not_imp_CYC_021_088 : ¬ ImpliesOver Law026 Law021 Law088 :=
+  @not_impliesOver_of_witness Law026 Law021 Law088 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L021 w_CYC_03_not_L088
+theorem not_imp_CYC_021_089 : ¬ ImpliesOver Law026 Law021 Law089 :=
+  @not_impliesOver_of_witness Law026 Law021 Law089 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L089
+theorem not_imp_CYC_021_090 : ¬ ImpliesOver Law026 Law021 Law090 :=
+  @not_impliesOver_of_witness Law026 Law021 Law090 w_CYC_10_T w_CYC_10_M w_CYC_10_L026 w_CYC_10_L021 w_CYC_10_not_L090
+theorem not_imp_CYC_021_091 : ¬ ImpliesOver Law026 Law021 Law091 :=
+  @not_impliesOver_of_witness Law026 Law021 Law091 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L091
+theorem not_imp_CYC_021_092 : ¬ ImpliesOver Law026 Law021 Law092 :=
+  @not_impliesOver_of_witness Law026 Law021 Law092 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L092
+theorem not_imp_CYC_021_093 : ¬ ImpliesOver Law026 Law021 Law093 :=
+  @not_impliesOver_of_witness Law026 Law021 Law093 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L093
+theorem not_imp_CYC_021_094 : ¬ ImpliesOver Law026 Law021 Law094 :=
+  @not_impliesOver_of_witness Law026 Law021 Law094 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L094
+theorem not_imp_CYC_021_095 : ¬ ImpliesOver Law026 Law021 Law095 :=
+  @not_impliesOver_of_witness Law026 Law021 Law095 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L095
+theorem not_imp_CYC_021_096 : ¬ ImpliesOver Law026 Law021 Law096 :=
+  @not_impliesOver_of_witness Law026 Law021 Law096 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L096
+theorem not_imp_CYC_021_097 : ¬ ImpliesOver Law026 Law021 Law097 :=
+  @not_impliesOver_of_witness Law026 Law021 Law097 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L097
+theorem not_imp_CYC_021_098 : ¬ ImpliesOver Law026 Law021 Law098 :=
+  @not_impliesOver_of_witness Law026 Law021 Law098 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L098
+theorem not_imp_CYC_021_099 : ¬ ImpliesOver Law026 Law021 Law099 :=
+  @not_impliesOver_of_witness Law026 Law021 Law099 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L099
+theorem not_imp_CYC_021_100 : ¬ ImpliesOver Law026 Law021 Law100 :=
+  @not_impliesOver_of_witness Law026 Law021 Law100 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L100
+theorem not_imp_CYC_021_101 : ¬ ImpliesOver Law026 Law021 Law101 :=
+  @not_impliesOver_of_witness Law026 Law021 Law101 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L101
+theorem not_imp_CYC_021_102 : ¬ ImpliesOver Law026 Law021 Law102 :=
+  @not_impliesOver_of_witness Law026 Law021 Law102 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L102
+theorem not_imp_CYC_021_103 : ¬ ImpliesOver Law026 Law021 Law103 :=
+  @not_impliesOver_of_witness Law026 Law021 Law103 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L103
+theorem not_imp_CYC_021_104 : ¬ ImpliesOver Law026 Law021 Law104 :=
+  @not_impliesOver_of_witness Law026 Law021 Law104 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L104
+theorem not_imp_CYC_021_105 : ¬ ImpliesOver Law026 Law021 Law105 :=
+  @not_impliesOver_of_witness Law026 Law021 Law105 w_CYC_10_T w_CYC_10_M w_CYC_10_L026 w_CYC_10_L021 w_CYC_10_not_L105
+theorem not_imp_CYC_021_106 : ¬ ImpliesOver Law026 Law021 Law106 :=
+  @not_impliesOver_of_witness Law026 Law021 Law106 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L106
+theorem not_imp_CYC_021_107 : ¬ ImpliesOver Law026 Law021 Law107 :=
+  @not_impliesOver_of_witness Law026 Law021 Law107 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L107
+theorem not_imp_CYC_021_108 : ¬ ImpliesOver Law026 Law021 Law108 :=
+  @not_impliesOver_of_witness Law026 Law021 Law108 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L108
+theorem not_imp_CYC_021_109 : ¬ ImpliesOver Law026 Law021 Law109 :=
+  @not_impliesOver_of_witness Law026 Law021 Law109 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L021 w_CYC_05_not_L109
+theorem not_imp_CYC_021_110 : ¬ ImpliesOver Law026 Law021 Law110 :=
+  @not_impliesOver_of_witness Law026 Law021 Law110 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L021 w_CYC_08_not_L110
+theorem not_imp_CYC_021_111 : ¬ ImpliesOver Law026 Law021 Law111 :=
+  @not_impliesOver_of_witness Law026 Law021 Law111 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L021 w_CYC_02_not_L111
+theorem not_imp_CYC_022_000 : ¬ ImpliesOver Law026 Law022 Law000 :=
+  @not_impliesOver_of_witness Law026 Law022 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L000
+theorem not_imp_CYC_022_001 : ¬ ImpliesOver Law026 Law022 Law001 :=
+  @not_impliesOver_of_witness Law026 Law022 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L001
+theorem not_imp_CYC_022_002 : ¬ ImpliesOver Law026 Law022 Law002 :=
+  @not_impliesOver_of_witness Law026 Law022 Law002 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L022 w_CYC_05_not_L002
+theorem not_imp_CYC_022_003 : ¬ ImpliesOver Law026 Law022 Law003 :=
+  @not_impliesOver_of_witness Law026 Law022 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L003
+theorem not_imp_CYC_022_004 : ¬ ImpliesOver Law026 Law022 Law004 :=
+  @not_impliesOver_of_witness Law026 Law022 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L004
+theorem not_imp_CYC_022_005 : ¬ ImpliesOver Law026 Law022 Law005 :=
+  @not_impliesOver_of_witness Law026 Law022 Law005 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L022 w_CYC_01_not_L005
+theorem not_imp_CYC_022_006 : ¬ ImpliesOver Law026 Law022 Law006 :=
+  @not_impliesOver_of_witness Law026 Law022 Law006 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L022 w_CYC_05_not_L006
+theorem not_imp_CYC_022_007 : ¬ ImpliesOver Law026 Law022 Law007 :=
+  @not_impliesOver_of_witness Law026 Law022 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L007
+theorem not_imp_CYC_022_008 : ¬ ImpliesOver Law026 Law022 Law008 :=
+  @not_impliesOver_of_witness Law026 Law022 Law008 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L022 w_CYC_05_not_L008
+theorem not_imp_CYC_022_009 : ¬ ImpliesOver Law026 Law022 Law009 :=
+  @not_impliesOver_of_witness Law026 Law022 Law009 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L022 w_CYC_05_not_L009
+theorem not_imp_CYC_022_010 : ¬ ImpliesOver Law026 Law022 Law010 :=
+  @not_impliesOver_of_witness Law026 Law022 Law010 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L022 w_CYC_05_not_L010
+theorem not_imp_CYC_022_011 : ¬ ImpliesOver Law026 Law022 Law011 :=
+  @not_impliesOver_of_witness Law026 Law022 Law011 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L022 w_CYC_05_not_L011
+theorem not_imp_CYC_022_012 : ¬ ImpliesOver Law026 Law022 Law012 :=
+  @not_impliesOver_of_witness Law026 Law022 Law012 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L022 w_CYC_05_not_L012
+theorem not_imp_CYC_022_013 : ¬ ImpliesOver Law026 Law022 Law013 :=
+  @not_impliesOver_of_witness Law026 Law022 Law013 w_CYC_15_T w_CYC_15_M w_CYC_15_L026 w_CYC_15_L022 w_CYC_15_not_L013
+theorem not_imp_CYC_022_014 : ¬ ImpliesOver Law026 Law022 Law014 :=
+  @not_impliesOver_of_witness Law026 Law022 Law014 w_CYC_15_T w_CYC_15_M w_CYC_15_L026 w_CYC_15_L022 w_CYC_15_not_L014
+theorem not_imp_CYC_022_015 : ¬ ImpliesOver Law026 Law022 Law015 :=
+  @not_impliesOver_of_witness Law026 Law022 Law015 w_CYC_15_T w_CYC_15_M w_CYC_15_L026 w_CYC_15_L022 w_CYC_15_not_L015
+theorem not_imp_CYC_022_016 : ¬ ImpliesOver Law026 Law022 Law016 :=
+  @not_impliesOver_of_witness Law026 Law022 Law016 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L022 w_CYC_05_not_L016
+theorem not_imp_CYC_022_017 : ¬ ImpliesOver Law026 Law022 Law017 :=
+  @not_impliesOver_of_witness Law026 Law022 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L017
+theorem not_imp_CYC_022_018 : ¬ ImpliesOver Law026 Law022 Law018 :=
+  @not_impliesOver_of_witness Law026 Law022 Law018 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L022 w_CYC_02_not_L018
+theorem not_imp_CYC_022_019 : ¬ ImpliesOver Law026 Law022 Law019 :=
+  @not_impliesOver_of_witness Law026 Law022 Law019 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L022 w_CYC_02_not_L019
+theorem not_imp_CYC_022_020 : ¬ ImpliesOver Law026 Law022 Law020 :=
+  @not_impliesOver_of_witness Law026 Law022 Law020 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L022 w_CYC_01_not_L020
+theorem not_imp_CYC_022_021 : ¬ ImpliesOver Law026 Law022 Law021 :=
+  @not_impliesOver_of_witness Law026 Law022 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L021
+theorem imp_CYC_022_022 : ImpliesOver Law026 Law022 Law022 := impliesOver_refl
+theorem not_imp_CYC_022_023 : ¬ ImpliesOver Law026 Law022 Law023 :=
+  @not_impliesOver_of_witness Law026 Law022 Law023 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L022 w_CYC_02_not_L023
+theorem not_imp_CYC_022_024 : ¬ ImpliesOver Law026 Law022 Law024 :=
+  @not_impliesOver_of_witness Law026 Law022 Law024 w_CYC_25_T w_CYC_25_M w_CYC_25_L026 w_CYC_25_L022 w_CYC_25_not_L024
+theorem not_imp_CYC_022_025 : ¬ ImpliesOver Law026 Law022 Law025 :=
+  @not_impliesOver_of_witness Law026 Law022 Law025 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L022 w_CYC_02_not_L025
+theorem imp_CYC_022_026 : ImpliesOver Law026 Law022 Law026 := hasse_CYC_022_026
+theorem not_imp_CYC_022_027 : ¬ ImpliesOver Law026 Law022 Law027 :=
+  @not_impliesOver_of_witness Law026 Law022 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L027
+theorem not_imp_CYC_022_028 : ¬ ImpliesOver Law026 Law022 Law028 :=
+  @not_impliesOver_of_witness Law026 Law022 Law028 w_CYC_43_T w_CYC_43_M w_CYC_43_L026 w_CYC_43_L022 w_CYC_43_not_L028
+theorem not_imp_CYC_022_029 : ¬ ImpliesOver Law026 Law022 Law029 :=
+  @not_impliesOver_of_witness Law026 Law022 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L029
+theorem not_imp_CYC_022_030 : ¬ ImpliesOver Law026 Law022 Law030 :=
+  @not_impliesOver_of_witness Law026 Law022 Law030 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L022 w_CYC_02_not_L030
+theorem not_imp_CYC_022_031 : ¬ ImpliesOver Law026 Law022 Law031 :=
+  @not_impliesOver_of_witness Law026 Law022 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L031
+theorem not_imp_CYC_022_032 : ¬ ImpliesOver Law026 Law022 Law032 :=
+  @not_impliesOver_of_witness Law026 Law022 Law032 w_CYC_25_T w_CYC_25_M w_CYC_25_L026 w_CYC_25_L022 w_CYC_25_not_L032
+theorem not_imp_CYC_022_033 : ¬ ImpliesOver Law026 Law022 Law033 :=
+  @not_impliesOver_of_witness Law026 Law022 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L033
+theorem not_imp_CYC_022_034 : ¬ ImpliesOver Law026 Law022 Law034 :=
+  @not_impliesOver_of_witness Law026 Law022 Law034 w_CYC_43_T w_CYC_43_M w_CYC_43_L026 w_CYC_43_L022 w_CYC_43_not_L034
+theorem not_imp_CYC_022_035 : ¬ ImpliesOver Law026 Law022 Law035 :=
+  @not_impliesOver_of_witness Law026 Law022 Law035 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L022 w_CYC_05_not_L035
+theorem not_imp_CYC_022_036 : ¬ ImpliesOver Law026 Law022 Law036 :=
+  @not_impliesOver_of_witness Law026 Law022 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L036
+theorem not_imp_CYC_022_037 : ¬ ImpliesOver Law026 Law022 Law037 :=
+  @not_impliesOver_of_witness Law026 Law022 Law037 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L022 w_CYC_05_not_L037
+theorem not_imp_CYC_022_038 : ¬ ImpliesOver Law026 Law022 Law038 :=
+  @not_impliesOver_of_witness Law026 Law022 Law038 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L022 w_CYC_05_not_L038
+theorem not_imp_CYC_022_039 : ¬ ImpliesOver Law026 Law022 Law039 :=
+  @not_impliesOver_of_witness Law026 Law022 Law039 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L022 w_CYC_02_not_L039
+theorem not_imp_CYC_022_040 : ¬ ImpliesOver Law026 Law022 Law040 :=
+  @not_impliesOver_of_witness Law026 Law022 Law040 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L022 w_CYC_02_not_L040
+theorem not_imp_CYC_022_041 : ¬ ImpliesOver Law026 Law022 Law041 :=
+  @not_impliesOver_of_witness Law026 Law022 Law041 w_CYC_43_T w_CYC_43_M w_CYC_43_L026 w_CYC_43_L022 w_CYC_43_not_L041
+theorem not_imp_CYC_022_042 : ¬ ImpliesOver Law026 Law022 Law042 :=
+  @not_impliesOver_of_witness Law026 Law022 Law042 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L022 w_CYC_01_not_L042
+theorem not_imp_CYC_022_043 : ¬ ImpliesOver Law026 Law022 Law043 :=
+  @not_impliesOver_of_witness Law026 Law022 Law043 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L022 w_CYC_01_not_L043
+theorem not_imp_CYC_022_044 : ¬ ImpliesOver Law026 Law022 Law044 :=
+  @not_impliesOver_of_witness Law026 Law022 Law044 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L022 w_CYC_01_not_L044
+theorem not_imp_CYC_022_045 : ¬ ImpliesOver Law026 Law022 Law045 :=
+  @not_impliesOver_of_witness Law026 Law022 Law045 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L022 w_CYC_01_not_L045
+theorem not_imp_CYC_022_046 : ¬ ImpliesOver Law026 Law022 Law046 :=
+  @not_impliesOver_of_witness Law026 Law022 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L046
+theorem not_imp_CYC_022_047 : ¬ ImpliesOver Law026 Law022 Law047 :=
+  @not_impliesOver_of_witness Law026 Law022 Law047 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L022 w_CYC_05_not_L047
+theorem not_imp_CYC_022_048 : ¬ ImpliesOver Law026 Law022 Law048 :=
+  @not_impliesOver_of_witness Law026 Law022 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L048
+theorem not_imp_CYC_022_049 : ¬ ImpliesOver Law026 Law022 Law049 :=
+  @not_impliesOver_of_witness Law026 Law022 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L049
+theorem not_imp_CYC_022_050 : ¬ ImpliesOver Law026 Law022 Law050 :=
+  @not_impliesOver_of_witness Law026 Law022 Law050 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L022 w_CYC_05_not_L050
+theorem not_imp_CYC_022_051 : ¬ ImpliesOver Law026 Law022 Law051 :=
+  @not_impliesOver_of_witness Law026 Law022 Law051 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L022 w_CYC_05_not_L051
+theorem not_imp_CYC_022_052 : ¬ ImpliesOver Law026 Law022 Law052 :=
+  @not_impliesOver_of_witness Law026 Law022 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L052
+theorem not_imp_CYC_022_053 : ¬ ImpliesOver Law026 Law022 Law053 :=
+  @not_impliesOver_of_witness Law026 Law022 Law053 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L022 w_CYC_05_not_L053
+theorem not_imp_CYC_022_054 : ¬ ImpliesOver Law026 Law022 Law054 :=
+  @not_impliesOver_of_witness Law026 Law022 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L054
+theorem not_imp_CYC_022_055 : ¬ ImpliesOver Law026 Law022 Law055 :=
+  @not_impliesOver_of_witness Law026 Law022 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L055
+theorem not_imp_CYC_022_056 : ¬ ImpliesOver Law026 Law022 Law056 :=
+  @not_impliesOver_of_witness Law026 Law022 Law056 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L022 w_CYC_02_not_L056
+theorem not_imp_CYC_022_057 : ¬ ImpliesOver Law026 Law022 Law057 :=
+  @not_impliesOver_of_witness Law026 Law022 Law057 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L022 w_CYC_01_not_L057
+theorem not_imp_CYC_022_058 : ¬ ImpliesOver Law026 Law022 Law058 :=
+  @not_impliesOver_of_witness Law026 Law022 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L058
+theorem not_imp_CYC_022_059 : ¬ ImpliesOver Law026 Law022 Law059 :=
+  @not_impliesOver_of_witness Law026 Law022 Law059 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L022 w_CYC_05_not_L059
+theorem not_imp_CYC_022_060 : ¬ ImpliesOver Law026 Law022 Law060 :=
+  @not_impliesOver_of_witness Law026 Law022 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L060
+theorem not_imp_CYC_022_061 : ¬ ImpliesOver Law026 Law022 Law061 :=
+  @not_impliesOver_of_witness Law026 Law022 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L061
+theorem not_imp_CYC_022_062 : ¬ ImpliesOver Law026 Law022 Law062 :=
+  @not_impliesOver_of_witness Law026 Law022 Law062 w_CYC_25_T w_CYC_25_M w_CYC_25_L026 w_CYC_25_L022 w_CYC_25_not_L062
+theorem not_imp_CYC_022_063 : ¬ ImpliesOver Law026 Law022 Law063 :=
+  @not_impliesOver_of_witness Law026 Law022 Law063 w_CYC_43_T w_CYC_43_M w_CYC_43_L026 w_CYC_43_L022 w_CYC_43_not_L063
+theorem not_imp_CYC_022_064 : ¬ ImpliesOver Law026 Law022 Law064 :=
+  @not_impliesOver_of_witness Law026 Law022 Law064 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L022 w_CYC_01_not_L064
+theorem not_imp_CYC_022_065 : ¬ ImpliesOver Law026 Law022 Law065 :=
+  @not_impliesOver_of_witness Law026 Law022 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L065
+theorem not_imp_CYC_022_066 : ¬ ImpliesOver Law026 Law022 Law066 :=
+  @not_impliesOver_of_witness Law026 Law022 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L066
+theorem not_imp_CYC_022_067 : ¬ ImpliesOver Law026 Law022 Law067 :=
+  @not_impliesOver_of_witness Law026 Law022 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L067
+theorem not_imp_CYC_022_068 : ¬ ImpliesOver Law026 Law022 Law068 :=
+  @not_impliesOver_of_witness Law026 Law022 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L068
+theorem not_imp_CYC_022_069 : ¬ ImpliesOver Law026 Law022 Law069 :=
+  @not_impliesOver_of_witness Law026 Law022 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L069
+theorem not_imp_CYC_022_070 : ¬ ImpliesOver Law026 Law022 Law070 :=
+  @not_impliesOver_of_witness Law026 Law022 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L070
+theorem not_imp_CYC_022_071 : ¬ ImpliesOver Law026 Law022 Law071 :=
+  @not_impliesOver_of_witness Law026 Law022 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L071
+theorem not_imp_CYC_022_072 : ¬ ImpliesOver Law026 Law022 Law072 :=
+  @not_impliesOver_of_witness Law026 Law022 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L072
+theorem not_imp_CYC_022_073 : ¬ ImpliesOver Law026 Law022 Law073 :=
+  @not_impliesOver_of_witness Law026 Law022 Law073 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L022 w_CYC_02_not_L073
+theorem not_imp_CYC_022_074 : ¬ ImpliesOver Law026 Law022 Law074 :=
+  @not_impliesOver_of_witness Law026 Law022 Law074 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L022 w_CYC_02_not_L074
+theorem not_imp_CYC_022_075 : ¬ ImpliesOver Law026 Law022 Law075 :=
+  @not_impliesOver_of_witness Law026 Law022 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L075
+theorem not_imp_CYC_022_076 : ¬ ImpliesOver Law026 Law022 Law076 :=
+  @not_impliesOver_of_witness Law026 Law022 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L076
+theorem not_imp_CYC_022_077 : ¬ ImpliesOver Law026 Law022 Law077 :=
+  @not_impliesOver_of_witness Law026 Law022 Law077 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L022 w_CYC_02_not_L077
+theorem not_imp_CYC_022_078 : ¬ ImpliesOver Law026 Law022 Law078 :=
+  @not_impliesOver_of_witness Law026 Law022 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L078
+theorem not_imp_CYC_022_079 : ¬ ImpliesOver Law026 Law022 Law079 :=
+  @not_impliesOver_of_witness Law026 Law022 Law079 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L022 w_CYC_05_not_L079
+theorem not_imp_CYC_022_080 : ¬ ImpliesOver Law026 Law022 Law080 :=
+  @not_impliesOver_of_witness Law026 Law022 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L080
+theorem not_imp_CYC_022_081 : ¬ ImpliesOver Law026 Law022 Law081 :=
+  @not_impliesOver_of_witness Law026 Law022 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L081
+theorem not_imp_CYC_022_082 : ¬ ImpliesOver Law026 Law022 Law082 :=
+  @not_impliesOver_of_witness Law026 Law022 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L082
+theorem not_imp_CYC_022_083 : ¬ ImpliesOver Law026 Law022 Law083 :=
+  @not_impliesOver_of_witness Law026 Law022 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L083
+theorem not_imp_CYC_022_084 : ¬ ImpliesOver Law026 Law022 Law084 :=
+  @not_impliesOver_of_witness Law026 Law022 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L084
+theorem not_imp_CYC_022_085 : ¬ ImpliesOver Law026 Law022 Law085 :=
+  @not_impliesOver_of_witness Law026 Law022 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L085
+theorem not_imp_CYC_022_086 : ¬ ImpliesOver Law026 Law022 Law086 :=
+  @not_impliesOver_of_witness Law026 Law022 Law086 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L022 w_CYC_01_not_L086
+theorem not_imp_CYC_022_087 : ¬ ImpliesOver Law026 Law022 Law087 :=
+  @not_impliesOver_of_witness Law026 Law022 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L087
+theorem not_imp_CYC_022_088 : ¬ ImpliesOver Law026 Law022 Law088 :=
+  @not_impliesOver_of_witness Law026 Law022 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L088
+theorem not_imp_CYC_022_089 : ¬ ImpliesOver Law026 Law022 Law089 :=
+  @not_impliesOver_of_witness Law026 Law022 Law089 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L022 w_CYC_01_not_L089
+theorem not_imp_CYC_022_090 : ¬ ImpliesOver Law026 Law022 Law090 :=
+  @not_impliesOver_of_witness Law026 Law022 Law090 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L022 w_CYC_01_not_L090
+theorem not_imp_CYC_022_091 : ¬ ImpliesOver Law026 Law022 Law091 :=
+  @not_impliesOver_of_witness Law026 Law022 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L091
+theorem not_imp_CYC_022_092 : ¬ ImpliesOver Law026 Law022 Law092 :=
+  @not_impliesOver_of_witness Law026 Law022 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L092
+theorem not_imp_CYC_022_093 : ¬ ImpliesOver Law026 Law022 Law093 :=
+  @not_impliesOver_of_witness Law026 Law022 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L093
+theorem not_imp_CYC_022_094 : ¬ ImpliesOver Law026 Law022 Law094 :=
+  @not_impliesOver_of_witness Law026 Law022 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L094
+theorem not_imp_CYC_022_095 : ¬ ImpliesOver Law026 Law022 Law095 :=
+  @not_impliesOver_of_witness Law026 Law022 Law095 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L022 w_CYC_05_not_L095
+theorem not_imp_CYC_022_096 : ¬ ImpliesOver Law026 Law022 Law096 :=
+  @not_impliesOver_of_witness Law026 Law022 Law096 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L022 w_CYC_05_not_L096
+theorem not_imp_CYC_022_097 : ¬ ImpliesOver Law026 Law022 Law097 :=
+  @not_impliesOver_of_witness Law026 Law022 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L097
+theorem not_imp_CYC_022_098 : ¬ ImpliesOver Law026 Law022 Law098 :=
+  @not_impliesOver_of_witness Law026 Law022 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L098
+theorem not_imp_CYC_022_099 : ¬ ImpliesOver Law026 Law022 Law099 :=
+  @not_impliesOver_of_witness Law026 Law022 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L099
+theorem not_imp_CYC_022_100 : ¬ ImpliesOver Law026 Law022 Law100 :=
+  @not_impliesOver_of_witness Law026 Law022 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L100
+theorem not_imp_CYC_022_101 : ¬ ImpliesOver Law026 Law022 Law101 :=
+  @not_impliesOver_of_witness Law026 Law022 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L101
+theorem not_imp_CYC_022_102 : ¬ ImpliesOver Law026 Law022 Law102 :=
+  @not_impliesOver_of_witness Law026 Law022 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L102
+theorem not_imp_CYC_022_103 : ¬ ImpliesOver Law026 Law022 Law103 :=
+  @not_impliesOver_of_witness Law026 Law022 Law103 w_CYC_43_T w_CYC_43_M w_CYC_43_L026 w_CYC_43_L022 w_CYC_43_not_L103
+theorem not_imp_CYC_022_104 : ¬ ImpliesOver Law026 Law022 Law104 :=
+  @not_impliesOver_of_witness Law026 Law022 Law104 w_CYC_10_T w_CYC_10_M w_CYC_10_L026 w_CYC_10_L022 w_CYC_10_not_L104
+theorem not_imp_CYC_022_105 : ¬ ImpliesOver Law026 Law022 Law105 :=
+  @not_impliesOver_of_witness Law026 Law022 Law105 w_CYC_25_T w_CYC_25_M w_CYC_25_L026 w_CYC_25_L022 w_CYC_25_not_L105
+theorem not_imp_CYC_022_106 : ¬ ImpliesOver Law026 Law022 Law106 :=
+  @not_impliesOver_of_witness Law026 Law022 Law106 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L022 w_CYC_01_not_L106
+theorem not_imp_CYC_022_107 : ¬ ImpliesOver Law026 Law022 Law107 :=
+  @not_impliesOver_of_witness Law026 Law022 Law107 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L022 w_CYC_01_not_L107
+theorem not_imp_CYC_022_108 : ¬ ImpliesOver Law026 Law022 Law108 :=
+  @not_impliesOver_of_witness Law026 Law022 Law108 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L022 w_CYC_01_not_L108
+theorem not_imp_CYC_022_109 : ¬ ImpliesOver Law026 Law022 Law109 :=
+  @not_impliesOver_of_witness Law026 Law022 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L109
+theorem not_imp_CYC_022_110 : ¬ ImpliesOver Law026 Law022 Law110 :=
+  @not_impliesOver_of_witness Law026 Law022 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L022 w_CYC_00_not_L110
+theorem not_imp_CYC_022_111 : ¬ ImpliesOver Law026 Law022 Law111 :=
+  @not_impliesOver_of_witness Law026 Law022 Law111 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L022 w_CYC_02_not_L111
+theorem not_imp_CYC_023_000 : ¬ ImpliesOver Law026 Law023 Law000 :=
+  @not_impliesOver_of_witness Law026 Law023 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L000
+theorem not_imp_CYC_023_001 : ¬ ImpliesOver Law026 Law023 Law001 :=
+  @not_impliesOver_of_witness Law026 Law023 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L001
+theorem not_imp_CYC_023_002 : ¬ ImpliesOver Law026 Law023 Law002 :=
+  @not_impliesOver_of_witness Law026 Law023 Law002 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L023 w_CYC_05_not_L002
+theorem not_imp_CYC_023_003 : ¬ ImpliesOver Law026 Law023 Law003 :=
+  @not_impliesOver_of_witness Law026 Law023 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L003
+theorem not_imp_CYC_023_004 : ¬ ImpliesOver Law026 Law023 Law004 :=
+  @not_impliesOver_of_witness Law026 Law023 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L004
+theorem not_imp_CYC_023_005 : ¬ ImpliesOver Law026 Law023 Law005 :=
+  @not_impliesOver_of_witness Law026 Law023 Law005 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L023 w_CYC_01_not_L005
+theorem not_imp_CYC_023_006 : ¬ ImpliesOver Law026 Law023 Law006 :=
+  @not_impliesOver_of_witness Law026 Law023 Law006 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L023 w_CYC_05_not_L006
+theorem not_imp_CYC_023_007 : ¬ ImpliesOver Law026 Law023 Law007 :=
+  @not_impliesOver_of_witness Law026 Law023 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L007
+theorem not_imp_CYC_023_008 : ¬ ImpliesOver Law026 Law023 Law008 :=
+  @not_impliesOver_of_witness Law026 Law023 Law008 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L023 w_CYC_05_not_L008
+theorem not_imp_CYC_023_009 : ¬ ImpliesOver Law026 Law023 Law009 :=
+  @not_impliesOver_of_witness Law026 Law023 Law009 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L023 w_CYC_05_not_L009
+theorem not_imp_CYC_023_010 : ¬ ImpliesOver Law026 Law023 Law010 :=
+  @not_impliesOver_of_witness Law026 Law023 Law010 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L023 w_CYC_05_not_L010
+theorem not_imp_CYC_023_011 : ¬ ImpliesOver Law026 Law023 Law011 :=
+  @not_impliesOver_of_witness Law026 Law023 Law011 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L023 w_CYC_05_not_L011
+theorem not_imp_CYC_023_012 : ¬ ImpliesOver Law026 Law023 Law012 :=
+  @not_impliesOver_of_witness Law026 Law023 Law012 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L023 w_CYC_05_not_L012
+theorem not_imp_CYC_023_013 : ¬ ImpliesOver Law026 Law023 Law013 :=
+  @not_impliesOver_of_witness Law026 Law023 Law013 w_CYC_15_T w_CYC_15_M w_CYC_15_L026 w_CYC_15_L023 w_CYC_15_not_L013
+theorem not_imp_CYC_023_014 : ¬ ImpliesOver Law026 Law023 Law014 :=
+  @not_impliesOver_of_witness Law026 Law023 Law014 w_CYC_15_T w_CYC_15_M w_CYC_15_L026 w_CYC_15_L023 w_CYC_15_not_L014
+theorem not_imp_CYC_023_015 : ¬ ImpliesOver Law026 Law023 Law015 :=
+  @not_impliesOver_of_witness Law026 Law023 Law015 w_CYC_15_T w_CYC_15_M w_CYC_15_L026 w_CYC_15_L023 w_CYC_15_not_L015
+theorem not_imp_CYC_023_016 : ¬ ImpliesOver Law026 Law023 Law016 :=
+  @not_impliesOver_of_witness Law026 Law023 Law016 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L023 w_CYC_05_not_L016
+theorem not_imp_CYC_023_017 : ¬ ImpliesOver Law026 Law023 Law017 :=
+  @not_impliesOver_of_witness Law026 Law023 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L017
+theorem not_imp_CYC_023_018 : ¬ ImpliesOver Law026 Law023 Law018 :=
+  @not_impliesOver_of_witness Law026 Law023 Law018 w_CYC_25_T w_CYC_25_M w_CYC_25_L026 w_CYC_25_L023 w_CYC_25_not_L018
+theorem not_imp_CYC_023_019 : ¬ ImpliesOver Law026 Law023 Law019 :=
+  @not_impliesOver_of_witness Law026 Law023 Law019 w_CYC_10_T w_CYC_10_M w_CYC_10_L026 w_CYC_10_L023 w_CYC_10_not_L019
+theorem not_imp_CYC_023_020 : ¬ ImpliesOver Law026 Law023 Law020 :=
+  @not_impliesOver_of_witness Law026 Law023 Law020 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L023 w_CYC_01_not_L020
+theorem not_imp_CYC_023_021 : ¬ ImpliesOver Law026 Law023 Law021 :=
+  @not_impliesOver_of_witness Law026 Law023 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L021
+theorem not_imp_CYC_023_022 : ¬ ImpliesOver Law026 Law023 Law022 :=
+  @not_impliesOver_of_witness Law026 Law023 Law022 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L023 w_CYC_17_not_L022
+theorem imp_CYC_023_023 : ImpliesOver Law026 Law023 Law023 := impliesOver_refl
+theorem not_imp_CYC_023_024 : ¬ ImpliesOver Law026 Law023 Law024 :=
+  @not_impliesOver_of_witness Law026 Law023 Law024 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L023 w_CYC_17_not_L024
+theorem not_imp_CYC_023_025 : ¬ ImpliesOver Law026 Law023 Law025 :=
+  @not_impliesOver_of_witness Law026 Law023 Law025 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L023 w_CYC_17_not_L025
+theorem imp_CYC_023_026 : ImpliesOver Law026 Law023 Law026 := hasse_CYC_023_026
+theorem not_imp_CYC_023_027 : ¬ ImpliesOver Law026 Law023 Law027 :=
+  @not_impliesOver_of_witness Law026 Law023 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L027
+theorem not_imp_CYC_023_028 : ¬ ImpliesOver Law026 Law023 Law028 :=
+  @not_impliesOver_of_witness Law026 Law023 Law028 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L023 w_CYC_17_not_L028
+theorem not_imp_CYC_023_029 : ¬ ImpliesOver Law026 Law023 Law029 :=
+  @not_impliesOver_of_witness Law026 Law023 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L029
+theorem not_imp_CYC_023_030 : ¬ ImpliesOver Law026 Law023 Law030 :=
+  @not_impliesOver_of_witness Law026 Law023 Law030 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L023 w_CYC_17_not_L030
+theorem not_imp_CYC_023_031 : ¬ ImpliesOver Law026 Law023 Law031 :=
+  @not_impliesOver_of_witness Law026 Law023 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L031
+theorem not_imp_CYC_023_032 : ¬ ImpliesOver Law026 Law023 Law032 :=
+  @not_impliesOver_of_witness Law026 Law023 Law032 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L023 w_CYC_17_not_L032
+theorem not_imp_CYC_023_033 : ¬ ImpliesOver Law026 Law023 Law033 :=
+  @not_impliesOver_of_witness Law026 Law023 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L033
+theorem not_imp_CYC_023_034 : ¬ ImpliesOver Law026 Law023 Law034 :=
+  @not_impliesOver_of_witness Law026 Law023 Law034 w_CYC_10_T w_CYC_10_M w_CYC_10_L026 w_CYC_10_L023 w_CYC_10_not_L034
+theorem not_imp_CYC_023_035 : ¬ ImpliesOver Law026 Law023 Law035 :=
+  @not_impliesOver_of_witness Law026 Law023 Law035 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L023 w_CYC_05_not_L035
+theorem not_imp_CYC_023_036 : ¬ ImpliesOver Law026 Law023 Law036 :=
+  @not_impliesOver_of_witness Law026 Law023 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L036
+theorem not_imp_CYC_023_037 : ¬ ImpliesOver Law026 Law023 Law037 :=
+  @not_impliesOver_of_witness Law026 Law023 Law037 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L023 w_CYC_05_not_L037
+theorem not_imp_CYC_023_038 : ¬ ImpliesOver Law026 Law023 Law038 :=
+  @not_impliesOver_of_witness Law026 Law023 Law038 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L023 w_CYC_05_not_L038
+theorem not_imp_CYC_023_039 : ¬ ImpliesOver Law026 Law023 Law039 :=
+  @not_impliesOver_of_witness Law026 Law023 Law039 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L023 w_CYC_17_not_L039
+theorem not_imp_CYC_023_040 : ¬ ImpliesOver Law026 Law023 Law040 :=
+  @not_impliesOver_of_witness Law026 Law023 Law040 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L023 w_CYC_17_not_L040
+theorem not_imp_CYC_023_041 : ¬ ImpliesOver Law026 Law023 Law041 :=
+  @not_impliesOver_of_witness Law026 Law023 Law041 w_CYC_10_T w_CYC_10_M w_CYC_10_L026 w_CYC_10_L023 w_CYC_10_not_L041
+theorem not_imp_CYC_023_042 : ¬ ImpliesOver Law026 Law023 Law042 :=
+  @not_impliesOver_of_witness Law026 Law023 Law042 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L023 w_CYC_01_not_L042
+theorem not_imp_CYC_023_043 : ¬ ImpliesOver Law026 Law023 Law043 :=
+  @not_impliesOver_of_witness Law026 Law023 Law043 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L023 w_CYC_01_not_L043
+theorem not_imp_CYC_023_044 : ¬ ImpliesOver Law026 Law023 Law044 :=
+  @not_impliesOver_of_witness Law026 Law023 Law044 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L023 w_CYC_01_not_L044
+theorem not_imp_CYC_023_045 : ¬ ImpliesOver Law026 Law023 Law045 :=
+  @not_impliesOver_of_witness Law026 Law023 Law045 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L023 w_CYC_01_not_L045
+theorem not_imp_CYC_023_046 : ¬ ImpliesOver Law026 Law023 Law046 :=
+  @not_impliesOver_of_witness Law026 Law023 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L046
+theorem not_imp_CYC_023_047 : ¬ ImpliesOver Law026 Law023 Law047 :=
+  @not_impliesOver_of_witness Law026 Law023 Law047 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L023 w_CYC_05_not_L047
+theorem not_imp_CYC_023_048 : ¬ ImpliesOver Law026 Law023 Law048 :=
+  @not_impliesOver_of_witness Law026 Law023 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L048
+theorem not_imp_CYC_023_049 : ¬ ImpliesOver Law026 Law023 Law049 :=
+  @not_impliesOver_of_witness Law026 Law023 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L049
+theorem not_imp_CYC_023_050 : ¬ ImpliesOver Law026 Law023 Law050 :=
+  @not_impliesOver_of_witness Law026 Law023 Law050 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L023 w_CYC_05_not_L050
+theorem not_imp_CYC_023_051 : ¬ ImpliesOver Law026 Law023 Law051 :=
+  @not_impliesOver_of_witness Law026 Law023 Law051 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L023 w_CYC_05_not_L051
+theorem not_imp_CYC_023_052 : ¬ ImpliesOver Law026 Law023 Law052 :=
+  @not_impliesOver_of_witness Law026 Law023 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L052
+theorem not_imp_CYC_023_053 : ¬ ImpliesOver Law026 Law023 Law053 :=
+  @not_impliesOver_of_witness Law026 Law023 Law053 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L023 w_CYC_05_not_L053
+theorem not_imp_CYC_023_054 : ¬ ImpliesOver Law026 Law023 Law054 :=
+  @not_impliesOver_of_witness Law026 Law023 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L054
+theorem not_imp_CYC_023_055 : ¬ ImpliesOver Law026 Law023 Law055 :=
+  @not_impliesOver_of_witness Law026 Law023 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L055
+theorem not_imp_CYC_023_056 : ¬ ImpliesOver Law026 Law023 Law056 :=
+  @not_impliesOver_of_witness Law026 Law023 Law056 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L023 w_CYC_17_not_L056
+theorem not_imp_CYC_023_057 : ¬ ImpliesOver Law026 Law023 Law057 :=
+  @not_impliesOver_of_witness Law026 Law023 Law057 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L023 w_CYC_01_not_L057
+theorem not_imp_CYC_023_058 : ¬ ImpliesOver Law026 Law023 Law058 :=
+  @not_impliesOver_of_witness Law026 Law023 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L058
+theorem not_imp_CYC_023_059 : ¬ ImpliesOver Law026 Law023 Law059 :=
+  @not_impliesOver_of_witness Law026 Law023 Law059 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L023 w_CYC_05_not_L059
+theorem not_imp_CYC_023_060 : ¬ ImpliesOver Law026 Law023 Law060 :=
+  @not_impliesOver_of_witness Law026 Law023 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L060
+theorem not_imp_CYC_023_061 : ¬ ImpliesOver Law026 Law023 Law061 :=
+  @not_impliesOver_of_witness Law026 Law023 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L061
+theorem not_imp_CYC_023_062 : ¬ ImpliesOver Law026 Law023 Law062 :=
+  @not_impliesOver_of_witness Law026 Law023 Law062 w_CYC_25_T w_CYC_25_M w_CYC_25_L026 w_CYC_25_L023 w_CYC_25_not_L062
+theorem not_imp_CYC_023_063 : ¬ ImpliesOver Law026 Law023 Law063 :=
+  @not_impliesOver_of_witness Law026 Law023 Law063 w_CYC_15_T w_CYC_15_M w_CYC_15_L026 w_CYC_15_L023 w_CYC_15_not_L063
+theorem not_imp_CYC_023_064 : ¬ ImpliesOver Law026 Law023 Law064 :=
+  @not_impliesOver_of_witness Law026 Law023 Law064 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L023 w_CYC_01_not_L064
+theorem not_imp_CYC_023_065 : ¬ ImpliesOver Law026 Law023 Law065 :=
+  @not_impliesOver_of_witness Law026 Law023 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L065
+theorem not_imp_CYC_023_066 : ¬ ImpliesOver Law026 Law023 Law066 :=
+  @not_impliesOver_of_witness Law026 Law023 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L066
+theorem not_imp_CYC_023_067 : ¬ ImpliesOver Law026 Law023 Law067 :=
+  @not_impliesOver_of_witness Law026 Law023 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L067
+theorem not_imp_CYC_023_068 : ¬ ImpliesOver Law026 Law023 Law068 :=
+  @not_impliesOver_of_witness Law026 Law023 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L068
+theorem not_imp_CYC_023_069 : ¬ ImpliesOver Law026 Law023 Law069 :=
+  @not_impliesOver_of_witness Law026 Law023 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L069
+theorem not_imp_CYC_023_070 : ¬ ImpliesOver Law026 Law023 Law070 :=
+  @not_impliesOver_of_witness Law026 Law023 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L070
+theorem not_imp_CYC_023_071 : ¬ ImpliesOver Law026 Law023 Law071 :=
+  @not_impliesOver_of_witness Law026 Law023 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L071
+theorem not_imp_CYC_023_072 : ¬ ImpliesOver Law026 Law023 Law072 :=
+  @not_impliesOver_of_witness Law026 Law023 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L072
+theorem not_imp_CYC_023_073 : ¬ ImpliesOver Law026 Law023 Law073 :=
+  @not_impliesOver_of_witness Law026 Law023 Law073 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L023 w_CYC_17_not_L073
+theorem not_imp_CYC_023_074 : ¬ ImpliesOver Law026 Law023 Law074 :=
+  @not_impliesOver_of_witness Law026 Law023 Law074 w_CYC_25_T w_CYC_25_M w_CYC_25_L026 w_CYC_25_L023 w_CYC_25_not_L074
+theorem not_imp_CYC_023_075 : ¬ ImpliesOver Law026 Law023 Law075 :=
+  @not_impliesOver_of_witness Law026 Law023 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L075
+theorem not_imp_CYC_023_076 : ¬ ImpliesOver Law026 Law023 Law076 :=
+  @not_impliesOver_of_witness Law026 Law023 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L076
+theorem not_imp_CYC_023_077 : ¬ ImpliesOver Law026 Law023 Law077 :=
+  @not_impliesOver_of_witness Law026 Law023 Law077 w_CYC_25_T w_CYC_25_M w_CYC_25_L026 w_CYC_25_L023 w_CYC_25_not_L077
+theorem not_imp_CYC_023_078 : ¬ ImpliesOver Law026 Law023 Law078 :=
+  @not_impliesOver_of_witness Law026 Law023 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L078
+theorem not_imp_CYC_023_079 : ¬ ImpliesOver Law026 Law023 Law079 :=
+  @not_impliesOver_of_witness Law026 Law023 Law079 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L023 w_CYC_05_not_L079
+theorem not_imp_CYC_023_080 : ¬ ImpliesOver Law026 Law023 Law080 :=
+  @not_impliesOver_of_witness Law026 Law023 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L080
+theorem not_imp_CYC_023_081 : ¬ ImpliesOver Law026 Law023 Law081 :=
+  @not_impliesOver_of_witness Law026 Law023 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L081
+theorem not_imp_CYC_023_082 : ¬ ImpliesOver Law026 Law023 Law082 :=
+  @not_impliesOver_of_witness Law026 Law023 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L082
+theorem not_imp_CYC_023_083 : ¬ ImpliesOver Law026 Law023 Law083 :=
+  @not_impliesOver_of_witness Law026 Law023 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L083
+theorem not_imp_CYC_023_084 : ¬ ImpliesOver Law026 Law023 Law084 :=
+  @not_impliesOver_of_witness Law026 Law023 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L084
+theorem not_imp_CYC_023_085 : ¬ ImpliesOver Law026 Law023 Law085 :=
+  @not_impliesOver_of_witness Law026 Law023 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L085
+theorem not_imp_CYC_023_086 : ¬ ImpliesOver Law026 Law023 Law086 :=
+  @not_impliesOver_of_witness Law026 Law023 Law086 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L023 w_CYC_01_not_L086
+theorem not_imp_CYC_023_087 : ¬ ImpliesOver Law026 Law023 Law087 :=
+  @not_impliesOver_of_witness Law026 Law023 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L087
+theorem not_imp_CYC_023_088 : ¬ ImpliesOver Law026 Law023 Law088 :=
+  @not_impliesOver_of_witness Law026 Law023 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L088
+theorem not_imp_CYC_023_089 : ¬ ImpliesOver Law026 Law023 Law089 :=
+  @not_impliesOver_of_witness Law026 Law023 Law089 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L023 w_CYC_01_not_L089
+theorem not_imp_CYC_023_090 : ¬ ImpliesOver Law026 Law023 Law090 :=
+  @not_impliesOver_of_witness Law026 Law023 Law090 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L023 w_CYC_01_not_L090
+theorem not_imp_CYC_023_091 : ¬ ImpliesOver Law026 Law023 Law091 :=
+  @not_impliesOver_of_witness Law026 Law023 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L091
+theorem not_imp_CYC_023_092 : ¬ ImpliesOver Law026 Law023 Law092 :=
+  @not_impliesOver_of_witness Law026 Law023 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L092
+theorem not_imp_CYC_023_093 : ¬ ImpliesOver Law026 Law023 Law093 :=
+  @not_impliesOver_of_witness Law026 Law023 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L093
+theorem not_imp_CYC_023_094 : ¬ ImpliesOver Law026 Law023 Law094 :=
+  @not_impliesOver_of_witness Law026 Law023 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L094
+theorem not_imp_CYC_023_095 : ¬ ImpliesOver Law026 Law023 Law095 :=
+  @not_impliesOver_of_witness Law026 Law023 Law095 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L023 w_CYC_05_not_L095
+theorem not_imp_CYC_023_096 : ¬ ImpliesOver Law026 Law023 Law096 :=
+  @not_impliesOver_of_witness Law026 Law023 Law096 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L023 w_CYC_05_not_L096
+theorem not_imp_CYC_023_097 : ¬ ImpliesOver Law026 Law023 Law097 :=
+  @not_impliesOver_of_witness Law026 Law023 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L097
+theorem not_imp_CYC_023_098 : ¬ ImpliesOver Law026 Law023 Law098 :=
+  @not_impliesOver_of_witness Law026 Law023 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L098
+theorem not_imp_CYC_023_099 : ¬ ImpliesOver Law026 Law023 Law099 :=
+  @not_impliesOver_of_witness Law026 Law023 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L099
+theorem not_imp_CYC_023_100 : ¬ ImpliesOver Law026 Law023 Law100 :=
+  @not_impliesOver_of_witness Law026 Law023 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L100
+theorem not_imp_CYC_023_101 : ¬ ImpliesOver Law026 Law023 Law101 :=
+  @not_impliesOver_of_witness Law026 Law023 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L101
+theorem not_imp_CYC_023_102 : ¬ ImpliesOver Law026 Law023 Law102 :=
+  @not_impliesOver_of_witness Law026 Law023 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L102
+theorem not_imp_CYC_023_103 : ¬ ImpliesOver Law026 Law023 Law103 :=
+  @not_impliesOver_of_witness Law026 Law023 Law103 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L023 w_CYC_17_not_L103
+theorem not_imp_CYC_023_104 : ¬ ImpliesOver Law026 Law023 Law104 :=
+  @not_impliesOver_of_witness Law026 Law023 Law104 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L023 w_CYC_17_not_L104
+theorem not_imp_CYC_023_105 : ¬ ImpliesOver Law026 Law023 Law105 :=
+  @not_impliesOver_of_witness Law026 Law023 Law105 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L023 w_CYC_17_not_L105
+theorem not_imp_CYC_023_106 : ¬ ImpliesOver Law026 Law023 Law106 :=
+  @not_impliesOver_of_witness Law026 Law023 Law106 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L023 w_CYC_01_not_L106
+theorem not_imp_CYC_023_107 : ¬ ImpliesOver Law026 Law023 Law107 :=
+  @not_impliesOver_of_witness Law026 Law023 Law107 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L023 w_CYC_01_not_L107
+theorem not_imp_CYC_023_108 : ¬ ImpliesOver Law026 Law023 Law108 :=
+  @not_impliesOver_of_witness Law026 Law023 Law108 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L023 w_CYC_01_not_L108
+theorem not_imp_CYC_023_109 : ¬ ImpliesOver Law026 Law023 Law109 :=
+  @not_impliesOver_of_witness Law026 Law023 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L109
+theorem not_imp_CYC_023_110 : ¬ ImpliesOver Law026 Law023 Law110 :=
+  @not_impliesOver_of_witness Law026 Law023 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L023 w_CYC_00_not_L110
+theorem not_imp_CYC_023_111 : ¬ ImpliesOver Law026 Law023 Law111 :=
+  @not_impliesOver_of_witness Law026 Law023 Law111 w_CYC_17_T w_CYC_17_M w_CYC_17_L026 w_CYC_17_L023 w_CYC_17_not_L111
+theorem not_imp_CYC_024_000 : ¬ ImpliesOver Law026 Law024 Law000 :=
+  @not_impliesOver_of_witness Law026 Law024 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L000
+theorem not_imp_CYC_024_001 : ¬ ImpliesOver Law026 Law024 Law001 :=
+  @not_impliesOver_of_witness Law026 Law024 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L001
+theorem not_imp_CYC_024_002 : ¬ ImpliesOver Law026 Law024 Law002 :=
+  @not_impliesOver_of_witness Law026 Law024 Law002 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L002
+theorem not_imp_CYC_024_003 : ¬ ImpliesOver Law026 Law024 Law003 :=
+  @not_impliesOver_of_witness Law026 Law024 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L003
+theorem not_imp_CYC_024_004 : ¬ ImpliesOver Law026 Law024 Law004 :=
+  @not_impliesOver_of_witness Law026 Law024 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L004
+theorem not_imp_CYC_024_005 : ¬ ImpliesOver Law026 Law024 Law005 :=
+  @not_impliesOver_of_witness Law026 Law024 Law005 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L024 w_CYC_08_not_L005
+theorem not_imp_CYC_024_006 : ¬ ImpliesOver Law026 Law024 Law006 :=
+  @not_impliesOver_of_witness Law026 Law024 Law006 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L006
+theorem not_imp_CYC_024_007 : ¬ ImpliesOver Law026 Law024 Law007 :=
+  @not_impliesOver_of_witness Law026 Law024 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L007
+theorem not_imp_CYC_024_008 : ¬ ImpliesOver Law026 Law024 Law008 :=
+  @not_impliesOver_of_witness Law026 Law024 Law008 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L008
+theorem not_imp_CYC_024_009 : ¬ ImpliesOver Law026 Law024 Law009 :=
+  @not_impliesOver_of_witness Law026 Law024 Law009 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L024 w_CYC_05_not_L009
+theorem not_imp_CYC_024_010 : ¬ ImpliesOver Law026 Law024 Law010 :=
+  @not_impliesOver_of_witness Law026 Law024 Law010 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L024 w_CYC_05_not_L010
+theorem not_imp_CYC_024_011 : ¬ ImpliesOver Law026 Law024 Law011 :=
+  @not_impliesOver_of_witness Law026 Law024 Law011 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L011
+theorem not_imp_CYC_024_012 : ¬ ImpliesOver Law026 Law024 Law012 :=
+  @not_impliesOver_of_witness Law026 Law024 Law012 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L012
+theorem not_imp_CYC_024_013 : ¬ ImpliesOver Law026 Law024 Law013 :=
+  @not_impliesOver_of_witness Law026 Law024 Law013 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L024 w_CYC_08_not_L013
+theorem not_imp_CYC_024_014 : ¬ ImpliesOver Law026 Law024 Law014 :=
+  @not_impliesOver_of_witness Law026 Law024 Law014 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L014
+theorem not_imp_CYC_024_015 : ¬ ImpliesOver Law026 Law024 Law015 :=
+  @not_impliesOver_of_witness Law026 Law024 Law015 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L015
+theorem not_imp_CYC_024_016 : ¬ ImpliesOver Law026 Law024 Law016 :=
+  @not_impliesOver_of_witness Law026 Law024 Law016 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L016
+theorem not_imp_CYC_024_017 : ¬ ImpliesOver Law026 Law024 Law017 :=
+  @not_impliesOver_of_witness Law026 Law024 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L017
+theorem not_imp_CYC_024_018 : ¬ ImpliesOver Law026 Law024 Law018 :=
+  @not_impliesOver_of_witness Law026 Law024 Law018 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L024 w_CYC_08_not_L018
+theorem not_imp_CYC_024_019 : ¬ ImpliesOver Law026 Law024 Law019 :=
+  @not_impliesOver_of_witness Law026 Law024 Law019 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L019
+theorem not_imp_CYC_024_020 : ¬ ImpliesOver Law026 Law024 Law020 :=
+  @not_impliesOver_of_witness Law026 Law024 Law020 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L024 w_CYC_08_not_L020
+theorem not_imp_CYC_024_021 : ¬ ImpliesOver Law026 Law024 Law021 :=
+  @not_impliesOver_of_witness Law026 Law024 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L021
+theorem not_imp_CYC_024_022 : ¬ ImpliesOver Law026 Law024 Law022 :=
+  @not_impliesOver_of_witness Law026 Law024 Law022 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L022
+theorem not_imp_CYC_024_023 : ¬ ImpliesOver Law026 Law024 Law023 :=
+  @not_impliesOver_of_witness Law026 Law024 Law023 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L023
+theorem imp_CYC_024_024 : ImpliesOver Law026 Law024 Law024 := impliesOver_refl
+theorem not_imp_CYC_024_025 : ¬ ImpliesOver Law026 Law024 Law025 :=
+  @not_impliesOver_of_witness Law026 Law024 Law025 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L025
+theorem imp_CYC_024_026 : ImpliesOver Law026 Law024 Law026 := impliesOver_trans (hasse_CYC_024_062) hasse_CYC_062_026
+theorem not_imp_CYC_024_027 : ¬ ImpliesOver Law026 Law024 Law027 :=
+  @not_impliesOver_of_witness Law026 Law024 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L027
+theorem not_imp_CYC_024_028 : ¬ ImpliesOver Law026 Law024 Law028 :=
+  @not_impliesOver_of_witness Law026 Law024 Law028 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L024 w_CYC_08_not_L028
+theorem not_imp_CYC_024_029 : ¬ ImpliesOver Law026 Law024 Law029 :=
+  @not_impliesOver_of_witness Law026 Law024 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L029
+theorem not_imp_CYC_024_030 : ¬ ImpliesOver Law026 Law024 Law030 :=
+  @not_impliesOver_of_witness Law026 Law024 Law030 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L030
+theorem not_imp_CYC_024_031 : ¬ ImpliesOver Law026 Law024 Law031 :=
+  @not_impliesOver_of_witness Law026 Law024 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L031
+theorem imp_CYC_024_032 : ImpliesOver Law026 Law024 Law032 := hasse_CYC_024_032
+theorem not_imp_CYC_024_033 : ¬ ImpliesOver Law026 Law024 Law033 :=
+  @not_impliesOver_of_witness Law026 Law024 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L033
+theorem not_imp_CYC_024_034 : ¬ ImpliesOver Law026 Law024 Law034 :=
+  @not_impliesOver_of_witness Law026 Law024 Law034 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L034
+theorem not_imp_CYC_024_035 : ¬ ImpliesOver Law026 Law024 Law035 :=
+  @not_impliesOver_of_witness Law026 Law024 Law035 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L024 w_CYC_05_not_L035
+theorem not_imp_CYC_024_036 : ¬ ImpliesOver Law026 Law024 Law036 :=
+  @not_impliesOver_of_witness Law026 Law024 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L036
+theorem not_imp_CYC_024_037 : ¬ ImpliesOver Law026 Law024 Law037 :=
+  @not_impliesOver_of_witness Law026 Law024 Law037 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L037
+theorem not_imp_CYC_024_038 : ¬ ImpliesOver Law026 Law024 Law038 :=
+  @not_impliesOver_of_witness Law026 Law024 Law038 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L024 w_CYC_05_not_L038
+theorem not_imp_CYC_024_039 : ¬ ImpliesOver Law026 Law024 Law039 :=
+  @not_impliesOver_of_witness Law026 Law024 Law039 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L039
+theorem not_imp_CYC_024_040 : ¬ ImpliesOver Law026 Law024 Law040 :=
+  @not_impliesOver_of_witness Law026 Law024 Law040 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L024 w_CYC_02_not_L040
+theorem not_imp_CYC_024_041 : ¬ ImpliesOver Law026 Law024 Law041 :=
+  @not_impliesOver_of_witness Law026 Law024 Law041 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L024 w_CYC_08_not_L041
+theorem not_imp_CYC_024_042 : ¬ ImpliesOver Law026 Law024 Law042 :=
+  @not_impliesOver_of_witness Law026 Law024 Law042 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L024 w_CYC_08_not_L042
+theorem not_imp_CYC_024_043 : ¬ ImpliesOver Law026 Law024 Law043 :=
+  @not_impliesOver_of_witness Law026 Law024 Law043 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L043
+theorem not_imp_CYC_024_044 : ¬ ImpliesOver Law026 Law024 Law044 :=
+  @not_impliesOver_of_witness Law026 Law024 Law044 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L024 w_CYC_08_not_L044
+theorem not_imp_CYC_024_045 : ¬ ImpliesOver Law026 Law024 Law045 :=
+  @not_impliesOver_of_witness Law026 Law024 Law045 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L045
+theorem not_imp_CYC_024_046 : ¬ ImpliesOver Law026 Law024 Law046 :=
+  @not_impliesOver_of_witness Law026 Law024 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L046
+theorem not_imp_CYC_024_047 : ¬ ImpliesOver Law026 Law024 Law047 :=
+  @not_impliesOver_of_witness Law026 Law024 Law047 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L024 w_CYC_05_not_L047
+theorem not_imp_CYC_024_048 : ¬ ImpliesOver Law026 Law024 Law048 :=
+  @not_impliesOver_of_witness Law026 Law024 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L048
+theorem not_imp_CYC_024_049 : ¬ ImpliesOver Law026 Law024 Law049 :=
+  @not_impliesOver_of_witness Law026 Law024 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L049
+theorem not_imp_CYC_024_050 : ¬ ImpliesOver Law026 Law024 Law050 :=
+  @not_impliesOver_of_witness Law026 Law024 Law050 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L024 w_CYC_05_not_L050
+theorem not_imp_CYC_024_051 : ¬ ImpliesOver Law026 Law024 Law051 :=
+  @not_impliesOver_of_witness Law026 Law024 Law051 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L051
+theorem not_imp_CYC_024_052 : ¬ ImpliesOver Law026 Law024 Law052 :=
+  @not_impliesOver_of_witness Law026 Law024 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L052
+theorem not_imp_CYC_024_053 : ¬ ImpliesOver Law026 Law024 Law053 :=
+  @not_impliesOver_of_witness Law026 Law024 Law053 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L053
+theorem not_imp_CYC_024_054 : ¬ ImpliesOver Law026 Law024 Law054 :=
+  @not_impliesOver_of_witness Law026 Law024 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L054
+theorem not_imp_CYC_024_055 : ¬ ImpliesOver Law026 Law024 Law055 :=
+  @not_impliesOver_of_witness Law026 Law024 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L055
+theorem not_imp_CYC_024_056 : ¬ ImpliesOver Law026 Law024 Law056 :=
+  @not_impliesOver_of_witness Law026 Law024 Law056 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L056
+theorem not_imp_CYC_024_057 : ¬ ImpliesOver Law026 Law024 Law057 :=
+  @not_impliesOver_of_witness Law026 Law024 Law057 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L057
+theorem not_imp_CYC_024_058 : ¬ ImpliesOver Law026 Law024 Law058 :=
+  @not_impliesOver_of_witness Law026 Law024 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L058
+theorem not_imp_CYC_024_059 : ¬ ImpliesOver Law026 Law024 Law059 :=
+  @not_impliesOver_of_witness Law026 Law024 Law059 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L024 w_CYC_05_not_L059
+theorem not_imp_CYC_024_060 : ¬ ImpliesOver Law026 Law024 Law060 :=
+  @not_impliesOver_of_witness Law026 Law024 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L060
+theorem not_imp_CYC_024_061 : ¬ ImpliesOver Law026 Law024 Law061 :=
+  @not_impliesOver_of_witness Law026 Law024 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L061
+theorem imp_CYC_024_062 : ImpliesOver Law026 Law024 Law062 := hasse_CYC_024_062
+theorem not_imp_CYC_024_063 : ¬ ImpliesOver Law026 Law024 Law063 :=
+  @not_impliesOver_of_witness Law026 Law024 Law063 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L063
+theorem not_imp_CYC_024_064 : ¬ ImpliesOver Law026 Law024 Law064 :=
+  @not_impliesOver_of_witness Law026 Law024 Law064 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L064
+theorem not_imp_CYC_024_065 : ¬ ImpliesOver Law026 Law024 Law065 :=
+  @not_impliesOver_of_witness Law026 Law024 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L065
+theorem not_imp_CYC_024_066 : ¬ ImpliesOver Law026 Law024 Law066 :=
+  @not_impliesOver_of_witness Law026 Law024 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L066
+theorem not_imp_CYC_024_067 : ¬ ImpliesOver Law026 Law024 Law067 :=
+  @not_impliesOver_of_witness Law026 Law024 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L067
+theorem not_imp_CYC_024_068 : ¬ ImpliesOver Law026 Law024 Law068 :=
+  @not_impliesOver_of_witness Law026 Law024 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L068
+theorem not_imp_CYC_024_069 : ¬ ImpliesOver Law026 Law024 Law069 :=
+  @not_impliesOver_of_witness Law026 Law024 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L069
+theorem not_imp_CYC_024_070 : ¬ ImpliesOver Law026 Law024 Law070 :=
+  @not_impliesOver_of_witness Law026 Law024 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L070
+theorem not_imp_CYC_024_071 : ¬ ImpliesOver Law026 Law024 Law071 :=
+  @not_impliesOver_of_witness Law026 Law024 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L071
+theorem not_imp_CYC_024_072 : ¬ ImpliesOver Law026 Law024 Law072 :=
+  @not_impliesOver_of_witness Law026 Law024 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L072
+theorem not_imp_CYC_024_073 : ¬ ImpliesOver Law026 Law024 Law073 :=
+  @not_impliesOver_of_witness Law026 Law024 Law073 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L024 w_CYC_08_not_L073
+theorem not_imp_CYC_024_074 : ¬ ImpliesOver Law026 Law024 Law074 :=
+  @not_impliesOver_of_witness Law026 Law024 Law074 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L074
+theorem not_imp_CYC_024_075 : ¬ ImpliesOver Law026 Law024 Law075 :=
+  @not_impliesOver_of_witness Law026 Law024 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L075
+theorem not_imp_CYC_024_076 : ¬ ImpliesOver Law026 Law024 Law076 :=
+  @not_impliesOver_of_witness Law026 Law024 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L076
+theorem not_imp_CYC_024_077 : ¬ ImpliesOver Law026 Law024 Law077 :=
+  @not_impliesOver_of_witness Law026 Law024 Law077 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L024 w_CYC_08_not_L077
+theorem not_imp_CYC_024_078 : ¬ ImpliesOver Law026 Law024 Law078 :=
+  @not_impliesOver_of_witness Law026 Law024 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L078
+theorem not_imp_CYC_024_079 : ¬ ImpliesOver Law026 Law024 Law079 :=
+  @not_impliesOver_of_witness Law026 Law024 Law079 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L024 w_CYC_05_not_L079
+theorem not_imp_CYC_024_080 : ¬ ImpliesOver Law026 Law024 Law080 :=
+  @not_impliesOver_of_witness Law026 Law024 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L080
+theorem not_imp_CYC_024_081 : ¬ ImpliesOver Law026 Law024 Law081 :=
+  @not_impliesOver_of_witness Law026 Law024 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L081
+theorem not_imp_CYC_024_082 : ¬ ImpliesOver Law026 Law024 Law082 :=
+  @not_impliesOver_of_witness Law026 Law024 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L082
+theorem not_imp_CYC_024_083 : ¬ ImpliesOver Law026 Law024 Law083 :=
+  @not_impliesOver_of_witness Law026 Law024 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L083
+theorem not_imp_CYC_024_084 : ¬ ImpliesOver Law026 Law024 Law084 :=
+  @not_impliesOver_of_witness Law026 Law024 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L084
+theorem not_imp_CYC_024_085 : ¬ ImpliesOver Law026 Law024 Law085 :=
+  @not_impliesOver_of_witness Law026 Law024 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L085
+theorem not_imp_CYC_024_086 : ¬ ImpliesOver Law026 Law024 Law086 :=
+  @not_impliesOver_of_witness Law026 Law024 Law086 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L024 w_CYC_08_not_L086
+theorem not_imp_CYC_024_087 : ¬ ImpliesOver Law026 Law024 Law087 :=
+  @not_impliesOver_of_witness Law026 Law024 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L087
+theorem not_imp_CYC_024_088 : ¬ ImpliesOver Law026 Law024 Law088 :=
+  @not_impliesOver_of_witness Law026 Law024 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L088
+theorem not_imp_CYC_024_089 : ¬ ImpliesOver Law026 Law024 Law089 :=
+  @not_impliesOver_of_witness Law026 Law024 Law089 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L024 w_CYC_08_not_L089
+theorem not_imp_CYC_024_090 : ¬ ImpliesOver Law026 Law024 Law090 :=
+  @not_impliesOver_of_witness Law026 Law024 Law090 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L090
+theorem not_imp_CYC_024_091 : ¬ ImpliesOver Law026 Law024 Law091 :=
+  @not_impliesOver_of_witness Law026 Law024 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L091
+theorem not_imp_CYC_024_092 : ¬ ImpliesOver Law026 Law024 Law092 :=
+  @not_impliesOver_of_witness Law026 Law024 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L092
+theorem not_imp_CYC_024_093 : ¬ ImpliesOver Law026 Law024 Law093 :=
+  @not_impliesOver_of_witness Law026 Law024 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L093
+theorem not_imp_CYC_024_094 : ¬ ImpliesOver Law026 Law024 Law094 :=
+  @not_impliesOver_of_witness Law026 Law024 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L094
+theorem not_imp_CYC_024_095 : ¬ ImpliesOver Law026 Law024 Law095 :=
+  @not_impliesOver_of_witness Law026 Law024 Law095 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L024 w_CYC_05_not_L095
+theorem not_imp_CYC_024_096 : ¬ ImpliesOver Law026 Law024 Law096 :=
+  @not_impliesOver_of_witness Law026 Law024 Law096 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L096
+theorem not_imp_CYC_024_097 : ¬ ImpliesOver Law026 Law024 Law097 :=
+  @not_impliesOver_of_witness Law026 Law024 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L097
+theorem not_imp_CYC_024_098 : ¬ ImpliesOver Law026 Law024 Law098 :=
+  @not_impliesOver_of_witness Law026 Law024 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L098
+theorem not_imp_CYC_024_099 : ¬ ImpliesOver Law026 Law024 Law099 :=
+  @not_impliesOver_of_witness Law026 Law024 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L099
+theorem not_imp_CYC_024_100 : ¬ ImpliesOver Law026 Law024 Law100 :=
+  @not_impliesOver_of_witness Law026 Law024 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L100
+theorem not_imp_CYC_024_101 : ¬ ImpliesOver Law026 Law024 Law101 :=
+  @not_impliesOver_of_witness Law026 Law024 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L101
+theorem not_imp_CYC_024_102 : ¬ ImpliesOver Law026 Law024 Law102 :=
+  @not_impliesOver_of_witness Law026 Law024 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L102
+theorem not_imp_CYC_024_103 : ¬ ImpliesOver Law026 Law024 Law103 :=
+  @not_impliesOver_of_witness Law026 Law024 Law103 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L024 w_CYC_08_not_L103
+theorem not_imp_CYC_024_104 : ¬ ImpliesOver Law026 Law024 Law104 :=
+  @not_impliesOver_of_witness Law026 Law024 Law104 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L024 w_CYC_08_not_L104
+theorem imp_CYC_024_105 : ImpliesOver Law026 Law024 Law105 := impliesOver_trans (hasse_CYC_024_032) hasse_CYC_032_105
+theorem not_imp_CYC_024_106 : ¬ ImpliesOver Law026 Law024 Law106 :=
+  @not_impliesOver_of_witness Law026 Law024 Law106 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L024 w_CYC_08_not_L106
+theorem not_imp_CYC_024_107 : ¬ ImpliesOver Law026 Law024 Law107 :=
+  @not_impliesOver_of_witness Law026 Law024 Law107 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L107
+theorem not_imp_CYC_024_108 : ¬ ImpliesOver Law026 Law024 Law108 :=
+  @not_impliesOver_of_witness Law026 Law024 Law108 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L024 w_CYC_08_not_L108
+theorem not_imp_CYC_024_109 : ¬ ImpliesOver Law026 Law024 Law109 :=
+  @not_impliesOver_of_witness Law026 Law024 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L109
+theorem not_imp_CYC_024_110 : ¬ ImpliesOver Law026 Law024 Law110 :=
+  @not_impliesOver_of_witness Law026 Law024 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L024 w_CYC_00_not_L110
+theorem not_imp_CYC_024_111 : ¬ ImpliesOver Law026 Law024 Law111 :=
+  @not_impliesOver_of_witness Law026 Law024 Law111 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L024 w_CYC_04_not_L111
+theorem not_imp_CYC_025_000 : ¬ ImpliesOver Law026 Law025 Law000 :=
+  @not_impliesOver_of_witness Law026 Law025 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L000
+theorem not_imp_CYC_025_001 : ¬ ImpliesOver Law026 Law025 Law001 :=
+  @not_impliesOver_of_witness Law026 Law025 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L001
+theorem not_imp_CYC_025_002 : ¬ ImpliesOver Law026 Law025 Law002 :=
+  @not_impliesOver_of_witness Law026 Law025 Law002 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L025 w_CYC_05_not_L002
+theorem not_imp_CYC_025_003 : ¬ ImpliesOver Law026 Law025 Law003 :=
+  @not_impliesOver_of_witness Law026 Law025 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L003
+theorem not_imp_CYC_025_004 : ¬ ImpliesOver Law026 Law025 Law004 :=
+  @not_impliesOver_of_witness Law026 Law025 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L004
+theorem not_imp_CYC_025_005 : ¬ ImpliesOver Law026 Law025 Law005 :=
+  @not_impliesOver_of_witness Law026 Law025 Law005 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L025 w_CYC_01_not_L005
+theorem not_imp_CYC_025_006 : ¬ ImpliesOver Law026 Law025 Law006 :=
+  @not_impliesOver_of_witness Law026 Law025 Law006 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L025 w_CYC_05_not_L006
+theorem not_imp_CYC_025_007 : ¬ ImpliesOver Law026 Law025 Law007 :=
+  @not_impliesOver_of_witness Law026 Law025 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L007
+theorem not_imp_CYC_025_008 : ¬ ImpliesOver Law026 Law025 Law008 :=
+  @not_impliesOver_of_witness Law026 Law025 Law008 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L025 w_CYC_05_not_L008
+theorem not_imp_CYC_025_009 : ¬ ImpliesOver Law026 Law025 Law009 :=
+  @not_impliesOver_of_witness Law026 Law025 Law009 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L025 w_CYC_05_not_L009
+theorem not_imp_CYC_025_010 : ¬ ImpliesOver Law026 Law025 Law010 :=
+  @not_impliesOver_of_witness Law026 Law025 Law010 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L025 w_CYC_05_not_L010
+theorem not_imp_CYC_025_011 : ¬ ImpliesOver Law026 Law025 Law011 :=
+  @not_impliesOver_of_witness Law026 Law025 Law011 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L025 w_CYC_05_not_L011
+theorem not_imp_CYC_025_012 : ¬ ImpliesOver Law026 Law025 Law012 :=
+  @not_impliesOver_of_witness Law026 Law025 Law012 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L025 w_CYC_05_not_L012
+theorem not_imp_CYC_025_013 : ¬ ImpliesOver Law026 Law025 Law013 :=
+  @not_impliesOver_of_witness Law026 Law025 Law013 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L025 w_CYC_03_not_L013
+theorem not_imp_CYC_025_014 : ¬ ImpliesOver Law026 Law025 Law014 :=
+  @not_impliesOver_of_witness Law026 Law025 Law014 w_CYC_13_T w_CYC_13_M w_CYC_13_L026 w_CYC_13_L025 w_CYC_13_not_L014
+theorem not_imp_CYC_025_015 : ¬ ImpliesOver Law026 Law025 Law015 :=
+  @not_impliesOver_of_witness Law026 Law025 Law015 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L025 w_CYC_03_not_L015
+theorem not_imp_CYC_025_016 : ¬ ImpliesOver Law026 Law025 Law016 :=
+  @not_impliesOver_of_witness Law026 Law025 Law016 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L025 w_CYC_05_not_L016
+theorem not_imp_CYC_025_017 : ¬ ImpliesOver Law026 Law025 Law017 :=
+  @not_impliesOver_of_witness Law026 Law025 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L017
+theorem not_imp_CYC_025_018 : ¬ ImpliesOver Law026 Law025 Law018 :=
+  @not_impliesOver_of_witness Law026 Law025 Law018 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L025 w_CYC_03_not_L018
+theorem not_imp_CYC_025_019 : ¬ ImpliesOver Law026 Law025 Law019 :=
+  @not_impliesOver_of_witness Law026 Law025 Law019 w_CYC_13_T w_CYC_13_M w_CYC_13_L026 w_CYC_13_L025 w_CYC_13_not_L019
+theorem not_imp_CYC_025_020 : ¬ ImpliesOver Law026 Law025 Law020 :=
+  @not_impliesOver_of_witness Law026 Law025 Law020 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L025 w_CYC_01_not_L020
+theorem not_imp_CYC_025_021 : ¬ ImpliesOver Law026 Law025 Law021 :=
+  @not_impliesOver_of_witness Law026 Law025 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L021
+theorem not_imp_CYC_025_022 : ¬ ImpliesOver Law026 Law025 Law022 :=
+  @not_impliesOver_of_witness Law026 Law025 Law022 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L025 w_CYC_03_not_L022
+theorem not_imp_CYC_025_023 : ¬ ImpliesOver Law026 Law025 Law023 :=
+  @not_impliesOver_of_witness Law026 Law025 Law023 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L025 w_CYC_03_not_L023
+theorem not_imp_CYC_025_024 : ¬ ImpliesOver Law026 Law025 Law024 :=
+  @not_impliesOver_of_witness Law026 Law025 Law024 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L025 w_CYC_03_not_L024
+theorem imp_CYC_025_025 : ImpliesOver Law026 Law025 Law025 := impliesOver_refl
+theorem imp_CYC_025_026 : ImpliesOver Law026 Law025 Law026 := impliesOver_trans (hasse_CYC_025_063) hasse_CYC_063_026
+theorem not_imp_CYC_025_027 : ¬ ImpliesOver Law026 Law025 Law027 :=
+  @not_impliesOver_of_witness Law026 Law025 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L027
+theorem not_imp_CYC_025_029 : ¬ ImpliesOver Law026 Law025 Law029 :=
+  @not_impliesOver_of_witness Law026 Law025 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L029
+theorem not_imp_CYC_025_030 : ¬ ImpliesOver Law026 Law025 Law030 :=
+  @not_impliesOver_of_witness Law026 Law025 Law030 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L025 w_CYC_03_not_L030
+theorem not_imp_CYC_025_031 : ¬ ImpliesOver Law026 Law025 Law031 :=
+  @not_impliesOver_of_witness Law026 Law025 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L031
+theorem not_imp_CYC_025_032 : ¬ ImpliesOver Law026 Law025 Law032 :=
+  @not_impliesOver_of_witness Law026 Law025 Law032 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L025 w_CYC_03_not_L032
+theorem not_imp_CYC_025_033 : ¬ ImpliesOver Law026 Law025 Law033 :=
+  @not_impliesOver_of_witness Law026 Law025 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L033
+theorem not_imp_CYC_025_034 : ¬ ImpliesOver Law026 Law025 Law034 :=
+  @not_impliesOver_of_witness Law026 Law025 Law034 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L025 w_CYC_03_not_L034
+theorem not_imp_CYC_025_035 : ¬ ImpliesOver Law026 Law025 Law035 :=
+  @not_impliesOver_of_witness Law026 Law025 Law035 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L025 w_CYC_05_not_L035
+theorem not_imp_CYC_025_036 : ¬ ImpliesOver Law026 Law025 Law036 :=
+  @not_impliesOver_of_witness Law026 Law025 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L036
+theorem not_imp_CYC_025_037 : ¬ ImpliesOver Law026 Law025 Law037 :=
+  @not_impliesOver_of_witness Law026 Law025 Law037 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L025 w_CYC_05_not_L037
+theorem not_imp_CYC_025_038 : ¬ ImpliesOver Law026 Law025 Law038 :=
+  @not_impliesOver_of_witness Law026 Law025 Law038 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L025 w_CYC_05_not_L038
+theorem not_imp_CYC_025_039 : ¬ ImpliesOver Law026 Law025 Law039 :=
+  @not_impliesOver_of_witness Law026 Law025 Law039 w_CYC_25_T w_CYC_25_M w_CYC_25_L026 w_CYC_25_L025 w_CYC_25_not_L039
+theorem not_imp_CYC_025_040 : ¬ ImpliesOver Law026 Law025 Law040 :=
+  @not_impliesOver_of_witness Law026 Law025 Law040 w_CYC_25_T w_CYC_25_M w_CYC_25_L026 w_CYC_25_L025 w_CYC_25_not_L040
+theorem not_imp_CYC_025_041 : ¬ ImpliesOver Law026 Law025 Law041 :=
+  @not_impliesOver_of_witness Law026 Law025 Law041 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L025 w_CYC_03_not_L041
+theorem not_imp_CYC_025_042 : ¬ ImpliesOver Law026 Law025 Law042 :=
+  @not_impliesOver_of_witness Law026 Law025 Law042 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L025 w_CYC_01_not_L042
+theorem not_imp_CYC_025_043 : ¬ ImpliesOver Law026 Law025 Law043 :=
+  @not_impliesOver_of_witness Law026 Law025 Law043 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L025 w_CYC_01_not_L043
+theorem not_imp_CYC_025_044 : ¬ ImpliesOver Law026 Law025 Law044 :=
+  @not_impliesOver_of_witness Law026 Law025 Law044 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L025 w_CYC_01_not_L044
+theorem not_imp_CYC_025_045 : ¬ ImpliesOver Law026 Law025 Law045 :=
+  @not_impliesOver_of_witness Law026 Law025 Law045 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L025 w_CYC_01_not_L045
+theorem not_imp_CYC_025_046 : ¬ ImpliesOver Law026 Law025 Law046 :=
+  @not_impliesOver_of_witness Law026 Law025 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L046
+theorem not_imp_CYC_025_047 : ¬ ImpliesOver Law026 Law025 Law047 :=
+  @not_impliesOver_of_witness Law026 Law025 Law047 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L025 w_CYC_05_not_L047
+theorem not_imp_CYC_025_048 : ¬ ImpliesOver Law026 Law025 Law048 :=
+  @not_impliesOver_of_witness Law026 Law025 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L048
+theorem not_imp_CYC_025_049 : ¬ ImpliesOver Law026 Law025 Law049 :=
+  @not_impliesOver_of_witness Law026 Law025 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L049
+theorem not_imp_CYC_025_050 : ¬ ImpliesOver Law026 Law025 Law050 :=
+  @not_impliesOver_of_witness Law026 Law025 Law050 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L025 w_CYC_05_not_L050
+theorem not_imp_CYC_025_051 : ¬ ImpliesOver Law026 Law025 Law051 :=
+  @not_impliesOver_of_witness Law026 Law025 Law051 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L025 w_CYC_05_not_L051
+theorem not_imp_CYC_025_052 : ¬ ImpliesOver Law026 Law025 Law052 :=
+  @not_impliesOver_of_witness Law026 Law025 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L052
+theorem not_imp_CYC_025_053 : ¬ ImpliesOver Law026 Law025 Law053 :=
+  @not_impliesOver_of_witness Law026 Law025 Law053 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L025 w_CYC_05_not_L053
+theorem not_imp_CYC_025_054 : ¬ ImpliesOver Law026 Law025 Law054 :=
+  @not_impliesOver_of_witness Law026 Law025 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L054
+theorem not_imp_CYC_025_055 : ¬ ImpliesOver Law026 Law025 Law055 :=
+  @not_impliesOver_of_witness Law026 Law025 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L055
+theorem not_imp_CYC_025_056 : ¬ ImpliesOver Law026 Law025 Law056 :=
+  @not_impliesOver_of_witness Law026 Law025 Law056 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L025 w_CYC_03_not_L056
+theorem not_imp_CYC_025_057 : ¬ ImpliesOver Law026 Law025 Law057 :=
+  @not_impliesOver_of_witness Law026 Law025 Law057 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L025 w_CYC_01_not_L057
+theorem not_imp_CYC_025_058 : ¬ ImpliesOver Law026 Law025 Law058 :=
+  @not_impliesOver_of_witness Law026 Law025 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L058
+theorem not_imp_CYC_025_059 : ¬ ImpliesOver Law026 Law025 Law059 :=
+  @not_impliesOver_of_witness Law026 Law025 Law059 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L025 w_CYC_05_not_L059
+theorem not_imp_CYC_025_060 : ¬ ImpliesOver Law026 Law025 Law060 :=
+  @not_impliesOver_of_witness Law026 Law025 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L060
+theorem not_imp_CYC_025_061 : ¬ ImpliesOver Law026 Law025 Law061 :=
+  @not_impliesOver_of_witness Law026 Law025 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L061
+theorem not_imp_CYC_025_062 : ¬ ImpliesOver Law026 Law025 Law062 :=
+  @not_impliesOver_of_witness Law026 Law025 Law062 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L025 w_CYC_03_not_L062
+theorem imp_CYC_025_063 : ImpliesOver Law026 Law025 Law063 := hasse_CYC_025_063
+theorem not_imp_CYC_025_064 : ¬ ImpliesOver Law026 Law025 Law064 :=
+  @not_impliesOver_of_witness Law026 Law025 Law064 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L025 w_CYC_01_not_L064
+theorem not_imp_CYC_025_065 : ¬ ImpliesOver Law026 Law025 Law065 :=
+  @not_impliesOver_of_witness Law026 Law025 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L065
+theorem not_imp_CYC_025_066 : ¬ ImpliesOver Law026 Law025 Law066 :=
+  @not_impliesOver_of_witness Law026 Law025 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L066
+theorem not_imp_CYC_025_067 : ¬ ImpliesOver Law026 Law025 Law067 :=
+  @not_impliesOver_of_witness Law026 Law025 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L067
+theorem not_imp_CYC_025_068 : ¬ ImpliesOver Law026 Law025 Law068 :=
+  @not_impliesOver_of_witness Law026 Law025 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L068
+theorem not_imp_CYC_025_069 : ¬ ImpliesOver Law026 Law025 Law069 :=
+  @not_impliesOver_of_witness Law026 Law025 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L069
+theorem not_imp_CYC_025_070 : ¬ ImpliesOver Law026 Law025 Law070 :=
+  @not_impliesOver_of_witness Law026 Law025 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L070
+theorem not_imp_CYC_025_071 : ¬ ImpliesOver Law026 Law025 Law071 :=
+  @not_impliesOver_of_witness Law026 Law025 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L071
+theorem not_imp_CYC_025_072 : ¬ ImpliesOver Law026 Law025 Law072 :=
+  @not_impliesOver_of_witness Law026 Law025 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L072
+theorem not_imp_CYC_025_073 : ¬ ImpliesOver Law026 Law025 Law073 :=
+  @not_impliesOver_of_witness Law026 Law025 Law073 w_CYC_25_T w_CYC_25_M w_CYC_25_L026 w_CYC_25_L025 w_CYC_25_not_L073
+theorem not_imp_CYC_025_074 : ¬ ImpliesOver Law026 Law025 Law074 :=
+  @not_impliesOver_of_witness Law026 Law025 Law074 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L025 w_CYC_03_not_L074
+theorem not_imp_CYC_025_075 : ¬ ImpliesOver Law026 Law025 Law075 :=
+  @not_impliesOver_of_witness Law026 Law025 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L075
+theorem not_imp_CYC_025_076 : ¬ ImpliesOver Law026 Law025 Law076 :=
+  @not_impliesOver_of_witness Law026 Law025 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L076
+theorem not_imp_CYC_025_077 : ¬ ImpliesOver Law026 Law025 Law077 :=
+  @not_impliesOver_of_witness Law026 Law025 Law077 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L025 w_CYC_03_not_L077
+theorem not_imp_CYC_025_078 : ¬ ImpliesOver Law026 Law025 Law078 :=
+  @not_impliesOver_of_witness Law026 Law025 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L078
+theorem not_imp_CYC_025_079 : ¬ ImpliesOver Law026 Law025 Law079 :=
+  @not_impliesOver_of_witness Law026 Law025 Law079 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L025 w_CYC_05_not_L079
+theorem not_imp_CYC_025_080 : ¬ ImpliesOver Law026 Law025 Law080 :=
+  @not_impliesOver_of_witness Law026 Law025 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L080
+theorem not_imp_CYC_025_081 : ¬ ImpliesOver Law026 Law025 Law081 :=
+  @not_impliesOver_of_witness Law026 Law025 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L081
+theorem not_imp_CYC_025_082 : ¬ ImpliesOver Law026 Law025 Law082 :=
+  @not_impliesOver_of_witness Law026 Law025 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L082
+theorem not_imp_CYC_025_083 : ¬ ImpliesOver Law026 Law025 Law083 :=
+  @not_impliesOver_of_witness Law026 Law025 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L083
+theorem not_imp_CYC_025_084 : ¬ ImpliesOver Law026 Law025 Law084 :=
+  @not_impliesOver_of_witness Law026 Law025 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L084
+theorem not_imp_CYC_025_085 : ¬ ImpliesOver Law026 Law025 Law085 :=
+  @not_impliesOver_of_witness Law026 Law025 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L085
+theorem not_imp_CYC_025_086 : ¬ ImpliesOver Law026 Law025 Law086 :=
+  @not_impliesOver_of_witness Law026 Law025 Law086 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L025 w_CYC_01_not_L086
+theorem not_imp_CYC_025_087 : ¬ ImpliesOver Law026 Law025 Law087 :=
+  @not_impliesOver_of_witness Law026 Law025 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L087
+theorem not_imp_CYC_025_088 : ¬ ImpliesOver Law026 Law025 Law088 :=
+  @not_impliesOver_of_witness Law026 Law025 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L088
+theorem not_imp_CYC_025_089 : ¬ ImpliesOver Law026 Law025 Law089 :=
+  @not_impliesOver_of_witness Law026 Law025 Law089 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L025 w_CYC_01_not_L089
+theorem not_imp_CYC_025_090 : ¬ ImpliesOver Law026 Law025 Law090 :=
+  @not_impliesOver_of_witness Law026 Law025 Law090 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L025 w_CYC_01_not_L090
+theorem not_imp_CYC_025_091 : ¬ ImpliesOver Law026 Law025 Law091 :=
+  @not_impliesOver_of_witness Law026 Law025 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L091
+theorem not_imp_CYC_025_092 : ¬ ImpliesOver Law026 Law025 Law092 :=
+  @not_impliesOver_of_witness Law026 Law025 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L092
+theorem not_imp_CYC_025_093 : ¬ ImpliesOver Law026 Law025 Law093 :=
+  @not_impliesOver_of_witness Law026 Law025 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L093
+theorem not_imp_CYC_025_094 : ¬ ImpliesOver Law026 Law025 Law094 :=
+  @not_impliesOver_of_witness Law026 Law025 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L094
+theorem not_imp_CYC_025_095 : ¬ ImpliesOver Law026 Law025 Law095 :=
+  @not_impliesOver_of_witness Law026 Law025 Law095 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L025 w_CYC_05_not_L095
+theorem not_imp_CYC_025_096 : ¬ ImpliesOver Law026 Law025 Law096 :=
+  @not_impliesOver_of_witness Law026 Law025 Law096 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L025 w_CYC_05_not_L096
+theorem not_imp_CYC_025_097 : ¬ ImpliesOver Law026 Law025 Law097 :=
+  @not_impliesOver_of_witness Law026 Law025 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L097
+theorem not_imp_CYC_025_098 : ¬ ImpliesOver Law026 Law025 Law098 :=
+  @not_impliesOver_of_witness Law026 Law025 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L098
+theorem not_imp_CYC_025_099 : ¬ ImpliesOver Law026 Law025 Law099 :=
+  @not_impliesOver_of_witness Law026 Law025 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L099
+theorem not_imp_CYC_025_100 : ¬ ImpliesOver Law026 Law025 Law100 :=
+  @not_impliesOver_of_witness Law026 Law025 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L100
+theorem not_imp_CYC_025_101 : ¬ ImpliesOver Law026 Law025 Law101 :=
+  @not_impliesOver_of_witness Law026 Law025 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L101
+theorem not_imp_CYC_025_102 : ¬ ImpliesOver Law026 Law025 Law102 :=
+  @not_impliesOver_of_witness Law026 Law025 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L102
+theorem not_imp_CYC_025_104 : ¬ ImpliesOver Law026 Law025 Law104 :=
+  @not_impliesOver_of_witness Law026 Law025 Law104 w_CYC_20_T w_CYC_20_M w_CYC_20_L026 w_CYC_20_L025 w_CYC_20_not_L104
+theorem not_imp_CYC_025_105 : ¬ ImpliesOver Law026 Law025 Law105 :=
+  @not_impliesOver_of_witness Law026 Law025 Law105 w_CYC_25_T w_CYC_25_M w_CYC_25_L026 w_CYC_25_L025 w_CYC_25_not_L105
+theorem not_imp_CYC_025_106 : ¬ ImpliesOver Law026 Law025 Law106 :=
+  @not_impliesOver_of_witness Law026 Law025 Law106 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L025 w_CYC_01_not_L106
+theorem not_imp_CYC_025_107 : ¬ ImpliesOver Law026 Law025 Law107 :=
+  @not_impliesOver_of_witness Law026 Law025 Law107 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L025 w_CYC_01_not_L107
+theorem not_imp_CYC_025_108 : ¬ ImpliesOver Law026 Law025 Law108 :=
+  @not_impliesOver_of_witness Law026 Law025 Law108 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L025 w_CYC_01_not_L108
+theorem not_imp_CYC_025_109 : ¬ ImpliesOver Law026 Law025 Law109 :=
+  @not_impliesOver_of_witness Law026 Law025 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L109
+theorem not_imp_CYC_025_110 : ¬ ImpliesOver Law026 Law025 Law110 :=
+  @not_impliesOver_of_witness Law026 Law025 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L025 w_CYC_00_not_L110
+theorem not_imp_CYC_025_111 : ¬ ImpliesOver Law026 Law025 Law111 :=
+  @not_impliesOver_of_witness Law026 Law025 Law111 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L025 w_CYC_03_not_L111
+theorem not_imp_CYC_026_000 : ¬ ImpliesOver Law026 Law026 Law000 :=
+  @not_impliesOver_of_witness Law026 Law026 Law000 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L000
+theorem not_imp_CYC_026_001 : ¬ ImpliesOver Law026 Law026 Law001 :=
+  @not_impliesOver_of_witness Law026 Law026 Law001 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L001
+theorem not_imp_CYC_026_002 : ¬ ImpliesOver Law026 Law026 Law002 :=
+  @not_impliesOver_of_witness Law026 Law026 Law002 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L002
+theorem not_imp_CYC_026_003 : ¬ ImpliesOver Law026 Law026 Law003 :=
+  @not_impliesOver_of_witness Law026 Law026 Law003 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L003
+theorem not_imp_CYC_026_004 : ¬ ImpliesOver Law026 Law026 Law004 :=
+  @not_impliesOver_of_witness Law026 Law026 Law004 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L004
+theorem not_imp_CYC_026_005 : ¬ ImpliesOver Law026 Law026 Law005 :=
+  @not_impliesOver_of_witness Law026 Law026 Law005 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L026 w_CYC_08_not_L005
+theorem not_imp_CYC_026_006 : ¬ ImpliesOver Law026 Law026 Law006 :=
+  @not_impliesOver_of_witness Law026 Law026 Law006 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L006
+theorem not_imp_CYC_026_007 : ¬ ImpliesOver Law026 Law026 Law007 :=
+  @not_impliesOver_of_witness Law026 Law026 Law007 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L007
+theorem not_imp_CYC_026_008 : ¬ ImpliesOver Law026 Law026 Law008 :=
+  @not_impliesOver_of_witness Law026 Law026 Law008 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L008
+theorem not_imp_CYC_026_009 : ¬ ImpliesOver Law026 Law026 Law009 :=
+  @not_impliesOver_of_witness Law026 Law026 Law009 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L026 w_CYC_05_not_L009
+theorem not_imp_CYC_026_010 : ¬ ImpliesOver Law026 Law026 Law010 :=
+  @not_impliesOver_of_witness Law026 Law026 Law010 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L026 w_CYC_05_not_L010
+theorem not_imp_CYC_026_011 : ¬ ImpliesOver Law026 Law026 Law011 :=
+  @not_impliesOver_of_witness Law026 Law026 Law011 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L011
+theorem not_imp_CYC_026_012 : ¬ ImpliesOver Law026 Law026 Law012 :=
+  @not_impliesOver_of_witness Law026 Law026 Law012 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L012
+theorem not_imp_CYC_026_013 : ¬ ImpliesOver Law026 Law026 Law013 :=
+  @not_impliesOver_of_witness Law026 Law026 Law013 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L026 w_CYC_08_not_L013
+theorem not_imp_CYC_026_014 : ¬ ImpliesOver Law026 Law026 Law014 :=
+  @not_impliesOver_of_witness Law026 Law026 Law014 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L014
+theorem not_imp_CYC_026_015 : ¬ ImpliesOver Law026 Law026 Law015 :=
+  @not_impliesOver_of_witness Law026 Law026 Law015 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L015
+theorem not_imp_CYC_026_016 : ¬ ImpliesOver Law026 Law026 Law016 :=
+  @not_impliesOver_of_witness Law026 Law026 Law016 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L016
+theorem not_imp_CYC_026_017 : ¬ ImpliesOver Law026 Law026 Law017 :=
+  @not_impliesOver_of_witness Law026 Law026 Law017 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L017
+theorem not_imp_CYC_026_018 : ¬ ImpliesOver Law026 Law026 Law018 :=
+  @not_impliesOver_of_witness Law026 Law026 Law018 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L026 w_CYC_08_not_L018
+theorem not_imp_CYC_026_019 : ¬ ImpliesOver Law026 Law026 Law019 :=
+  @not_impliesOver_of_witness Law026 Law026 Law019 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L019
+theorem not_imp_CYC_026_020 : ¬ ImpliesOver Law026 Law026 Law020 :=
+  @not_impliesOver_of_witness Law026 Law026 Law020 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L026 w_CYC_08_not_L020
+theorem not_imp_CYC_026_021 : ¬ ImpliesOver Law026 Law026 Law021 :=
+  @not_impliesOver_of_witness Law026 Law026 Law021 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L021
+theorem not_imp_CYC_026_022 : ¬ ImpliesOver Law026 Law026 Law022 :=
+  @not_impliesOver_of_witness Law026 Law026 Law022 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L022
+theorem not_imp_CYC_026_023 : ¬ ImpliesOver Law026 Law026 Law023 :=
+  @not_impliesOver_of_witness Law026 Law026 Law023 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L023
+theorem not_imp_CYC_026_024 : ¬ ImpliesOver Law026 Law026 Law024 :=
+  @not_impliesOver_of_witness Law026 Law026 Law024 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L026 w_CYC_03_not_L024
+theorem not_imp_CYC_026_025 : ¬ ImpliesOver Law026 Law026 Law025 :=
+  @not_impliesOver_of_witness Law026 Law026 Law025 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L025
+theorem imp_CYC_026_026 : ImpliesOver Law026 Law026 Law026 := impliesOver_refl
+theorem not_imp_CYC_026_027 : ¬ ImpliesOver Law026 Law026 Law027 :=
+  @not_impliesOver_of_witness Law026 Law026 Law027 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L027
+theorem not_imp_CYC_026_028 : ¬ ImpliesOver Law026 Law026 Law028 :=
+  @not_impliesOver_of_witness Law026 Law026 Law028 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L026 w_CYC_08_not_L028
+theorem not_imp_CYC_026_029 : ¬ ImpliesOver Law026 Law026 Law029 :=
+  @not_impliesOver_of_witness Law026 Law026 Law029 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L029
+theorem not_imp_CYC_026_030 : ¬ ImpliesOver Law026 Law026 Law030 :=
+  @not_impliesOver_of_witness Law026 Law026 Law030 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L030
+theorem not_imp_CYC_026_031 : ¬ ImpliesOver Law026 Law026 Law031 :=
+  @not_impliesOver_of_witness Law026 Law026 Law031 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L031
+theorem not_imp_CYC_026_032 : ¬ ImpliesOver Law026 Law026 Law032 :=
+  @not_impliesOver_of_witness Law026 Law026 Law032 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L026 w_CYC_03_not_L032
+theorem not_imp_CYC_026_033 : ¬ ImpliesOver Law026 Law026 Law033 :=
+  @not_impliesOver_of_witness Law026 Law026 Law033 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L033
+theorem not_imp_CYC_026_034 : ¬ ImpliesOver Law026 Law026 Law034 :=
+  @not_impliesOver_of_witness Law026 Law026 Law034 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L034
+theorem not_imp_CYC_026_035 : ¬ ImpliesOver Law026 Law026 Law035 :=
+  @not_impliesOver_of_witness Law026 Law026 Law035 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L026 w_CYC_05_not_L035
+theorem not_imp_CYC_026_036 : ¬ ImpliesOver Law026 Law026 Law036 :=
+  @not_impliesOver_of_witness Law026 Law026 Law036 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L036
+theorem not_imp_CYC_026_037 : ¬ ImpliesOver Law026 Law026 Law037 :=
+  @not_impliesOver_of_witness Law026 Law026 Law037 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L037
+theorem not_imp_CYC_026_038 : ¬ ImpliesOver Law026 Law026 Law038 :=
+  @not_impliesOver_of_witness Law026 Law026 Law038 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L026 w_CYC_05_not_L038
+theorem not_imp_CYC_026_039 : ¬ ImpliesOver Law026 Law026 Law039 :=
+  @not_impliesOver_of_witness Law026 Law026 Law039 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L039
+theorem not_imp_CYC_026_040 : ¬ ImpliesOver Law026 Law026 Law040 :=
+  @not_impliesOver_of_witness Law026 Law026 Law040 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L026 w_CYC_02_not_L040
+theorem not_imp_CYC_026_041 : ¬ ImpliesOver Law026 Law026 Law041 :=
+  @not_impliesOver_of_witness Law026 Law026 Law041 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L026 w_CYC_08_not_L041
+theorem not_imp_CYC_026_042 : ¬ ImpliesOver Law026 Law026 Law042 :=
+  @not_impliesOver_of_witness Law026 Law026 Law042 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L026 w_CYC_08_not_L042
+theorem not_imp_CYC_026_043 : ¬ ImpliesOver Law026 Law026 Law043 :=
+  @not_impliesOver_of_witness Law026 Law026 Law043 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L043
+theorem not_imp_CYC_026_044 : ¬ ImpliesOver Law026 Law026 Law044 :=
+  @not_impliesOver_of_witness Law026 Law026 Law044 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L026 w_CYC_08_not_L044
+theorem not_imp_CYC_026_045 : ¬ ImpliesOver Law026 Law026 Law045 :=
+  @not_impliesOver_of_witness Law026 Law026 Law045 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L045
+theorem not_imp_CYC_026_046 : ¬ ImpliesOver Law026 Law026 Law046 :=
+  @not_impliesOver_of_witness Law026 Law026 Law046 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L046
+theorem not_imp_CYC_026_047 : ¬ ImpliesOver Law026 Law026 Law047 :=
+  @not_impliesOver_of_witness Law026 Law026 Law047 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L026 w_CYC_05_not_L047
+theorem not_imp_CYC_026_048 : ¬ ImpliesOver Law026 Law026 Law048 :=
+  @not_impliesOver_of_witness Law026 Law026 Law048 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L048
+theorem not_imp_CYC_026_049 : ¬ ImpliesOver Law026 Law026 Law049 :=
+  @not_impliesOver_of_witness Law026 Law026 Law049 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L049
+theorem not_imp_CYC_026_050 : ¬ ImpliesOver Law026 Law026 Law050 :=
+  @not_impliesOver_of_witness Law026 Law026 Law050 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L026 w_CYC_05_not_L050
+theorem not_imp_CYC_026_051 : ¬ ImpliesOver Law026 Law026 Law051 :=
+  @not_impliesOver_of_witness Law026 Law026 Law051 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L051
+theorem not_imp_CYC_026_052 : ¬ ImpliesOver Law026 Law026 Law052 :=
+  @not_impliesOver_of_witness Law026 Law026 Law052 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L052
+theorem not_imp_CYC_026_053 : ¬ ImpliesOver Law026 Law026 Law053 :=
+  @not_impliesOver_of_witness Law026 Law026 Law053 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L053
+theorem not_imp_CYC_026_054 : ¬ ImpliesOver Law026 Law026 Law054 :=
+  @not_impliesOver_of_witness Law026 Law026 Law054 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L054
+theorem not_imp_CYC_026_055 : ¬ ImpliesOver Law026 Law026 Law055 :=
+  @not_impliesOver_of_witness Law026 Law026 Law055 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L055
+theorem not_imp_CYC_026_056 : ¬ ImpliesOver Law026 Law026 Law056 :=
+  @not_impliesOver_of_witness Law026 Law026 Law056 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L056
+theorem not_imp_CYC_026_057 : ¬ ImpliesOver Law026 Law026 Law057 :=
+  @not_impliesOver_of_witness Law026 Law026 Law057 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L057
+theorem not_imp_CYC_026_058 : ¬ ImpliesOver Law026 Law026 Law058 :=
+  @not_impliesOver_of_witness Law026 Law026 Law058 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L058
+theorem not_imp_CYC_026_059 : ¬ ImpliesOver Law026 Law026 Law059 :=
+  @not_impliesOver_of_witness Law026 Law026 Law059 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L026 w_CYC_05_not_L059
+theorem not_imp_CYC_026_060 : ¬ ImpliesOver Law026 Law026 Law060 :=
+  @not_impliesOver_of_witness Law026 Law026 Law060 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L060
+theorem not_imp_CYC_026_061 : ¬ ImpliesOver Law026 Law026 Law061 :=
+  @not_impliesOver_of_witness Law026 Law026 Law061 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L061
+theorem not_imp_CYC_026_062 : ¬ ImpliesOver Law026 Law026 Law062 :=
+  @not_impliesOver_of_witness Law026 Law026 Law062 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L026 w_CYC_03_not_L062
+theorem not_imp_CYC_026_063 : ¬ ImpliesOver Law026 Law026 Law063 :=
+  @not_impliesOver_of_witness Law026 Law026 Law063 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L063
+theorem not_imp_CYC_026_064 : ¬ ImpliesOver Law026 Law026 Law064 :=
+  @not_impliesOver_of_witness Law026 Law026 Law064 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L064
+theorem not_imp_CYC_026_065 : ¬ ImpliesOver Law026 Law026 Law065 :=
+  @not_impliesOver_of_witness Law026 Law026 Law065 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L065
+theorem not_imp_CYC_026_066 : ¬ ImpliesOver Law026 Law026 Law066 :=
+  @not_impliesOver_of_witness Law026 Law026 Law066 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L066
+theorem not_imp_CYC_026_067 : ¬ ImpliesOver Law026 Law026 Law067 :=
+  @not_impliesOver_of_witness Law026 Law026 Law067 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L067
+theorem not_imp_CYC_026_068 : ¬ ImpliesOver Law026 Law026 Law068 :=
+  @not_impliesOver_of_witness Law026 Law026 Law068 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L068
+theorem not_imp_CYC_026_069 : ¬ ImpliesOver Law026 Law026 Law069 :=
+  @not_impliesOver_of_witness Law026 Law026 Law069 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L069
+theorem not_imp_CYC_026_070 : ¬ ImpliesOver Law026 Law026 Law070 :=
+  @not_impliesOver_of_witness Law026 Law026 Law070 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L070
+theorem not_imp_CYC_026_071 : ¬ ImpliesOver Law026 Law026 Law071 :=
+  @not_impliesOver_of_witness Law026 Law026 Law071 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L071
+theorem not_imp_CYC_026_072 : ¬ ImpliesOver Law026 Law026 Law072 :=
+  @not_impliesOver_of_witness Law026 Law026 Law072 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L072
+theorem not_imp_CYC_026_073 : ¬ ImpliesOver Law026 Law026 Law073 :=
+  @not_impliesOver_of_witness Law026 Law026 Law073 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L026 w_CYC_08_not_L073
+theorem not_imp_CYC_026_074 : ¬ ImpliesOver Law026 Law026 Law074 :=
+  @not_impliesOver_of_witness Law026 Law026 Law074 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L074
+theorem not_imp_CYC_026_075 : ¬ ImpliesOver Law026 Law026 Law075 :=
+  @not_impliesOver_of_witness Law026 Law026 Law075 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L075
+theorem not_imp_CYC_026_076 : ¬ ImpliesOver Law026 Law026 Law076 :=
+  @not_impliesOver_of_witness Law026 Law026 Law076 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L076
+theorem not_imp_CYC_026_077 : ¬ ImpliesOver Law026 Law026 Law077 :=
+  @not_impliesOver_of_witness Law026 Law026 Law077 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L026 w_CYC_08_not_L077
+theorem not_imp_CYC_026_078 : ¬ ImpliesOver Law026 Law026 Law078 :=
+  @not_impliesOver_of_witness Law026 Law026 Law078 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L078
+theorem not_imp_CYC_026_079 : ¬ ImpliesOver Law026 Law026 Law079 :=
+  @not_impliesOver_of_witness Law026 Law026 Law079 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L026 w_CYC_05_not_L079
+theorem not_imp_CYC_026_080 : ¬ ImpliesOver Law026 Law026 Law080 :=
+  @not_impliesOver_of_witness Law026 Law026 Law080 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L080
+theorem not_imp_CYC_026_081 : ¬ ImpliesOver Law026 Law026 Law081 :=
+  @not_impliesOver_of_witness Law026 Law026 Law081 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L081
+theorem not_imp_CYC_026_082 : ¬ ImpliesOver Law026 Law026 Law082 :=
+  @not_impliesOver_of_witness Law026 Law026 Law082 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L082
+theorem not_imp_CYC_026_083 : ¬ ImpliesOver Law026 Law026 Law083 :=
+  @not_impliesOver_of_witness Law026 Law026 Law083 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L083
+theorem not_imp_CYC_026_084 : ¬ ImpliesOver Law026 Law026 Law084 :=
+  @not_impliesOver_of_witness Law026 Law026 Law084 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L084
+theorem not_imp_CYC_026_085 : ¬ ImpliesOver Law026 Law026 Law085 :=
+  @not_impliesOver_of_witness Law026 Law026 Law085 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L085
+theorem not_imp_CYC_026_086 : ¬ ImpliesOver Law026 Law026 Law086 :=
+  @not_impliesOver_of_witness Law026 Law026 Law086 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L026 w_CYC_08_not_L086
+theorem not_imp_CYC_026_087 : ¬ ImpliesOver Law026 Law026 Law087 :=
+  @not_impliesOver_of_witness Law026 Law026 Law087 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L087
+theorem not_imp_CYC_026_088 : ¬ ImpliesOver Law026 Law026 Law088 :=
+  @not_impliesOver_of_witness Law026 Law026 Law088 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L088
+theorem not_imp_CYC_026_089 : ¬ ImpliesOver Law026 Law026 Law089 :=
+  @not_impliesOver_of_witness Law026 Law026 Law089 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L026 w_CYC_08_not_L089
+theorem not_imp_CYC_026_090 : ¬ ImpliesOver Law026 Law026 Law090 :=
+  @not_impliesOver_of_witness Law026 Law026 Law090 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L090
+theorem not_imp_CYC_026_091 : ¬ ImpliesOver Law026 Law026 Law091 :=
+  @not_impliesOver_of_witness Law026 Law026 Law091 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L091
+theorem not_imp_CYC_026_092 : ¬ ImpliesOver Law026 Law026 Law092 :=
+  @not_impliesOver_of_witness Law026 Law026 Law092 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L092
+theorem not_imp_CYC_026_093 : ¬ ImpliesOver Law026 Law026 Law093 :=
+  @not_impliesOver_of_witness Law026 Law026 Law093 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L093
+theorem not_imp_CYC_026_094 : ¬ ImpliesOver Law026 Law026 Law094 :=
+  @not_impliesOver_of_witness Law026 Law026 Law094 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L094
+theorem not_imp_CYC_026_095 : ¬ ImpliesOver Law026 Law026 Law095 :=
+  @not_impliesOver_of_witness Law026 Law026 Law095 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L026 w_CYC_05_not_L095
+theorem not_imp_CYC_026_096 : ¬ ImpliesOver Law026 Law026 Law096 :=
+  @not_impliesOver_of_witness Law026 Law026 Law096 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L096
+theorem not_imp_CYC_026_097 : ¬ ImpliesOver Law026 Law026 Law097 :=
+  @not_impliesOver_of_witness Law026 Law026 Law097 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L097
+theorem not_imp_CYC_026_098 : ¬ ImpliesOver Law026 Law026 Law098 :=
+  @not_impliesOver_of_witness Law026 Law026 Law098 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L098
+theorem not_imp_CYC_026_099 : ¬ ImpliesOver Law026 Law026 Law099 :=
+  @not_impliesOver_of_witness Law026 Law026 Law099 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L099
+theorem not_imp_CYC_026_100 : ¬ ImpliesOver Law026 Law026 Law100 :=
+  @not_impliesOver_of_witness Law026 Law026 Law100 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L100
+theorem not_imp_CYC_026_101 : ¬ ImpliesOver Law026 Law026 Law101 :=
+  @not_impliesOver_of_witness Law026 Law026 Law101 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L101
+theorem not_imp_CYC_026_102 : ¬ ImpliesOver Law026 Law026 Law102 :=
+  @not_impliesOver_of_witness Law026 Law026 Law102 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L102
+theorem not_imp_CYC_026_103 : ¬ ImpliesOver Law026 Law026 Law103 :=
+  @not_impliesOver_of_witness Law026 Law026 Law103 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L026 w_CYC_08_not_L103
+theorem not_imp_CYC_026_104 : ¬ ImpliesOver Law026 Law026 Law104 :=
+  @not_impliesOver_of_witness Law026 Law026 Law104 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L026 w_CYC_08_not_L104
+theorem not_imp_CYC_026_105 : ¬ ImpliesOver Law026 Law026 Law105 :=
+  @not_impliesOver_of_witness Law026 Law026 Law105 w_CYC_07_T w_CYC_07_M w_CYC_07_L026 w_CYC_07_L026 w_CYC_07_not_L105
+theorem not_imp_CYC_026_106 : ¬ ImpliesOver Law026 Law026 Law106 :=
+  @not_impliesOver_of_witness Law026 Law026 Law106 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L026 w_CYC_08_not_L106
+theorem not_imp_CYC_026_107 : ¬ ImpliesOver Law026 Law026 Law107 :=
+  @not_impliesOver_of_witness Law026 Law026 Law107 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L107
+theorem not_imp_CYC_026_108 : ¬ ImpliesOver Law026 Law026 Law108 :=
+  @not_impliesOver_of_witness Law026 Law026 Law108 w_CYC_08_T w_CYC_08_M w_CYC_08_L026 w_CYC_08_L026 w_CYC_08_not_L108
+theorem not_imp_CYC_026_109 : ¬ ImpliesOver Law026 Law026 Law109 :=
+  @not_impliesOver_of_witness Law026 Law026 Law109 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L109
+theorem not_imp_CYC_026_110 : ¬ ImpliesOver Law026 Law026 Law110 :=
+  @not_impliesOver_of_witness Law026 Law026 Law110 w_CYC_00_T w_CYC_00_M w_CYC_00_L026 w_CYC_00_L026 w_CYC_00_not_L110
+theorem not_imp_CYC_026_111 : ¬ ImpliesOver Law026 Law026 Law111 :=
+  @not_impliesOver_of_witness Law026 Law026 Law111 w_CYC_04_T w_CYC_04_M w_CYC_04_L026 w_CYC_04_L026 w_CYC_04_not_L111
+theorem not_imp_CYC_027_000 : ¬ ImpliesOver Law026 Law027 Law000 :=
+  @not_impliesOver_of_witness Law026 Law027 Law000 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L000
+theorem not_imp_CYC_027_001 : ¬ ImpliesOver Law026 Law027 Law001 :=
+  @not_impliesOver_of_witness Law026 Law027 Law001 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L001
+theorem not_imp_CYC_027_002 : ¬ ImpliesOver Law026 Law027 Law002 :=
+  @not_impliesOver_of_witness Law026 Law027 Law002 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L002
+theorem not_imp_CYC_027_003 : ¬ ImpliesOver Law026 Law027 Law003 :=
+  @not_impliesOver_of_witness Law026 Law027 Law003 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L003
+theorem not_imp_CYC_027_004 : ¬ ImpliesOver Law026 Law027 Law004 :=
+  @not_impliesOver_of_witness Law026 Law027 Law004 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L004
+theorem not_imp_CYC_027_005 : ¬ ImpliesOver Law026 Law027 Law005 :=
+  @not_impliesOver_of_witness Law026 Law027 Law005 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L005
+theorem not_imp_CYC_027_006 : ¬ ImpliesOver Law026 Law027 Law006 :=
+  @not_impliesOver_of_witness Law026 Law027 Law006 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L006
+theorem not_imp_CYC_027_007 : ¬ ImpliesOver Law026 Law027 Law007 :=
+  @not_impliesOver_of_witness Law026 Law027 Law007 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L007
+theorem not_imp_CYC_027_008 : ¬ ImpliesOver Law026 Law027 Law008 :=
+  @not_impliesOver_of_witness Law026 Law027 Law008 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L008
+theorem not_imp_CYC_027_009 : ¬ ImpliesOver Law026 Law027 Law009 :=
+  @not_impliesOver_of_witness Law026 Law027 Law009 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L009
+theorem not_imp_CYC_027_010 : ¬ ImpliesOver Law026 Law027 Law010 :=
+  @not_impliesOver_of_witness Law026 Law027 Law010 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L010
+theorem not_imp_CYC_027_011 : ¬ ImpliesOver Law026 Law027 Law011 :=
+  @not_impliesOver_of_witness Law026 Law027 Law011 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L011
+theorem not_imp_CYC_027_012 : ¬ ImpliesOver Law026 Law027 Law012 :=
+  @not_impliesOver_of_witness Law026 Law027 Law012 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L012
+theorem not_imp_CYC_027_013 : ¬ ImpliesOver Law026 Law027 Law013 :=
+  @not_impliesOver_of_witness Law026 Law027 Law013 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L027 w_CYC_03_not_L013
+theorem not_imp_CYC_027_014 : ¬ ImpliesOver Law026 Law027 Law014 :=
+  @not_impliesOver_of_witness Law026 Law027 Law014 w_CYC_07_T w_CYC_07_M w_CYC_07_L026 w_CYC_07_L027 w_CYC_07_not_L014
+theorem not_imp_CYC_027_015 : ¬ ImpliesOver Law026 Law027 Law015 :=
+  @not_impliesOver_of_witness Law026 Law027 Law015 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L027 w_CYC_03_not_L015
+theorem not_imp_CYC_027_016 : ¬ ImpliesOver Law026 Law027 Law016 :=
+  @not_impliesOver_of_witness Law026 Law027 Law016 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L016
+theorem not_imp_CYC_027_017 : ¬ ImpliesOver Law026 Law027 Law017 :=
+  @not_impliesOver_of_witness Law026 Law027 Law017 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L017
+theorem not_imp_CYC_027_018 : ¬ ImpliesOver Law026 Law027 Law018 :=
+  @not_impliesOver_of_witness Law026 Law027 Law018 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L018
+theorem not_imp_CYC_027_019 : ¬ ImpliesOver Law026 Law027 Law019 :=
+  @not_impliesOver_of_witness Law026 Law027 Law019 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L019
+theorem not_imp_CYC_027_020 : ¬ ImpliesOver Law026 Law027 Law020 :=
+  @not_impliesOver_of_witness Law026 Law027 Law020 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L020
+theorem not_imp_CYC_027_021 : ¬ ImpliesOver Law026 Law027 Law021 :=
+  @not_impliesOver_of_witness Law026 Law027 Law021 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L021
+theorem not_imp_CYC_027_022 : ¬ ImpliesOver Law026 Law027 Law022 :=
+  @not_impliesOver_of_witness Law026 Law027 Law022 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L027 w_CYC_03_not_L022
+theorem not_imp_CYC_027_023 : ¬ ImpliesOver Law026 Law027 Law023 :=
+  @not_impliesOver_of_witness Law026 Law027 Law023 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L023
+theorem not_imp_CYC_027_024 : ¬ ImpliesOver Law026 Law027 Law024 :=
+  @not_impliesOver_of_witness Law026 Law027 Law024 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L027 w_CYC_03_not_L024
+theorem not_imp_CYC_027_025 : ¬ ImpliesOver Law026 Law027 Law025 :=
+  @not_impliesOver_of_witness Law026 Law027 Law025 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L025
+theorem imp_CYC_027_026 : ImpliesOver Law026 Law027 Law026 := hasse_CYC_027_026
+theorem imp_CYC_027_027 : ImpliesOver Law026 Law027 Law027 := impliesOver_refl
+theorem not_imp_CYC_027_028 : ¬ ImpliesOver Law026 Law027 Law028 :=
+  @not_impliesOver_of_witness Law026 Law027 Law028 w_CYC_07_T w_CYC_07_M w_CYC_07_L026 w_CYC_07_L027 w_CYC_07_not_L028
+theorem not_imp_CYC_027_029 : ¬ ImpliesOver Law026 Law027 Law029 :=
+  @not_impliesOver_of_witness Law026 Law027 Law029 w_CYC_07_T w_CYC_07_M w_CYC_07_L026 w_CYC_07_L027 w_CYC_07_not_L029
+theorem not_imp_CYC_027_030 : ¬ ImpliesOver Law026 Law027 Law030 :=
+  @not_impliesOver_of_witness Law026 Law027 Law030 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L030
+theorem not_imp_CYC_027_031 : ¬ ImpliesOver Law026 Law027 Law031 :=
+  @not_impliesOver_of_witness Law026 Law027 Law031 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L031
+theorem not_imp_CYC_027_032 : ¬ ImpliesOver Law026 Law027 Law032 :=
+  @not_impliesOver_of_witness Law026 Law027 Law032 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L027 w_CYC_03_not_L032
+theorem not_imp_CYC_027_033 : ¬ ImpliesOver Law026 Law027 Law033 :=
+  @not_impliesOver_of_witness Law026 Law027 Law033 w_CYC_07_T w_CYC_07_M w_CYC_07_L026 w_CYC_07_L027 w_CYC_07_not_L033
+theorem not_imp_CYC_027_034 : ¬ ImpliesOver Law026 Law027 Law034 :=
+  @not_impliesOver_of_witness Law026 Law027 Law034 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L027 w_CYC_03_not_L034
+theorem not_imp_CYC_027_035 : ¬ ImpliesOver Law026 Law027 Law035 :=
+  @not_impliesOver_of_witness Law026 Law027 Law035 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L035
+theorem not_imp_CYC_027_036 : ¬ ImpliesOver Law026 Law027 Law036 :=
+  @not_impliesOver_of_witness Law026 Law027 Law036 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L036
+theorem not_imp_CYC_027_037 : ¬ ImpliesOver Law026 Law027 Law037 :=
+  @not_impliesOver_of_witness Law026 Law027 Law037 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L037
+theorem not_imp_CYC_027_038 : ¬ ImpliesOver Law026 Law027 Law038 :=
+  @not_impliesOver_of_witness Law026 Law027 Law038 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L038
+theorem not_imp_CYC_027_039 : ¬ ImpliesOver Law026 Law027 Law039 :=
+  @not_impliesOver_of_witness Law026 Law027 Law039 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L039
+theorem not_imp_CYC_027_040 : ¬ ImpliesOver Law026 Law027 Law040 :=
+  @not_impliesOver_of_witness Law026 Law027 Law040 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L040
+theorem not_imp_CYC_027_041 : ¬ ImpliesOver Law026 Law027 Law041 :=
+  @not_impliesOver_of_witness Law026 Law027 Law041 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L027 w_CYC_03_not_L041
+theorem not_imp_CYC_027_042 : ¬ ImpliesOver Law026 Law027 Law042 :=
+  @not_impliesOver_of_witness Law026 Law027 Law042 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L042
+theorem not_imp_CYC_027_043 : ¬ ImpliesOver Law026 Law027 Law043 :=
+  @not_impliesOver_of_witness Law026 Law027 Law043 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L043
+theorem not_imp_CYC_027_044 : ¬ ImpliesOver Law026 Law027 Law044 :=
+  @not_impliesOver_of_witness Law026 Law027 Law044 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L044
+theorem not_imp_CYC_027_045 : ¬ ImpliesOver Law026 Law027 Law045 :=
+  @not_impliesOver_of_witness Law026 Law027 Law045 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L045
+theorem not_imp_CYC_027_046 : ¬ ImpliesOver Law026 Law027 Law046 :=
+  @not_impliesOver_of_witness Law026 Law027 Law046 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L046
+theorem not_imp_CYC_027_047 : ¬ ImpliesOver Law026 Law027 Law047 :=
+  @not_impliesOver_of_witness Law026 Law027 Law047 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L047
+theorem not_imp_CYC_027_048 : ¬ ImpliesOver Law026 Law027 Law048 :=
+  @not_impliesOver_of_witness Law026 Law027 Law048 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L048
+theorem not_imp_CYC_027_049 : ¬ ImpliesOver Law026 Law027 Law049 :=
+  @not_impliesOver_of_witness Law026 Law027 Law049 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L049
+theorem not_imp_CYC_027_050 : ¬ ImpliesOver Law026 Law027 Law050 :=
+  @not_impliesOver_of_witness Law026 Law027 Law050 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L050
+theorem not_imp_CYC_027_051 : ¬ ImpliesOver Law026 Law027 Law051 :=
+  @not_impliesOver_of_witness Law026 Law027 Law051 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L051
+theorem not_imp_CYC_027_052 : ¬ ImpliesOver Law026 Law027 Law052 :=
+  @not_impliesOver_of_witness Law026 Law027 Law052 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L052
+theorem not_imp_CYC_027_053 : ¬ ImpliesOver Law026 Law027 Law053 :=
+  @not_impliesOver_of_witness Law026 Law027 Law053 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L053
+theorem not_imp_CYC_027_054 : ¬ ImpliesOver Law026 Law027 Law054 :=
+  @not_impliesOver_of_witness Law026 Law027 Law054 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L027 w_CYC_03_not_L054
+theorem not_imp_CYC_027_055 : ¬ ImpliesOver Law026 Law027 Law055 :=
+  @not_impliesOver_of_witness Law026 Law027 Law055 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L055
+theorem not_imp_CYC_027_056 : ¬ ImpliesOver Law026 Law027 Law056 :=
+  @not_impliesOver_of_witness Law026 Law027 Law056 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L056
+theorem not_imp_CYC_027_057 : ¬ ImpliesOver Law026 Law027 Law057 :=
+  @not_impliesOver_of_witness Law026 Law027 Law057 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L057
+theorem not_imp_CYC_027_058 : ¬ ImpliesOver Law026 Law027 Law058 :=
+  @not_impliesOver_of_witness Law026 Law027 Law058 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L058
+theorem not_imp_CYC_027_059 : ¬ ImpliesOver Law026 Law027 Law059 :=
+  @not_impliesOver_of_witness Law026 Law027 Law059 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L059
+theorem not_imp_CYC_027_060 : ¬ ImpliesOver Law026 Law027 Law060 :=
+  @not_impliesOver_of_witness Law026 Law027 Law060 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L060
+theorem not_imp_CYC_027_061 : ¬ ImpliesOver Law026 Law027 Law061 :=
+  @not_impliesOver_of_witness Law026 Law027 Law061 w_CYC_09_T w_CYC_09_M w_CYC_09_L026 w_CYC_09_L027 w_CYC_09_not_L061
+theorem not_imp_CYC_027_062 : ¬ ImpliesOver Law026 Law027 Law062 :=
+  @not_impliesOver_of_witness Law026 Law027 Law062 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L027 w_CYC_03_not_L062
+theorem not_imp_CYC_027_063 : ¬ ImpliesOver Law026 Law027 Law063 :=
+  @not_impliesOver_of_witness Law026 Law027 Law063 w_CYC_07_T w_CYC_07_M w_CYC_07_L026 w_CYC_07_L027 w_CYC_07_not_L063
+theorem not_imp_CYC_027_064 : ¬ ImpliesOver Law026 Law027 Law064 :=
+  @not_impliesOver_of_witness Law026 Law027 Law064 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L064
+theorem not_imp_CYC_027_065 : ¬ ImpliesOver Law026 Law027 Law065 :=
+  @not_impliesOver_of_witness Law026 Law027 Law065 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L065
+theorem not_imp_CYC_027_066 : ¬ ImpliesOver Law026 Law027 Law066 :=
+  @not_impliesOver_of_witness Law026 Law027 Law066 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L066
+theorem not_imp_CYC_027_067 : ¬ ImpliesOver Law026 Law027 Law067 :=
+  @not_impliesOver_of_witness Law026 Law027 Law067 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L067
+theorem not_imp_CYC_027_068 : ¬ ImpliesOver Law026 Law027 Law068 :=
+  @not_impliesOver_of_witness Law026 Law027 Law068 w_CYC_03_T w_CYC_03_M w_CYC_03_L026 w_CYC_03_L027 w_CYC_03_not_L068
+theorem not_imp_CYC_027_069 : ¬ ImpliesOver Law026 Law027 Law069 :=
+  @not_impliesOver_of_witness Law026 Law027 Law069 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L069
+theorem not_imp_CYC_027_070 : ¬ ImpliesOver Law026 Law027 Law070 :=
+  @not_impliesOver_of_witness Law026 Law027 Law070 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L070
+theorem not_imp_CYC_027_071 : ¬ ImpliesOver Law026 Law027 Law071 :=
+  @not_impliesOver_of_witness Law026 Law027 Law071 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L071
+theorem not_imp_CYC_027_072 : ¬ ImpliesOver Law026 Law027 Law072 :=
+  @not_impliesOver_of_witness Law026 Law027 Law072 w_CYC_09_T w_CYC_09_M w_CYC_09_L026 w_CYC_09_L027 w_CYC_09_not_L072
+theorem not_imp_CYC_027_073 : ¬ ImpliesOver Law026 Law027 Law073 :=
+  @not_impliesOver_of_witness Law026 Law027 Law073 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L073
+theorem not_imp_CYC_027_074 : ¬ ImpliesOver Law026 Law027 Law074 :=
+  @not_impliesOver_of_witness Law026 Law027 Law074 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L074
+theorem not_imp_CYC_027_075 : ¬ ImpliesOver Law026 Law027 Law075 :=
+  @not_impliesOver_of_witness Law026 Law027 Law075 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L075
+theorem not_imp_CYC_027_076 : ¬ ImpliesOver Law026 Law027 Law076 :=
+  @not_impliesOver_of_witness Law026 Law027 Law076 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L076
+theorem not_imp_CYC_027_077 : ¬ ImpliesOver Law026 Law027 Law077 :=
+  @not_impliesOver_of_witness Law026 Law027 Law077 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L077
+theorem not_imp_CYC_027_078 : ¬ ImpliesOver Law026 Law027 Law078 :=
+  @not_impliesOver_of_witness Law026 Law027 Law078 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L078
+theorem not_imp_CYC_027_079 : ¬ ImpliesOver Law026 Law027 Law079 :=
+  @not_impliesOver_of_witness Law026 Law027 Law079 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L079
+theorem not_imp_CYC_027_080 : ¬ ImpliesOver Law026 Law027 Law080 :=
+  @not_impliesOver_of_witness Law026 Law027 Law080 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L080
+theorem not_imp_CYC_027_081 : ¬ ImpliesOver Law026 Law027 Law081 :=
+  @not_impliesOver_of_witness Law026 Law027 Law081 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L081
+theorem not_imp_CYC_027_082 : ¬ ImpliesOver Law026 Law027 Law082 :=
+  @not_impliesOver_of_witness Law026 Law027 Law082 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L082
+theorem not_imp_CYC_027_083 : ¬ ImpliesOver Law026 Law027 Law083 :=
+  @not_impliesOver_of_witness Law026 Law027 Law083 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L083
+theorem not_imp_CYC_027_084 : ¬ ImpliesOver Law026 Law027 Law084 :=
+  @not_impliesOver_of_witness Law026 Law027 Law084 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L084
+theorem not_imp_CYC_027_085 : ¬ ImpliesOver Law026 Law027 Law085 :=
+  @not_impliesOver_of_witness Law026 Law027 Law085 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L085
+theorem not_imp_CYC_027_086 : ¬ ImpliesOver Law026 Law027 Law086 :=
+  @not_impliesOver_of_witness Law026 Law027 Law086 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L086
+theorem not_imp_CYC_027_087 : ¬ ImpliesOver Law026 Law027 Law087 :=
+  @not_impliesOver_of_witness Law026 Law027 Law087 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L087
+theorem not_imp_CYC_027_088 : ¬ ImpliesOver Law026 Law027 Law088 :=
+  @not_impliesOver_of_witness Law026 Law027 Law088 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L088
+theorem not_imp_CYC_027_089 : ¬ ImpliesOver Law026 Law027 Law089 :=
+  @not_impliesOver_of_witness Law026 Law027 Law089 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L089
+theorem not_imp_CYC_027_090 : ¬ ImpliesOver Law026 Law027 Law090 :=
+  @not_impliesOver_of_witness Law026 Law027 Law090 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L090
+theorem not_imp_CYC_027_091 : ¬ ImpliesOver Law026 Law027 Law091 :=
+  @not_impliesOver_of_witness Law026 Law027 Law091 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L091
+theorem not_imp_CYC_027_092 : ¬ ImpliesOver Law026 Law027 Law092 :=
+  @not_impliesOver_of_witness Law026 Law027 Law092 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L092
+theorem not_imp_CYC_027_093 : ¬ ImpliesOver Law026 Law027 Law093 :=
+  @not_impliesOver_of_witness Law026 Law027 Law093 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L093
+theorem not_imp_CYC_027_094 : ¬ ImpliesOver Law026 Law027 Law094 :=
+  @not_impliesOver_of_witness Law026 Law027 Law094 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L094
+theorem not_imp_CYC_027_095 : ¬ ImpliesOver Law026 Law027 Law095 :=
+  @not_impliesOver_of_witness Law026 Law027 Law095 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L095
+theorem not_imp_CYC_027_096 : ¬ ImpliesOver Law026 Law027 Law096 :=
+  @not_impliesOver_of_witness Law026 Law027 Law096 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L096
+theorem not_imp_CYC_027_097 : ¬ ImpliesOver Law026 Law027 Law097 :=
+  @not_impliesOver_of_witness Law026 Law027 Law097 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L097
+theorem not_imp_CYC_027_098 : ¬ ImpliesOver Law026 Law027 Law098 :=
+  @not_impliesOver_of_witness Law026 Law027 Law098 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L098
+theorem not_imp_CYC_027_099 : ¬ ImpliesOver Law026 Law027 Law099 :=
+  @not_impliesOver_of_witness Law026 Law027 Law099 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L099
+theorem not_imp_CYC_027_100 : ¬ ImpliesOver Law026 Law027 Law100 :=
+  @not_impliesOver_of_witness Law026 Law027 Law100 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L100
+theorem not_imp_CYC_027_101 : ¬ ImpliesOver Law026 Law027 Law101 :=
+  @not_impliesOver_of_witness Law026 Law027 Law101 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L101
+theorem not_imp_CYC_027_102 : ¬ ImpliesOver Law026 Law027 Law102 :=
+  @not_impliesOver_of_witness Law026 Law027 Law102 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L102
+theorem not_imp_CYC_027_103 : ¬ ImpliesOver Law026 Law027 Law103 :=
+  @not_impliesOver_of_witness Law026 Law027 Law103 w_CYC_09_T w_CYC_09_M w_CYC_09_L026 w_CYC_09_L027 w_CYC_09_not_L103
+theorem not_imp_CYC_027_104 : ¬ ImpliesOver Law026 Law027 Law104 :=
+  @not_impliesOver_of_witness Law026 Law027 Law104 w_CYC_07_T w_CYC_07_M w_CYC_07_L026 w_CYC_07_L027 w_CYC_07_not_L104
+theorem not_imp_CYC_027_105 : ¬ ImpliesOver Law026 Law027 Law105 :=
+  @not_impliesOver_of_witness Law026 Law027 Law105 w_CYC_07_T w_CYC_07_M w_CYC_07_L026 w_CYC_07_L027 w_CYC_07_not_L105
+theorem not_imp_CYC_027_106 : ¬ ImpliesOver Law026 Law027 Law106 :=
+  @not_impliesOver_of_witness Law026 Law027 Law106 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L106
+theorem not_imp_CYC_027_107 : ¬ ImpliesOver Law026 Law027 Law107 :=
+  @not_impliesOver_of_witness Law026 Law027 Law107 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L107
+theorem not_imp_CYC_027_108 : ¬ ImpliesOver Law026 Law027 Law108 :=
+  @not_impliesOver_of_witness Law026 Law027 Law108 w_CYC_01_T w_CYC_01_M w_CYC_01_L026 w_CYC_01_L027 w_CYC_01_not_L108
+theorem not_imp_CYC_027_109 : ¬ ImpliesOver Law026 Law027 Law109 :=
+  @not_impliesOver_of_witness Law026 Law027 Law109 w_CYC_05_T w_CYC_05_M w_CYC_05_L026 w_CYC_05_L027 w_CYC_05_not_L109
+theorem not_imp_CYC_027_110 : ¬ ImpliesOver Law026 Law027 Law110 :=
+  @not_impliesOver_of_witness Law026 Law027 Law110 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L110
+theorem not_imp_CYC_027_111 : ¬ ImpliesOver Law026 Law027 Law111 :=
+  @not_impliesOver_of_witness Law026 Law027 Law111 w_CYC_02_T w_CYC_02_M w_CYC_02_L026 w_CYC_02_L027 w_CYC_02_not_L111
+
+end YBEAtlas

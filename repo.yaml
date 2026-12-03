@@ -1,0 +1,117 @@
+# yaml-language-server: $schema=./repo-standard.schema.json
+# Project manifest for the Build Standard for LLMs v1.2.0.
+standard: "1.2.0"
+name: "ybe-shelf-cycloid-atlas"
+description: "Constructive zero-Mathlib Lean 4.35.0 formalization of the Three-Universe Yang-Baxter, Shelf, and Cycloid Equational Implication Atlas (42,864 theorems across 6 independent kernels) and quantum-geometric cohomology."
+owner: "Alexander Stephen Donahue"
+year: "2026"
+project_type: research
+stack: [python, rust, c-cpp, zig, other]
+flags:
+  public: true
+  package: false
+  visual: true
+  ui: false
+  native: true
+  ai: false
+  personal_data: false
+  service: false
+  deployed: false
+  api: false
+  perf: true
+  concurrent: false
+  numeric: true
+  experimental: true
+  ml: false
+  formal: true
+items:
+  A01: {status: done, evidence: "README.md"}
+  A02: {status: done, evidence: "README.md badge ribbon"}
+  A03: {status: done, evidence: "README.md Quickstart + REPLICATION.md"}
+  A04: {status: done, evidence: "README.md + examples/quickstart_demo.py"}
+  A05: {status: done, evidence: "docs/media/fig1..fig4.png"}
+  A06: {status: done, evidence: "LICENSE (Apache-2.0) + LICENSE-DOCS (CC-BY-4.0)"}
+  A07: {status: done, evidence: "CHANGELOG.md"}
+  A08: {status: done, evidence: "VERSION (1.0.0) + CITATION.cff + CHANGELOG.md + git tag v1.0.0"}
+  A09: {status: done, evidence: "tests/test_ybe_atlas_suite.py (15/15 PASS)"}
+  A10: {status: done, evidence: ".github/workflows/ci.yml (informational on push)"}
+  A11: {status: done, evidence: "dist/ frozen release artifacts + unsigned tag v1.0.0"}
+  A12: {status: done, evidence: ".gitignore"}
+  A13: {status: done, evidence: ".gitattributes + .editorconfig"}
+  A14: {status: done, evidence: "CONTRIBUTING.md"}
+  A15: {status: done, evidence: "CODE_OF_CONDUCT.md"}
+  A16: {status: done, evidence: "SECURITY.md"}
+  A17: {status: done, evidence: "SUPPORT.md"}
+  A18: {status: done, evidence: ".github/ISSUE_TEMPLATE/{bug,feature,question,config}.yml (no PR template)"}
+  A19: {status: partial, note: "Local metadata in repo.yaml and CITATION.cff; GitHub remote About awaits gh auth renewal"}
+  A20: {status: done, evidence: "docs/ architecture, benchmarks, configuration, faq-glossary, threat-model, reviews"}
+  A21: {status: done, evidence: "docs/adr/0001..0004"}
+  A22: {status: done, evidence: "CITATION.cff"}
+  A23: {status: done, evidence: "Clean history on main with Alexander Stephen Donahue <0_0@0thernes.art>"}
+  A24: {status: done, evidence: "Zero secrets, build caches ignored, large Solution.export cleaned"}
+  A25: {status: done, evidence: ".github/workflows/ci.yml (ubuntu-latest + windows-latest informational matrix)"}
+  A26: {status: done, evidence: "docs/media/fig1_three_universe_phase_atlas.png"}
+  A27: {status: n/a, note: "Offline archival white-paper PDF and local bundle; no hosted Pages site deployed"}
+  A28: {status: done, evidence: "lean/lakefile.toml + engines/rust_prover/Cargo.toml"}
+  A29: {status: done, evidence: "ROADMAP.md"}
+  A30: {status: done, evidence: ".github/labels.tsv (exact 10 finding classes)"}
+  A31: {status: done, evidence: "scripts/dev.ps1 + scripts/dev.sh"}
+  A32: {status: done, evidence: "AGENTS.md + CLAUDE.md + GEMINI.md + .cursor/rules/build-standard.mdc + llms.txt + llms-full.txt"}
+  A33: {status: done, evidence: "docs/configuration.md"}
+  A34: {status: n/a, note: "Batch mathematical verification CLI and formal proofs; no long-running service"}
+  A35: {status: done, evidence: "Primary repo on Z: Dev Drive + 11-format archival export on I: SSD + SHA-256 manifests"}
+  A36: {status: n/a, note: "Not a deployed service (flags.deployed: false)"}
+  A37: {status: done, evidence: "docs/benchmarks.md (C11 vs x64 ASM + 6-kernel wall-clock budgets)"}
+  A38: {status: n/a, note: "No GUI/web UI (flags.ui: false); all figures use colorblind-safe palettes"}
+  A39: {status: done, evidence: "THIRD_PARTY_NOTICES.md"}
+  A40: {status: n/a, note: "No runtime AI model calls in repository code (flags.ai: false)"}
+  A41: {status: done, evidence: "CHANGELOG.md + ERRATA.md + DEVIATIONS.md"}
+  A42: {status: done, evidence: "README.md Maintenance Status section"}
+  A43: {status: done, evidence: "examples/quickstart_demo.py"}
+  A44: {status: done, evidence: "docs/faq-glossary.md"}
+  A45: {status: n/a, note: "Zero personal data collected, stored, or processed (flags.personal_data: false)"}
+  B01: {status: done, evidence: "REPLICATION.md + clean-room arXiv tarball verified"}
+  B02: {status: done, evidence: "lean/lean-toolchain (v4.35.0) + engines/rust_prover/Cargo.lock"}
+  B03: {status: done, evidence: "Deterministic witness generation, fixed RNG seeds, deterministic Lean emission"}
+  B04: {status: done, evidence: "CLAIMS.md"}
+  B05: {status: done, evidence: "tests/test_ybe_atlas_suite.py (test_b05_*)"}
+  B06: {status: done, evidence: "tests/test_ybe_atlas_suite.py (test_b06_*) + live Lean negative tamper test"}
+  B07: {status: done, evidence: "tests/test_ybe_atlas_suite.py (test_b07_finding1..3)"}
+  B08: {status: done, evidence: "tests/test_ybe_atlas_suite.py (test_b08_*) + dist/AXIOMS.txt"}
+  B09: {status: done, evidence: "lean/Challenge.lean <-> lean/Solution.lean + lean/comparator.json"}
+  B10: {status: done, evidence: "tests/test_ybe_atlas_suite.py (test_b10_coboundary_property_fuzz_on_cs4_irretr)"}
+  B11: {status: done, evidence: "C11 == x86-64 ASM == Python == C++23 == Eshkol == 6 Lean kernels"}
+  B12: {status: done, evidence: "ISO C11 oracle + Python exact AST reference evaluator"}
+  B13: {status: done, evidence: "Live Lean kernel negative tamper test + AdversarialTests.lean (6 boundary refutations)"}
+  B14: {status: done, evidence: "Direct-product & coboundary gauge-invariance metamorphic relations verified"}
+  B15: {status: n/a, note: "Deterministic bounded random fuzzing runs in oracle.exe (10,000 magmas) and pytest (100 coboundaries); continuous libFuzzer/AFL++ harness not required for closed batch solvers"}
+  B16: {status: done, evidence: "justfile sanitize target (-fsanitize=undefined) + -Wall -Wextra -Werror + Rust #![forbid(unsafe_code)]"}
+  B17: {status: done, evidence: "justfile lint + .github/workflows/release.yml cargo clippy + verify_lean_six_kernels.py static scan"}
+  B18: {status: done, evidence: "Lean 4 dependent type checker (autoImplicit=false) + Rust/Zig/C++23 strict types"}
+  B19: {status: n/a, note: "Core solvers are single-threaded deterministic; con-leche/con-ron verified deterministic under --jobs=8"}
+  B20: {status: done, evidence: "Dual-prime exact RREF + float64 residuals < 1e-15 + Eshkol analytical stationary derivative 1e-17"}
+  B21: {status: done, evidence: "test_b06_oracle_rejects_malformed_witness_file + live Lean tamper rejection"}
+  B22: {status: done, evidence: "42,864 Lean 4.35.0 theorems verified across 6 independent kernels"}
+  B23: {status: n/a, note: "Full deductive verification in Lean 4.35.0 + CaDiCaL SAT exhaustion used rather than TLA+/Alloy"}
+  B24: {status: done, evidence: "Lean 4.35.0 + con-leche --verified (formally proved soundness theorem)"}
+  B25: {status: n/a, note: "Bounded exhaustive verification performed via CaDiCaL SAT (n=2..8) and C11/x86-64 oracle (n=3) rather than Kani/CBMC"}
+  B26: {status: done, evidence: "docs/benchmarks.md (exact Laver A5 C11 vs x64 ASM + 6-kernel timings)"}
+  B27: {status: done, evidence: "dist/six_kernel_report.json + docs/benchmarks.md"}
+  B28: {status: done, evidence: "PREREGISTRATION.md Experiment 2 (40 paired seeds, Arm A vs Arm B)"}
+  B29: {status: done, evidence: "Exact paired sign-flip permutation test in data/qrng_benchmark_results.json"}
+  B30: {status: done, evidence: "Bootstrap 95% CIs, Cohen's d, Cliff's delta in data/qrng_benchmark_results.json"}
+  B31: {status: done, evidence: "Holm-Bonferroni correction across raw and log1p endpoints"}
+  B32: {status: done, evidence: "PREREGISTRATION.md committed prior to quantum/QRNG execution"}
+  B33: {status: n/a, note: "No ML training/fine-tuning (flags.ml: false)"}
+  B34: {status: n/a, note: "No runtime AI model inference (flags.ai: false); citation audit live-verified via Crossref"}
+  B35: {status: done, evidence: "Zero-dependency core Lean + static scan + SECURITY.md"}
+  B36: {status: done, evidence: "docs/threat-model.md"}
+  B37: {status: done, evidence: "MANIFEST.sha256 covering all frozen artifacts"}
+  B38: {status: done, evidence: "formalization.yaml + dist/six_kernel_report.json + dist/AXIOMS.txt"}
+  B39: {status: done, evidence: "MANIFEST.sha256 hashes all data/*.json and data/*.txt"}
+  B40: {status: done, evidence: "docs/reviews/HARDENING_CYCLE_{1,2,3}.md + TEN_PASS_REVIEW.md"}
+  B41: {status: done, evidence: "LIMITATIONS.md + paper Section 8.1"}
+  B42: {status: done, evidence: "FALSIFIABILITY.md"}
+  B43: {status: done, evidence: "REPLICATION.md"}
+  B44: {status: done, evidence: "6 independent Lean kernel implementations + clean-room arXiv tarball compile"}
+  B45: {status: done, evidence: "docs/reviews/TEN_PASS_REVIEW.md + 3 full hardening cycles (external peer review pending)"}

@@ -1,0 +1,76 @@
+% Lean Blueprint Dependency Content for YBEAtlas (v1.0.0)
+\chapter{The Yang--Baxter, Shelf, and Cycloid Equational Implication Atlas}
+
+\section{Core Algebraic Foundations}
+\begin{definition}\label{def:magma}
+  \lean{YBEAtlas.Magma, YBEAtlas.IsShelf, YBEAtlas.IsRack, YBEAtlas.IsQuandle, YBEAtlas.IsCycloid, YBEAtlas.IsCycleSet, YBEAtlas.IsMedial}
+  \leanok
+  Base non-associative magma structures: shelves ($\mathcal{S}$), racks, quandles, cycloids ($\mathcal{C}$), cycle sets, and medial magmas ($\mathcal{M}$).
+\end{definition}
+
+\section{Rump Bijection and Finite Non-Degeneracy}
+\begin{theorem}\label{thm:rump-bijection}
+  \uses{def:magma}
+  \lean{YBEAtlas.rumpMap_nondeg_involutive_ybe, YBEAtlas.rumpMap_cycleSetOfYBE}
+  \leanok
+  Constructive zero-axiom bijection between non-degenerate cycle sets and involutive non-degenerate set-theoretic solutions of the Yang--Baxter equation.
+\end{theorem}
+
+\begin{theorem}\label{thm:rump-finite}
+  \uses{thm:rump-bijection}
+  \lean{YBEAtlas.rump_finite_nondegeneracy, YBEAtlas.rump_infinite_separation}
+  \leanok
+  Every finite cycle set on \texttt{Fin n} is automatically non-degenerate (zero \texttt{Classical.choice}), separated from the infinite setting by $x \diamond y = y + \max(0, -x)$ on $\mathbb{Z}$.
+\end{theorem}
+
+\section{Intersection Collapse and Retraction Thresholds}
+\begin{theorem}\label{thm:collapse}
+  \uses{def:magma}
+  \lean{YBEAtlas.shelfYBE_iff_isShelf, YBEAtlas.rack_and_cycleSet_collapses_to_twoReductive_and_medial, YBEAtlas.irretractable_rack_and_cycloid_collapses, YBEAtlas.quandle_and_cycleSet_nontrivial_witness}
+  \leanok
+  Every rack--cycloid collapses to a $2$-reductive medial left-permutative algebra; irretractability collapses it to a singleton, sharp at order~$3$.
+\end{theorem}
+
+\begin{theorem}\label{thm:vendramin}
+  \uses{thm:rump-bijection}
+  \lean{YBEAtlas.retract_isCycloid, YBEAtlas.cycleSet_fin2_retractable, YBEAtlas.minimal_irretractable_n4, YBEAtlas.vendramin_gateva_ivanova_refutation_n8}
+  \leanok
+  Retraction congruence preserves cycloids; order~$2$ is exhaustively retractable; minimal general irretractable threshold is $n=4$; Gateva-Ivanova's strong retractability conjecture fails at $n=8$ (zero axioms).
+\end{theorem}
+
+\section{Laver Tables, Zassenhaus Order-81, and Tao ETP Problem 8.1}
+\begin{theorem}\label{thm:laver}
+  \uses{def:magma}
+  \lean{YBEAtlas.laver_table_unique_all_n, YBEAtlas.laverA5_period_eq_8, YBEAtlas.laverA2_separates_from_rack_cycloid_medial}
+  \leanok
+  Laver tables are unique for all $N \ge 2$, with periods $(1,2,4,4,8)$ for $A_1,\dots,A_5$.
+\end{theorem}
+
+\begin{theorem}\label{thm:zassenhaus}
+  \uses{def:magma}
+  \lean{YBEAtlas.zassenhaus81_separates_ld_comm_from_medial}
+  \leanok
+  Algebraic zero-brute-force proof of the Hall--Zassenhaus order-$81$ commutative Moufang distributive quasigroup over $\mathbb{F}_3^4$ refuting Mediality and Paramediality.
+\end{theorem}
+
+\begin{theorem}\label{thm:etp677}
+  \uses{def:magma}
+  \lean{YBEAtlas.ld_equation677_implies_idempotent, YBEAtlas.ld_equation677_implies_equation255, YBEAtlas.etp677_order5_shelf_witness, YBEAtlas.etp677_order7_nonidemp_medial_witness}
+  \leanok
+  Unconditional zero-axiom resolution of Tao ETP Problem~8.1 inside all Left Self-Distributive shelves via idempotence collapse, with order-$5$ non-vacuity and order-$7$ medial sharpness.
+\end{theorem}
+
+\section{Yang--Baxter 2-Cocycle Phase Braids and 37,356-Theorem Atlas}
+\begin{theorem}\label{thm:cocycle}
+  \uses{thm:vendramin}
+  \lean{YBEAtlas.phaseTwistedYBE_holds, YBEAtlas.coboundary_is_ybe2Cocycle, YBEAtlas.cs4Irretr_nontrivial_cocycle}
+  \leanok
+  Exact phase-twisted braid Yang--Baxter invariance and explicit non-coboundary $2$-cocycle on \texttt{cs4Irretr}.
+\end{theorem}
+
+\begin{theorem}\label{thm:atlas}
+  \uses{thm:zassenhaus, thm:etp677}
+  \lean{YBEAtlas.atlas_phase_transition_landmarks}
+  \leanok
+  $37{,}356 / 37{,}632$ ($99.27\%$) individually named atomic Lean~4.35.0 implication and refutation theorems across $\mathcal{S}, \mathcal{C}, \mathcal{M}$.
+\end{theorem}

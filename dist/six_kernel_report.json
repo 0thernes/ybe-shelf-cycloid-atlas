@@ -1,0 +1,118 @@
+{
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "static_scan": {
+    "lean_file_count": 36,
+    "total_lean_lines": 83782,
+    "max_lines_per_file": 6039,
+    "max_lines_file": "YBEAtlas/Atlas/MED_03.lean",
+    "palomar_10k_line_cap_ok": true,
+    "challenge_lines": 117,
+    "challenge_bytes": 5113,
+    "palomar_challenge_cap_ok": true,
+    "total_verified_theorems": 42864,
+    "forbidden_token_violations": [],
+    "theorem_counts": {
+      "Solution.lean": 12,
+      "VerifyAxioms.lean": 0,
+      "YBEAtlas/AdversarialTests.lean": 6,
+      "YBEAtlas/Atlas/CYC_01.lean": 3132,
+      "YBEAtlas/Atlas/CYC_02.lean": 3133,
+      "YBEAtlas/Atlas/CYC_03.lean": 3020,
+      "YBEAtlas/Atlas/CYC_04.lean": 3024,
+      "YBEAtlas/Atlas/LD_01.lean": 3127,
+      "YBEAtlas/Atlas/LD_02.lean": 3130,
+      "YBEAtlas/Atlas/LD_03.lean": 3114,
+      "YBEAtlas/Atlas/LD_04.lean": 3134,
+      "YBEAtlas/Atlas/MED_01.lean": 3136,
+      "YBEAtlas/Atlas/MED_02.lean": 3135,
+      "YBEAtlas/Atlas/MED_03.lean": 3135,
+      "YBEAtlas/Atlas/MED_04.lean": 3136,
+      "YBEAtlas/Atlas/Summary.lean": 1,
+      "YBEAtlas/Core/Defs.lean": 0,
+      "YBEAtlas/Core/Engine.lean": 13,
+      "YBEAtlas/Core/Laws.lean": 6,
+      "YBEAtlas/Laver/LaverTables.lean": 13,
+      "YBEAtlas/NonVacuity.lean": 7,
+      "YBEAtlas/OpenFrontier/Equational677.lean": 7,
+      "YBEAtlas/Proofs/HasseCYC.lean": 430,
+      "YBEAtlas/Proofs/HasseLD.lean": 246,
+      "YBEAtlas/Proofs/HasseMED.lean": 366,
+      "YBEAtlas/Witnesses/FiniteModelsCYC.lean": 1369,
+      "YBEAtlas/Witnesses/FiniteModelsLD.lean": 1424,
+      "YBEAtlas/Witnesses/FiniteModelsMED.lean": 1525,
+      "YBEAtlas/Witnesses/Zassenhaus81.lean": 34,
+      "YBEAtlas/YBE/DerivedRackCollapse.lean": 10,
+      "YBEAtlas/YBE/QuantumCocycle.lean": 5,
+      "YBEAtlas/YBE/RetractionTower.lean": 9,
+      "YBEAtlas/YBE/RumpBijection.lean": 14,
+      "YBEAtlas/YBE/RumpFiniteNonDegeneracy.lean": 11,
+      "YBEAtlas.lean": 0
+    }
+  },
+  "kernels": {
+    "kernel_1_lean_4_35_0": {
+      "status": "PASS",
+      "verified_theorems": 42864
+    },
+    "axioms_audit": {
+      "status": "PASS",
+      "audited_count": 43,
+      "zero_axiom_count": 21,
+      "permitted_axioms_enforced": [
+        "Quot.sound",
+        "propext"
+      ],
+      "classical_choice_used": false
+    },
+    "kernel_2_leanchecker_Solution": {
+      "status": "PASS",
+      "seconds": 64.03,
+      "mode": "--fresh"
+    },
+    "kernel_2b_leanchecker_YBEAtlas": {
+      "status": "PASS",
+      "seconds": 66.14,
+      "mode": "--fresh"
+    },
+    "kernel_3_leanchecker_paranoid_Solution": {
+      "status": "PASS",
+      "seconds": 80.45,
+      "mode": "--fresh"
+    },
+    "leanexport": {
+      "status": "PASS",
+      "bytes": 379537388,
+      "seconds": 13.7
+    },
+    "kernel_4_con_leche_verified": {
+      "status": "PASS",
+      "seconds": 15.27,
+      "output": "con-leche: accepted 101649 declarations (--verified)"
+    },
+    "kernel_5_con_ron_verified": {
+      "status": "PASS",
+      "seconds": 9.05,
+      "output": "con-ron: accepted 101649 declarations (--verified)"
+    },
+    "kernel_6_nanoda_bin": {
+      "status": "PASS",
+      "seconds": 60.8,
+      "output": "Checked 103088 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+    },
+    "lean4lean_toolchain_note": {
+      "status": "INCOMPATIBLE_TOOLCHAIN_BINARY",
+      "detail": "Prebuilt lean4lean.exe in leanprover/lean4:v4.35.0 reports incompatible .olean header even on toolchain Std.olean; documented as a toolchain conflict finding."
+    },
+    "negative_tamper_test": {
+      "status": "PASS",
+      "rejected_with_rc": 1,
+      "seconds": 0.833
+    },
+    "challenge_typecheck": {
+      "status": "PASS",
+      "seconds": 0.785
+    }
+  },
+  "independent_kernels_passed": 6,
+  "all_passed": true
+}

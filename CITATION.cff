@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, Lean 4 formalization, dataset, or white paper, please cite it using these metadata."
+type: software
+title: "The Yang-Baxter, Shelf, and Cycloid Equational Implication Atlas"
+version: "1.0.0"
+date-released: "2026-12-03"
+license: Apache-2.0
+repository-code: "https://github.com/0thernes/ybe-shelf-cycloid-atlas"
+url: "https://0thernes.art"
+authors:
+  - family-names: "Donahue"
+    given-names: "Alexander Stephen"
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    email: "0_0@0thernes.art"
+    affiliation: "Independent Researcher, Spokane, WA, USA"
+keywords:
+  - "Yang-Baxter equation"
+  - "cycle sets"
+  - "self-distributive algebras"
+  - "shelves and quandles"
+  - "Laver tables"
+  - "equational logic"
+  - "Lean 4"
+  - "formal verification"
+  - "quantum geometric tensor"
+abstract: >-
+  A zero-Mathlib, zero-Classical.choice Lean 4.35.0 formalization and polyglot
+  computational study of the Three-Universe Equational Implication Atlas across
+  Left Self-Distributive Shelves (LD), Rump Yang-Baxter Cycloids (CYC), and
+  Medial Magmas (MED), resolving 37,356 of 37,632 directed equational pairs
+  (99.27%) via 42,864 kernel-checked theorems verified across six independent
+  Lean kernels, alongside machine-checked proofs of Rump's Finite Non-Degeneracy
+  Theorem, an explicit infinite degenerate separation on Int, Rack-Cycloid
+  intersection collapse and Fin 3 sharpness, Vendramin's order-8 refutation of
+  Gateva-Ivanova's conjecture, Laver table all-N uniqueness, the Hall-Zassenhaus
+  order-81 distributive quasigroup, unconditional resolution of Tao ETP Problem 8.1
+  inside all shelves, and Yang-Baxter 2-cocycle cohomology bridged to 4-qubit
+  Moonlab braid entanglement and QGTL Fubini-Study geometry.

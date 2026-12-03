@@ -1,0 +1,35 @@
+{
+  "grand_proved": 7340,
+  "grand_refuted": 30016,
+  "grand_resolved": 37356,
+  "grand_total_pairs": 37632,
+  "universes": {
+    "LD": {
+      "base_law": 24,
+      "proved": 2362,
+      "refuted": 10143,
+      "resolved": 12505,
+      "unresolved": 39,
+      "spanning_direct_proofs": 246,
+      "active_witnesses": 39
+    },
+    "CYC": {
+      "base_law": 26,
+      "proved": 3056,
+      "refuted": 9253,
+      "resolved": 12309,
+      "unresolved": 235,
+      "spanning_direct_proofs": 430,
+      "active_witnesses": 51
+    },
+    "MED": {
+      "base_law": 28,
+      "proved": 1922,
+      "refuted": 10620,
+      "resolved": 12542,
+      "unresolved": 2,
+      "spanning_direct_proofs": 366,
+      "active_witnesses": 40
+    }
+  }
+}
