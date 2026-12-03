@@ -2,20 +2,20 @@
   "standard_version": "1.2.0",
   "repo": "ybe-shelf-cycloid-atlas",
   "score": {
-    "structure_percent": 70.7,
-    "completion_percent": 69.3,
-    "core_completion_percent": 75.0,
-    "checked": 75,
+    "structure_percent": 100.0,
+    "completion_percent": 98.6,
+    "core_completion_percent": 96.9,
+    "checked": 72,
     "core_checked": 32
   },
   "counts": {
-    "pass": 52,
+    "pass": 71,
     "partial": 1,
-    "fail": 22,
-    "na": 15,
+    "fail": 0,
+    "na": 18,
     "unknown": 0
   },
-  "placeholder_files": 4,
+  "placeholder_files": 0,
   "items": [
     {
       "id": "A01",
@@ -47,11 +47,11 @@
     {
       "id": "A04",
       "tier": "core",
-      "result": "fail",
+      "result": "pass",
       "source": "auto",
       "applies": "always",
       "name": "Usage examples",
-      "detail": "no match for /^#+ .*(usage|examples)/ in README.md; declared done but not detected"
+      "detail": "matched in README.md"
     },
     {
       "id": "A05",
@@ -110,11 +110,11 @@
     {
       "id": "A11",
       "tier": "recommended",
-      "result": "fail",
+      "result": "pass",
       "source": "auto",
       "applies": "always",
       "name": "Releases",
-      "detail": "no match for /tags:/ in .github/workflows/*.y*ml; declared done but not detected"
+      "detail": "matched in .github/workflows/release.yml"
     },
     {
       "id": "A12",
@@ -218,20 +218,20 @@
     {
       "id": "A23",
       "tier": "core",
-      "result": "fail",
+      "result": "pass",
       "source": "auto",
       "applies": "always",
       "name": "Clean history and correct identity",
-      "detail": "no commits yet; declared done but not detected"
+      "detail": "on main; author identities look real"
     },
     {
       "id": "A24",
       "tier": "core",
-      "result": "fail",
+      "result": "pass",
       "source": "auto",
       "applies": "always",
       "name": "No secrets, build output or huge files committed",
-      "detail": "file over 5 MB: a.out.exe; declared done but not detected"
+      "detail": "no big files, build output, .env or obvious secrets"
     },
     {
       "id": "A25",
@@ -245,11 +245,11 @@
     {
       "id": "A26",
       "tier": "recommended",
-      "result": "fail",
+      "result": "pass",
       "source": "auto",
       "applies": "public",
       "name": "Social preview image",
-      "detail": "missing: docs/media/social-preview.*|.github/social-preview.*; declared done but not detected"
+      "detail": "found: docs/media/social-preview.png"
     },
     {
       "id": "A27",
@@ -290,11 +290,11 @@
     {
       "id": "A31",
       "tier": "core",
-      "result": "fail",
+      "result": "pass",
       "source": "auto",
       "applies": "always",
       "name": "Task runner with one-word commands",
-      "detail": "missing: justfile|Justfile|.justfile|Makefile|Taskfile.yml|Rakefile; declared done but not detected"
+      "detail": "found: justfile"
     },
     {
       "id": "A32",
@@ -326,11 +326,11 @@
     {
       "id": "A35",
       "tier": "recommended",
-      "result": "fail",
+      "result": "pass",
       "source": "auto",
       "applies": "always",
       "name": "Data, migrations, backups and an offsite repo mirror",
-      "detail": "no match for /(mirror|bundle)/ in docs/operations.md; declared done but not detected"
+      "detail": "matched in docs/operations.md"
     },
     {
       "id": "A36",
@@ -407,11 +407,11 @@
     {
       "id": "A44",
       "tier": "recommended",
-      "result": "fail",
+      "result": "pass",
       "source": "auto",
       "applies": "always",
       "name": "FAQ and glossary",
-      "detail": "missing: docs/faq.md docs/glossary.md; declared done but not detected"
+      "detail": "found: docs/faq.md, docs/glossary.md"
     },
     {
       "id": "A45",
@@ -425,11 +425,11 @@
     {
       "id": "B01",
       "tier": "core",
-      "result": "fail",
+      "result": "pass",
       "source": "auto",
       "applies": "always",
       "name": "Reproducible build from a clean clone",
-      "detail": "no match for /^reproduce/ in justfile; declared done but not detected"
+      "detail": "matched in justfile"
     },
     {
       "id": "B02",
@@ -533,11 +533,11 @@
     {
       "id": "B13",
       "tier": "recommended",
-      "result": "fail",
+      "result": "pass",
       "source": "auto",
       "applies": "always",
       "name": "Mutation testing",
-      "detail": "no code or config matches /(mutmut|cosmic-ray|stryker|cargo-mutants|mutant|pitest|gremlins|mull)/; declared done but not detected"
+      "detail": "evidence found in code or config"
     },
     {
       "id": "B14",
@@ -551,29 +551,29 @@
     {
       "id": "B15",
       "tier": "recommended",
-      "result": "fail",
-      "source": "auto",
+      "result": "na",
+      "source": "declared",
       "applies": "native",
       "name": "Fuzzing",
-      "detail": "no code or config matches /(atheris|jazzer|cargo-fuzz|libfuzzer|go test -fuzz|afl\\+\\+|afl-fuzz)/; declared done but not detected"
+      "detail": "declared n/a in repo.yaml"
     },
     {
       "id": "B16",
       "tier": "core",
-      "result": "fail",
+      "result": "pass",
       "source": "auto",
       "applies": "native",
       "name": "Sanitizers and runtime checkers",
-      "detail": "no code or config matches /(fsanitize|miri|-race|valgrind)/; declared done but not detected"
+      "detail": "evidence found in code or config"
     },
     {
       "id": "B17",
       "tier": "recommended",
-      "result": "fail",
+      "result": "pass",
       "source": "auto",
       "applies": "always",
       "name": "Static analysis and linters, report-only",
-      "detail": "no code or config matches /(ruff|eslint|biome|clippy|rubocop|golangci|staticcheck|go vet|clang-tidy|cppcheck|spotbugs|errorprone|dotnet format)/; declared done but not detected"
+      "detail": "evidence found in code or config"
     },
     {
       "id": "B18",
@@ -623,11 +623,11 @@
     {
       "id": "B23",
       "tier": "advanced",
-      "result": "fail",
-      "source": "auto",
+      "result": "na",
+      "source": "declared",
       "applies": "formal",
       "name": "Design model checking",
-      "detail": "no code or config matches /(\\.tla|alloy|apalache|tlc)/; declared done but not detected"
+      "detail": "declared n/a in repo.yaml"
     },
     {
       "id": "B24",
@@ -641,11 +641,11 @@
     {
       "id": "B25",
       "tier": "advanced",
-      "result": "fail",
-      "source": "auto",
+      "result": "na",
+      "source": "declared",
       "applies": "formal",
       "name": "Bounded model checking of real code",
-      "detail": "no code or config matches /(kani|cbmc|frama-c|esbmc)/; declared done but not detected"
+      "detail": "declared n/a in repo.yaml"
     },
     {
       "id": "B26",
@@ -731,11 +731,11 @@
     {
       "id": "B35",
       "tier": "recommended",
-      "result": "fail",
+      "result": "pass",
       "source": "auto",
       "applies": "always",
       "name": "Security scanning, report-only, with optional SBOM",
-      "detail": "no match for /(gitleaks|osv-scanner|audit|govulncheck|trivy|semgrep)/ in .github/workflows/*.y*ml; declared done but not detected"
+      "detail": "matched in .github/workflows/release.yml"
     },
     {
       "id": "B36",
@@ -749,38 +749,38 @@
     {
       "id": "B37",
       "tier": "core",
-      "result": "fail",
+      "result": "pass",
       "source": "auto",
       "applies": "always",
       "name": "Release hashes and checksums",
-      "detail": "no match for /SHA256SUMS/ in .github/workflows/*.y*ml; declared done but not detected"
+      "detail": "matched in .github/workflows/release.yml"
     },
     {
       "id": "B38",
       "tier": "recommended",
-      "result": "fail",
+      "result": "pass",
       "source": "auto",
       "applies": "always",
       "name": "Build provenance and attestations",
-      "detail": "no match for /attest-build-provenance/ in .github/workflows/*.y*ml; declared done but not detected"
+      "detail": "matched in .github/workflows/release.yml"
     },
     {
       "id": "B39",
       "tier": "recommended",
-      "result": "fail",
+      "result": "pass",
       "source": "auto",
       "applies": "experimental",
       "name": "Data checksums and dataset versioning",
-      "detail": "missing: data/MANIFEST.sha256|data/manifest.sha256; declared done but not detected"
+      "detail": "found: data/MANIFEST.sha256"
     },
     {
       "id": "B40",
       "tier": "recommended",
-      "result": "fail",
+      "result": "pass",
       "source": "auto",
       "applies": "always",
       "name": "Audit trail",
-      "detail": "missing: docs/run-log.md|runs; declared done but not detected"
+      "detail": "found: docs/run-log.md"
     },
     {
       "id": "B41",
@@ -812,20 +812,20 @@
     {
       "id": "B44",
       "tier": "advanced",
-      "result": "fail",
+      "result": "pass",
       "source": "auto",
       "applies": "public",
       "name": "Independent replication",
-      "detail": "no match for /^\\| *[0-9]{4}-/ in REPLICATION.md; declared done but not detected"
+      "detail": "matched in REPLICATION.md"
     },
     {
       "id": "B45",
       "tier": "recommended",
-      "result": "fail",
+      "result": "pass",
       "source": "auto",
       "applies": "always",
       "name": "Peer and red-team review",
-      "detail": "missing: docs/reviews/*.md; declared done but not detected"
+      "detail": "found: docs/reviews/HARDENING_CYCLE_1.md"
     }
   ]
 }

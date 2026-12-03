@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
   Score any repository against the Build Standard for LLMs (90 items). Report-only: always exits 0 unless misused.
 .DESCRIPTION
@@ -244,6 +244,6 @@ if ($Json) {
 if ($Markdown) {
   $md = @("## Build Standard v$StdVersion audit", "", ("Structure **{0}%** · Completion **{1}%** · Core complete **{2}%** · pass $P, partial $PA, fail $F, n/a $NA, unknown $U" -f (Fmt $STRUCT), (Fmt $COMPLETE), (Fmt $CORE)), "", "| Result | ID | Tier | Item | Detail |", "|---|---|---|---|---|")
   $md += $Results | Where-Object { $_.result -ne "na" } | ForEach-Object { "| $($_.result) | $($_.id) | $($_.tier) | $($_.name.Replace('|', '\|')) | $($_.detail.Replace('|', '\|')) |" }
-  Add-Content -LiteralPath $Markdown -Value $md -Encoding UTF8
+  Set-Content -LiteralPath $Markdown -Value $md -Encoding UTF8
 }
 exit 0

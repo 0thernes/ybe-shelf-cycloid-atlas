@@ -3,8 +3,9 @@ lean/.lake/
 engines/rust_prover/target/
 engines/zig_miner/.zig-cache/
 engines/zig_miner/zig-out/
-a.out
-a.out.exe
+a.out*
+*.tmp.o
+*.pdb
 engines/**/*.exe
 engines/**/*.o
 engines/**/*.obj
