@@ -1,40 +1,113 @@
-schema_version: "1.0"
-title: "The Yang-Baxter, Shelf, and Cycloid Equational Implication Atlas"
-version: "1.0.0"
-date: "2026-12-03"
-author:
-  name: "Alexander Stephen Donahue"
-  orcid: "0009-0006-8168-9648"
-  email: "0_0@0thernes.art"
-  affiliation: "Independent Researcher, Spokane, WA, USA"
-licenses:
-  code: "Apache-2.0"
-  documentation: "CC-BY-4.0"
-peer_review_status: "Not peer reviewed"
-toolchain:
-  lean: "leanprover/lean4:v4.35.0"
-  mathlib: "none (zero-Mathlib)"
-verification:
-  total_verified_theorems: 42864
-  atlas_atomic_theorems: 37356
-  atlas_total_pairs: 37632
-  atlas_resolution_percent: 99.27
-  atlas_open_frontier_pairs: 276
-  sorry_count_default_targets: 0
-  classical_choice_used_in_headline_theorems: false
-  permitted_axioms_headline: ["propext", "Quot.sound"]
-  independent_kernels_passed:
-    - "lean.exe (v4.35.0)"
-    - "leanchecker --fresh"
-    - "leanchecker-paranoid --fresh"
-    - "con-leche --verified"
-    - "con-ron --verified"
-    - "nanoda_bin"
-  negative_tamper_test: "PASS"
-  challenge_contract: "lean/Challenge.lean"
-  solution_module: "lean/Solution.lean"
-  axioms_audit_module: "lean/VerifyAxioms.lean"
-  statement_fidelity: "lean/STATEMENT_FIDELITY.md"
-mega_atlas_status:
-  retired_grand_open_problems: "0 / 2,000"
-  note: "Tao ETP Problem 8.1 is unconditionally resolved inside all Left Self-Distributive shelves (zero axioms), while remaining open for general non-LD finite magmas."
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Alexander Stephen Donahue
+version: v0.4
+release_version: 1.0.0
+project:
+  name: The Yang-Baxter, Shelf, and Cycloid Equational Implication Atlas
+  description: Zero-Mathlib, 100% zero-Classical.choice Lean 4.35.0 six-kernel formalization (42,877 theorems)
+    uniting constructive Rump bijection and finite non-degeneracy, derived-rack collapse, Gateva-Ivanova
+    order-8 refutation, Hall-Zassenhaus order-81 non-medial distributive quasigroup, Laver table uniqueness,
+    Equation 677 shelf implication, YBE 2-cocycle cohomology, and a 99.27%-resolved (37,356/37,632) three-universe
+    Shelf/Rack/Cycloid Equational Atlas with 1,871 cross-universe phase flips, corroborated across Safe
+    Rust, C++23, Zig, ISO C11, x86-64 ASM, Eshkol LLVM, and Moonlab WASM.
+  authors:
+  - Alexander Stephen Donahue (ORCID 0009-0006-8168-9648, github:0thernes)
+  responsible_maintainers:
+  - Alexander Stephen Donahue (0_0@0thernes.art, github:0thernes)
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.QA
+  - math.RA
+  - math.CO
+  - cs.LO
+  msc2020:
+  - 16T25
+  - 20N02
+  - 08A05
+  - 03B35
+sources:
+- title: The Yang-Baxter, Shelf, and Cycloid Equational Implication Atlas
+  authors:
+  - Alexander Stephen Donahue
+  id: https://github.com/0thernes/ybe-shelf-cycloid-atlas
+  type: original-proof
+  relationship: formalizes
+  note: Original zero-Mathlib Lean 4.35.0 formalization and AMS-LaTeX preprint (not peer reviewed).
+- title: A decomposition theorem for square-free unitary solutions of the quantum Yang-Baxter equation
+  authors:
+  - Wolfgang Rump
+  id: https://doi.org/10.1016/j.aim.2004.03.019
+  type: article
+  relationship: independently-proves
+  note: Constructive choice-free proof of Rump's bijection and finite non-degeneracy on Fin n.
+status:
+  scope: 42,877 zero-Mathlib, zero-Classical.choice Lean 4.35.0 theorems verified across 6 independent
+    kernels; 276 atlas pairs explicitly left open.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+automation:
+  methods:
+  - method: manual
+    notes: Alexander Stephen Donahue directed problem formulation, frontier exploration, verification
+      standards (Build Standard v1.2.0), falsification audits, and manuscript review.
+  - method: agent
+    models:
+    - Gemini (Antigravity)
+    - Claude / Codex (local agentic workflows)
+    framework: Antigravity
+    notes: Assisted with zero-Mathlib Lean 4.35.0 proof engineering, six-kernel verification, polyglot
+      differential oracles, and AMS-LaTeX drafting under human direction.
+review:
+  status: self-assessed
+  notes: Independent research preprint (not externally peer reviewed). Verified locally across 6 independent
+    Lean 4.35.0 kernels (lean, leanchecker, leanchecker-paranoid, con-leche, con-ron, nanoda_bin) with
+    live negative tamper gates and independent compiled polyglot oracles.
+legacy_metadata:
+  schema_version: '1.0'
+  title: The Yang-Baxter, Shelf, and Cycloid Equational Implication Atlas
+  version: 1.0.0
+  date: '2026-12-03'
+  author:
+    name: Alexander Stephen Donahue
+    orcid: 0009-0006-8168-9648
+    email: 0_0@0thernes.art
+    affiliation: Independent Researcher, Spokane, WA, USA
+  licenses:
+    code: Apache-2.0
+    documentation: CC-BY-4.0
+  peer_review_status: Not peer reviewed
+  toolchain:
+    lean: leanprover/lean4:v4.35.0
+    mathlib: none (zero-Mathlib)
+  verification:
+    total_verified_theorems: 42864
+    atlas_atomic_theorems: 37356
+    atlas_total_pairs: 37632
+    atlas_resolution_percent: 99.27
+    atlas_open_frontier_pairs: 276
+    sorry_count_default_targets: 0
+    classical_choice_used_in_headline_theorems: false
+    permitted_axioms_headline:
+    - propext
+    - Quot.sound
+    independent_kernels_passed:
+    - lean.exe (v4.35.0)
+    - leanchecker --fresh
+    - leanchecker-paranoid --fresh
+    - con-leche --verified
+    - con-ron --verified
+    - nanoda_bin
+    negative_tamper_test: PASS
+    challenge_contract: lean/Challenge.lean
+    solution_module: lean/Solution.lean
+    axioms_audit_module: lean/VerifyAxioms.lean
+    statement_fidelity: lean/STATEMENT_FIDELITY.md
+  mega_atlas_status:
+    retired_grand_open_problems: 0 / 2,000
+    note: Tao ETP Problem 8.1 is unconditionally resolved inside all Left Self-Distributive shelves (zero
+      axioms), while remaining open for general non-LD finite magmas.

@@ -1,0 +1,34 @@
+{
+  "title": "The Yang-Baxter, Shelf, and Cycloid Equational Implication Atlas",
+  "description": "Zero-Mathlib, 100% zero-Classical.choice Lean 4.35.0 six-kernel formalization (42,877 theorems) uniting constructive Rump bijection and finite non-degeneracy, derived-rack collapse, Gateva-Ivanova order-8 refutation, Hall-Zassenhaus order-81 non-medial distributive quasigroup, Laver table uniqueness, Equation 677 shelf implication, YBE 2-cocycle cohomology, and a 99.27%-resolved (37,356/37,632) three-universe Shelf/Rack/Cycloid Equational Atlas with 1,871 cross-universe phase flips, corroborated across Safe Rust, C++23, Zig, ISO C11, x86-64 ASM, Eshkol LLVM, and Moonlab WASM. Status: Preprint \u2014 Not peer reviewed.",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-04",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA"
+    }
+  ],
+  "keywords": [
+    "Yang-Baxter equation",
+    "Rump cycle sets",
+    "shelves",
+    "racks",
+    "quandles",
+    "Laver tables",
+    "equational atlas",
+    "Lean 4",
+    "six-kernel verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/0thernes/ybe-shelf-cycloid-atlas",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
