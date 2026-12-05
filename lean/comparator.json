@@ -1,8 +1,12 @@
 {
   "challenge_module": "Challenge",
   "solution_module": "Solution",
-  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
-  "theorems": [
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "theorem_names": [
     "YBEAtlas.Challenge.rump_finite_nondegeneracy_contract",
     "YBEAtlas.Challenge.rump_infinite_separation_contract",
     "YBEAtlas.Challenge.irretractable_rack_and_cycloid_collapses_contract",

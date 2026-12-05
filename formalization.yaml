@@ -33,7 +33,7 @@ sources:
   - Alexander Stephen Donahue
   id: https://github.com/0thernes/ybe-shelf-cycloid-atlas
   type: original-proof
-  relationship: formalizes
+  relationship: other
   note: Original zero-Mathlib Lean 4.35.0 formalization and AMS-LaTeX preprint (not peer reviewed).
 - title: A decomposition theorem for square-free unitary solutions of the quantum Yang-Baxter equation
   authors:
