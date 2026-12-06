@@ -1,11 +1,6 @@
 {
   "challenge_module": "Challenge",
   "solution_module": "Solution",
-  "permitted_axioms": [
-    "propext",
-    "Classical.choice",
-    "Quot.sound"
-  ],
   "theorem_names": [
     "YBEAtlas.Challenge.rump_finite_nondegeneracy_contract",
     "YBEAtlas.Challenge.rump_infinite_separation_contract",
@@ -19,5 +14,11 @@
     "YBEAtlas.Challenge.medial_equation677_nonidempotent_contract",
     "YBEAtlas.Challenge.ybe_2cocycle_braid_and_nontrivial_h2_contract",
     "YBEAtlas.Challenge.atlas_phase_transition_landmarks_contract"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
   ]
 }

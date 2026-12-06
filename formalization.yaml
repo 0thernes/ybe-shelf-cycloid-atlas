@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 # SPDX-License-Identifier: Apache-2.0
 # Copyright (c) 2026 Alexander Stephen Donahue
 version: v0.4
@@ -11,10 +11,11 @@ project:
     Equation 677 shelf implication, YBE 2-cocycle cohomology, and a 99.27%-resolved (37,356/37,632) three-universe
     Shelf/Rack/Cycloid Equational Atlas with 1,871 cross-universe phase flips, corroborated across Safe
     Rust, C++23, Zig, ISO C11, x86-64 ASM, Eshkol LLVM, and Moonlab WASM.
-  authors:
-  - Alexander Stephen Donahue (ORCID 0009-0006-8168-9648, github:0thernes)
-  responsible_maintainers:
-  - Alexander Stephen Donahue (0_0@0thernes.art, github:0thernes)
+  authors: &id001
+  - name: Alexander Stephen Donahue
+    github: 0thernes
+    orcid: 0009-0006-8168-9648
+  responsible_maintainers: *id001
   license: Apache-2.0
 classification:
   arxiv:
@@ -39,8 +40,8 @@ sources:
   authors:
   - Wolfgang Rump
   id: https://doi.org/10.1016/j.aim.2004.03.019
-  type: article
-  relationship: independently-proves
+  type: paper
+  relationship: background
   note: Constructive choice-free proof of Rump's bijection and finite non-degeneracy on Fin n.
 status:
   scope: 42,877 zero-Mathlib, zero-Classical.choice Lean 4.35.0 theorems verified across 6 independent
